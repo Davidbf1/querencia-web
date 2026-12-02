@@ -6,7 +6,7 @@
 #   Tipos de clip: «quieta-<forma>» (respirar en la postura, en bucle), «paso-<a>__<b>» (de una postura a otra),
 #   «gym-<patrón>» (ida y vuelta de una repetición). Los lados contrarios («~») y el sentido inverso se sacan
 #   después con ffmpeg (espejo y reversa), sin volver a generar.
-import json, math, os, subprocess, sys, zlib
+import json, math, os, subprocess, sys, time, zlib
 D = os.path.dirname(os.path.abspath(__file__))
 DATOS = json.load(open(os.path.join(D, 'videos.json')))
 FORMAS, GYM = DATOS['formas'], DATOS['gym']
@@ -133,6 +133,20 @@ GYM_P = MUJER + ', wearing a lavender sports t-shirt, black leggings and white s
 NEG = 'photo, photograph, 3d render, text, watermark, signature, extra limbs, extra arms, extra legs, extra fingers, missing limbs, deformed hands, bad anatomy, fused body, cropped, nsfw, nude, multiple people, flicker, blurry'
 def desc(f): return YOGA.get(f.rstrip('~'), f.rstrip('~').replace('-', ' '))
 
+# ---------- Revisión automática: ¿la persona dibujada está en la postura que toca? ----------
+UMBRAL = 0.09  # distancia media de las articulaciones (en fracción de la imagen); calibrado: bien ≈ 0.02–0.07
+def parecido(det, img, p, S):
+    import numpy as np
+    obj = puntos(p, S); mejor = 1.0
+    for r in det.detect_poses(np.array(img.convert('RGB').resize((S, S)))):
+        k = r.body.keypoints; ds = []; falta = 0
+        for i in range(1, 14):
+            if obj[i] is None: continue
+            if k[i] is None: falta += 1; continue
+            ds.append(math.dist((k[i].x, k[i].y), (obj[i][0] / S, obj[i][1] / S)))
+        if ds and falta < 4: mejor = min(mejor, sum(ds) / len(ds) + 0.02 * falta)
+    return mejor
+
 def main():
     import torch
     from diffusers import AnimateDiffControlNetPipeline, ControlNetModel, LCMScheduler, MotionAdapter
@@ -144,7 +158,9 @@ def main():
     OUT = os.environ.get('SALIDA', os.path.join(D, 'out', 'videos')); os.makedirs(OUT, exist_ok=True)
     lista = [c for i, c in enumerate(clips()) if (nombre(c) in solo if solo else i % trozos == trozo)]
     HECHOS = os.environ.get('HECHOS', OUT)
-    lista = [c for c in lista if not os.path.exists(os.path.join(OUT, nombre(c) + '.mp4')) and not os.path.exists(os.path.join(HECHOS, nombre(c) + '.mp4'))]
+    # Los que ya fallaron tres veces no se reintentan solos (se ven con el avatar); se pueden pedir con --solo.
+    malos = set() if solo else {l.split()[0] for l in open(os.environ['FALLIDOS']) if l.strip()} if os.path.exists(os.environ.get('FALLIDOS', '')) else set()
+    lista = [c for c in lista if nombre(c) not in malos and not os.path.exists(os.path.join(OUT, nombre(c) + '.mp4')) and not os.path.exists(os.path.join(HECHOS, nombre(c) + '.mp4'))]
     print(len(lista), 'clips', flush=True)
     if not lista: return
     adapter = MotionAdapter.from_pretrained('wangfuyun/AnimateLCM', torch_dtype=torch.float32)
@@ -157,6 +173,9 @@ def main():
     try: pipe.unet.set_attention_slice('auto')
     except Exception: pass
     pipe.enable_free_noise(context_length=16, context_stride=4)
+    from controlnet_aux.open_pose import OpenposeDetector
+    det = OpenposeDetector.from_pretrained('lllyasviel/Annotators')
+    t0 = time.time(); presupuesto = float(os.environ.get('MINUTOS', 1e9)) * 60
     for c in lista:
         n = nombre(c)
         if c[0] == 'quieta':
@@ -175,15 +194,28 @@ def main():
             poses = [mezcla(a, b, t) for t in ida] + [mezcla(a, b, 1 - t) for t in ida]
             peso = a.get('peso') or b.get('peso') or ''
             prompt = GYM_P.format(d=GYM_TXT[c[1]], w=PESO.get(peso, ''))
+        if time.time() - t0 > presupuesto:
+            print('sin tiempo: se deja para la próxima vez', n, flush=True); break
         imgs = [esqueleto(p, S) for p in poses]
-        semilla = 1234 if c[0] != 'gym' else 4321
-        out = pipe(prompt=prompt, negative_prompt=NEG, conditioning_frames=imgs, num_frames=N, width=S, height=S, num_inference_steps=6, decode_chunk_size=2,
-                   guidance_scale=1.5, controlnet_conditioning_scale=1.0, generator=torch.Generator().manual_seed(semilla))
-        gif = os.path.join(OUT, n + '.gif'); export_to_gif(out.frames[0], gif, fps=8)
+        # Hasta tres intentos (otra semilla y más fuerza del esqueleto); cada uno se revisa con un detector de posturas.
+        bueno, notas = None, []
+        for k, (semilla, fuerza) in enumerate([(1234 if c[0] != 'gym' else 4321, 1.0), (777, 1.25), (2024, 1.45)]):
+            out = pipe(prompt=prompt, negative_prompt=NEG, conditioning_frames=imgs, num_frames=N, width=S, height=S, num_inference_steps=6, decode_chunk_size=2,
+                       guidance_scale=1.5, controlnet_conditioning_scale=fuerza, generator=torch.Generator().manual_seed(semilla))
+            fr = out.frames[0]
+            nota = max(parecido(det, fr[i], poses[i], S) for i in (0, N // 4, N // 2, 3 * N // 4, N - 1))
+            notas.append(round(nota, 3))
+            if nota <= UMBRAL: bueno = fr; break
+            if time.time() - t0 > presupuesto: break
+        if bueno is None:
+            print('MAL', n, notas, flush=True)
+            with open(os.path.join(OUT, f'fallidos-{trozo}.txt'), 'a') as fh: fh.write(f'{n} {notas}\n')
+            continue
+        gif = os.path.join(OUT, n + '.gif'); export_to_gif(bueno, gif, fps=8)
         # De 8 a 24 fotogramas por segundo inventando los intermedios por flujo óptico: movimiento continuo.
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', gif, '-vf', 'minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:vsbmc=1,format=yuv420p',
                         '-c:v', 'libx264', '-crf', '26', '-movflags', '+faststart', os.path.join(OUT, n + '.mp4')], check=True)
-        os.remove(gif); print('ok', n, flush=True)
+        os.remove(gif); print('ok', n, notas, flush=True)
 
 def derivar(base, dest):
     """Saca cada vídeo que usa la app a partir de los clips canónicos: espejo (el otro lado) y/o al revés (de b a a)."""
@@ -209,5 +241,10 @@ def derivar(base, dest):
 
 if __name__ == '__main__':
     if sys.argv[1:2] == ['--derivar']: derivar(sys.argv[2], sys.argv[3])
+    elif sys.argv[1:2] == ['--quedan']:
+        # Cuántos clips faltan (ni hechos ni fallidos): para relanzar la generación sola hasta acabar.
+        hechos = {f[:-4] for f in os.listdir(sys.argv[2])} if os.path.isdir(sys.argv[2]) else set()
+        malos = {l.split()[0] for l in open(sys.argv[3]) if l.strip()} if os.path.exists(sys.argv[3]) else set()
+        print(sum(1 for c in clips() if nombre(c) not in hechos and nombre(c) not in malos))
     elif sys.argv[1:2] == ['--lista']: print('\n'.join(nombre(c) for c in clips())); print(len(clips()), file=sys.stderr)
     else: main()
