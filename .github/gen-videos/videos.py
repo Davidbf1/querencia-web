@@ -21,14 +21,27 @@ def canon(a, b):
     x, y = sorted([a, b])
     if x.endswith('~'): x, y = sorted([norm(gira(x)), norm(gira(y))])
     return x, y
+# Profesores dibujados: la de siempre ('', yoga y gimnasio) y otros que se generan después. La app elige el más parecido
+# al personaje que haya escogido la persona (movil/src/components/video-dibujado.tsx).
+PERSONAS = {
+    '': ('the same serene woman in her thirties, long dark brown hair in a loose braid, warm olive skin, calm face with gentle expression', 'yoga gym', 'her'),
+    'awa': ('the same serene woman in her thirties, deep dark brown skin, curly black hair tied up in a bun, calm face with gentle smile', 'yoga', 'her'),
+    'wei': ('the same calm East Asian man in his thirties, short black hair, clean shaven, gentle expression', 'yoga', 'his'),
+    'hugo': ('the same fit man in his thirties, fair skin, short blond hair, light stubble, friendly expression', 'gym', 'his'),
+    'kofi': ('the same fit man in his thirties, dark brown skin, shaved head, short black beard, friendly expression', 'gym', 'his'),
+    'freya': ('the same fit woman in her thirties, fair skin with freckles, long red hair in a ponytail, friendly expression', 'gym', 'her'),
+}
+ORDEN_PERSONAS = ['', 'awa', 'wei', 'hugo', 'kofi', 'freya']
+PERSONA = os.environ.get('PERSONA', '')
 def clips():
+    tipos = PERSONAS[PERSONA][1]
     out = []
     for f in sorted(FORMAS):
         if not f.endswith('~'): out.append(('quieta', f))
     pares = sorted({canon(*k.split('>')) for k in DATOS['pares']})
     out += [('paso', a, b) for a, b in pares]
     out += [('gym', g) for g in sorted(GYM)]
-    return out
+    return [c for c in out if ('gym' if c[0] == 'gym' else 'yoga') in tipos]
 def nombre(c): return {'quieta': lambda: 'quieta-' + c[1], 'paso': lambda: f'paso-{c[1]}__{c[2]}', 'gym': lambda: 'gym-' + c[1]}[c[0]]()
 
 # ---------- Esqueleto OpenPose (perfil con un solo ojo/oreja; de frente con los dos) ----------
@@ -126,12 +139,12 @@ YOGA = {
 }
 GYM_TXT = {k: k.replace('-', ' ') for k in GYM}
 PESO = {'barra': ', holding a barbell', 'mancuernas': ', holding dumbbells', 'barra-alta': ', hanging from a pull-up bar', 'pecho': ', using a gym machine'}
-MUJER = ('beautiful detailed watercolor and ink illustration of the same serene woman in her thirties, long dark brown hair in a loose braid, warm olive skin, '
-         'calm face with gentle expression, natural proportions, expressive hands and feet, full body visible')
-YOGA_P = MUJER + ', wearing a soft lavender fitted t-shirt and light grey yoga leggings, barefoot on a sage green yoga mat, {d}, sunlit wooden yoga studio with large windows, plants and bamboo, detailed background, soft natural light'
-GYM_P = MUJER + ', wearing a lavender sports t-shirt, black leggings and white sneakers, doing {d} exercise{w}, bright modern gym with equipment and big windows, detailed background, soft light'
+MUJER = ('beautiful detailed watercolor and ink illustration of ' + PERSONAS[PERSONA][0] + ', '
+         'natural proportions, expressive hands and feet, full body visible')
+YOGA_P = MUJER + ', wearing a soft lavender fitted t-shirt and ' + ('light grey yoga pants' if PERSONAS[PERSONA][2] == 'his' else 'light grey yoga leggings') + ', barefoot on a sage green yoga mat, {d}, sunlit wooden yoga studio with large windows, plants and bamboo, detailed background, soft natural light'
+GYM_P = MUJER + ', wearing a lavender sports t-shirt, ' + ('black training shorts' if PERSONAS[PERSONA][2] == 'his' else 'black leggings') + ' and white sneakers, doing {d} exercise{w}, bright modern gym with equipment and big windows, detailed background, soft light'
 NEG = 'photo, photograph, 3d render, text, watermark, signature, extra limbs, extra arms, extra legs, extra fingers, missing limbs, deformed hands, bad anatomy, fused body, cropped, nsfw, nude, multiple people, flicker, blurry'
-def desc(f): return YOGA.get(f.rstrip('~'), f.rstrip('~').replace('-', ' '))
+def desc(f): return YOGA.get(f.rstrip('~'), f.rstrip('~').replace('-', ' ')).replace(' her ', f' {PERSONAS[PERSONA][2]} ')
 
 # ---------- Revisión automática: ¿la persona dibujada está en la postura que toca? ----------
 UMBRAL = 0.09  # distancia media de las articulaciones (en fracción de la imagen); calibrado: bien ≈ 0.02–0.07
@@ -229,6 +242,8 @@ def derivar(base, dest):
             if (x, y) == canon(a, b): tareas[f'paso-{a}__{b}'] = (f'paso-{x}__{y}', esp, False); break
             if (y, x) == canon(a, b): tareas[f'paso-{a}__{b}'] = (f'paso-{y}__{x}', esp, True); break
     for g in GYM: tareas['gym-' + g] = ('gym-' + g, False, False)
+    tipos = PERSONAS[PERSONA][1]
+    tareas = {n: x for n, x in tareas.items() if ('gym' if n.startswith('gym-') else 'yoga') in tipos}
     hechos = 0
     for n, (c, esp, rev) in tareas.items():
         src, dst = os.path.join(base, c + '.mp4'), os.path.join(dest, n + '.mp4')
@@ -246,5 +261,7 @@ if __name__ == '__main__':
         hechos = {f[:-4] for f in os.listdir(sys.argv[2])} if os.path.isdir(sys.argv[2]) else set()
         malos = {l.split()[0] for l in open(sys.argv[3]) if l.strip()} if os.path.exists(sys.argv[3]) else set()
         print(sum(1 for c in clips() if nombre(c) not in hechos and nombre(c) not in malos))
+    elif sys.argv[1:2] == ['--siguiente']:
+        i = ORDEN_PERSONAS.index(PERSONA); print(ORDEN_PERSONAS[i + 1] if i + 1 < len(ORDEN_PERSONAS) else 'fin')
     elif sys.argv[1:2] == ['--lista']: print('\n'.join(nombre(c) for c in clips())); print(len(clips()), file=sys.stderr)
     else: main()
