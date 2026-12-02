@@ -1,0 +1,78 @@
+name: Generar vídeos dibujados y platos
+# Vídeos en acuarela (AnimateLCM + ControlNet OpenPose) de cada postura, transición y ejercicio, y la acuarela de cada plato.
+# Se reparte en 20 trozos en paralelo (Actions es gratis en repositorios públicos). Lo ya hecho (videos/c, platos) se salta,
+# así que si algún trozo se pasa de tiempo basta con volver a lanzarlo.
+on:
+  workflow_dispatch:
+    inputs:
+      solo: { description: 'Solo estos clips (separados por espacios), para probar', required: false, default: '' }
+      platos: { description: 'Generar también los platos', required: false, default: 'si' }
+permissions:
+  contents: write
+concurrency: { group: videos, cancel-in-progress: false }
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        trozo: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
+      - name: Lo ya hecho
+        run: |
+          git fetch -q --depth 1 origin main
+          mkdir -p hechos/v hechos/p
+          for f in $(git ls-tree --name-only origin/main videos/c/ 2>/dev/null); do touch hechos/v/$(basename $f); done
+          for f in $(git ls-tree --name-only origin/main platos/ 2>/dev/null); do touch hechos/p/$(basename $f); done
+          ls hechos/v | wc -l; ls hechos/p | wc -l
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: hf-videos-1 }
+      - name: Instalar
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers==0.43.0 transformers==5.25.1 accelerate==1.16.0 peft==0.22.0 pillow
+      - name: Platos
+        if: inputs.solo == '' && inputs.platos == 'si'
+        env: { HF_HUB_DISABLE_XET: '1', SALIDA: '${{ github.workspace }}/res/platos', HECHOS: '${{ github.workspace }}/hechos/p' }
+        run: python .github/gen-videos/platos.py --trozo ${{ matrix.trozo }} 20
+      - name: Vídeos
+        env: { HF_HUB_DISABLE_XET: '1', SALIDA: '${{ github.workspace }}/res/videos', HECHOS: '${{ github.workspace }}/hechos/v' }
+        run: |
+          if [ -n "${{ inputs.solo }}" ]; then
+            [ "${{ matrix.trozo }}" = 0 ] || exit 0
+            python .github/gen-videos/videos.py 0 1 --solo ${{ inputs.solo }}
+          else
+            python .github/gen-videos/videos.py ${{ matrix.trozo }} 20
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'res-${{ matrix.trozo }}', path: res, if-no-files-found: ignore, retention-days: 7 }
+  juntar:
+    needs: generar
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: res, pattern: 'res-*', merge-multiple: true }
+      - name: Copiar y derivar (espejo y al revés)
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          mkdir -p videos/c platos
+          [ -d res/videos ] && cp -n res/videos/*.mp4 videos/c/ || true
+          [ -d res/platos ] && cp -n res/platos/*.webp platos/ || true
+          python3 .github/gen-videos/videos.py --derivar videos/c videos
+          ls videos/c | wc -l; ls videos | wc -l; ls platos | wc -l
+      - name: Subir
+        run: |
+          git config user.name "querencia-bot"; git config user.email "bot@users.noreply.github.com"
+          git add videos platos
+          git diff --cached --quiet && exit 0
+          git commit -qm "Vídeos dibujados y platos en acuarela"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
