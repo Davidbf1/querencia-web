@@ -9,6 +9,7 @@ on:
       platos: { description: 'Generar también los platos', required: false, default: 'si' }
 permissions:
   contents: write
+  actions: write
 concurrency: { group: videos, cancel-in-progress: false }
 jobs:
   generar:
@@ -76,3 +77,6 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "Vídeos dibujados y platos en acuarela"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          # Lo subido con el token del flujo no lanza la publicación por sí solo: se lanza a mano.
+          gh workflow run pages.yml --ref main
+        env: { GH_TOKEN: '${{ github.token }}' }
