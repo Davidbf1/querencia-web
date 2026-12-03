@@ -9,6 +9,7 @@ on:
       solo: { description: 'Solo estos clips (separados por espacios), para probar', required: false, default: '' }
       platos: { description: 'Generar también los platos (si/no)', required: false, default: 'no' }
       persona: { description: "Profesor ('' = la de siempre, awa, wei, hugo, kofi, freya)", required: false, default: '' }
+      de_run: { description: 'Solo juntar y subir lo generado en otra ejecución (su id)', required: false, default: '' }
 permissions:
   contents: write
   actions: write
@@ -18,6 +19,7 @@ env:
   V: ${{ inputs.persona == '' && 'videos' || format('videos/{0}', inputs.persona) }}
 jobs:
   generar:
+    if: inputs.de_run == ''
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
@@ -66,29 +68,34 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }
       - uses: actions/download-artifact@v4
-        with: { path: res, pattern: 'res-*', merge-multiple: true }
-      - name: Copiar y derivar (espejo y al revés)
-        run: |
-          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
-          mkdir -p $V/c platos
-          [ -d res/videos ] && cp -n res/videos/*.mp4 $V/c/ || true
-          [ -d res/platos ] && cp -n res/platos/*.webp platos/ || true
-          touch $V/fallidos.txt; cat res/videos/fallidos-*.txt >> $V/fallidos.txt 2>/dev/null || true
-          sort -u -o $V/fallidos.txt $V/fallidos.txt
-          python3 .github/gen-videos/videos.py --derivar $V/c $V
-          ls $V/c | wc -l; ls $V | wc -l; ls platos | wc -l
-      - name: Subir
+        with: { path: res, pattern: 'res-*', merge-multiple: true, run-id: '${{ inputs.de_run || github.run_id }}', github-token: '${{ github.token }}' }
+      - name: Copiar, derivar (espejo y al revés) y subir
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
           git config user.name "querencia-bot"; git config user.email "bot@users.noreply.github.com"
-          git add videos platos
-          if ! git diff --cached --quiet; then
+          # Se rehace sobre la última main en cada intento: lista.json se regenera y así no hay conflictos.
+          subido=no
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p $V/c platos
+            [ -d res/videos ] && cp -n res/videos/*.mp4 $V/c/ 2>/dev/null || true
+            [ -d res/platos ] && cp -n res/platos/*.webp platos/ 2>/dev/null || true
+            touch $V/fallidos.txt; cat res/videos/fallidos-*.txt >> $V/fallidos.txt 2>/dev/null || true
+            sort -u -o $V/fallidos.txt $V/fallidos.txt
+            python3 .github/gen-videos/videos.py --derivar $V/c $V
+            echo "clips $(ls $V/c | wc -l) · platos $(ls platos | wc -l)"
+            git add videos platos
+            if git diff --cached --quiet; then subido=nada; break; fi
             git commit -qm "Vídeos dibujados ($PERSONA) y platos en acuarela"
-            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
-            # Lo subido con el token del flujo no lanza la publicación por sí solo: se lanza a mano.
-            gh workflow run pages.yml --ref main
-          fi
+            if git push -q origin HEAD:main; then subido=si; break; fi
+            sleep 10
+          done
+          echo "subido: $subido"; [ "$subido" != no ] || exit 1
+          # Lo subido con el token del flujo no lanza la publicación por sí solo: se lanza a mano.
+          [ "$subido" = si ] && gh workflow run pages.yml --ref main
           [ -n "${{ inputs.solo }}" ] && exit 0
           q=$(python3 .github/gen-videos/videos.py --quedan $V/c $V/fallidos.txt); echo "quedan $q"
           if [ "$q" -gt 0 ]; then gh workflow run videos.yml --ref main -f persona="$PERSONA"
