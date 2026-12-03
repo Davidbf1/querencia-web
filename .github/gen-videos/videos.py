@@ -150,7 +150,17 @@ def mezcla(A, B, t, solo_tronco=False):
     dh = giro(hA, hB, dt)
     for i in range(2):
         (a0, l0), (a1, l1) = polar(A['cuello'], bA[i][0]), polar(B['cuello'], bB[i][0])
-        d = giro(a0, a1); rodeo = cruza_cabeza(a0, d, hA, dh)
+        d = giro(a0, a1)
+        # De frente, un brazo que da casi media vuelta (de abajo a arriba o al revés) sube y baja por su propio lado,
+        # nunca cruzando por delante del cuerpo al lado del otro brazo (el 0 está a la izquierda de la imagen). Si las dos
+        # manos van juntas todo el rato (sujetando algo, como en el leñador), se mueven juntas.
+        juntas = lambda P: math.dist(dos(P['brazos'])[0][1], dos(P['brazos'])[1][1]) < .4 * math.dist(P['cadera'], P['cuello'])
+        if float(A.get('frente') or 0) >= .5 and float(B.get('frente') or 0) >= .5 and abs(d) > 1.6 and not (juntas(A) and juntas(B)):
+            lado = math.pi if i == 0 else 0.0; alt = d - math.copysign(2 * math.pi, d)
+            lejos = lambda dd: abs((a0 + dd / 2 - lado + math.pi) % (2 * math.pi) - math.pi)
+            if lejos(alt) < lejos(d) - .3: d = alt
+            r['brazos'].append(miembro(o_t, A['cuello'], bA[i], B['cuello'], bB[i], [d], suelo, t)); continue
+        rodeo = cruza_cabeza(a0, d, hA, dh)
         # Por encima de la cabeza al otro lado no se puede: el brazo da la vuelta por abajo y por delante (y el antebrazo
         # gira en el mismo sentido, si no se dobla sobre la cara).
         # Casi media vuelta (dos caminos parecidos): nunca por encima de la cabeza si se puede ir por abajo y por delante.
@@ -262,14 +272,14 @@ GYM_TXT = {k: k.replace('-', ' ') for k in GYM}
 PESO = {'barra': ', holding a barbell', 'mancuernas': ', holding dumbbells', 'barra-alta': ', hanging from a pull-up bar', 'pecho': ', using a gym machine'}
 # El texto va por trozos de 75 «tokens» (embeber) para que CLIP lo lea entero: ropa, postura y persona siempre iguales.
 # Cara: ojos cerrados con calma en yoga y mirada baja en el gimnasio; los ojos abiertos dibujados daban «mal rollo».
-CORTO = {'': 'woman with a long dark braid down her back, olive skin', 'awa': 'black woman with curly hair in a bun', 'wei': 'adult east asian man, masculine, short black hair',
-         'hugo': 'adult man, masculine, short blond hair, stubble', 'kofi': 'adult black man, masculine, shaved head, short beard', 'freya': 'woman with red hair in a ponytail, freckles'}
+CORTO = {'': 'woman with a long dark braid down her back, olive skin', 'awa': 'black woman with curly hair in a bun', 'wei': 'adult east asian man in his thirties, broad shoulders, short black hair',
+         'hugo': 'muscular adult man in his thirties, short blond hair, blond stubble beard', 'kofi': 'muscular adult black man in his thirties, short black hair, short black beard', 'freya': 'woman with red hair in a ponytail, freckles'}
 ROPA = 'lavender yoga pants' if PERSONAS[PERSONA][2] == 'his' else 'lavender leggings'
 # Corto (cabe en un trozo de CLIP): lo primero, cuerpo entero y la postura; la cara sencilla y con los ojos cerrados.
 YOGA_P = ('full body wide shot, {d}, ' + CORTO[PERSONA] + ', wearing a deep teal long-sleeved top with ' + ROPA + ', eyes closed, ' + ('calm' if PERSONAS[PERSONA][2] == 'his' else 'beautiful calm') + ' face, '
           'on a thin pale yoga mat, soft round blue watercolor wash behind ' + ('him' if PERSONAS[PERSONA][2] == 'his' else 'her') + ' on white paper')
 GYM_P = ('full body wide shot, doing {d} exercise{w}, ' + CORTO[PERSONA] + ', wearing a deep teal long-sleeved top with ' +
-         ('black shorts' if PERSONAS[PERSONA][2] == 'his' else 'black leggings') + ', white sneakers, ' + ('calm' if PERSONAS[PERSONA][2] == 'his' else 'beautiful calm') + ' face looking down, '
+         ('dark blue jogger pants' if PERSONAS[PERSONA][2] == 'his' else 'black leggings') + ', white sneakers, ' + ('calm' if PERSONAS[PERSONA][2] == 'his' else 'beautiful calm') + ' face looking down, '
          'soft round blue watercolor wash behind ' + ('him' if PERSONAS[PERSONA][2] == 'his' else 'her') + ' on white paper')
 NEG = ('photo, photograph, photorealistic, realistic, 3d, cgi, cinematic lighting, shiny skin, curtain, drapes, cape, shawl, wings, circle, halo, mandala, frame, border, green top, green shirt, chair, stool, bench, seat, furniture, box, crate, cabinet, bare arms, sleeveless, short sleeves, third arm, flying hair, loose strands, floating objects, close-up, portrait, headshot, face only, cropped body, staring eyes, wide open eyes, creepy eyes, uncanny face, '
       'distorted face, asymmetric eyes, mole, blemish, skin marks, scar, mustache on woman, crop top, bare midriff, ornate patterns, 3d render, text, watermark, signature, extra limbs, extra arms, extra legs, extra fingers, missing limbs, deformed hands, bad anatomy, fused body, cropped, nsfw, nude, multiple people, flicker, blurry')
