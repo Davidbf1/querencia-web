@@ -183,6 +183,19 @@ def lineal(A, B, t):
     for k in ('brazos', 'piernas'): r[k] = [[L(a[0], b[0]), L(a[1], b[1])] for a, b in zip(dos(A[k]), dos(B[k]))]
     return r
 def tronco(p): return polar(p['cadera'], p['cuello'])[0]
+def brazos_arriba(p):
+    """Los dos brazos apuntan hacia arriba (a menos de 50° de la vertical)."""
+    return all(abs((polar(p['cuello'], b[1])[0] + math.pi / 2 + math.pi) % (2 * math.pi) - math.pi) < .87 for b in dos(p['brazos']))
+def arriba_de_frente(p):
+    """La misma postura, de frente, con los dos brazos estirados sobre la cabeza (cada uno un poco hacia su lado)."""
+    q = json.loads(json.dumps(p)); q['frente'] = 1.0; q.pop('mira', None)
+    c = q['cuello']; br = dos(q['brazos']); out = []
+    for i, b in enumerate(br):
+        l1, l2 = math.dist(c, b[0]), math.dist(b[0], b[1]); a = -math.pi / 2 + (-.2 if i == 0 else .2)
+        codo = [c[0] + math.cos(a) * l1, c[1] + math.sin(a) * l1]
+        out.append([codo, [codo[0] + math.cos(a) * l2, codo[1] + math.sin(a) * l2]])
+    q['brazos'] = out
+    return q
 def trayecto(A, B, t):
     """El camino de una postura a otra como lo haría una persona.
     - De frente y doblándose hacia delante (o volviendo): el tronco se acorta hacia la cámara, no gira de lado.
@@ -197,6 +210,13 @@ def trayecto(A, B, t):
     for X, Y, s in ((A, B, t), (B, A, 1 - t)):
         if de_pie(X) and apoyo(Y):
             M = FORMAS['flexion-adelante']
+            return mezcla(X, M, s * 2) if s < .5 else mezcla(M, Y, s * 2 - 1)
+    # De frente con los brazos abiertos a perfil con los brazos arriba (o al revés): primero suben los dos brazos, cada uno
+    # por su lado, hasta juntarse sobre la cabeza, y luego gira el cuerpo. Así ningún brazo cruza por encima de la cabeza
+    # al otro lado ni se intercambian: el de delante y el de detrás se encuentran en el medio.
+    for X, Y, s in ((A, B, t), (B, A, 1 - t)):
+        if X.get('frente') and not Y.get('frente') and brazos_arriba(Y) and not brazos_arriba(X):
+            M = arriba_de_frente(mezcla(X, Y, .5))
             return mezcla(X, M, s * 2) if s < .5 else mezcla(M, Y, s * 2 - 1)
     lado = lambda p: p['cabeza'][0] > p['cadera'][0]
     if not A.get('frente') and not B.get('frente') and lado(A) != lado(B) and abs(d) > 1.75:
