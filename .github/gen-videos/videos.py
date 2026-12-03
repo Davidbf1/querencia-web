@@ -22,11 +22,11 @@ def canon(a, b):
 # al personaje que haya escogido la persona (movil/src/components/video-dibujado.tsx).
 PERSONAS = {
     '': ('the same serene woman in her thirties, long dark brown hair in a loose braid, warm olive skin, calm face with gentle expression', 'yoga gym', 'her'),
-    'awa': ('the same serene woman in her thirties, deep dark brown skin, curly black hair tied up in a bun, calm face with gentle smile', 'yoga', 'her'),
-    'wei': ('the same calm East Asian man in his thirties, short black hair, clean shaven, gentle expression', 'yoga', 'his'),
-    'hugo': ('the same fit man in his thirties, fair skin, short blond hair, light stubble, friendly expression', 'gym', 'his'),
-    'kofi': ('the same fit man in his thirties, dark brown skin, shaved head, short black beard, friendly expression', 'gym', 'his'),
-    'freya': ('the same fit woman in her thirties, fair skin with freckles, long red hair in a ponytail, friendly expression', 'gym', 'her'),
+    'awa': ('the same serene woman in her thirties, deep dark brown skin, curly black hair tied up in a bun, calm face with gentle smile', 'yoga gym', 'her'),
+    'wei': ('the same calm East Asian man in his thirties, short black hair, clean shaven, gentle expression', 'yoga gym', 'his'),
+    'hugo': ('the same fit man in his thirties, fair skin, short blond hair, light stubble, friendly expression', 'yoga gym', 'his'),
+    'kofi': ('the same fit man in his thirties, very dark brown skin, short black hair, short black beard, friendly expression', 'yoga gym', 'his'),
+    'freya': ('the same fit woman in her thirties, fair skin with freckles, long red hair in a ponytail, friendly expression', 'yoga gym', 'her'),
 }
 ORDEN_PERSONAS = ['', 'awa', 'wei', 'hugo', 'kofi', 'freya']
 PERSONA = os.environ.get('PERSONA', '')
@@ -272,18 +272,23 @@ GYM_TXT = {k: k.replace('-', ' ') for k in GYM}
 PESO = {'barra': ', holding a barbell', 'mancuernas': ', holding dumbbells', 'barra-alta': ', hanging from a pull-up bar', 'pecho': ', using a gym machine'}
 # El texto va por trozos de 75 «tokens» (embeber) para que CLIP lo lea entero: ropa, postura y persona siempre iguales.
 # Cara: ojos cerrados con calma en yoga y mirada baja en el gimnasio; los ojos abiertos dibujados daban «mal rollo».
-CORTO = {'': 'woman with a long dark braid down her back, olive skin', 'awa': 'black woman with curly hair in a bun', 'wei': 'adult east asian man in his thirties, broad shoulders, short black hair',
-         'hugo': 'muscular adult man in his thirties, short blond hair, blond stubble beard', 'kofi': 'muscular adult black man in his thirties, short black hair, short black beard', 'freya': 'woman with red hair in a ponytail, freckles'}
-ROPA = 'lavender yoga pants' if PERSONAS[PERSONA][2] == 'his' else 'lavender leggings'
+CORTO = {'': 'woman with a long dark braid down her back, olive skin', 'awa': 'african woman in her thirties, very dark brown skin, curly black hair tied up in a bun',
+         'wei': 'adult east asian man in his thirties, masculine face, broad shoulders, short black hair', 'hugo': 'muscular adult man in his thirties, masculine face, short blond hair, blond stubble beard',
+         'kofi': 'muscular adult african man in his thirties, very dark brown skin, short black hair, short black beard', 'freya': 'woman in her thirties with bright red hair in a ponytail, freckles'}
+ROPA = 'white yoga pants' if PERSONAS[PERSONA][2] == 'his' else 'white leggings'
+# Ropa y fondo con el estilo de la app: minimalista y algo futurista, en lavanda, rosa y morado.
+TOP = 'wearing a sleek fitted white long-sleeved top with thin lavender trim, '
+FONDO = 'minimalist futuristic background, smooth lavender and pale pink gradient, faint glowing arc of light, clean empty space'
+PRON = 'him' if PERSONAS[PERSONA][2] == 'his' else 'her'
+CARA = 'calm' if PERSONAS[PERSONA][2] == 'his' else 'beautiful calm'
 # Corto (cabe en un trozo de CLIP): lo primero, cuerpo entero y la postura; la cara sencilla y con los ojos cerrados.
-YOGA_P = ('full body wide shot, {d}, ' + CORTO[PERSONA] + ', wearing a deep teal long-sleeved top with ' + ROPA + ', eyes closed, ' + ('calm' if PERSONAS[PERSONA][2] == 'his' else 'beautiful calm') + ' face, '
-          'on a thin pale yoga mat, soft round blue watercolor wash behind ' + ('him' if PERSONAS[PERSONA][2] == 'his' else 'her') + ' on white paper')
-GYM_P = ('full body wide shot, doing {d} exercise{w}, ' + CORTO[PERSONA] + ', wearing a deep teal long-sleeved top with ' +
-         ('dark blue jogger pants' if PERSONAS[PERSONA][2] == 'his' else 'black leggings') + ', white sneakers, ' + ('calm' if PERSONAS[PERSONA][2] == 'his' else 'beautiful calm') + ' face looking down, '
-         'soft round blue watercolor wash behind ' + ('him' if PERSONAS[PERSONA][2] == 'his' else 'her') + ' on white paper')
-NEG = ('photo, photograph, photorealistic, realistic, 3d, cgi, cinematic lighting, shiny skin, curtain, drapes, cape, shawl, wings, circle, halo, mandala, frame, border, green top, green shirt, chair, stool, bench, seat, furniture, box, crate, cabinet, bare arms, sleeveless, short sleeves, third arm, flying hair, loose strands, floating objects, close-up, portrait, headshot, face only, cropped body, staring eyes, wide open eyes, creepy eyes, uncanny face, '
+YOGA_P = ('full body wide shot, {d}, ' + CORTO[PERSONA] + ', ' + TOP + ROPA + ', eyes closed, ' + CARA + ' face, '
+          'on a thin lavender yoga mat, ' + FONDO)
+GYM_P = ('full body wide shot, doing {d} exercise{w}, ' + CORTO[PERSONA] + ', ' + TOP +
+         ('white jogger pants' if PERSONAS[PERSONA][2] == 'his' else 'white leggings') + ', white sneakers, ' + CARA + ' face looking down, ' + FONDO)
+NEG = ('stick, cane, staff, pole, sword, brush, teenager, kid, young boy, schoolboy, photo, photograph, photorealistic, realistic, 3d, cgi, cinematic lighting, shiny skin, curtain, drapes, cape, shawl, wings, circle, halo, mandala, frame, border, green top, green shirt, teal top, blue top, room, window, curtain, plants, wall decoration, furniture, wooden floor, chair, stool, bench, seat, furniture, box, crate, cabinet, bare arms, sleeveless, short sleeves, third arm, flying hair, loose strands, floating objects, close-up, portrait, headshot, face only, cropped body, staring eyes, wide open eyes, creepy eyes, uncanny face, '
       'distorted face, asymmetric eyes, mole, blemish, skin marks, scar, mustache on woman, crop top, bare midriff, ornate patterns, 3d render, text, watermark, signature, extra limbs, extra arms, extra legs, extra fingers, missing limbs, deformed hands, bad anatomy, fused body, cropped, nsfw, nude, multiple people, flicker, blurry')
-ESTILO = os.environ.get('ESTILO', 'detailed watercolor illustration, delicate ink outlines, soft watercolor washes, cookbook illustration style')
+ESTILO = os.environ.get('ESTILO', 'detailed watercolor illustration, delicate ink outlines, soft watercolor washes, clean modern illustration style')
 def embeber(pipe, texto, neg):
     """Texto y negativo en trozos de hasta 75 tokens, cortando entre frases y empezando cada trozo con el estilo (así
     ningún trozo empuja hacia la foto); se codifican por separado y se unen (CLIP solo lee 77 de una vez)."""
