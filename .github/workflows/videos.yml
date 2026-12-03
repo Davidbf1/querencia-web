@@ -45,13 +45,13 @@ jobs:
         run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
           pip install -q torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
-          pip install -q diffusers==0.43.0 transformers==5.25.1 accelerate==1.16.0 peft==0.22.0 pillow controlnet_aux==0.0.10
+          pip install -q diffusers==0.43.0 transformers==5.25.1 accelerate==1.16.0 peft==0.22.0 pillow controlnet_aux==0.0.10 onnxruntime
       - name: Platos
         if: inputs.solo == '' && inputs.platos == 'si'
         env: { HF_HUB_DISABLE_XET: '1', SALIDA: '${{ github.workspace }}/res/platos', HECHOS: '${{ github.workspace }}/hechos/p' }
         run: python .github/gen-videos/platos.py --trozo ${{ matrix.trozo }} 40
       - name: Vídeos
-        env: { HF_HUB_DISABLE_XET: '1', SALIDA: '${{ github.workspace }}/res/videos', HECHOS: '${{ github.workspace }}/hechos/v', FALLIDOS: '${{ github.workspace }}/hechos/fallidos.txt', MINUTOS: '290' }
+        env: { HF_HUB_DISABLE_XET: '1', SALIDA: '${{ github.workspace }}/res/videos', HECHOS: '${{ github.workspace }}/hechos/v', FALLIDOS: '${{ github.workspace }}/hechos/fallidos.txt', MINUTOS: '240' }
         run: |
           if [ -n "${{ inputs.solo }}" ]; then
             [ "${{ matrix.trozo }}" = 0 ] || exit 0
