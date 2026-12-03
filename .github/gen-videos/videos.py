@@ -262,15 +262,15 @@ GYM_TXT = {k: k.replace('-', ' ') for k in GYM}
 PESO = {'barra': ', holding a barbell', 'mancuernas': ', holding dumbbells', 'barra-alta': ', hanging from a pull-up bar', 'pecho': ', using a gym machine'}
 # El texto va por trozos de 75 «tokens» (embeber) para que CLIP lo lea entero: ropa, postura y persona siempre iguales.
 # Cara: ojos cerrados con calma en yoga y mirada baja en el gimnasio; los ojos abiertos dibujados daban «mal rollo».
-CORTO = {'': 'woman with a long dark braid down her back, olive skin', 'awa': 'black woman with curly hair in a bun', 'wei': 'east asian man with short black hair',
-         'hugo': 'man with short blond hair', 'kofi': 'black man with shaved head and short beard', 'freya': 'woman with red hair in a ponytail, freckles'}
+CORTO = {'': 'woman with a long dark braid down her back, olive skin', 'awa': 'black woman with curly hair in a bun', 'wei': 'adult east asian man, masculine, short black hair',
+         'hugo': 'adult man, masculine, short blond hair, stubble', 'kofi': 'adult black man, masculine, shaved head, short beard', 'freya': 'woman with red hair in a ponytail, freckles'}
 ROPA = 'lavender yoga pants' if PERSONAS[PERSONA][2] == 'his' else 'lavender leggings'
 # Corto (cabe en un trozo de CLIP): lo primero, cuerpo entero y la postura; la cara sencilla y con los ojos cerrados.
-YOGA_P = ('full body wide shot, {d}, ' + CORTO[PERSONA] + ', wearing a deep teal long-sleeved top with ' + ROPA + ', eyes closed, beautiful calm face, '
-          'on a thin pale yoga mat, soft round blue watercolor wash behind her on white paper')
+YOGA_P = ('full body wide shot, {d}, ' + CORTO[PERSONA] + ', wearing a deep teal long-sleeved top with ' + ROPA + ', eyes closed, ' + ('calm' if PERSONAS[PERSONA][2] == 'his' else 'beautiful calm') + ' face, '
+          'on a thin pale yoga mat, soft round blue watercolor wash behind ' + ('him' if PERSONAS[PERSONA][2] == 'his' else 'her') + ' on white paper')
 GYM_P = ('full body wide shot, doing {d} exercise{w}, ' + CORTO[PERSONA] + ', wearing a deep teal long-sleeved top with ' +
-         ('black shorts' if PERSONAS[PERSONA][2] == 'his' else 'black leggings') + ', white sneakers, beautiful calm face looking down, '
-         'soft round blue watercolor wash behind ' + PERSONAS[PERSONA][2] + ' on white paper')
+         ('black shorts' if PERSONAS[PERSONA][2] == 'his' else 'black leggings') + ', white sneakers, ' + ('calm' if PERSONAS[PERSONA][2] == 'his' else 'beautiful calm') + ' face looking down, '
+         'soft round blue watercolor wash behind ' + ('him' if PERSONAS[PERSONA][2] == 'his' else 'her') + ' on white paper')
 NEG = ('photo, photograph, photorealistic, realistic, 3d, cgi, cinematic lighting, shiny skin, curtain, drapes, cape, shawl, wings, circle, halo, mandala, frame, border, green top, green shirt, chair, stool, bench, seat, furniture, box, crate, cabinet, bare arms, sleeveless, short sleeves, third arm, flying hair, loose strands, floating objects, close-up, portrait, headshot, face only, cropped body, staring eyes, wide open eyes, creepy eyes, uncanny face, '
       'distorted face, asymmetric eyes, mole, blemish, skin marks, scar, mustache on woman, crop top, bare midriff, ornate patterns, 3d render, text, watermark, signature, extra limbs, extra arms, extra legs, extra fingers, missing limbs, deformed hands, bad anatomy, fused body, cropped, nsfw, nude, multiple people, flicker, blurry')
 ESTILO = os.environ.get('ESTILO', 'detailed watercolor illustration, delicate ink outlines, soft watercolor washes, cookbook illustration style')
