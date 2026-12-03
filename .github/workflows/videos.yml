@@ -81,9 +81,10 @@ jobs:
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
             mkdir -p $V/c platos
-            [ -d res/videos ] && cp -n res/videos/*.mp4 $V/c/ 2>/dev/null || true
-            [ -d res/platos ] && cp -n res/platos/*.webp platos/ 2>/dev/null || true
-            touch $V/fallidos.txt; cat res/videos/fallidos-*.txt >> $V/fallidos.txt 2>/dev/null || true
+            # Cada artefacto guarda sus ficheros con o sin la carpeta (videos/, platos/) según lo que tuviera: se buscan por tipo.
+            find res -name '*.mp4' -exec cp -n {} $V/c/ \;
+            find res -name '*.webp' -exec cp -n {} platos/ \;
+            touch $V/fallidos.txt; find res -name 'fallidos-*.txt' -exec cat {} + >> $V/fallidos.txt
             sort -u -o $V/fallidos.txt $V/fallidos.txt
             python3 .github/gen-videos/videos.py --derivar $V/c $V
             echo "clips $(ls $V/c | wc -l) · platos $(ls platos | wc -l)"
