@@ -81,6 +81,7 @@ jobs:
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
             mkdir -p $V/c platos
+            [ $i = 1 ] && { echo "en res: $(find res -type f | wc -l) ficheros"; find res -type f | head -5; }
             # Cada artefacto guarda sus ficheros con o sin la carpeta (videos/, platos/) según lo que tuviera: se buscan por tipo.
             find res -name '*.mp4' -exec cp -n {} $V/c/ \;
             find res -name '*.webp' -exec cp -n {} platos/ \;
@@ -97,7 +98,7 @@ jobs:
           echo "subido: $subido"; [ "$subido" != no ] || exit 1
           # Lo subido con el token del flujo no lanza la publicación por sí solo: se lanza a mano.
           [ "$subido" = si ] && gh workflow run pages.yml --ref main
-          [ -n "${{ inputs.solo }}" ] && exit 0
+          [ -n "${{ inputs.solo }}${{ inputs.de_run }}" ] && exit 0
           q=$(python3 .github/gen-videos/videos.py --quedan $V/c $V/fallidos.txt); echo "quedan $q"
           if [ "$q" -gt 0 ]; then gh workflow run videos.yml --ref main -f persona="$PERSONA"
           else s=$(python3 .github/gen-videos/videos.py --siguiente); echo "siguiente $s"; [ "$s" != fin ] && gh workflow run videos.yml --ref main -f persona="$s"; fi
