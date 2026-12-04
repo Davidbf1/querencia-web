@@ -380,9 +380,9 @@ def retocar_caras(v2v, det, frames, poses, S, prompt, semilla, fuerza=0.55, ip=N
     # De espaldas no hay cara que arreglar (y se inventaría una en la nuca): esos fotogramas se dejan como están.
     if sum(vista) < len(vista) / 3: return [f.resize((S, S)) for f in frames], None, lado
     cajas = [(int(min(max(x - lado / 2, 0), S - lado)), int(min(max(y - lado / 2, 0), S - lado))) for x, y in cs]
-    recortes = [f.resize((S, S)).crop((x, y, x + lado, y + lado)).resize((512, 512), Image.LANCZOS) for f, (x, y) in zip(frames, cajas)]
-    out = v2v(video=recortes, prompt=prompt, negative_prompt=CARA_NEG, strength=fuerza, num_inference_steps=8, guidance_scale=1.5,
-              height=512, width=512, generator=torch.Generator().manual_seed(semilla), **({'ip_adapter_image_embeds': ip} if ip else {})).frames[0]
+    recortes = [f.resize((S, S)).crop((x, y, x + lado, y + lado)).resize((CARA_LADO, CARA_LADO), Image.LANCZOS) for f, (x, y) in zip(frames, cajas)]
+    out = v2v(video=recortes, prompt=prompt, negative_prompt=CARA_NEG, strength=fuerza, num_inference_steps=PASOS, guidance_scale=1.5,
+              height=CARA_LADO, width=CARA_LADO, generator=torch.Generator().manual_seed(semilla), **({'ip_adapter_image_embeds': ip} if ip else {})).frames[0]
     m = Image.new('L', (lado, lado), 0); ImageDraw.Draw(m).ellipse((lado * .25, lado * .18, lado * .75, lado * .85), fill=255)
     m = m.filter(ImageFilter.GaussianBlur(lado / 12))
     res = []
@@ -393,6 +393,9 @@ def retocar_caras(v2v, det, frames, poses, S, prompt, semilla, fuerza=0.55, ip=N
     return res, cajas, lado
 
 FPS = 14
+# En los ejecutores gratuitos (CPU) cada paso de un clip tarda ~8 min: con LCM 6 pasos bastan, y la cara se retoca a 384 px.
+PASOS = int(os.environ.get('PASOS', 6))
+CARA_LADO = int(os.environ.get('CARA_LADO', 384))
 IP_FUERZA = float(os.environ.get('IP', 0.5))  # cuánto se parece a la referencia
 GUIA = float(os.environ.get('GUIA', 2.0))  # cuánto obedece al texto (y a lo prohibido)
 _rife = None
@@ -511,7 +514,7 @@ def main():
         # Hasta tres intentos (otra semilla y más fuerza del esqueleto); cada uno se revisa con un detector de posturas.
         bueno, notas, mejor = None, [], None
         for k, (semilla, fuerza) in enumerate([(1234 if c[0] != 'gym' else 4321, 1.0), (777, 1.25), (2024, 1.45)][int(os.environ.get('PRIMER', 0)):]):
-            out = pipe(prompt=prompt, negative_prompt=NEG, conditioning_frames=imgs, num_frames=N, width=S, height=S, num_inference_steps=8, decode_chunk_size=2,
+            out = pipe(prompt=prompt, negative_prompt=NEG, conditioning_frames=imgs, num_frames=N, width=S, height=S, num_inference_steps=PASOS, decode_chunk_size=2,
                        guidance_scale=GUIA, controlnet_conditioning_scale=fuerza, generator=torch.Generator().manual_seed(semilla), ip_adapter_image_embeds=ip)
             fr = out.frames[0]
             # La postura se mira en uno de cada cuatro fotogramas (y el último), no solo en cinco sueltos.
@@ -530,7 +533,7 @@ def main():
         ojos = 'eyes gently closed' if c[0] != 'gym' else 'calm eyes looking down'
         # En el recorte de la cara la referencia (cuerpo entero) estorbaría: se apaga mientras se retoca.
         if ip: v2v.set_ip_adapter_scale(0.0)
-        bueno, _, _ = retocar_caras(v2v, det, bueno, poses, S, ESTILO + ', ' + CARA_P.format(ojos=ojos) + CORTO[PERSONA], semilla, ip=ip)
+        bueno, _, _ = retocar_caras(v2v, det, bueno, poses, S, CORTO[PERSONA] + ', ' + CARA_P.format(ojos=ojos) + 'watercolor illustration, soft ink outlines', semilla, ip=ip)
         if ip: pipe.set_ip_adapter_scale(IP_FUERZA)
         # Entre cada par de fotogramas reales, dos intermedios inventados por RIFE (red de interpolación): 14 → 42 por segundo.
         intermedios(bueno, os.path.join(OUT, n + '.mp4'), FPS * 3)
