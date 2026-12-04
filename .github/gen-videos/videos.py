@@ -38,7 +38,11 @@ def clips():
     pares = sorted({canon(*k.split('>')) for k in DATOS['pares']})
     out += [('paso', a, b) for a, b in pares]
     out += [('gym', g) for g in sorted(GYM)]
-    return [c for c in out if ('gym' if c[0] == 'gym' else 'yoga') in tipos]
+    out = [c for c in out if ('gym' if c[0] == 'gym' else 'yoga') in tipos]
+    # Primero lo que más se ve: los ejercicios del gimnasio y entrenos, luego las posturas sentadas de las meditaciones,
+    # luego el resto de posturas y al final los pasos de una a otra (mientras faltan, la app enseña la postura).
+    orden = lambda c: (0 if c[0] == 'gym' else 1 if c[0] == 'quieta' and c[1].startswith('sentado') else 2 if c[0] == 'quieta' else 3)
+    return sorted(out, key=orden)
 def nombre(c): return {'quieta': lambda: 'quieta-' + c[1], 'paso': lambda: f'paso-{c[1]}__{c[2]}', 'gym': lambda: 'gym-' + c[1]}[c[0]]()
 
 # ---------- Esqueleto OpenPose (perfil con un solo ojo/oreja; de frente con los dos) ----------
