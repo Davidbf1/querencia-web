@@ -30,8 +30,11 @@ PERSONAS = {
 }
 ORDEN_PERSONAS = ['', 'awa', 'wei', 'hugo', 'kofi', 'freya']
 PERSONA = os.environ.get('PERSONA', '')
+# Por fases: primero el gimnasio de todos los profesores (lo que más se ve) y luego el yoga de todos.
+TIPO = os.environ.get('TIPO') or 'gym'
+FASES = [(p, 'gym') for p in ORDEN_PERSONAS] + [(p, 'yoga') for p in ORDEN_PERSONAS]
 def clips():
-    tipos = PERSONAS[PERSONA][1]
+    tipos = TIPO if TIPO in PERSONAS[PERSONA][1] else ''
     out = []
     for f in sorted(FORMAS):
         if norm(f) == f: out.append(('quieta', f))  # cada lado, dibujado de verdad
@@ -572,6 +575,7 @@ if __name__ == '__main__':
         malos = {l.split()[0] for l in open(sys.argv[3]) if l.strip()} if os.path.exists(sys.argv[3]) else set()
         print(sum(1 for c in clips() if nombre(c) not in hechos and nombre(c) not in malos))
     elif sys.argv[1:2] == ['--siguiente']:
-        i = ORDEN_PERSONAS.index(PERSONA); print(ORDEN_PERSONAS[i + 1] if i + 1 < len(ORDEN_PERSONAS) else 'fin')
+        # «tipo persona» de la siguiente fase (persona vacía = la de siempre), o «fin».
+        i = FASES.index((PERSONA, TIPO)); print(' '.join(FASES[i + 1][::-1]).strip() if i + 1 < len(FASES) else 'fin')
     elif sys.argv[1:2] == ['--lista']: print('\n'.join(nombre(c) for c in clips())); print(len(clips()), file=sys.stderr)
     else: main()
