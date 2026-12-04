@@ -333,7 +333,11 @@ def textos_largos(pipe):
 def desc(f): return YOGA.get(f.rstrip('~'), f.rstrip('~').replace('-', ' ')).replace(' her ', f' {PERSONAS[PERSONA][2]} ')
 
 # ---------- Revisión automática: ¿la persona dibujada está en la postura que toca? ----------
-UMBRAL = 0.10  # distancia media de las articulaciones (en fracción de la imagen); calibrado: bien ≈ 0.02–0.07
+UMBRAL = float(os.environ.get('UMBRAL', 0.13))  # distancia media de las articulaciones (en fracción de la imagen); calibrado: bien ≈ 0.02–0.07
+# Los fallidos se marcan con la versión del criterio: los que fallaron con el criterio anterior (más estricto) se vuelven a intentar.
+CRITERIO = 'v2'
+def leer_malos(f):
+    return {l.split()[0] for l in open(f) if len(l.split()) > 1 and l.split()[1] == CRITERIO} if f and os.path.exists(f) else set()
 def parecido(det, img, p, S):
     import numpy as np
     obj = puntos(p, S); mejor = 1.0
@@ -462,7 +466,7 @@ def main():
     lista = [c for i, c in enumerate(clips()) if (nombre(c) in solo if solo else i % trozos == trozo)]
     HECHOS = os.environ.get('HECHOS', OUT)
     # Los que ya fallaron tres veces no se reintentan solos (se ven con el avatar); se pueden pedir con --solo.
-    malos = set() if solo else {l.split()[0] for l in open(os.environ['FALLIDOS']) if l.strip()} if os.path.exists(os.environ.get('FALLIDOS', '')) else set()
+    malos = set() if solo else leer_malos(os.environ.get('FALLIDOS'))
     lista = [c for c in lista if nombre(c) not in malos and not os.path.exists(os.path.join(OUT, nombre(c) + '.mp4')) and not os.path.exists(os.path.join(HECHOS, nombre(c) + '.mp4'))]
     print(len(lista), 'clips', flush=True)
     if not lista: return
@@ -525,7 +529,10 @@ def main():
                        guidance_scale=GUIA, controlnet_conditioning_scale=fuerza, generator=torch.Generator().manual_seed(semilla), ip_adapter_image_embeds=ip)
             fr = out.frames[0]
             # La postura se mira en uno de cada cuatro fotogramas (y el último), no solo en cinco sueltos.
-            nota = max(parecido(det, fr[i], poses[i], S) for i in sorted(set(list(range(0, N, 4)) + [N - 1])))
+            # Antes contaba el peor fotograma: con un solo fotograma en el que el detector no ve a la persona (pasa mucho tumbados)
+            # se tiraba un clip bueno. Ahora cuenta el percentil 80: hasta uno de cada cinco fotogramas revisados puede fallar.
+            ps = sorted(parecido(det, fr[i], poses[i], S) for i in sorted(set(list(range(0, N, 4)) + [N - 1])))
+            nota = ps[int(0.8 * (len(ps) - 1))]
             salto = cortes(fr)
             notas.append(round(nota, 3) if salto < 3 else f'corte{salto:.1f}')
             if nota <= UMBRAL and salto < 3: bueno = fr; break
@@ -533,7 +540,7 @@ def main():
             if time.time() - t0 > presupuesto: break
         if bueno is None:
             print('MAL', n, notas, flush=True)
-            with open(os.path.join(OUT, f'fallidos-{trozo}.txt'), 'a') as fh: fh.write(f'{n} {notas}\n')
+            with open(os.path.join(OUT, f'fallidos-{trozo}.txt'), 'a') as fh: fh.write(f'{n} {CRITERIO} {notas}\n')
             # El mejor intento se guarda aparte (gif, no se publica) para ver qué ha fallado.
             if mejor: os.makedirs(os.path.join(OUT, 'revisar'), exist_ok=True); export_to_gif(mejor[1], os.path.join(OUT, 'revisar', n + '.gif'), fps=FPS)
             continue
@@ -572,7 +579,7 @@ if __name__ == '__main__':
     elif sys.argv[1:2] == ['--quedan']:
         # Cuántos clips faltan (ni hechos ni fallidos): para relanzar la generación sola hasta acabar.
         hechos = {f[:-4] for f in os.listdir(sys.argv[2])} if os.path.isdir(sys.argv[2]) else set()
-        malos = {l.split()[0] for l in open(sys.argv[3]) if l.strip()} if os.path.exists(sys.argv[3]) else set()
+        malos = leer_malos(sys.argv[3])
         print(sum(1 for c in clips() if nombre(c) not in hechos and nombre(c) not in malos))
     elif sys.argv[1:2] == ['--siguiente']:
         # «tipo persona» de la siguiente fase (persona vacía = la de siempre), o «fin».
