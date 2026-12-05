@@ -89,7 +89,9 @@ EJ = {
 
 def info(patron):
     f = os.path.join(CALCOS, patron + '.json')
-    return json.load(open(f)) if os.path.exists(f) else None
+    # Solo los revisados a ojo (hoja de fotogramas en calcos/revisar/): un vídeo mal elegido daría un ejercicio mal hecho.
+    d = json.load(open(f)) if os.path.exists(f) else None
+    return d if d and d.get('revisado') else None
 
 
 def bajar(url):
