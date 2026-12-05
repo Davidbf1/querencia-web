@@ -1,0 +1,15 @@
+name: Sondear una web
+# Descarga una página y enseña sus enlaces (para ver cómo están montadas las webs de vídeos libres).
+on:
+  workflow_dispatch:
+    inputs:
+      url: { description: 'Página', required: true }
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sL -A "Mozilla/5.0" "${{ inputs.url }}" -o p.html; wc -c p.html
+          grep -oE '(https?:)?//[^"'"'"' ]+\.mp4' p.html | sort -u | head -20
+          grep -oE 'href="/free-stock-video/[^"]+"' p.html | sort -u | head -40
+          grep -oE '<h2[^>]*>[^<]+</h2>' p.html | head -20
