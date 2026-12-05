@@ -286,15 +286,16 @@ CORTO = {'': 'woman with a long dark braid down her back, olive skin', 'awa': 'a
 ROPA = 'white yoga pants' if PERSONAS[PERSONA][2] == 'his' else 'white leggings'
 # Ropa y fondo con el estilo de la app: minimalista y algo futurista, en lavanda, rosa y morado.
 TOP = 'wearing a sleek fitted white long-sleeved top with thin lavender trim, '
-FONDO = 'minimalist futuristic background, smooth lavender and pale pink gradient, faint glowing arc of light, clean empty space'
+FONDO = 'plain very light lavender background, simple flat wash, clean empty space, clear dark ink outline around the whole body, body clearly separated from the background'
 PRON = 'him' if PERSONAS[PERSONA][2] == 'his' else 'her'
 CARA = 'calm' if PERSONAS[PERSONA][2] == 'his' else 'beautiful calm'
 # Corto (cabe en un trozo de CLIP): lo primero, cuerpo entero y la postura; la cara sencilla y con los ojos cerrados.
-YOGA_P = ('full body wide shot, {d}, ' + CORTO[PERSONA] + ', ' + TOP + ROPA + ', eyes closed, ' + CARA + ' face, '
+CARA_SIMPLE = 'simple minimalist face drawn with few clean lines, closed eyes as two small calm curves, tiny simple nose and mouth'
+YOGA_P = ('full body wide shot, {d}, ' + CORTO[PERSONA] + ', ' + TOP + ROPA + ', ' + CARA_SIMPLE + ', '
           'on a thin lavender yoga mat, ' + FONDO)
 GYM_P = ('full body wide shot, doing {d} exercise{w}, ' + CORTO[PERSONA] + ', ' + TOP +
-         ('white jogger pants' if PERSONAS[PERSONA][2] == 'his' else 'white leggings') + ', white sneakers, ' + CARA + ' face looking down, ' + FONDO)
-NEG = ('stick, cane, staff, pole, sword, brush, teenager, kid, young boy, schoolboy, photo, photograph, photorealistic, realistic, 3d, cgi, cinematic lighting, shiny skin, curtain, drapes, cape, shawl, wings, circle, halo, mandala, frame, border, green top, green shirt, teal top, blue top, room, window, curtain, plants, wall decoration, furniture, wooden floor, chair, stool, bench, seat, furniture, box, crate, cabinet, bare arms, sleeveless, short sleeves, third arm, flying hair, loose strands, floating objects, close-up, portrait, headshot, face only, cropped body, staring eyes, wide open eyes, creepy eyes, uncanny face, '
+         ('white jogger pants' if PERSONAS[PERSONA][2] == 'his' else 'white leggings') + ', white sneakers, ' + CARA_SIMPLE + ', ' + FONDO)
+NEG = ('faded body, transparent body, ghostly, body blending into background, disappearing limbs, washed out figure, glowing circle behind, detailed face, realistic eyes, stick, cane, staff, pole, sword, brush, teenager, kid, young boy, schoolboy, photo, photograph, photorealistic, realistic, 3d, cgi, cinematic lighting, shiny skin, curtain, drapes, cape, shawl, wings, circle, halo, mandala, frame, border, green top, green shirt, teal top, blue top, room, window, curtain, plants, wall decoration, furniture, wooden floor, chair, stool, bench, seat, furniture, box, crate, cabinet, bare arms, sleeveless, short sleeves, third arm, flying hair, loose strands, floating objects, close-up, portrait, headshot, face only, cropped body, staring eyes, wide open eyes, creepy eyes, uncanny face, '
       'distorted face, asymmetric eyes, mole, blemish, skin marks, scar, mustache on woman, crop top, bare midriff, ornate patterns, 3d render, text, watermark, signature, extra limbs, extra arms, extra legs, extra fingers, missing limbs, deformed hands, bad anatomy, fused body, cropped, nsfw, nude, multiple people, flicker, blurry')
 # Con material calcado de un vídeo real no se prohíben barras, bancos ni cajas (antes se borraban la barra y el banco).
 NEG_CALCO = ', '.join(x for x in NEG.split(', ') if x not in ('stick', 'cane', 'staff', 'pole', 'chair', 'stool', 'bench', 'seat', 'furniture', 'box', 'crate', 'cabinet', 'floating objects'))
@@ -338,7 +339,7 @@ def desc(f): return YOGA.get(f.rstrip('~'), f.rstrip('~').replace('-', ' ')).rep
 # ---------- Revisión automática: ¿la persona dibujada está en la postura que toca? ----------
 UMBRAL = float(os.environ.get('UMBRAL', 0.13))  # distancia media de las articulaciones (en fracción de la imagen); calibrado: bien ≈ 0.02–0.07
 # Los fallidos se marcan con la versión del criterio: los que fallaron con el criterio anterior (más estricto) se vuelven a intentar.
-CRITERIO = 'v4'
+CRITERIO = 'v5'
 def leer_malos(f):
     return {l.split()[0] for l in open(f) if len(l.split()) > 1 and l.split()[1] == CRITERIO} if f and os.path.exists(f) else set()
 def articulaciones(det, img, S):
@@ -383,7 +384,7 @@ def parecido(det, img, p, S):
 # Como el «detailer» de las imágenes, pero en vídeo: se recorta la cara de cada fotograma siguiendo la cabeza, se
 # vuelve a dibujar ampliada (AnimateDiff vídeo a vídeo, todos los fotogramas a la vez para que no parpadee) y se pega
 # con el borde difuminado.
-CARA_P = ('beautiful symmetrical face, {ojos}, soft natural skin, delicate nose and lips, ' )
+CARA_P = ('simple minimalist symmetrical face drawn with few clean ink lines, {ojos}, tiny simple nose and mouth, flat soft skin tone, ' )
 CARA_NEG = ('deformed face, distorted face, asymmetric eyes, crossed eyes, extra eyes, mole, blemish, skin marks, scar, '
             'mustache, ugly, bad anatomy, blurry, photo')
 def centros_cara(det, frames, poses, S):
@@ -514,6 +515,8 @@ def main():
     # La misma profesora (cara, ropa, fondo) en todos los clips: una imagen de referencia fija por profesor (IP-Adapter).
     # Se calcula una vez y se libera el codificador de imágenes, que ocupa mucho.
     ref = os.path.join(D, 'referencias', (PERSONA or 'principal') + '.png'); ip = None
+    # Recortada, sin el círculo morado de detrás: la referencia lo contagiaba a todos los vídeos y el cuerpo se fundía con él.
+    if os.path.exists(ref.replace('.png', '-limpia.png')): ref = ref.replace('.png', '-limpia.png')
     if os.path.exists(ref):
         from PIL import Image
         pipe.load_ip_adapter('h94/IP-Adapter', subfolder='models', weight_name='ip-adapter-plus_sd15.safetensors', image_encoder_folder='models/image_encoder')
@@ -583,6 +586,7 @@ def main():
             # se tiraba un clip bueno. Ahora cuenta el percentil 80: hasta uno de cada cinco fotogramas revisados puede fallar.
             ps = sorted(parecido(det, fr[i], poses[i], S) for i in sorted(set(list(range(0, N, 4)) + [N - 1])))
             nota = ps[int(0.8 * (len(ps) - 1))]
+            if ps[-1] >= 0.999: notas.append('desaparece'); nota = 1.0
             salto = cortes(fr)
             notas.append(round(nota, 3) if salto < 3 else f'corte{salto:.1f}')
             mov = movimiento(det, fr, poses, S)
@@ -596,7 +600,7 @@ def main():
             # El mejor intento se guarda aparte (gif, no se publica) para ver qué ha fallado.
             if mejor: os.makedirs(os.path.join(OUT, 'revisar'), exist_ok=True); export_to_gif(mejor[1], os.path.join(OUT, 'revisar', n + '.gif'), fps=FPS)
             continue
-        ojos = 'eyes gently closed' if c[0] != 'gym' else 'calm eyes looking down'
+        ojos = 'closed eyes as two small calm curves'
         # En el recorte de la cara la referencia (cuerpo entero) estorbaría: se apaga mientras se retoca.
         if ip: v2v.set_ip_adapter_scale(0.0)
         bueno, _, _ = retocar_caras(v2v, det, bueno, poses, S, CORTO[PERSONA] + ', ' + CARA_P.format(ojos=ojos) + 'watercolor illustration, soft ink outlines', semilla, ip=ip)
