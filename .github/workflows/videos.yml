@@ -52,6 +52,12 @@ jobs:
         if: inputs.solo == '' && inputs.platos == 'si'
         env: { HF_HUB_DISABLE_XET: '1', SALIDA: '${{ github.workspace }}/res/platos', HECHOS: '${{ github.workspace }}/hechos/p' }
         run: python .github/gen-videos/platos.py --trozo ${{ matrix.trozo }} 18
+      - name: Más memoria (swap)
+        # Con varios ControlNet (pose, profundidad, material) 16 GB no bastan y el servidor se cae: 16 GB más en disco.
+        run: |
+          sudo swapoff -a || true
+          sudo fallocate -l 16G /mnt/swapfile2 && sudo chmod 600 /mnt/swapfile2 && sudo mkswap -q /mnt/swapfile2 && sudo swapon /mnt/swapfile2
+          free -g
       - name: Vídeos
         env: { HF_HUB_DISABLE_XET: '1', SALIDA: '${{ github.workspace }}/res/videos', HECHOS: '${{ github.workspace }}/hechos/v', FALLIDOS: '${{ github.workspace }}/hechos/fallidos.txt', MINUTOS: '240' }
         run: |
