@@ -20,7 +20,11 @@ jobs:
           for f in isa_element_parts.txt partof_element_parts.txt; do
             curl -sLf "$B/$f" -o $f && wc -l $f && head -3 $f
           done
-          grep -iE "brain|cerebr|cerebell|thalam|hippocamp|amygdal|ventric|callos|caudate|putamen|pons|medulla|midbrain|globus|insula|fornix|pituitar|hypothal|lobe" partof_element_parts.txt isa_element_parts.txt | cut -f1-3 | sort -u | head -200
+          mkdir -p .github/gen-cerebro
+          cat isa_element_parts.txt partof_element_parts.txt | grep -iE "brain|cerebr|cerebell|thalam|hippocamp|amygdal|ventric|callos|caudate|putamen|pons|medulla|midbrain|globus|insula|fornix|pituitar|hypothal|lobe|gyrus|nucleus|white matter|gray matter|cortex|peduncle|vermis|choroid|septum|pineal|mammillary|commissure|capsule|claustrum|tract|lentiform|striatum|tegment|colliculus|olive" | grep -viE "artery|vein|sinus|heart|coronary|lung|liver|kidney|bone|muscle|ligament|bronch|atri|bulb of|tooth" | awk -F'\t' '{c[$1"\t"$2]++} END{for(k in c) print k"\t"c[k]}' | sort -t$'\t' -k2 > .github/gen-cerebro/nombres.txt
+          wc -l .github/gen-cerebro/nombres.txt
+          git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
+          git add .github/gen-cerebro/nombres.txt; git commit -m "Cerebro 3D: nombres de piezas" && git pull --rebase -q && git push
       - name: Construir
         if: inputs.modo == 'construir'
         run: python3 .github/gen-cerebro/cerebro.py
