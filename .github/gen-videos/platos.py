@@ -35,9 +35,9 @@ def puntuar(imgs, ver):
         e = proc(text=textos, images=imgs, return_tensors='pt', padding=True, truncation=True)
         pr = clip(**e).logits_per_image.softmax(-1)
     return pr[:, 0].tolist()
-ESTILO = ('detailed watercolor food illustration of {p}, realistic proportions, rich texture, delicate ink outlines, soft watercolor washes and splashes, '
-          'vibrant natural colors, glossy highlights, appetizing, centered, isolated on clean white watercolor paper background, high detail, cookbook illustration')
-NEG = 'signature, artist name, initials, photo, photograph, text, letters, watermark, logo, signature, face, eyes, kawaii, cartoon character, people, hands, blurry, deformed, dark background, frame, border'
+# El estilo va delante: CLIP corta el texto a 77 piezas y lo del final se pierde (salía como foto en vez de acuarela).
+ESTILO = 'watercolor painting, cookbook food illustration, ink outlines, soft washes, white paper background. {p}'
+NEG = 'photo, photorealistic, 3d render, signature, artist name, initials, photo, photograph, text, letters, watermark, logo, signature, face, eyes, kawaii, cartoon character, people, hands, blurry, deformed, dark background, frame, border'
 for k, x in lista:
     ruta = os.path.join(OUT, x['id'] + '.webp')
     t0 = time.time()
