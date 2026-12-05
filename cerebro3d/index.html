@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Cerebro 3D · Querencia</title>
+<style>
+  :root { --fondo: #0d1117; --texto: #f3efe9; --suave: #a9b1bb; --acento: #e7a17a; }
+  html, body { margin: 0; height: 100%; background: radial-gradient(ellipse at 50% 35%, #26303d 0%, #0d1117 70%); color: var(--texto); font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; overflow: hidden; touch-action: none; }
+  canvas { display: block; }
+  #ui { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 14px calc(14px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, rgba(13,17,23,.92) 30%); }
+  #capas { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 8px; scrollbar-width: none; }
+  #capas::-webkit-scrollbar { display: none; }
+  .chip { flex: none; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.06); color: var(--texto); border-radius: 999px; padding: 7px 12px; font-size: 14px; }
+  .chip.off { opacity: .4; text-decoration: line-through; }
+  .chip i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
+  #fila { display: flex; align-items: center; gap: 10px; }
+  #fila label { font-size: 14px; color: var(--suave); white-space: nowrap; }
+  input[type=range] { flex: 1; accent-color: var(--acento); }
+  button.b { border: 0; background: var(--acento); color: #1b1410; font-weight: 800; border-radius: 999px; padding: 9px 14px; font-size: 14px; }
+  #ficha { position: fixed; left: 14px; right: 14px; top: calc(12px + env(safe-area-inset-top)); background: rgba(20,26,34,.9); border: 1px solid rgba(255,255,255,.14); border-radius: 16px; padding: 12px 14px; display: none; backdrop-filter: blur(8px); }
+  #ficha h2 { margin: 0 0 4px; font-size: 18px; }
+  #ficha p { margin: 0; font-size: 14px; line-height: 1.45; color: #d9dde2; }
+  #ficha .x { position: absolute; right: 10px; top: 6px; background: none; border: 0; color: var(--suave); font-size: 22px; }
+  #cargando { position: fixed; inset: 0; display: grid; place-items: center; font-size: 16px; color: var(--suave); }
+  #creditos { position: fixed; right: 10px; top: calc(8px + env(safe-area-inset-top)); font-size: 10px; color: rgba(255,255,255,.35); }
+</style>
+</head>
+<body>
+<div id="cargando">Cargando el cerebro…</div>
+<div id="creditos">Modelo: BodyParts3D © DBCLS (CC BY-SA 2.1 JP)</div>
+<div id="ficha"><button class="x" aria-label="Cerrar">×</button><h2></h2><p></p></div>
+<div id="ui">
+  <div id="capas"></div>
+  <div id="fila">
+    <label for="sep">Separar</label>
+    <input id="sep" type="range" min="0" max="1" step="0.001" value="0">
+    <button class="b" id="auto">▶ Por capas</button>
+    <button class="b" id="giro" aria-label="Girar">⟳</button>
+  </div>
+</div>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const CAPAS = {
+  corteza:     { nombre: 'Corteza',        color: '#f2a7a0', y: 0.95 },
+  blanca:      { nombre: 'Sustancia blanca', color: '#f3ece2', y: 0.45 },
+  limbico:     { nombre: 'Sistema límbico', color: '#d9a35f', y: 0.02 },
+  nucleos:     { nombre: 'Núcleos profundos', color: '#8c6db0', y: 0.0 },
+  ventriculos: { nombre: 'Ventrículos',     color: '#bfe3ff', y: 0.12 },
+  arterias:    { nombre: 'Arterias',        color: '#b3262e', y: -0.30 },
+  tronco:      { nombre: 'Tronco del encéfalo', color: '#e0c2b0', y: -0.62 },
+  cerebelo:    { nombre: 'Cerebelo',        color: '#e08f86', y: -0.55 },
+};
+const LATERAL = { corteza: 0.12, blanca: 0.08, limbico: 0.30, nucleos: 0.14, ventriculos: 0.06, arterias: 0, tronco: 0, cerebelo: 0 };
+const QUE_ES = {
+  'Lóbulo frontal': 'Planifica, decide y frena impulsos. Aquí vive buena parte del control de las emociones y de la atención.',
+  'Lóbulo parietal': 'Une lo que sientes por el cuerpo (tacto, posición, temperatura) y te orienta en el espacio.',
+  'Lóbulo temporal': 'Oído, lenguaje y memoria. En su interior están el hipocampo y la amígdala.',
+  'Lóbulo occipital': 'Es la zona de la vista: convierte la luz que llega a los ojos en imágenes.',
+  'Ínsula': 'Escondida bajo los otros lóbulos, nota lo que pasa dentro del cuerpo (latido, respiración, estómago) y lo convierte en sensaciones.',
+  'Lóbulo límbico (cíngulo)': 'El cíngulo ayuda a regular emociones, a notar errores y a sentir el dolor emocional.',
+  'Corteza cerebral': 'La capa externa y plegada del cerebro: unos 2–4 mm de neuronas que piensan, sienten y deciden.',
+  'Sustancia blanca': 'Los «cables» del cerebro: fibras cubiertas de mielina que conectan unas zonas con otras.',
+  'Cápsula interna': 'Una autopista de fibras que lleva las órdenes de movimiento y la información de los sentidos.',
+  'Cuerpo calloso': 'El gran puente entre los dos hemisferios: unos 200 millones de fibras.',
+  'Comisura anterior': 'Un pequeño puente entre hemisferios que conecta zonas del olfato y de la memoria.',
+  'Fórnix': 'Un arco de fibras que lleva los recuerdos del hipocampo a otras zonas.',
+  'Hipocampo': 'Guarda los recuerdos nuevos y ayuda a orientarte. El estrés mantenido lo afecta, y el ejercicio y el sueño lo cuidan.',
+  'Amígdala': 'La alarma del cerebro: detecta peligro y pone el cuerpo en guardia. Respirar despacio ayuda a calmarla.',
+  'Tálamo': 'La estación central: casi todo lo que ves, oyes o tocas pasa por aquí antes de llegar a la corteza.',
+  'Hipotálamo': 'Regula el hambre, la sed, la temperatura, el sueño y la respuesta al estrés.',
+  'Cuerpos mamilares': 'Pequeños núcleos que participan en la memoria.',
+  'Glándula pineal': 'Produce melatonina cuando hay oscuridad: ayuda a marcar el ritmo del sueño.',
+  'Hipófisis': 'La glándula que dirige a otras glándulas del cuerpo mediante hormonas.',
+  'Núcleo caudado': 'Parte del sistema que aprende hábitos y recompensas.',
+  'Putamen': 'Ayuda a iniciar y suavizar los movimientos y a automatizar hábitos.',
+  'Globo pálido': 'Regula los movimientos para que sean fluidos.',
+  'Ventrículo lateral': 'Cavidades llenas de líquido cefalorraquídeo, que amortigua y nutre el cerebro.',
+  'Tercer ventrículo': 'Cavidad central entre los dos tálamos, llena de líquido cefalorraquídeo.',
+  'Acueducto cerebral': 'Un canal estrecho que comunica el tercer y el cuarto ventrículo.',
+  'Cuarto ventrículo': 'Cavidad entre el tronco y el cerebelo por la que el líquido sale hacia la médula.',
+  'Mesencéfalo': 'Controla reflejos de la vista y el oído y participa en la motivación.',
+  'Protuberancia (puente)': 'Conecta el cerebro con el cerebelo y participa en la respiración y el sueño.',
+  'Bulbo raquídeo': 'Funciones vitales automáticas: latido, respiración, tensión arterial.',
+  'Cerebelo': 'Coordina el equilibrio y la precisión de los movimientos. Por dentro su sustancia blanca dibuja un «árbol de la vida».',
+  'Polígono de Willis (arterias)': 'Un anillo de arterias en la base del cerebro que reparte la sangre y da rutas alternativas.',
+};
+
+const escena = new THREE.Scene();
+const camara = new THREE.PerspectiveCamera(35, innerWidth / innerHeight, 0.01, 50);
+camara.position.set(0.9, 0.35, 2.2);
+const render = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+render.setPixelRatio(Math.min(devicePixelRatio, 2));
+render.setSize(innerWidth, innerHeight);
+render.toneMapping = THREE.ACESFilmicToneMapping;
+render.outputColorSpace = THREE.SRGBColorSpace;
+document.body.prepend(render.domElement);
+const pmrem = new THREE.PMREMGenerator(render);
+escena.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+escena.add(new THREE.HemisphereLight(0xffffff, 0x334455, 0.6));
+const sol = new THREE.DirectionalLight(0xffffff, 1.4); sol.position.set(1.5, 2, 2.5); escena.add(sol);
+const contra = new THREE.DirectionalLight(0xffd9c4, 0.6); contra.position.set(-2, 0.5, -2); escena.add(contra);
+
+const ctl = new OrbitControls(camara, render.domElement);
+ctl.enableDamping = true; ctl.autoRotate = true; ctl.autoRotateSpeed = 1.2; ctl.enablePan = false;
+ctl.minDistance = 0.8; ctl.maxDistance = 7;
+
+const piezas = []; let sep = 0, objetivo = 0, autoCapas = false, tAuto = 0, encuadre = true;
+ctl.addEventListener('start', () => { encuadre = false; });
+const ocultas = new Set();
+const raiz = new THREE.Group(); escena.add(raiz);
+
+const [gltf, info] = await Promise.all([
+  new GLTFLoader().loadAsync('cerebro.glb'),
+  fetch('piezas.json').then((r) => r.json()),
+]);
+const porId = Object.fromEntries(info.piezas.map((p) => [p.id, p]));
+gltf.scene.traverse((o) => {
+  if (!o.isMesh) return;
+  const p = porId[o.name] ?? porId[o.parent?.name]; if (!p) return;
+  const vidrio = p.capa === 'ventriculos';
+  o.material = new THREE.MeshPhysicalMaterial({
+    color: new THREE.Color(p.color), roughness: vidrio ? 0.05 : 0.42, metalness: 0, clearcoat: vidrio ? 1 : 0.6, clearcoatRoughness: 0.25,
+    sheen: vidrio ? 0 : 0.4, sheenColor: new THREE.Color('#ffd6c9'), transparent: vidrio, opacity: vidrio ? 0.55 : 1, transmission: vidrio ? 0.4 : 0, ior: 1.33, side: THREE.DoubleSide,
+  });
+  o.geometry.deleteAttribute?.('color');
+  o.geometry.computeVertexNormals();
+  const c = new THREE.Vector3(...p.centro);
+  const dir = new THREE.Vector3(c.x, 0, c.z).normalize();
+  const lado = p.lado === 'izq' ? -1 : p.lado === 'der' ? 1 : 0;
+  const capa = CAPAS[p.capa];
+  const destino = new THREE.Vector3(lado * LATERAL[p.capa], capa.y, p.capa === 'cerebelo' ? -0.25 : p.capa === 'ventriculos' ? 0.05 : 0);
+  if (p.capa === 'corteza') destino.addScaledVector(dir, 0.14);
+  o.userData = { p, destino };
+  piezas.push(o);
+});
+raiz.add(gltf.scene);
+document.getElementById('cargando').remove();
+
+// Capas (mostrar u ocultar)
+const cont = document.getElementById('capas');
+for (const [k, c] of Object.entries(CAPAS)) {
+  if (!piezas.some((o) => o.userData.p.capa === k)) continue;
+  const b = document.createElement('button'); b.className = 'chip'; b.innerHTML = `<i style="background:${c.color}"></i>${c.nombre}`;
+  b.onclick = () => { ocultas.has(k) ? ocultas.delete(k) : ocultas.add(k); b.classList.toggle('off'); piezas.forEach((o) => { o.visible = !ocultas.has(o.userData.p.capa); }); };
+  cont.appendChild(b);
+}
+const barra = document.getElementById('sep');
+barra.oninput = () => { objetivo = +barra.value; encuadre = true; autoCapas = false; btnAuto.textContent = '▶ Por capas'; };
+const btnAuto = document.getElementById('auto');
+btnAuto.onclick = () => { autoCapas = !autoCapas; encuadre = true; tAuto = 0; btnAuto.textContent = autoCapas ? '❚❚ Pausa' : '▶ Por capas'; };
+document.getElementById('giro').onclick = () => { ctl.autoRotate = !ctl.autoRotate; };
+
+// Tocar una pieza: su nombre y para qué sirve; se resalta.
+const ficha = document.getElementById('ficha'); let elegida = null;
+ficha.querySelector('.x').onclick = () => elegir(null);
+function elegir(o) {
+  if (elegida) elegida.material.emissive.set(0x000000);
+  elegida = o;
+  if (!o) { ficha.style.display = 'none'; return; }
+  o.material.emissive.set(0x442211);
+  const n = o.userData.p.nombre;
+  ficha.querySelector('h2').textContent = n + (o.userData.p.lado !== 'centro' ? (o.userData.p.lado === 'izq' ? ' (izquierdo)' : ' (derecho)') : '');
+  ficha.querySelector('p').textContent = QUE_ES[n] ?? '';
+  ficha.style.display = 'block';
+}
+const ray = new THREE.Raycaster(); let inicio = null;
+render.domElement.addEventListener('pointerdown', (e) => { inicio = [e.clientX, e.clientY]; });
+render.domElement.addEventListener('pointerup', (e) => {
+  if (!inicio || Math.hypot(e.clientX - inicio[0], e.clientY - inicio[1]) > 6) return;
+  ray.setFromCamera(new THREE.Vector2((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1), camara);
+  const hit = ray.intersectObjects(piezas.filter((o) => o.visible), false)[0];
+  elegir(hit ? hit.object : null);
+});
+
+addEventListener('resize', () => { camara.aspect = innerWidth / innerHeight; camara.updateProjectionMatrix(); render.setSize(innerWidth, innerHeight); });
+const reloj = new THREE.Clock();
+const suave = (x) => x * x * (3 - 2 * x);
+render.setAnimationLoop(() => {
+  const dt = reloj.getDelta();
+  if (autoCapas) {
+    // Se abre, se queda abierto, se cierra y se queda cerrado: 12 s por ciclo.
+    tAuto = (tAuto + dt) % 12;
+    objetivo = tAuto < 4 ? suave(tAuto / 4) : tAuto < 7 ? 1 : tAuto < 10 ? 1 - suave((tAuto - 7) / 3) : 0;
+    barra.value = objetivo;
+  }
+  sep += (objetivo - sep) * Math.min(1, dt * 6);
+  for (const o of piezas) o.position.copy(o.userData.destino).multiplyScalar(sep);
+  // Mientras se abre o se cierra, la cámara se aleja o se acerca sola; si no, manda el dedo.
+  ctl.target.set(0, -0.12 + 0.25 * sep, 0);
+  if (encuadre) camara.position.setLength(THREE.MathUtils.lerp(camara.position.length(), 2.4 + sep * 3.4, 0.05));
+  ctl.update();
+  render.render(escena, camara);
+});
+</script>
+</body>
+</html>
