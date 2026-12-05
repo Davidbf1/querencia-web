@@ -1,0 +1,8 @@
+name: Probar Supabase
+on: workflow_dispatch
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -s https://pyknlpneognytpcrcqel.supabase.co/auth/v1/settings -H "apikey: sb_publishable_8ysASbMPrnKAbic50TjqAA_597Vd8mu" | python3 -c "import json,sys;d=json.load(sys.stdin);print('mailer_autoconfirm=',d.get('mailer_autoconfirm'),'disable_signup=',d.get('disable_signup'),'email=',d.get('external',{}).get('email'))"
