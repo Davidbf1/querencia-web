@@ -1,0 +1,603 @@
+{
+ "fuente": "BodyParts3D, © The Database Center for Life Science, CC BY-SA 2.1 JP",
+ "piezas": [
+  {
+   "id": "cuerpo_calloso",
+   "nombre": "Cuerpo calloso",
+   "capa": "blanca",
+   "color": "#efe6da",
+   "lado": "centro",
+   "centro": [
+    -0.0007,
+    0.0908,
+    0.031
+   ],
+   "caras": 16464
+  },
+  {
+   "id": "fornix_i",
+   "nombre": "Fórnix",
+   "capa": "limbico",
+   "color": "#e8dccb",
+   "lado": "izq",
+   "centro": [
+    0.0865,
+    0.0215,
+    0.0046
+   ],
+   "caras": 3682
+  },
+  {
+   "id": "fornix_d",
+   "nombre": "Fórnix",
+   "capa": "limbico",
+   "color": "#e8dccb",
+   "lado": "der",
+   "centro": [
+    -0.0881,
+    0.0215,
+    0.0046
+   ],
+   "caras": 3674
+  },
+  {
+   "id": "comisura_ant",
+   "nombre": "Comisura anterior",
+   "capa": "blanca",
+   "color": "#efe6da",
+   "lado": "centro",
+   "centro": [
+    -0.0007,
+    0.0302,
+    0.1312
+   ],
+   "caras": 800
+  },
+  {
+   "id": "hipocampo_i",
+   "nombre": "Hipocampo",
+   "capa": "limbico",
+   "color": "#d9a35f",
+   "lado": "izq",
+   "centro": [
+    0.1508,
+    -0.0402,
+    0.0067
+   ],
+   "caras": 800
+  },
+  {
+   "id": "hipocampo_d",
+   "nombre": "Hipocampo",
+   "capa": "limbico",
+   "color": "#d9a35f",
+   "lado": "der",
+   "centro": [
+    -0.1523,
+    -0.04,
+    0.0071
+   ],
+   "caras": 800
+  },
+  {
+   "id": "amigdala_i",
+   "nombre": "Amígdala",
+   "capa": "limbico",
+   "color": "#c8553d",
+   "lado": "izq",
+   "centro": [
+    0.1408,
+    -0.0505,
+    0.1041
+   ],
+   "caras": 382
+  },
+  {
+   "id": "amigdala_d",
+   "nombre": "Amígdala",
+   "capa": "limbico",
+   "color": "#c8553d",
+   "lado": "der",
+   "centro": [
+    -0.1421,
+    -0.0509,
+    0.1036
+   ],
+   "caras": 384
+  },
+  {
+   "id": "talamo_i",
+   "nombre": "Tálamo",
+   "capa": "nucleos",
+   "color": "#8c6db0",
+   "lado": "izq",
+   "centro": [
+    0.0675,
+    0.0356,
+    0.0025
+   ],
+   "caras": 926
+  },
+  {
+   "id": "talamo_d",
+   "nombre": "Tálamo",
+   "capa": "nucleos",
+   "color": "#8c6db0",
+   "lado": "der",
+   "centro": [
+    -0.0689,
+    0.0358,
+    0.0025
+   ],
+   "caras": 758
+  },
+  {
+   "id": "hipotalamo",
+   "nombre": "Hipotálamo",
+   "capa": "nucleos",
+   "color": "#b27ab8",
+   "lado": "centro",
+   "centro": [
+    -0.0007,
+    -0.0298,
+    0.1196
+   ],
+   "caras": 3095
+  },
+  {
+   "id": "cuerpos_mamilares",
+   "nombre": "Cuerpos mamilares",
+   "capa": "nucleos",
+   "color": "#c98fc0",
+   "lado": "centro",
+   "centro": [
+    -0.0007,
+    -0.0369,
+    0.0794
+   ],
+   "caras": 424
+  },
+  {
+   "id": "pineal",
+   "nombre": "Glándula pineal",
+   "capa": "nucleos",
+   "color": "#d8b46a",
+   "lado": "centro",
+   "centro": [
+    0.0,
+    -0.0191,
+    -0.0822
+   ],
+   "caras": 580
+  },
+  {
+   "id": "hipofisis",
+   "nombre": "Hipófisis",
+   "capa": "nucleos",
+   "color": "#d8b46a",
+   "lado": "centro",
+   "centro": [
+    -0.0007,
+    -0.1025,
+    0.1452
+   ],
+   "caras": 800
+  },
+  {
+   "id": "caudado_i",
+   "nombre": "Núcleo caudado",
+   "capa": "nucleos",
+   "color": "#6f8fc9",
+   "lado": "izq",
+   "centro": [
+    0.1017,
+    0.0631,
+    0.0692
+   ],
+   "caras": 1385
+  },
+  {
+   "id": "caudado_d",
+   "nombre": "Núcleo caudado",
+   "capa": "nucleos",
+   "color": "#6f8fc9",
+   "lado": "der",
+   "centro": [
+    -0.1033,
+    0.0629,
+    0.0691
+   ],
+   "caras": 1398
+  },
+  {
+   "id": "putamen_i",
+   "nombre": "Putamen",
+   "capa": "nucleos",
+   "color": "#5aa39a",
+   "lado": "izq",
+   "centro": [
+    0.1435,
+    0.0611,
+    0.0959
+   ],
+   "caras": 3841
+  },
+  {
+   "id": "putamen_d",
+   "nombre": "Putamen",
+   "capa": "nucleos",
+   "color": "#5aa39a",
+   "lado": "der",
+   "centro": [
+    -0.1449,
+    0.0612,
+    0.096
+   ],
+   "caras": 3847
+  },
+  {
+   "id": "palido_i",
+   "nombre": "Globo pálido",
+   "capa": "nucleos",
+   "color": "#7fc1b0",
+   "lado": "izq",
+   "centro": [
+    0.1176,
+    0.0416,
+    0.0844
+   ],
+   "caras": 3854
+  },
+  {
+   "id": "palido_d",
+   "nombre": "Globo pálido",
+   "capa": "nucleos",
+   "color": "#7fc1b0",
+   "lado": "der",
+   "centro": [
+    -0.1191,
+    0.0415,
+    0.0843
+   ],
+   "caras": 2910
+  },
+  {
+   "id": "ventriculo_lat_i",
+   "nombre": "Ventrículo lateral",
+   "capa": "ventriculos",
+   "color": "#bfe3ff",
+   "lado": "izq",
+   "centro": [
+    0.1075,
+    0.0408,
+    -0.0411
+   ],
+   "caras": 9784
+  },
+  {
+   "id": "ventriculo_lat_d",
+   "nombre": "Ventrículo lateral",
+   "capa": "ventriculos",
+   "color": "#bfe3ff",
+   "lado": "der",
+   "centro": [
+    -0.1089,
+    0.0408,
+    -0.0411
+   ],
+   "caras": 9811
+  },
+  {
+   "id": "ventriculo_3",
+   "nombre": "Tercer ventrículo",
+   "capa": "ventriculos",
+   "color": "#bfe3ff",
+   "lado": "centro",
+   "centro": [
+    -0.0009,
+    0.0092,
+    0.0302
+   ],
+   "caras": 2107
+  },
+  {
+   "id": "acueducto",
+   "nombre": "Acueducto cerebral",
+   "capa": "ventriculos",
+   "color": "#bfe3ff",
+   "lado": "centro",
+   "centro": [
+    -0.0003,
+    -0.0552,
+    -0.0227
+   ],
+   "caras": 518
+  },
+  {
+   "id": "ventriculo_4",
+   "nombre": "Cuarto ventrículo",
+   "capa": "ventriculos",
+   "color": "#bfe3ff",
+   "lado": "centro",
+   "centro": [
+    -0.0007,
+    -0.2083,
+    -0.0924
+   ],
+   "caras": 3779
+  },
+  {
+   "id": "mesencefalo",
+   "nombre": "Mesencéfalo",
+   "capa": "tronco",
+   "color": "#d9b8a6",
+   "lado": "centro",
+   "centro": [
+    -0.0007,
+    -0.0582,
+    0.0088
+   ],
+   "caras": 7419
+  },
+  {
+   "id": "protuberancia",
+   "nombre": "Protuberancia (puente)",
+   "capa": "tronco",
+   "color": "#e0c2b0",
+   "lado": "centro",
+   "centro": [
+    -0.0008,
+    -0.1729,
+    0.0006
+   ],
+   "caras": 11246
+  },
+  {
+   "id": "bulbo",
+   "nombre": "Bulbo raquídeo",
+   "capa": "tronco",
+   "color": "#e6cbbb",
+   "lado": "centro",
+   "centro": [
+    -0.0007,
+    -0.3462,
+    -0.0657
+   ],
+   "caras": 6586
+  },
+  {
+   "id": "cerebelo",
+   "nombre": "Cerebelo",
+   "capa": "cerebelo",
+   "color": "#e08f86",
+   "lado": "centro",
+   "centro": [
+    -0.0007,
+    -0.1867,
+    -0.2186
+   ],
+   "caras": 25977
+  },
+  {
+   "id": "willis",
+   "nombre": "Polígono de Willis (arterias)",
+   "capa": "arterias",
+   "color": "#b3262e",
+   "lado": "centro",
+   "centro": [
+    0.0029,
+    -0.0759,
+    0.1369
+   ],
+   "caras": 799
+  },
+  {
+   "id": "frontal_i",
+   "nombre": "Lóbulo frontal",
+   "capa": "corteza",
+   "color": "#f2a7a0",
+   "lado": "izq",
+   "centro": [
+    0.178,
+    0.2291,
+    0.138
+   ],
+   "caras": 9366
+  },
+  {
+   "id": "frontal_d",
+   "nombre": "Lóbulo frontal",
+   "capa": "corteza",
+   "color": "#f2a7a0",
+   "lado": "der",
+   "centro": [
+    -0.179,
+    0.2277,
+    0.1375
+   ],
+   "caras": 9317
+  },
+  {
+   "id": "parietal_i",
+   "nombre": "Lóbulo parietal",
+   "capa": "corteza",
+   "color": "#f4c19a",
+   "lado": "izq",
+   "centro": [
+    0.1942,
+    0.1891,
+    -0.2157
+   ],
+   "caras": 8113
+  },
+  {
+   "id": "parietal_d",
+   "nombre": "Lóbulo parietal",
+   "capa": "corteza",
+   "color": "#f4c19a",
+   "lado": "der",
+   "centro": [
+    -0.1947,
+    0.1894,
+    -0.2167
+   ],
+   "caras": 8229
+  },
+  {
+   "id": "temporal_i",
+   "nombre": "Lóbulo temporal",
+   "capa": "corteza",
+   "color": "#b9d39a",
+   "lado": "izq",
+   "centro": [
+    0.2188,
+    -0.0712,
+    -0.0569
+   ],
+   "caras": 4209
+  },
+  {
+   "id": "temporal_d",
+   "nombre": "Lóbulo temporal",
+   "capa": "corteza",
+   "color": "#b9d39a",
+   "lado": "der",
+   "centro": [
+    -0.2196,
+    -0.0714,
+    -0.0562
+   ],
+   "caras": 4372
+  },
+  {
+   "id": "occipital_i",
+   "nombre": "Lóbulo occipital",
+   "capa": "corteza",
+   "color": "#9fc4e4",
+   "lado": "izq",
+   "centro": [
+    0.1241,
+    -0.0157,
+    -0.3243
+   ],
+   "caras": 2389
+  },
+  {
+   "id": "occipital_d",
+   "nombre": "Lóbulo occipital",
+   "capa": "corteza",
+   "color": "#9fc4e4",
+   "lado": "der",
+   "centro": [
+    -0.1259,
+    -0.0155,
+    -0.3243
+   ],
+   "caras": 2484
+  },
+  {
+   "id": "insula_i",
+   "nombre": "Ínsula",
+   "capa": "corteza",
+   "color": "#e9d38f",
+   "lado": "izq",
+   "centro": [
+    0.1953,
+    0.0853,
+    0.0932
+   ],
+   "caras": 1333
+  },
+  {
+   "id": "insula_d",
+   "nombre": "Ínsula",
+   "capa": "corteza",
+   "color": "#e9d38f",
+   "lado": "der",
+   "centro": [
+    -0.1967,
+    0.0854,
+    0.0936
+   ],
+   "caras": 1333
+  },
+  {
+   "id": "limbico_i",
+   "nombre": "Lóbulo límbico (cíngulo)",
+   "capa": "corteza",
+   "color": "#d7a6d9",
+   "lado": "izq",
+   "centro": [
+    0.0817,
+    0.0915,
+    0.0373
+   ],
+   "caras": 1315
+  },
+  {
+   "id": "limbico_d",
+   "nombre": "Lóbulo límbico (cíngulo)",
+   "capa": "corteza",
+   "color": "#d7a6d9",
+   "lado": "der",
+   "centro": [
+    -0.0836,
+    0.0911,
+    0.0374
+   ],
+   "caras": 1277
+  },
+  {
+   "id": "capsula_i",
+   "nombre": "Cápsula interna",
+   "capa": "blanca",
+   "color": "#f3ece2",
+   "lado": "izq",
+   "centro": [
+    0.1045,
+    0.0723,
+    0.0661
+   ],
+   "caras": 5848
+  },
+  {
+   "id": "capsula_d",
+   "nombre": "Cápsula interna",
+   "capa": "blanca",
+   "color": "#f3ece2",
+   "lado": "der",
+   "centro": [
+    -0.1059,
+    0.0723,
+    0.0663
+   ],
+   "caras": 5850
+  },
+  {
+   "id": "blanca_i",
+   "nombre": "Sustancia blanca",
+   "capa": "blanca",
+   "color": "#f3ece2",
+   "lado": "izq",
+   "centro": [
+    0.1848,
+    0.1383,
+    0.0066
+   ],
+   "caras": 13909
+  },
+  {
+   "id": "blanca_d",
+   "nombre": "Sustancia blanca",
+   "capa": "blanca",
+   "color": "#f3ece2",
+   "lado": "der",
+   "centro": [
+    -0.1866,
+    0.139,
+    0.0073
+   ],
+   "caras": 14437
+  }
+ ]
+}
