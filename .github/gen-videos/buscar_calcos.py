@@ -8,7 +8,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from calco import EJ, bajar, esqueletos, fotogramas
 
 KEY = os.environ.get('PEXELS_KEY', '')
-PIXABAY = os.environ.get('PIXABAY_KEY', '')
+PIXABAY = os.environ.get('PIXABAY_KEY', '').strip()
+KEY = KEY.strip()
 
 
 def buscar(q):
@@ -97,7 +98,9 @@ if __name__ == '__main__':
         if not solo and i % trozos != trozo: continue
         print('==', patron, q, flush=True)
         try: vids = buscar(q)
-        except Exception as e: print('  búsqueda fallida', e, flush=True); continue
+        except Exception as e:
+            cuerpo = e.read().decode('utf-8', 'replace')[:200] if hasattr(e, 'read') else ''
+            print('  búsqueda fallida', e, cuerpo, 'clave de', len(PIXABAY), 'caracteres', flush=True); continue
         mejor = None
         for v in vids[:6]:
             if not (4 <= v.get('duration', 0) <= 120): continue
