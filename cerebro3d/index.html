@@ -18,9 +18,17 @@
   #fila label { font-size: 14px; color: var(--suave); white-space: nowrap; }
   input[type=range] { flex: 1; accent-color: var(--acento); }
   button.b { white-space: nowrap; border: 0; background: var(--acento); color: #19132a; font-weight: 800; border-radius: 999px; padding: 9px 14px; font-size: 14px; }
-  #ficha { position: fixed; left: 14px; right: 14px; top: calc(64px + env(safe-area-inset-top)); background: rgba(36,28,56,.94); border: 1px solid rgba(185,163,230,.35); border-radius: 16px; padding: 12px 14px; display: none; backdrop-filter: blur(8px); }
+  #ficha { position: fixed; left: 10px; right: 10px; bottom: calc(112px + env(safe-area-inset-bottom)); background: rgba(36,28,56,.94); border: 1px solid rgba(185,163,230,.35); border-radius: 16px; padding: 12px 14px; display: none; backdrop-filter: blur(8px); }
   #ficha h2 { margin: 0 0 4px; font-size: 18px; color: var(--acento); }
   #ficha p { margin: 0; font-size: 14px; line-height: 1.45; color: #d9dde2; }
+  #ficha { max-height: 42vh; overflow-y: auto; z-index: 2; }
+  #ficha h3 { margin: 10px 0 3px; font-size: 12px; letter-spacing: .6px; text-transform: uppercase; color: var(--lila); }
+  #ficha .det p { color: #e6e0f2; }
+  #ficha .con { display: flex; flex-wrap: wrap; gap: 6px; }
+  #ficha .con button { border: 1px solid rgba(245,181,162,.5); background: rgba(245,181,162,.12); color: var(--texto); border-radius: 999px; padding: 5px 10px; font-size: 13px; }
+  #ficha .acc { display: flex; gap: 8px; margin-top: 10px; }
+  #ficha .acc button { flex: 1; }
+  button.b2 { border: 1px solid rgba(185,163,230,.6); background: transparent; color: var(--texto); font-weight: 700; border-radius: 999px; padding: 9px 12px; font-size: 14px; }
   #ficha .x { position: absolute; right: 10px; top: 6px; background: none; border: 0; color: var(--suave); font-size: 22px; }
   #cargando { position: fixed; inset: 0; display: grid; place-items: center; font-size: 16px; color: var(--suave); }
   #creditos { position: fixed; right: 12px; top: calc(44px + env(safe-area-inset-top)); font-size: 10px; color: rgba(239,234,248,.4); }
@@ -33,7 +41,7 @@
 <div id="marca"><svg viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6cc4"/><stop offset="1" stop-color="#5a3f8f"/></linearGradient><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6d8"/><stop offset="1" stop-color="#f2a493"/></linearGradient></defs><rect width="1024" height="1024" fill="url(#g)"/><path d="M382 560 H 642 A130 130 0 0 1 382 560 Z" fill="url(#s)"/><path d="M312 740 V480 A200 200 0 0 1 712 480 V740" fill="none" stroke="#fff" stroke-width="60" stroke-linecap="round"/></svg><span>Querencia</span><small>· Tu cerebro</small></div>
 <div id="cargando">Cargando el cerebro…</div>
 <div id="creditos">Modelo: BodyParts3D © DBCLS (CC BY-SA 2.1 JP)</div>
-<div id="ficha"><button class="x" aria-label="Cerrar">×</button><h2></h2><p></p></div>
+<div id="ficha"><button class="x" aria-label="Cerrar">×</button><h2></h2><p></p><div class="det"></div><div class="acc"><button class="b" id="aislar">🔍 Aislar</button><button class="b2" id="vertodo">Ver todo</button></div></div>
 <div id="ui">
   <div id="capas"></div>
   <div id="fila">
@@ -45,6 +53,7 @@
 </div>
 <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }</script>
 <script type="module">
+import { DETALLE } from './detalle.js';
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
@@ -160,7 +169,7 @@ const cont = document.getElementById('capas');
 for (const [k, c] of Object.entries(CAPAS)) {
   if (!piezas.some((o) => o.userData.p.capa === k)) continue;
   const b = document.createElement('button'); b.className = 'chip'; b.innerHTML = `<i style="background:${c.color}"></i>${c.nombre}`;
-  b.onclick = () => { ocultas.has(k) ? ocultas.delete(k) : ocultas.add(k); b.classList.toggle('off'); piezas.forEach((o) => { o.visible = !ocultas.has(o.userData.p.capa); }); };
+  b.onclick = () => { ocultas.has(k) ? ocultas.delete(k) : ocultas.add(k); b.classList.toggle('off'); visibles(); };
   cont.appendChild(b);
 }
 const barra = document.getElementById('sep');
@@ -170,18 +179,55 @@ btnAuto.onclick = () => { autoCapas = !autoCapas; encuadre = true; tAuto = 0; bt
 document.getElementById('giro').onclick = () => { ctl.autoRotate = !ctl.autoRotate; };
 
 // Tocar una pieza: su nombre y para qué sirve; se resalta.
-const ficha = document.getElementById('ficha'); let elegida = null;
+// Con qué conecta: se resalta en melocotón. «Aislar» deja solo la pieza y sus conexiones.
+const ficha = document.getElementById('ficha'); let elegida = null, aislada = null, aisladaObj = null, foco = null;
 ficha.querySelector('.x').onclick = () => elegir(null);
+const conexiones = (n) => new Set((DETALLE[n]?.c ?? []).concat(Object.keys(DETALLE).filter((k) => DETALLE[k].c.includes(n))));
+function visibles() {
+  const con = aislada ? conexiones(aislada) : null;
+  for (const o of piezas) {
+    const n = o.userData.p.nombre, m = o.material;
+    if (!m.userData.base) m.userData.base = { t: m.transparent, op: m.opacity };
+    o.visible = aislada ? o === aisladaObj : !ocultas.has(o.userData.p.capa);
+    const fantasma = false;
+    m.transparent = fantasma || m.userData.base.t; m.opacity = fantasma ? 0.22 : m.userData.base.op; m.depthWrite = !fantasma; m.needsUpdate = true;
+  }
+}
+function resaltar(n) {
+  const con = n ? conexiones(n) : new Set();
+  for (const o of piezas) {
+    const pn = o.userData.p.nombre;
+    o.material.emissive.set(pn === n ? 0x3a2560 : con.has(pn) ? 0x4a2418 : 0x000000);
+  }
+}
+const esc = (t) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 function elegir(o) {
-  if (elegida) elegida.material.emissive.set(0x000000);
   elegida = o;
-  if (!o) { ficha.style.display = 'none'; return; }
-  o.material.emissive.set(0x3a2560);
-  const n = o.userData.p.nombre;
+  if (!o) { resaltar(null); ficha.style.display = 'none'; return; }
+  const n = o.userData.p.nombre, d = DETALLE[n];
+  resaltar(n);
   ficha.querySelector('h2').textContent = n + (o.userData.p.lado !== 'centro' ? (o.userData.p.lado === 'izq' ? ' (izquierdo)' : ' (derecho)') : '');
   ficha.querySelector('p').textContent = QUE_ES[n] ?? '';
-  ficha.style.display = 'block';
+  ficha.querySelector('.det').innerHTML = d ? `
+    <h3>Qué hace</h3><p>${esc(d.f)}</p>
+    <h3>Con qué conecta</h3><div class="con">${[...conexiones(n)].map((c) => `<button data-n="${esc(c)}">${esc(c)}</button>`).join('')}</div>
+    <h3>Qué libera o usa</h3><p>${esc(d.l)}</p>
+    <h3>En tu día a día</h3><p>${esc(d.b)}</p>
+    <h3>¿Sabías que…?</h3><p>${esc(d.d)}</p>` : '';
+  ficha.querySelectorAll('.con button').forEach((b) => { b.onclick = () => { const x = piezas.find((p) => p.userData.p.nombre === b.dataset.n); if (x) { if (aislada) aislar(x); else elegir(x); } }; });
+  ficha.style.display = 'block'; ficha.scrollTop = 0;
 }
+function aislar(o) {
+  aislada = o.userData.p.nombre; aisladaObj = o; visibles(); elegir(o);
+  // La cámara se acerca a la pieza elegida.
+  o.updateWorldMatrix(true, false);
+  const caja = new THREE.Box3().setFromObject(o);
+  foco = caja.getCenter(new THREE.Vector3());
+  encuadre = false;
+  camara.position.sub(ctl.target).setLength(Math.max(0.5, caja.getSize(new THREE.Vector3()).length() * 3.6)).add(foco);
+}
+document.getElementById('aislar').onclick = () => { if (elegida) aislar(elegida); };
+document.getElementById('vertodo').onclick = () => { aislada = null; aisladaObj = null; foco = null; encuadre = true; visibles(); resaltar(elegida?.userData.p.nombre); };
 const ray = new THREE.Raycaster(); let inicio = null;
 render.domElement.addEventListener('pointerdown', (e) => { inicio = [e.clientX, e.clientY]; });
 render.domElement.addEventListener('pointerup', (e) => {
@@ -205,8 +251,10 @@ render.setAnimationLoop(() => {
   sep += (objetivo - sep) * Math.min(1, dt * 6);
   for (const o of piezas) o.position.copy(o.userData.destino).multiplyScalar(sep);
   // Mientras se abre o se cierra, la cámara se aleja o se acerca sola; si no, manda el dedo.
-  ctl.target.set(0, -0.12 + 0.25 * sep, 0);
+  if (foco) ctl.target.lerp(foco, 0.12); else ctl.target.set(0, -0.12 + 0.25 * sep, 0);
   if (encuadre) camara.position.setLength(THREE.MathUtils.lerp(camara.position.length(), 2.4 + sep * 3.4, 0.05));
+  const alto = ficha.style.display === 'block' ? innerHeight * 0.24 : 0;
+  if (alto) camara.setViewOffset(innerWidth, innerHeight, 0, alto, innerWidth, innerHeight); else camara.clearViewOffset();
   ctl.update();
   render.render(escena, camara);
 });
