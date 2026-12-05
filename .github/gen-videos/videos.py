@@ -624,6 +624,117 @@ def main():
         intermedios(bueno, os.path.join(OUT, n + '.mp4'), FPS * 3)
         print('ok', n, notas, flush=True)
 
+# ---------- Plan B: que ningún vídeo falte ----------
+# Si AnimateLCM no consigue un clip bueno en sus intentos (la persona desaparece, se queda quieta o hay un corte), se hace
+# de otra forma que no falla: se dibujan unos pocos fotogramas clave en acuarela (imagen fija con el esqueleto, la misma
+# profesora por la referencia y la misma semilla en todos) y RIFE inventa el movimiento entre ellos. Siempre sale un
+# vídeo: de varios intentos se queda con el que mejor sigue la postura, aunque no llegue al umbral.
+def todos_los_malos(f):
+    return {l.split()[0] for l in open(f) if l.strip()} if f and os.path.exists(f) else set()
+
+def fundido(K, por_tramo, quieto=4):
+    """Fotogramas entre cada par de fotogramas clave, inventados por RIFE (con una pausa corta al principio y al final)."""
+    global _rife
+    import numpy as np, onnxruntime as ort
+    from PIL import Image
+    if _rife is None:
+        from huggingface_hub import hf_hub_download
+        _rife = ort.InferenceSession(hf_hub_download('yuvraj108c/rife-onnx', 'rife49_ensemble_True_scale_1_sim.onnx'), providers=['CPUExecutionProvider'])
+    A = [np.asarray(k.convert('RGB'), dtype=np.float32).transpose(2, 0, 1)[None] / 255 for k in K]
+    a_img = lambda x: Image.fromarray((np.clip(x[0].transpose(1, 2, 0), 0, 1) * 255).astype('uint8'))
+    out = [K[0]] * quieto
+    for j, (x, y) in enumerate(zip(A, A[1:])):
+        out.append(K[j])
+        for i in range(1, por_tramo):
+            out.append(a_img(_rife.run(None, {'img0': x, 'img1': y, 'timestep': np.array([suave(i / por_tramo)], np.float32)})[0]))
+    return out + [K[-1]] * quieto
+
+def respirar(img, n):
+    """Respirar en una postura fija: el cuerpo se estira un poco hacia arriba y vuelve (bucle sin corte)."""
+    from PIL import Image
+    w, h = img.size; out = []
+    for i in range(n):
+        k = 1 + 0.014 * (1 - math.cos(2 * math.pi * i / n)) / 2
+        g = img.resize((w, int(h * k)), Image.LANCZOS)
+        out.append(g.crop((0, g.size[1] - h, w, g.size[1])))
+    return out
+
+def guardar_mp4(frames, salida, fps):
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        for i, f in enumerate(frames): f.convert('RGB').save(f'{d}/{i:04d}.png')
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-framerate', str(fps), '-i', f'{d}/%04d.png', '-c:v', 'libx264', '-crf', '24',
+                        '-pix_fmt', 'yuv420p', '-movflags', '+faststart', salida], check=True)
+
+def respaldo(trozo, trozos, solo=None):
+    import torch
+    from diffusers import ControlNetModel, LCMScheduler, StableDiffusionControlNetPipeline
+    from PIL import Image
+    torch.set_num_threads(os.cpu_count() or 4)
+    S = int(os.environ.get('LADO', 448))
+    OUT = os.environ.get('SALIDA', os.path.join(D, 'out', 'videos')); os.makedirs(OUT, exist_ok=True)
+    HECHOS = os.environ.get('HECHOS', OUT)
+    malos = todos_los_malos(os.environ.get('FALLIDOS'))
+    for f in os.listdir(OUT):
+        if f.startswith('fallidos-'): malos |= todos_los_malos(os.path.join(OUT, f))
+    hecho = lambda n: os.path.exists(os.path.join(OUT, n + '.mp4')) or os.path.exists(os.path.join(HECHOS, n + '.mp4'))
+    lista = [c for i, c in enumerate(clips()) if (nombre(c) in solo if solo else (i % trozos == trozo and nombre(c) in malos)) and not hecho(nombre(c))]
+    print(len(lista), 'clips por el plan B', flush=True)
+    if not lista: return
+    cn = ControlNetModel.from_pretrained('lllyasviel/control_v11p_sd15_openpose', torch_dtype=torch.float32)
+    pipe = StableDiffusionControlNetPipeline.from_pretrained('Lykon/dreamshaper-8', controlnet=cn, torch_dtype=torch.float32, safety_checker=None, requires_safety_checker=False)
+    pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config)
+    pipe.load_lora_weights('latent-consistency/lcm-lora-sdv1-5'); pipe.fuse_lora()
+    ref = os.path.join(D, 'referencias', (PERSONA or 'principal') + '.png'); ip = None
+    if os.path.exists(ref.replace('.png', '-limpia.png')): ref = ref.replace('.png', '-limpia.png')
+    if os.path.exists(ref):
+        pipe.load_ip_adapter('h94/IP-Adapter', subfolder='models', weight_name='ip-adapter-plus_sd15.safetensors', image_encoder_folder='models/image_encoder')
+        with torch.no_grad():
+            ip = pipe.prepare_ip_adapter_image_embeds(ip_adapter_image=Image.open(ref).convert('RGB'), ip_adapter_image_embeds=None, device='cpu',
+                                                      num_images_per_prompt=1, do_classifier_free_guidance=True)
+        pipe.set_ip_adapter_scale(IP_FUERZA)
+    textos_largos(pipe)
+    from controlnet_aux.open_pose import OpenposeDetector
+    det = OpenposeDetector.from_pretrained('lllyasviel/Annotators')
+    import material
+    t0 = time.time(); presupuesto = float(os.environ.get('MINUTOS_B', 1e9)) * 60
+    for c in lista:
+        if time.time() - t0 > presupuesto: print('sin tiempo (plan B)', flush=True); break
+        n = nombre(c)
+        try: plan_b(c, n, pipe, det, ip, S, OUT, material)
+        except Exception as e:
+            print('plan B fallido', n, e, flush=True)
+            with open(os.path.join(OUT, f'fallidos-b{trozo}.txt'), 'a') as fh: fh.write(f'{n} B {e!r:.80}\n')
+
+def plan_b(c, n, pipe, det, ip, S, OUT, material):
+    import torch
+    if True:
+        if c[0] == 'quieta':
+            claves = [FORMAS[c[1]]]; prompt = YOGA_P.format(d=desc(c[1]) + ', breathing calmly')
+        elif c[0] == 'paso':
+            a, b = FORMAS[c[1]], FORMAS[c[2]]; claves = [trayecto(a, b, t) for t in (0, .25, .5, .75, 1)]
+            prompt = YOGA_P.format(d=f"moving smoothly from {desc(c[1]).split(',')[0]} into {desc(c[2]).split(',')[0]}")
+        else:
+            a, b = GYM[c[1]]
+            if c[1] in material.BANCO: a, b = material.en_banco(a), material.en_banco(b)
+            claves = [mezcla(a, b, t) for t in (0, .5, 1)]
+            prompt = GYM_P.format(d=GYM_TXT[c[1]], w=PESO.get(a.get('peso') or b.get('peso') or '', ''))
+        conds = [esqueleto(p, S) for p in claves]
+        mejor = None
+        for semilla, fuerza in [(1234, 1.0), (777, 1.2), (2024, 1.4), (55, 1.1)]:
+            K = [pipe(prompt=prompt, negative_prompt=NEG, image=e, width=S, height=S, num_inference_steps=6, guidance_scale=1.5,
+                      controlnet_conditioning_scale=fuerza, generator=torch.Generator().manual_seed(semilla), ip_adapter_image_embeds=ip).images[0] for e in conds]
+            nota = max(parecido(det, k, p, S) for k, p in zip(K, claves))
+            print(' ', n, semilla, round(nota, 3), flush=True)
+            if mejor is None or nota < mejor[0]: mejor = (nota, K)
+            if nota <= UMBRAL: break
+        K = mejor[1]
+        if c[0] == 'quieta': frames, fps = respirar(K[0], 56), FPS * 2  # 2 s
+        elif c[0] == 'paso': frames, fps = fundido(K, 20), FPS * 3     # ~2 s
+        else: frames, fps = fundido(K + K[-2::-1], 30), FPS * 3        # ida y vuelta, ~3 s
+        guardar_mp4(frames, os.path.join(OUT, n + '.mp4'), fps)
+        print('ok (plan B)', n, round(mejor[0], 3), flush=True)
+
 def derivar(base, dest):
     """Saca cada vídeo que usa la app a partir de los clips canónicos: tal cual o al revés en el tiempo (de b a a)."""
     os.makedirs(dest, exist_ok=True)
@@ -647,11 +758,14 @@ def derivar(base, dest):
 
 if __name__ == '__main__':
     if sys.argv[1:2] == ['--derivar']: derivar(sys.argv[2], sys.argv[3])
+    elif sys.argv[1:2] == ['--respaldo']:
+        respaldo(int(sys.argv[2]), int(sys.argv[3]), sys.argv[sys.argv.index('--solo') + 1:] if '--solo' in sys.argv else None)
     elif sys.argv[1:2] == ['--quedan']:
         # Cuántos clips faltan (ni hechos ni fallidos): para relanzar la generación sola hasta acabar.
         hechos = {f[:-4] for f in os.listdir(sys.argv[2])} if os.path.isdir(sys.argv[2]) else set()
-        malos = leer_malos(sys.argv[3])
-        print(sum(1 for c in clips() if nombre(c) not in hechos and nombre(c) not in malos))
+        # Con el plan B, un clip fallido también se acaba haciendo: queda pendiente hasta que exista su vídeo.
+        imposibles = {l.split()[0] for l in open(sys.argv[3]) if len(l.split()) > 1 and l.split()[1] == 'B'} if os.path.exists(sys.argv[3]) else set()
+        print(sum(1 for c in clips() if nombre(c) not in hechos and nombre(c) not in imposibles))
     elif sys.argv[1:2] == ['--siguiente']:
         # «tipo persona» de la siguiente fase (persona vacía = la de siempre), o «fin».
         i = FASES.index((PERSONA, TIPO)); print(' '.join(FASES[i + 1][::-1]).strip() if i + 1 < len(FASES) else 'fin')

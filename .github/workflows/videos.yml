@@ -11,6 +11,7 @@ on:
       persona: { description: "Profesor ('' = la de siempre, awa, wei, hugo, kofi, freya)", required: false, default: '' }
       tipo: { description: "Fase: gym o yoga (vacío = gym)", required: false, default: '' }
       de_run: { description: 'Solo juntar y subir lo generado en otra ejecución (su id)', required: false, default: '' }
+      plan_b: { description: 'Con «solo»: hacerlos directamente por el plan B (si / no)', required: false, default: 'no' }
 permissions:
   contents: write
   actions: write
@@ -23,7 +24,7 @@ jobs:
   generar:
     if: inputs.de_run == ''
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 355
     strategy:
       fail-fast: false
       matrix:
@@ -59,20 +60,27 @@ jobs:
           sudo fallocate -l 16G /mnt/swapfile2 && sudo chmod 600 /mnt/swapfile2 && sudo mkswap -q /mnt/swapfile2 && sudo swapon /mnt/swapfile2
           free -g
       - name: Vídeos
-        env: { HF_HUB_DISABLE_XET: '1', SALIDA: '${{ github.workspace }}/res/videos', HECHOS: '${{ github.workspace }}/hechos/v', FALLIDOS: '${{ github.workspace }}/hechos/fallidos.txt', MINUTOS: '240' }
+        env: { HF_HUB_DISABLE_XET: '1', SALIDA: '${{ github.workspace }}/res/videos', HECHOS: '${{ github.workspace }}/hechos/v', FALLIDOS: '${{ github.workspace }}/hechos/fallidos.txt', MINUTOS: '200' }
         run: |
           if [ -n "${{ inputs.solo }}" ]; then
             [ "${{ matrix.trozo }}" = 0 ] || exit 0
-            python .github/gen-videos/videos.py 0 1 --solo ${{ inputs.solo }}
+            if [ "${{ inputs.plan_b }}" = si ]; then python .github/gen-videos/videos.py --respaldo 0 1 --solo ${{ inputs.solo }}
+            else python .github/gen-videos/videos.py 0 1 --solo ${{ inputs.solo }}; fi
           else
             python .github/gen-videos/videos.py ${{ matrix.trozo }} 18
           fi
+      - name: Plan B (que ningún vídeo falte)
+        # Lo que AnimateLCM no consiguió (ahora o antes) se hace con fotogramas clave en acuarela + RIFE: siempre sale.
+        if: always() && inputs.solo == ''
+        env: { HF_HUB_DISABLE_XET: '1', SALIDA: '${{ github.workspace }}/res/videos', HECHOS: '${{ github.workspace }}/hechos/v', FALLIDOS: '${{ github.workspace }}/hechos/fallidos.txt', MINUTOS_B: '60' }
+        run: python .github/gen-videos/videos.py --respaldo ${{ matrix.trozo }} 18
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'res-${{ matrix.trozo }}', path: res, if-no-files-found: ignore, retention-days: 7 }
   juntar:
     needs: generar
-    if: always()
+    # Una prueba del plan B no se publica sola: se revisa y luego se sube con «de_run».
+    if: always() && inputs.plan_b != 'si'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
