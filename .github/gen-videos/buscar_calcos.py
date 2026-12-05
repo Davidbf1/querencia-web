@@ -55,7 +55,8 @@ def analizar(f, fps=8, segs=16):
     vs = [vector(k) for k in ks]
     # Periodo: el desfase con el que el cuerpo vuelve a estar igual (entre 0,8 y 5 s).
     mejor = None
-    for L in range(int(.8 * fps), min(int(5 * fps), len(vs) // 2) + 1):
+    # Al menos 1,2 s: una repetición real dura 1,5–4 s; menos suele ser medio movimiento o un temblor.
+    for L in range(int(1.2 * fps), min(int(5 * fps), len(vs) // 2) + 1):
         ds = [dist(vs[t], vs[t + L]) for t in range(len(vs) - L) if vs[t] and vs[t + L]]
         ds = [d for d in ds if d is not None]
         if len(ds) < L: continue
@@ -74,7 +75,7 @@ def analizar(f, fps=8, segs=16):
     if not ts: return None
     d0, t0 = min(ts)
     nota = vis * min(1, tam / .45) * max(0, 1 - mejor[0] / max(amp, 1e-6)) * min(1, amp / .6)
-    return {'nota': round(nota, 3), 'vis': round(vis, 2), 'tam': round(tam, 2), 'amp': round(amp, 2), 'ret': round(d0, 3),
+    return {'nota': round(float(nota), 3), 'vis': round(vis, 2), 'tam': round(float(tam), 2), 'amp': round(amp, 2), 'ret': round(d0, 3),
             'ini': round(t0 / fps, 2), 'fin': round((t0 + L) / fps, 2), 'ims': ims[t0:t0 + L + 1], 'ks': ks[t0:t0 + L + 1]}
 
 
@@ -113,7 +114,7 @@ if __name__ == '__main__':
             if mejor is None or r['nota'] > mejor[0]['nota']: mejor = (r, v, url)
         if not mejor or mejor[0]['nota'] < .15: print('  sin vídeo que sirva', flush=True); continue
         r, v, url = mejor
-        json.dump({'url': url, 'pagina': v['url'], 'autor': v['user']['name'], 'ini': r['ini'], 'fin': r['fin'], 'nota': r['nota'], 'busqueda': q},
+        json.dump({'url': url, 'pagina': v['url'], 'autor': v['user']['name'], 'ini': float(r['ini']), 'fin': float(r['fin']), 'nota': float(r['nota']), 'busqueda': q},
                   open(os.path.join(OUT, patron + '.json'), 'w'), ensure_ascii=False, indent=1)
         hoja(r, os.path.join(OUT, patron + '.jpg'))
         print('  elegido', v['url'], r['ini'], r['fin'], flush=True)

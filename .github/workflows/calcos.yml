@@ -54,6 +54,7 @@ jobs:
           git config user.name "querencia-bot"; git config user.email "bot@users.noreply.github.com"
           mkdir -p .github/gen-videos/calcos
           cp res/*.json .github/gen-videos/calcos/ 2>/dev/null || true
+          mkdir -p .github/gen-videos/calcos/revisar; cp res/*.jpg .github/gen-videos/calcos/revisar/ 2>/dev/null || true
           git add .github/gen-videos/calcos
           git diff --cached --quiet && exit 0
           git commit -qm "Calcos: vídeos reales de referencia para el gimnasio"
