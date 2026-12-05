@@ -54,6 +54,7 @@ jobs:
           git config user.name "querencia-bot"; git config user.email "bot@users.noreply.github.com"
           mkdir -p .github/gen-videos/calcos
           mkdir -p .github/gen-videos/calcos/revisar
+          cp res/catalogo-mixkit.json .github/gen-videos/calcos/ 2>/dev/null || true
           # Los ya revisados a ojo no se pisan.
           for f in res/*.json; do [ -e "$f" ] || continue; n=$(basename $f .json); d=.github/gen-videos/calcos/$n.json
             grep -q '"revisado": true' $d 2>/dev/null && continue

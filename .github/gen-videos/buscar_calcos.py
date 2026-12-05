@@ -138,6 +138,8 @@ if __name__ == '__main__':
     trozo, trozos, OUT = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
     solo = sys.argv[sys.argv.index('--solo') + 1:] if '--solo' in sys.argv else None
     os.makedirs(OUT, exist_ok=True)
+    # Para descubrir ejercicios nuevos: la lista entera de vídeos de deporte de Mixkit (solo el primer trozo).
+    if trozo == 0: json.dump({i: t for i, (t, _) in catalogo().items()}, open(os.path.join(OUT, 'catalogo-mixkit.json'), 'w'), indent=0)
     for i, (patron, (q, material)) in enumerate(sorted(EJ.items())):
         if solo and patron not in solo: continue
         if not solo and i % trozos != trozo: continue
