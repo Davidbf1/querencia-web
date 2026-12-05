@@ -26,6 +26,50 @@ def buscar(q):
     with urllib.request.urlopen(req, timeout=60) as r: return json.load(r).get('videos', [])
 
 
+# ---------- Mixkit (gratis, sin clave; su licencia permite usarlos y modificarlos en apps) ----------
+ETIQUETAS = ['gym', 'workout', 'exercise', 'fitness', 'athlete', 'training', 'weightlifting', 'yoga', 'sport', 'crossfit']
+GENERICAS = {'exercise', 'tutorial', 'machine', 'standing', 'lying', 'abs', 'with', 'on', 'the', 'in', 'place'}
+_cat = None
+
+
+def catalogo():
+    """Todos los vídeos de deporte de Mixkit: id → (título sacado del enlace, url del mp4)."""
+    global _cat
+    if _cat is not None: return _cat
+    import re
+    _cat = {}
+    for et in ETIQUETAS:
+        for pag in range(1, 6):
+            url = f'https://mixkit.co/free-stock-video/{et}/' + (f'?page={pag}' if pag > 1 else '')
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=60) as r: h = r.read().decode('utf-8', 'replace')
+            except Exception: break
+            titulos = {m.group(2): m.group(1) for m in re.finditer(r'href="/free-stock-video/([a-z0-9-]+)-(\d+)/"', h)}
+            mp4 = {}
+            for m in re.finditer(r'https://assets\.mixkit\.co/[^"\' ]*?/(\d+)(?:/\d+)?/\1-(?:video-)?(\d+)\.mp4', h):
+                i, res = m.group(1), int(m.group(2))
+                if res <= 720 and (i not in mp4 or res > mp4[i][0]): mp4[i] = (res, m.group(0))
+            nuevos = 0
+            for i, t in titulos.items():
+                if i in mp4 and i not in _cat: _cat[i] = (t, mp4[i][1]); nuevos += 1
+            if not nuevos and pag > 1: break
+    print('mixkit:', len(_cat), 'vídeos de deporte', flush=True)
+    return _cat
+
+
+def mixkit(q):
+    """Los vídeos de Mixkit cuyo título tiene las palabras del ejercicio (más coincidencias primero)."""
+    pal = [w for w in q.lower().replace('-', ' ').split() if w not in GENERICAS]
+    res = []
+    for i, (t, url) in catalogo().items():
+        tt = t.replace('-', ' ') + ' '
+        n = sum(1 for w in pal if w in tt or w.rstrip('s') + 's ' in tt or w.replace('up', ' up') in tt)
+        if n: res.append((n, i, t, url))
+    res.sort(reverse=True)
+    return [{'id': f'mixkit-{i}', 'duration': 30, 'url': f'https://mixkit.co/free-stock-video/{t}-{i}/', 'user': {'name': 'Mixkit'},
+             'video_files': [{'width': 640, 'height': 360, 'link': url, 'file_type': 'video/mp4'}]} for n, i, t, url in res[:6] if n >= max(1, len(pal) - 1)]
+
+
 def fichero(v):
     fs = [f for f in v['video_files'] if f.get('width') and f.get('link') and f.get('file_type') == 'video/mp4']
     fs.sort(key=lambda f: abs(min(f['width'], f['height']) - 540))
@@ -98,12 +142,12 @@ if __name__ == '__main__':
         if solo and patron not in solo: continue
         if not solo and i % trozos != trozo: continue
         print('==', patron, q, flush=True)
-        try: vids = buscar(q)
+        try: vids = mixkit(q) + (buscar(q) if (KEY or PIXABAY) else [])
         except Exception as e:
             cuerpo = e.read().decode('utf-8', 'replace')[:200] if hasattr(e, 'read') else ''
             print('  búsqueda fallida', e, cuerpo, 'clave de', len(PIXABAY), 'caracteres', flush=True); continue
         mejor = None
-        for v in vids[:6]:
+        for v in vids[:8]:
             if not (4 <= v.get('duration', 0) <= 120): continue
             url = fichero(v)
             if not url: continue
