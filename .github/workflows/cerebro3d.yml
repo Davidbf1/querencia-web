@@ -1,0 +1,26 @@
+name: Cerebro 3D
+# Construye las piezas del cerebro (BodyParts3D, CC BY-SA 2.1 JP, DBCLS) en GLB para el visor 3D de la app.
+on:
+  workflow_dispatch:
+    inputs:
+      modo: { description: 'sondear | construir', default: 'sondear' }
+permissions:
+  contents: write
+  actions: write
+jobs:
+  cerebro:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sondear BodyParts3D
+        if: inputs.modo == 'sondear'
+        run: |
+          B=https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST
+          curl -sL "$B/" | grep -oE 'href="[^"]+"' | head -50
+          for f in isa_element_parts.txt partof_element_parts.txt; do
+            curl -sLf "$B/$f" -o $f && wc -l $f && head -3 $f
+          done
+          grep -iE "brain|cerebr|cerebell|thalam|hippocamp|amygdal|ventric|callos|caudate|putamen|pons|medulla|midbrain|globus|insula|fornix|pituitar|hypothal|lobe" partof_element_parts.txt isa_element_parts.txt | cut -f1-3 | sort -u | head -200
+      - name: Construir
+        if: inputs.modo == 'construir'
+        run: python3 .github/gen-cerebro/cerebro.py
