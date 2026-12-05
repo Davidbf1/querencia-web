@@ -60,23 +60,33 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 const CAPAS = {
-  corteza:     { nombre: 'Corteza',        color: '#f3b3a3', y: 0.95 },
-  blanca:      { nombre: 'Sustancia blanca', color: '#f6f0fa', y: 0.45 },
-  limbico:     { nombre: 'Sistema límbico', color: '#f0c27a', y: 0.02 },
-  nucleos:     { nombre: 'Núcleos profundos', color: '#9d84d6', y: 0.0 },
-  ventriculos: { nombre: 'Ventrículos',     color: '#d8ccff', y: 0.12 },
-  arterias:    { nombre: 'Arterias',        color: '#d9534f', y: -0.30 },
-  tronco:      { nombre: 'Tronco del encéfalo', color: '#e9cfc4', y: -0.62 },
-  cerebelo:    { nombre: 'Cerebelo',        color: '#e8907a', y: -0.55 },
+  corteza:     { nombre: 'Corteza',        color: '#f5b5a2', y: 0.95 },
+  blanca:      { nombre: 'Sustancia blanca', color: '#efeaf8', y: 0.45 },
+  limbico:     { nombre: 'Sistema límbico', color: '#7fd6d0', y: 0.02 },
+  nucleos:     { nombre: 'Núcleos profundos', color: '#8a6cc0', y: 0.0 },
+  ventriculos: { nombre: 'Ventrículos',     color: '#9cc3f0', y: 0.12 },
+  arterias:    { nombre: 'Arterias',        color: '#b3261e', y: -0.30 },
+  tronco:      { nombre: 'Tronco del encéfalo', color: '#f2a7c8', y: -0.62 },
+  cerebelo:    { nombre: 'Cerebelo',        color: '#8fd6b0', y: -0.55 },
 };
 const LATERAL = { corteza: 0.12, blanca: 0.08, limbico: 0.30, nucleos: 0.14, ventriculos: 0.06, arterias: 0, tronco: 0, cerebelo: 0 };
 // Colores de la marca Querencia (violetas, lila y melocotón del icono) para cada pieza.
 const PALETA = {
-  frontal: '#f3b3a3', parietal: '#cdb8ef', temporal: '#f6d2b8', occipital: '#a996d8', insula: '#f0c27a', limbico: '#e6a6c8', corteza: '#f1c0b4',
-  blanca: '#f6f0fa', capsula: '#efe7f7', cuerpo_calloso: '#fbf7ff', comisura_ant: '#fbf7ff', fornix: '#f3e3d3',
-  hipocampo: '#f0c27a', amigdala: '#e8907a', talamo: '#9d84d6', hipotalamo: '#b9a3e6', cuerpos_mamilares: '#c9b4ee', pineal: '#ffd9a8', hipofisis: '#ffd9a8',
-  caudado: '#8a6cc0', putamen: '#7b5fb3', palido: '#c2b0ea', ventriculo_lat: '#d8ccff', ventriculo_3: '#d8ccff', ventriculo_4: '#d8ccff', acueducto: '#d8ccff',
-  mesencefalo: '#e9cfc4', protuberancia: '#efd8ce', bulbo: '#f3e0d8', cerebelo: '#e8907a', willis: '#d9534f',
+  // Corteza: un color de la paleta de Querencia por lóbulo
+  frontal: '#f5b5a2' /* melocotón */, parietal: '#b9a3e6' /* lila */, temporal: '#8fd6b0' /* verde */,
+  occipital: '#9cc3f0' /* azul */, insula: '#f5b98a' /* naranja */, limbico: '#f2a7c8' /* rosa */, corteza: '#f5b5a2',
+  // Sustancia blanca: el blanco del arco del icono
+  blanca: '#efeaf8', capsula: '#e2d8f1', cuerpo_calloso: '#ffffff', comisura_ant: '#ffffff', fornix: '#fde6da',
+  // Sistema límbico
+  hipocampo: '#7fd6d0' /* turquesa */, amigdala: '#e8907a' /* melocotón intenso */,
+  // Núcleos profundos: violetas de la marca y tonos fuertes
+  talamo: '#8a6cc0', hipotalamo: '#b9a3e6', cuerpos_mamilares: '#e2d8f1', pineal: '#f5b98a', hipofisis: '#b4561f',
+  caudado: '#2f6db5', putamen: '#1d7f80', palido: '#2f7d55',
+  // Ventrículos: azul en cristal
+  ventriculo_lat: '#9cc3f0', ventriculo_3: '#9cc3f0', ventriculo_4: '#9cc3f0', acueducto: '#9cc3f0',
+  // Tronco: rosas
+  mesencefalo: '#b0436f', protuberancia: '#f2a7c8', bulbo: '#e8907a',
+  cerebelo: '#8fd6b0', willis: '#b3261e',
 };
 const colorDe = (id) => PALETA[id.replace(/_[id]$/, '')] ?? PALETA[id] ?? '#f1c0b4';
 const QUE_ES = {
@@ -119,7 +129,7 @@ camara.position.set(0.9, 0.35, 2.2);
 const render = new THREE.WebGLRenderer({ antialias: true, alpha: true });
 render.setPixelRatio(Math.min(devicePixelRatio, 2));
 render.setSize(innerWidth, innerHeight);
-render.toneMapping = THREE.ACESFilmicToneMapping;
+render.toneMapping = THREE.NeutralToneMapping;
 render.outputColorSpace = THREE.SRGBColorSpace;
 document.body.prepend(render.domElement);
 const pmrem = new THREE.PMREMGenerator(render);
@@ -148,7 +158,7 @@ gltf.scene.traverse((o) => {
   const vidrio = p.capa === 'ventriculos';
   o.material = new THREE.MeshPhysicalMaterial({
     color: new THREE.Color(colorDe(p.id)), roughness: vidrio ? 0.05 : 0.42, metalness: 0, clearcoat: vidrio ? 1 : 0.6, clearcoatRoughness: 0.25,
-    sheen: vidrio ? 0 : 0.4, sheenColor: new THREE.Color('#ffd6c9'), transparent: vidrio, opacity: vidrio ? 0.55 : 1, transmission: vidrio ? 0.4 : 0, ior: 1.33, side: THREE.DoubleSide,
+    sheen: vidrio ? 0 : 0.15, sheenColor: new THREE.Color('#ffd6c9'), transparent: vidrio, opacity: vidrio ? 0.55 : 1, transmission: vidrio ? 0.4 : 0, ior: 1.33, side: THREE.DoubleSide,
   });
   o.geometry.deleteAttribute?.('color');
   o.geometry.computeVertexNormals();
