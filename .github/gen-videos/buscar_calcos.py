@@ -7,10 +7,19 @@ import json, math, os, sys, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from calco import EJ, bajar, esqueletos, fotogramas
 
-KEY = os.environ['PEXELS_KEY']
+KEY = os.environ.get('PEXELS_KEY', '')
+PIXABAY = os.environ.get('PIXABAY_KEY', '')
 
 
 def buscar(q):
+    """Vídeos de Pexels o, si no hay clave de Pexels, de Pixabay (licencias gratis que permiten modificarlos), en un formato común."""
+    if not KEY:
+        url = 'https://pixabay.com/api/videos/?' + urllib.parse.urlencode({'key': PIXABAY, 'q': q, 'per_page': 10, 'safesearch': 'true'})
+        with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'querencia-calcos'}), timeout=60) as r:
+            hits = json.load(r).get('hits', [])
+        return [{'id': h['id'], 'duration': h.get('duration', 0), 'url': h['pageURL'], 'user': {'name': h.get('user', '')},
+                 'video_files': [{'width': v['width'], 'height': v['height'], 'link': v['url'], 'file_type': 'video/mp4'}
+                                 for v in h.get('videos', {}).values() if v.get('url')]} for h in hits]
     url = 'https://api.pexels.com/videos/search?' + urllib.parse.urlencode({'query': q, 'per_page': 10, 'size': 'medium'})
     req = urllib.request.Request(url, headers={'Authorization': KEY, 'User-Agent': 'querencia-calcos'})
     with urllib.request.urlopen(req, timeout=60) as r: return json.load(r).get('videos', [])

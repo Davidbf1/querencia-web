@@ -1,6 +1,6 @@
 name: Buscar vídeos reales para calcar
 # Para cada ejercicio del gimnasio busca en Pexels un vídeo real y apunta una repetición (calcos/<ejercicio>.json).
-# Necesita el secreto PEXELS_KEY (clave gratis de https://www.pexels.com/api/).
+# Necesita el secreto PEXELS_KEY (https://www.pexels.com/api/) o PIXABAY_KEY (https://pixabay.com/api/docs/), claves gratis.
 on:
   workflow_dispatch:
     inputs:
@@ -29,7 +29,7 @@ jobs:
           pip install -q torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
           pip install -q pillow controlnet_aux==0.0.10 onnxruntime
       - name: Buscar
-        env: { PEXELS_KEY: '${{ secrets.PEXELS_KEY }}', HF_HUB_DISABLE_XET: '1' }
+        env: { PEXELS_KEY: '${{ secrets.PEXELS_KEY }}', PIXABAY_KEY: '${{ secrets.PIXABAY_KEY }}', HF_HUB_DISABLE_XET: '1' }
         run: |
           if [ -n "${{ inputs.solo }}" ]; then
             [ "${{ matrix.trozo }}" = 0 ] || exit 0
