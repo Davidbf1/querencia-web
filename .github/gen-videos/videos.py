@@ -573,8 +573,8 @@ def main():
         if inf:
             try: _, poses, hondo = calco.preparar(det, prof, inf, N, S)
             except Exception as e: print('calco fallido', n, e, flush=True); continue
-            q, material = calco.EJ[c[1]]
-            prompt = GYM_P.format(d=q.replace(' exercise', ''), w=(', ' + material) if material else '')
+            q, equipo_txt = calco.EJ[c[1]]
+            prompt = GYM_P.format(d=q.replace(' exercise', ''), w=(', ' + equipo_txt) if equipo_txt else '')
             neg = NEG_CALCO
         elif c[0] == 'gym':
             mat = material.imagenes(c[1], poses, S, puntos, peso)
