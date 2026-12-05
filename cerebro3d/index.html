@@ -5,28 +5,32 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Cerebro 3D · Querencia</title>
 <style>
-  :root { --fondo: #0d1117; --texto: #f3efe9; --suave: #a9b1bb; --acento: #e7a17a; }
-  html, body { margin: 0; height: 100%; background: radial-gradient(ellipse at 50% 35%, #26303d 0%, #0d1117 70%); color: var(--texto); font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; overflow: hidden; touch-action: none; }
+  :root { --fondo: #19132a; --texto: #efeaf8; --suave: #b8afcf; --acento: #f5b5a2; --lila: #b9a3e6; }
+  html, body { margin: 0; height: 100%; background: radial-gradient(ellipse at 50% 30%, #4a3478 0%, #2e2150 38%, #19132a 78%); color: var(--texto); font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; overflow: hidden; touch-action: none; }
   canvas { display: block; }
-  #ui { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 14px calc(14px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, rgba(13,17,23,.92) 30%); }
+  #ui { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 14px calc(14px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, rgba(25,19,42,.94) 30%); }
   #capas { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 8px; scrollbar-width: none; }
   #capas::-webkit-scrollbar { display: none; }
-  .chip { flex: none; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.06); color: var(--texto); border-radius: 999px; padding: 7px 12px; font-size: 14px; }
+  .chip { flex: none; border: 1px solid rgba(185,163,230,.45); background: rgba(185,163,230,.12); color: var(--texto); border-radius: 999px; padding: 7px 12px; font-size: 14px; }
   .chip.off { opacity: .4; text-decoration: line-through; }
   .chip i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
   #fila { display: flex; align-items: center; gap: 10px; }
   #fila label { font-size: 14px; color: var(--suave); white-space: nowrap; }
   input[type=range] { flex: 1; accent-color: var(--acento); }
-  button.b { border: 0; background: var(--acento); color: #1b1410; font-weight: 800; border-radius: 999px; padding: 9px 14px; font-size: 14px; }
-  #ficha { position: fixed; left: 14px; right: 14px; top: calc(12px + env(safe-area-inset-top)); background: rgba(20,26,34,.9); border: 1px solid rgba(255,255,255,.14); border-radius: 16px; padding: 12px 14px; display: none; backdrop-filter: blur(8px); }
-  #ficha h2 { margin: 0 0 4px; font-size: 18px; }
+  button.b { white-space: nowrap; border: 0; background: var(--acento); color: #19132a; font-weight: 800; border-radius: 999px; padding: 9px 14px; font-size: 14px; }
+  #ficha { position: fixed; left: 14px; right: 14px; top: calc(64px + env(safe-area-inset-top)); background: rgba(36,28,56,.94); border: 1px solid rgba(185,163,230,.35); border-radius: 16px; padding: 12px 14px; display: none; backdrop-filter: blur(8px); }
+  #ficha h2 { margin: 0 0 4px; font-size: 18px; color: var(--acento); }
   #ficha p { margin: 0; font-size: 14px; line-height: 1.45; color: #d9dde2; }
   #ficha .x { position: absolute; right: 10px; top: 6px; background: none; border: 0; color: var(--suave); font-size: 22px; }
   #cargando { position: fixed; inset: 0; display: grid; place-items: center; font-size: 16px; color: var(--suave); }
-  #creditos { position: fixed; right: 10px; top: calc(8px + env(safe-area-inset-top)); font-size: 10px; color: rgba(255,255,255,.35); }
+  #creditos { position: fixed; right: 12px; top: calc(44px + env(safe-area-inset-top)); font-size: 10px; color: rgba(239,234,248,.4); }
+  #marca { position: fixed; left: 0; right: 0; top: calc(10px + env(safe-area-inset-top)); display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 800; letter-spacing: .3px; pointer-events: none; }
+  #marca svg { width: 26px; height: 26px; border-radius: 7px; }
+  #marca span { font-size: 16px; } #marca small { font-weight: 600; color: var(--suave); font-size: 14px; }
 </style>
 </head>
 <body>
+<div id="marca"><svg viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6cc4"/><stop offset="1" stop-color="#5a3f8f"/></linearGradient><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6d8"/><stop offset="1" stop-color="#f2a493"/></linearGradient></defs><rect width="1024" height="1024" fill="url(#g)"/><path d="M382 560 H 642 A130 130 0 0 1 382 560 Z" fill="url(#s)"/><path d="M312 740 V480 A200 200 0 0 1 712 480 V740" fill="none" stroke="#fff" stroke-width="60" stroke-linecap="round"/></svg><span>Querencia</span><small>· Tu cerebro</small></div>
 <div id="cargando">Cargando el cerebro…</div>
 <div id="creditos">Modelo: BodyParts3D © DBCLS (CC BY-SA 2.1 JP)</div>
 <div id="ficha"><button class="x" aria-label="Cerrar">×</button><h2></h2><p></p></div>
@@ -47,16 +51,25 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 const CAPAS = {
-  corteza:     { nombre: 'Corteza',        color: '#f2a7a0', y: 0.95 },
-  blanca:      { nombre: 'Sustancia blanca', color: '#f3ece2', y: 0.45 },
-  limbico:     { nombre: 'Sistema límbico', color: '#d9a35f', y: 0.02 },
-  nucleos:     { nombre: 'Núcleos profundos', color: '#8c6db0', y: 0.0 },
-  ventriculos: { nombre: 'Ventrículos',     color: '#bfe3ff', y: 0.12 },
-  arterias:    { nombre: 'Arterias',        color: '#b3262e', y: -0.30 },
-  tronco:      { nombre: 'Tronco del encéfalo', color: '#e0c2b0', y: -0.62 },
-  cerebelo:    { nombre: 'Cerebelo',        color: '#e08f86', y: -0.55 },
+  corteza:     { nombre: 'Corteza',        color: '#f3b3a3', y: 0.95 },
+  blanca:      { nombre: 'Sustancia blanca', color: '#f6f0fa', y: 0.45 },
+  limbico:     { nombre: 'Sistema límbico', color: '#f0c27a', y: 0.02 },
+  nucleos:     { nombre: 'Núcleos profundos', color: '#9d84d6', y: 0.0 },
+  ventriculos: { nombre: 'Ventrículos',     color: '#d8ccff', y: 0.12 },
+  arterias:    { nombre: 'Arterias',        color: '#d9534f', y: -0.30 },
+  tronco:      { nombre: 'Tronco del encéfalo', color: '#e9cfc4', y: -0.62 },
+  cerebelo:    { nombre: 'Cerebelo',        color: '#e8907a', y: -0.55 },
 };
 const LATERAL = { corteza: 0.12, blanca: 0.08, limbico: 0.30, nucleos: 0.14, ventriculos: 0.06, arterias: 0, tronco: 0, cerebelo: 0 };
+// Colores de la marca Querencia (violetas, lila y melocotón del icono) para cada pieza.
+const PALETA = {
+  frontal: '#f3b3a3', parietal: '#cdb8ef', temporal: '#f6d2b8', occipital: '#a996d8', insula: '#f0c27a', limbico: '#e6a6c8', corteza: '#f1c0b4',
+  blanca: '#f6f0fa', capsula: '#efe7f7', cuerpo_calloso: '#fbf7ff', comisura_ant: '#fbf7ff', fornix: '#f3e3d3',
+  hipocampo: '#f0c27a', amigdala: '#e8907a', talamo: '#9d84d6', hipotalamo: '#b9a3e6', cuerpos_mamilares: '#c9b4ee', pineal: '#ffd9a8', hipofisis: '#ffd9a8',
+  caudado: '#8a6cc0', putamen: '#7b5fb3', palido: '#c2b0ea', ventriculo_lat: '#d8ccff', ventriculo_3: '#d8ccff', ventriculo_4: '#d8ccff', acueducto: '#d8ccff',
+  mesencefalo: '#e9cfc4', protuberancia: '#efd8ce', bulbo: '#f3e0d8', cerebelo: '#e8907a', willis: '#d9534f',
+};
+const colorDe = (id) => PALETA[id.replace(/_[id]$/, '')] ?? PALETA[id] ?? '#f1c0b4';
 const QUE_ES = {
   'Lóbulo frontal': 'Planifica, decide y frena impulsos. Aquí vive buena parte del control de las emociones y de la atención.',
   'Lóbulo parietal': 'Une lo que sientes por el cuerpo (tacto, posición, temperatura) y te orienta en el espacio.',
@@ -125,7 +138,7 @@ gltf.scene.traverse((o) => {
   const p = porId[o.name] ?? porId[o.parent?.name]; if (!p) return;
   const vidrio = p.capa === 'ventriculos';
   o.material = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color(p.color), roughness: vidrio ? 0.05 : 0.42, metalness: 0, clearcoat: vidrio ? 1 : 0.6, clearcoatRoughness: 0.25,
+    color: new THREE.Color(colorDe(p.id)), roughness: vidrio ? 0.05 : 0.42, metalness: 0, clearcoat: vidrio ? 1 : 0.6, clearcoatRoughness: 0.25,
     sheen: vidrio ? 0 : 0.4, sheenColor: new THREE.Color('#ffd6c9'), transparent: vidrio, opacity: vidrio ? 0.55 : 1, transmission: vidrio ? 0.4 : 0, ior: 1.33, side: THREE.DoubleSide,
   });
   o.geometry.deleteAttribute?.('color');
@@ -163,7 +176,7 @@ function elegir(o) {
   if (elegida) elegida.material.emissive.set(0x000000);
   elegida = o;
   if (!o) { ficha.style.display = 'none'; return; }
-  o.material.emissive.set(0x442211);
+  o.material.emissive.set(0x3a2560);
   const n = o.userData.p.nombre;
   ficha.querySelector('h2').textContent = n + (o.userData.p.lado !== 'centro' ? (o.userData.p.lado === 'izq' ? ' (izquierdo)' : ' (derecho)') : '');
   ficha.querySelector('p').textContent = QUE_ES[n] ?? '';
