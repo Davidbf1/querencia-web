@@ -1,0 +1,65 @@
+name: Acuarelas del cerebro
+# Pinta las ilustraciones del cerebro y de las pruebas (persona + máquina) y las publica en /cerebro-img/.
+on:
+  workflow_dispatch:
+    inputs:
+      solo: { description: 'Solo estos ids (separados por espacios); vacío = todos', required: false, default: '' }
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: cerebro-img, cancel-in-progress: false }
+jobs:
+  pintar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        trozo: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: hf-platos-1 }
+      - name: Instalar
+        run: |
+          pip install -q torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers==0.43.0 transformers==5.25.1 accelerate==1.16.0 peft==0.22.0 pillow
+      - name: Pintar
+        env: { HF_HUB_DISABLE_XET: '1', SALIDA: '${{ github.workspace }}/res/cerebro-img' }
+        run: |
+          if [ -n "${{ inputs.solo }}" ]; then
+            [ "${{ matrix.trozo }}" = 0 ] || exit 0
+            python .github/gen-videos/cerebro_img.py --solo ${{ inputs.solo }}
+          else
+            python .github/gen-videos/cerebro_img.py --trozo ${{ matrix.trozo }} 10
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'cerebro-img-${{ matrix.trozo }}', path: res, if-no-files-found: ignore, retention-days: 7 }
+  subir:
+    needs: pintar
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/download-artifact@v4
+        with: { path: res, pattern: 'cerebro-img-*', merge-multiple: true }
+      - name: Subir
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          git config user.name "querencia-bot"; git config user.email "bot@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p cerebro-img; find res -name '*.webp' -exec cp {} cerebro-img/ \;
+            echo "imágenes $(find res -name '*.webp' | wc -l)"
+            git add cerebro-img
+            git diff --cached --quiet && exit 0
+            git commit -qm "Cerebro: ilustraciones en acuarela"
+            git push -q origin HEAD:main && { gh workflow run pages.yml --ref main; exit 0; }
+            sleep 10
+          done
+          exit 1
