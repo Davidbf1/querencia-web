@@ -335,9 +335,34 @@ def desc(f): return YOGA.get(f.rstrip('~'), f.rstrip('~').replace('-', ' ')).rep
 # ---------- Revisión automática: ¿la persona dibujada está en la postura que toca? ----------
 UMBRAL = float(os.environ.get('UMBRAL', 0.13))  # distancia media de las articulaciones (en fracción de la imagen); calibrado: bien ≈ 0.02–0.07
 # Los fallidos se marcan con la versión del criterio: los que fallaron con el criterio anterior (más estricto) se vuelven a intentar.
-CRITERIO = 'v3'
+CRITERIO = 'v4'
 def leer_malos(f):
     return {l.split()[0] for l in open(f) if len(l.split()) > 1 and l.split()[1] == CRITERIO} if f and os.path.exists(f) else set()
+def articulaciones(det, img, S):
+    import numpy as np
+    for r in det.detect_poses(np.array(img.convert('RGB').resize((S, S)))):
+        return [None if q is None else (q.x, q.y) for q in r.body.keypoints]
+    return None
+
+
+def movimiento(det, fr, poses, S):
+    """Cuánto se mueve de verdad respecto a lo que pide el esqueleto (1 = todo, 0 = nada).
+    Sin esto pasaban vídeos en los que la persona se queda quieta: de pie, la postura «a» y la «b» se parecen
+    tanto (solo cambian los brazos) que el parecido medio daba bien aunque no hiciera el ejercicio."""
+    a = puntos(poses[0], S)
+    m = max(range(len(poses)), key=lambda i: sum(math.dist(a[j], puntos(poses[i], S)[j]) for j in range(1, 14) if a[j] and puntos(poses[i], S)[j]))
+    b = puntos(poses[m], S)
+    mueven = [j for j in range(1, 14) if a[j] and b[j] and math.dist(a[j], b[j]) / S > 0.04]
+    if not mueven: return 1.0
+    ka, kb = articulaciones(det, fr[0], S), articulaciones(det, fr[m], S)
+    if not ka or not kb: return 0.0
+    hecho = pedido = 0.0
+    for j in mueven:
+        pedido += math.dist(a[j], b[j]) / S
+        if ka[j] and kb[j]: hecho += min(math.dist(ka[j], kb[j]), math.dist(a[j], b[j]) / S)
+    return hecho / pedido
+
+
 def parecido(det, img, p, S):
     import numpy as np
     obj = puntos(p, S); mejor = 1.0
@@ -523,7 +548,7 @@ def main():
             print('sin tiempo: se deja para la próxima vez', n, flush=True); break
         imgs = [esqueleto(p, S) for p in poses]
         # Hasta tres intentos (otra semilla y más fuerza del esqueleto); cada uno se revisa con un detector de posturas.
-        bueno, notas, mejor, ciego = None, [], None, None
+        bueno, notas, mejor = None, [], None
         for k, (semilla, fuerza) in enumerate([(1234 if c[0] != 'gym' else 4321, 1.0), (777, 1.25), (2024, 1.45)][int(os.environ.get('PRIMER', 0)):]):
             out = pipe(prompt=prompt, negative_prompt=NEG, conditioning_frames=imgs, num_frames=N, width=S, height=S, num_inference_steps=PASOS, decode_chunk_size=2,
                        guidance_scale=GUIA, controlnet_conditioning_scale=fuerza, generator=torch.Generator().manual_seed(semilla), ip_adapter_image_embeds=ip)
@@ -535,14 +560,11 @@ def main():
             nota = ps[int(0.8 * (len(ps) - 1))]
             salto = cortes(fr)
             notas.append(round(nota, 3) if salto < 3 else f'corte{salto:.1f}')
+            mov = movimiento(det, fr, poses, S)
+            if nota <= UMBRAL and mov < 0.5: notas.append(f'quieto{mov:.2f}'); nota = 1.0
             if nota <= UMBRAL and salto < 3: bueno = fr; break
             if salto < 3 and (mejor is None or nota < mejor[0]): mejor = (nota, fr)
-            # Tumbados el detector no ve a la persona en casi ningún fotograma (nota 1.0): no se puede comprobar.
-            # Se queda el intento con el esqueleto más fuerte que no tenga cortes, en vez de reintentarlo para siempre.
-            if nota >= 0.999 and salto < 3: ciego = fr
             if time.time() - t0 > presupuesto: break
-        if bueno is None and ciego is not None:
-            bueno = ciego; notas.append('sin-detector')
         if bueno is None:
             print('MAL', n, notas, flush=True)
             with open(os.path.join(OUT, f'fallidos-{trozo}.txt'), 'a') as fh: fh.write(f'{n} {CRITERIO} {notas}\n')
