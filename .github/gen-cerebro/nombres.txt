@@ -1,0 +1,242 @@
+FMA61841	amygdala	2
+FMA45728	anatomical lobe	2
+FMA61898	angular gyrus	2
+FMA61961	anterior commissure	1
+FMA72801	anterior part of left superior temporal gyrus	1
+FMA72800	anterior part of right superior temporal gyrus	1
+FMA70701	anterior part of superior temporal gyrus	2
+FMA9560	anterior wall of left ventricle	2
+FMA9553	anterior wall of right ventricle	1
+FMA59837	bony part of nasal septum	1
+FMA71114	brachium of inferior colliculus	2
+FMA73464	brachium of left inferior colliculus	1
+FMA73462	brachium of left superior colliculus	1
+FMA73463	brachium of right inferior colliculus	1
+FMA73461	brachium of right superior colliculus	1
+FMA72417	brachium of superior colliculus	2
+FMA50801	brain	59
+FMA79876	brainstem	11
+FMA51886	branch of cerebral arterial circle	2
+FMA62466	capsule of cerebral hemisphere	2
+FMA61815	cardinal segment of brain	2
+FMA59838	cartilaginous part of nasal septum	1
+FMA71889	caudate lobe tributary of left hepatic biliary tree	2
+FMA61833	caudate nucleus	2
+FMA9466	cavity of left ventricle	2
+FMA9291	cavity of right ventricle	2
+FMA13238	cavity of ventricle	2
+FMA67944	cerebellum	4
+FMA78467	cerebral aqueduct	2
+FMA50454	cerebral arterial circle	5
+FMA241998	cerebral white matter	2
+FMA58298	choroid	4
+FMA61934	choroid plexus of cerebral hemisphere	2
+FMA62434	cingulate gyrus	2
+FMA84081	circumventricular organ of neuraxis	1
+FMA62445	commissure of diencephalon	1
+FMA61970	commissure of fornix of forebrain	1
+FMA83906	commissure of neuraxis	2
+FMA86464	corpus callosum	1
+FMA242182	cortex of left cerebral hemisphere	3
+FMA242209	cortex of left frontal lobe	3
+FMA242180	cortex of right cerebral hemisphere	3
+FMA242207	cortex of right frontal lobe	3
+FMA55663	corticomedullary organ	5
+FMA62009	epithalamus	2
+FMA61992	forebrain	45
+FMA61965	fornix of forebrain	2
+FMA83865	fornix of neuraxis	2
+FMA78469	fourth ventricle	2
+FMA84850	free wall of left ventricle	3
+FMA84842	free wall of right ventricle	3
+FMA61908	fusiform gyrus	2
+FMA71132	gastrointestinal tract	136
+FMA61835	globus pallidus	2
+FMA83912	gray matter of diencephalon	2
+FMA83915	gray matter of hypothalamus	2
+FMA67242	gray matter of neuraxis	14
+FMA83874	gyrus of neuraxis	26
+FMA67687	hindbrain	6
+FMA62493	hippocampus	2
+FMA62008	hypothalamus	6
+FMA51048	iliotibial tract	2
+FMA62404	inferior colliculus	2
+FMA61860	inferior frontal gyrus	2
+FMA61907	inferior temporal gyrus	2
+FMA9561	inferior wall of left ventricle	1
+FMA9555	inferior wall of right ventricle	1
+FMA9564	inflow part of left ventricle	6
+FMA9552	inflow part of right ventricle	6
+FMA67329	insula	2
+FMA62028	intermediate hypothalamic region	2
+FMA61950	internal capsule	2
+FMA223151	internal gray matter component	12
+FMA75351	interventricular foramen	1
+FMA67951	lamina of cerebral hemisphere	2
+FMA78448	lateral ventricle	2
+FMA9563	lateral wall of left ventricle	2
+FMA72833	left amygdala	1
+FMA72670	left angular gyrus	2
+FMA242611	left archicortex	1
+FMA72827	left caudate nucleus	1
+FMA61819	left cerebral hemisphere	19
+FMA58300	left choroid	4
+FMA72718	left cingulate gyrus	2
+FMA72925	left fornix of forebrain	1
+FMA72970	left frontal lobe	4
+FMA72690	left fusiform gyrus	2
+FMA72831	left globus pallidus	1
+FMA261141	left hippocampal formation	1
+FMA72714	left hippocampus	2
+FMA58777	left iliotibial tract	2
+FMA73435	left inferior colliculus	2
+FMA72658	left inferior frontal gyrus	2
+FMA72688	left inferior temporal gyrus	2
+FMA72978	left insula	2
+FMA72907	left internal capsule	2
+FMA78450	left lateral ventricle	2
+FMA72981	left limbic lobe	2
+FMA71195	left lobe of thymus	2
+FMA72656	left middle frontal gyrus	2
+FMA72686	left middle temporal gyrus	2
+FMA72976	left occipital lobe	2
+FMA67936	left optic tract	1
+FMA72706	left parahippocampal gyrus	2
+FMA72974	left parietal lobe	4
+FMA72666	left postcentral gyrus	2
+FMA72662	left precentral gyrus	2
+FMA242627	left prefrontal cortex	3
+FMA72829	left putamen	1
+FMA73414	left stria medullaris of thalamus	1
+FMA73423	left superior colliculus	2
+FMA72654	left superior frontal gyrus	2
+FMA72668	left supramarginal gyrus	2
+FMA72972	left temporal lobe	4
+FMA258716	left thalamus	1
+FMA71103	left upper urinary tract	2
+FMA7101	left ventricle	8
+FMA61823	lobe of cerebral hemisphere	4
+FMA71193	lobe of thymus	2
+FMA81150	lobule of cerebral hemisphere	2
+FMA49179	lower gastrointestinal tract	63
+FMA45662	lower respiratory tract	283
+FMA45659	lower urinary tract	2
+FMA74877	mammillary body	2
+FMA62004	medulla oblongata	4
+FMA61993	midbrain	9
+FMA83902	midbrain tectum	4
+FMA61859	middle frontal gyrus	2
+FMA61906	middle temporal gyrus	2
+FMA84932	myocardium of free wall of left ventricle	3
+FMA84931	myocardium of free wall of right ventricle	3
+FMA87179	myocardium of inferior wall of left ventricle	1
+FMA87178	myocardium of lateral wall of left ventricle	2
+FMA9558	myocardium of left ventricle	3
+FMA83448	myocardium of left ventricle proper	3
+FMA9535	myocardium of right ventricle	3
+FMA83447	myocardium of right ventricle proper	3
+FMA54375	nasal septum	2
+FMA83840	nucleus of brain	10
+FMA83686	nucleus of neuraxis	10
+FMA256693	nucleus of thalamus	4
+FMA67325	occipital lobe	2
+FMA62046	optic tract	2
+FMA256194	orbital gyrus	2
+FMA9473	outflow part of left ventricle	4
+FMA7216	outflow part of right ventricle	3
+FMA61918	parahippocampal gyrus	2
+FMA62394	peduncle of midbrain	2
+FMA83860	peduncle of neuraxis	2
+FMA62033	pineal body	2
+FMA13889	pituitary gland	2
+FMA67943	pons	4
+FMA61896	postcentral gyrus	2
+FMA62072	posterior commissure	1
+FMA72805	posterior part of left superior temporal gyrus	1
+FMA72804	posterior part of right superior temporal gyrus	1
+FMA70703	posterior part of superior temporal gyrus	2
+FMA61894	precentral gyrus	2
+FMA61834	putamen	2
+FMA242193	region of cerebral cortex	2
+FMA256174	region of cerebral white matter	2
+FMA78447	region of ventricular system of brain	5
+FMA242789	region of ventricular system of neuraxis	6
+FMA242770	region of wall of ventricular system of neuraxis	2
+FMA265130	respiratory tract	283
+FMA72832	right amygdala	1
+FMA72669	right angular gyrus	2
+FMA242609	right archicortex	1
+FMA72826	right caudate nucleus	1
+FMA67292	right cerebral hemisphere	19
+FMA58299	right choroid	4
+FMA72717	right cingulate gyrus	2
+FMA72924	right fornix of forebrain	1
+FMA72969	right frontal lobe	4
+FMA72689	right fusiform gyrus	2
+FMA72830	right globus pallidus	1
+FMA261139	right hippocampal formation	1
+FMA72713	right hippocampus	2
+FMA58776	right iliotibial tract	2
+FMA73434	right inferior colliculus	2
+FMA72657	right inferior frontal gyrus	2
+FMA72687	right inferior temporal gyrus	2
+FMA72977	right insula	2
+FMA72906	right internal capsule	2
+FMA78449	right lateral ventricle	2
+FMA72980	right limbic lobe	3
+FMA71194	right lobe of thymus	2
+FMA72655	right middle frontal gyrus	2
+FMA72685	right middle temporal gyrus	2
+FMA72975	right occipital lobe	2
+FMA62382	right optic tract	1
+FMA72705	right parahippocampal gyrus	2
+FMA72973	right parietal lobe	4
+FMA72665	right postcentral gyrus	2
+FMA72661	right precentral gyrus	2
+FMA242625	right prefrontal cortex	3
+FMA72828	right putamen	1
+FMA73413	right stria medullaris of thalamus	1
+FMA73422	right superior colliculus	2
+FMA72653	right superior frontal gyrus	2
+FMA72667	right supramarginal gyrus	2
+FMA72971	right temporal lobe	4
+FMA258714	right thalamus	1
+FMA71102	right upper urinary tract	2
+FMA7098	right ventricle	10
+FMA55676	segment of brain	44
+FMA61820	segment of cerebral hemisphere	36
+FMA61996	segment of forebrain	36
+FMA67957	segment of gyrus of cerebral hemisphere	4
+FMA61998	segment of hindbrain	2
+FMA61997	segment of midbrain	4
+FMA62398	segment of midbrain tectum	4
+FMA83465	segment of white matter of neuraxis	14
+FMA59665	septum of internal nose	1
+FMA83904	septum of neuraxis	1
+FMA61842	septum of telencephalon	1
+FMA60118	skeleton of nasal septum	2
+FMA62080	stria medullaris of thalamus	2
+FMA9348	subaortic curtain of left ventricle	3
+FMA242186	subcortex of left cerebral hemisphere	2
+FMA242184	subcortex of right cerebral hemisphere	2
+FMA70676	subdivision of superior temporal gyrus	4
+FMA84857	subendocardial layer of myocardium of left ventricle	2
+FMA84856	subendocardial layer of myocardium of right ventricle	3
+FMA62403	superior colliculus	2
+FMA61857	superior frontal gyrus	2
+FMA61897	supramarginal gyrus	2
+FMA83966	tentorium cerebelli	1
+FMA62007	thalamus	2
+FMA78454	third ventricle	2
+FMA49177	upper gastrointestinal tract	3
+FMA242787	ventricular system of brain	5
+FMA242675	ventricular system of neuraxis	6
+FMA49214	wall of inflow part of left ventricle	2
+FMA49207	wall of inflow part of right ventricle	3
+FMA9556	wall of left ventricle	3
+FMA9533	wall of right ventricle	3
+FMA13884	wall of ventricle	1
+FMA260794	white matter of left cerebral hemisphere	3
+FMA83929	white matter of neuraxis	20
+FMA260791	white matter of right cerebral hemisphere	3
+FMA83930	white matter of telencephalon	6
