@@ -53,6 +53,7 @@ COL = [(255,0,0),(255,85,0),(255,170,0),(255,255,0),(170,255,0),(85,255,0),(0,25
 LIMBS = [(1,2),(1,5),(2,3),(3,4),(5,6),(6,7),(1,8),(8,9),(9,10),(1,11),(11,12),(12,13),(1,0),(0,14),(14,16),(0,15),(15,17)]
 def dos(xs): return [xs[0], xs[0]] if len(xs) == 1 else xs
 def puntos(p, S):
+    if isinstance(p, list): return p  # ya calculado (calcado de un vídeo real, en píxeles)
     E = S / 512 * 2.3; O = (S - 200 * E) / 2
     T = lambda xy: (O + xy[0] * E, O + xy[1] * E)
     cab, cue, cad = p['cabeza'], p['cuello'], p['cadera']
@@ -295,6 +296,8 @@ GYM_P = ('full body wide shot, doing {d} exercise{w}, ' + CORTO[PERSONA] + ', ' 
          ('white jogger pants' if PERSONAS[PERSONA][2] == 'his' else 'white leggings') + ', white sneakers, ' + CARA + ' face looking down, ' + FONDO)
 NEG = ('stick, cane, staff, pole, sword, brush, teenager, kid, young boy, schoolboy, photo, photograph, photorealistic, realistic, 3d, cgi, cinematic lighting, shiny skin, curtain, drapes, cape, shawl, wings, circle, halo, mandala, frame, border, green top, green shirt, teal top, blue top, room, window, curtain, plants, wall decoration, furniture, wooden floor, chair, stool, bench, seat, furniture, box, crate, cabinet, bare arms, sleeveless, short sleeves, third arm, flying hair, loose strands, floating objects, close-up, portrait, headshot, face only, cropped body, staring eyes, wide open eyes, creepy eyes, uncanny face, '
       'distorted face, asymmetric eyes, mole, blemish, skin marks, scar, mustache on woman, crop top, bare midriff, ornate patterns, 3d render, text, watermark, signature, extra limbs, extra arms, extra legs, extra fingers, missing limbs, deformed hands, bad anatomy, fused body, cropped, nsfw, nude, multiple people, flicker, blurry')
+# Con material calcado de un vídeo real no se prohíben barras, bancos ni cajas (antes se borraban la barra y el banco).
+NEG_CALCO = ', '.join(x for x in NEG.split(', ') if x not in ('stick', 'cane', 'staff', 'pole', 'chair', 'stool', 'bench', 'seat', 'furniture', 'box', 'crate', 'cabinet', 'floating objects'))
 ESTILO = os.environ.get('ESTILO', 'detailed watercolor illustration, delicate ink outlines, soft watercolor washes, clean modern illustration style')
 def embeber(pipe, texto, neg):
     """Texto y negativo en trozos de hasta 75 tokens, cortando entre frases y empezando cada trozo con el estilo (así
@@ -399,7 +402,9 @@ def centros_cara(det, frames, poses, S):
                 break
         vis = pts is not None
         if pts is None:
-            q = puntos(p, S); pts = q[0]; tam = 2.6 * math.dist(q[0], q[1])
+            q = puntos(p, S)
+            if q[0] and q[1]: pts = q[0]; tam = 2.6 * math.dist(q[0], q[1])
+            else: pts = (S / 2, S / 4); tam = None
         cs.append(pts); tams.append(tam); vista.append(vis); manos.append(mm)
     # Suavizado (la cabeza no salta) y un tamaño fijo para todo el clip.
     lado = int(min(max(sorted(t for t in tams if t)[len(tams) // 2] if any(tams) else S / 6, S / 9), S / 3.5))
@@ -484,6 +489,7 @@ def main():
     from diffusers import AnimateDiffControlNetPipeline, AnimateDiffVideoToVideoPipeline, ControlNetModel, LCMScheduler, MotionAdapter
     from diffusers.utils import export_to_gif
     torch.set_num_threads(os.cpu_count() or 4)
+    from PIL import Image
     trozo, trozos = int(sys.argv[1]), int(sys.argv[2])
     solo = sys.argv[sys.argv.index('--solo') + 1:] if '--solo' in sys.argv else None
     S = int(os.environ.get('LADO', 448))  # entre 384 (caras peores) y 512 (el doble de lento)
@@ -497,6 +503,10 @@ def main():
     if not lista: return
     adapter = MotionAdapter.from_pretrained('wangfuyun/AnimateLCM', torch_dtype=torch.float32)
     cn = ControlNetModel.from_pretrained('lllyasviel/control_v11p_sd15_openpose', torch_dtype=torch.float32)
+    # Con vídeo real que calcar (calco.py), un segundo ControlNet de profundidad: la barra, las pesas o la máquina salen donde están.
+    import calco
+    hay_calco = any(c[0] == 'gym' and calco.info(c[1]) for c in lista)
+    if hay_calco: cn = [cn, ControlNetModel.from_pretrained('lllyasviel/control_v11f1p_sd15_depth', torch_dtype=torch.float32)]
     pipe = AnimateDiffControlNetPipeline.from_pretrained('Lykon/dreamshaper-8', motion_adapter=adapter, controlnet=cn, torch_dtype=torch.float32)
     pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config, beta_schedule='linear')
     pipe.load_lora_weights('wangfuyun/AnimateLCM', weight_name='AnimateLCM_sd15_t2v_lora.safetensors', adapter_name='lcm')
@@ -525,6 +535,10 @@ def main():
                                           motion_adapter=adapter, scheduler=pipe.scheduler)
     from controlnet_aux.open_pose import OpenposeDetector
     det = OpenposeDetector.from_pretrained('lllyasviel/Annotators')
+    prof = None
+    if hay_calco:
+        from controlnet_aux import MidasDetector
+        prof = MidasDetector.from_pretrained('lllyasviel/Annotators')
     t0 = time.time(); presupuesto = float(os.environ.get('MINUTOS', 1e9)) * 60
     for c in lista:
         n = nombre(c)
@@ -544,14 +558,25 @@ def main():
             poses = [mezcla(a, b, t) for t in ida] + [mezcla(a, b, 1 - t) for t in ida]
             peso = a.get('peso') or b.get('peso') or ''
             prompt = GYM_P.format(d=GYM_TXT[c[1]], w=PESO.get(peso, ''))
+        hondo, neg = None, NEG
+        inf = calco.info(c[1]) if c[0] == 'gym' else None
+        if inf:
+            try: _, poses, hondo = calco.preparar(det, prof, inf, N, S)
+            except Exception as e: print('calco fallido', n, e, flush=True); continue
+            q, material = calco.EJ[c[1]]
+            prompt = GYM_P.format(d=q.replace(' exercise', ''), w=(', ' + material) if material else '')
+            neg = NEG_CALCO
         if time.time() - t0 > presupuesto:
             print('sin tiempo: se deja para la próxima vez', n, flush=True); break
         imgs = [esqueleto(p, S) for p in poses]
         # Hasta tres intentos (otra semilla y más fuerza del esqueleto); cada uno se revisa con un detector de posturas.
         bueno, notas, mejor = None, [], None
         for k, (semilla, fuerza) in enumerate([(1234 if c[0] != 'gym' else 4321, 1.0), (777, 1.25), (2024, 1.45)][int(os.environ.get('PRIMER', 0)):]):
-            out = pipe(prompt=prompt, negative_prompt=NEG, conditioning_frames=imgs, num_frames=N, width=S, height=S, num_inference_steps=PASOS, decode_chunk_size=2,
-                       guidance_scale=GUIA, controlnet_conditioning_scale=fuerza, generator=torch.Generator().manual_seed(semilla), ip_adapter_image_embeds=ip)
+            if hay_calco:
+                cond = [imgs, hondo or [Image.new('RGB', (S, S), 'black')] * N]; fz = [fuerza, 0.65 if hondo else 0.0]
+            else: cond, fz = imgs, fuerza
+            out = pipe(prompt=prompt, negative_prompt=neg, conditioning_frames=cond, num_frames=N, width=S, height=S, num_inference_steps=PASOS, decode_chunk_size=2,
+                       guidance_scale=GUIA, controlnet_conditioning_scale=fz, generator=torch.Generator().manual_seed(semilla), ip_adapter_image_embeds=ip)
             fr = out.frames[0]
             # La postura se mira en uno de cada cuatro fotogramas (y el último), no solo en cinco sueltos.
             # Antes contaba el peor fotograma: con un solo fotograma en el que el detector no ve a la persona (pasa mucho tumbados)
