@@ -507,7 +507,13 @@ def main():
     # Con vídeo real que calcar (calco.py), un segundo ControlNet de profundidad: la barra, las pesas o la máquina salen donde están.
     import calco
     hay_calco = any(c[0] == 'gym' and calco.info(c[1]) for c in lista)
-    if hay_calco: cn = [cn, ControlNetModel.from_pretrained('lllyasviel/control_v11f1p_sd15_depth', torch_dtype=torch.float32)]
+    import material
+    hay_mat = any(c[0] == 'gym' for c in lista)
+    # Cada ControlNet, con su sitio en la lista: pose siempre; profundidad si hay calcos; garabato del material en el gimnasio.
+    cns = [cn]
+    if hay_calco: cns.append(ControlNetModel.from_pretrained('lllyasviel/control_v11f1p_sd15_depth', torch_dtype=torch.float32))
+    if hay_mat: cns.append(ControlNetModel.from_pretrained('lllyasviel/control_v11p_sd15_scribble', torch_dtype=torch.float32))
+    cn = cns if len(cns) > 1 else cn
     pipe = AnimateDiffControlNetPipeline.from_pretrained('Lykon/dreamshaper-8', motion_adapter=adapter, controlnet=cn, torch_dtype=torch.float32)
     pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config, beta_schedule='linear')
     pipe.load_lora_weights('wangfuyun/AnimateLCM', weight_name='AnimateLCM_sd15_t2v_lora.safetensors', adapter_name='lcm')
@@ -557,11 +563,12 @@ def main():
         else:
             # Una repetición completa: ida, un instante arriba, vuelta.
             N = 42; a, b = GYM[c[1]]  # 3 s
+            if c[1] in material.BANCO: a, b = material.en_banco(a), material.en_banco(b)  # tumbada sobre un banco, no en el suelo
             ida = curva(21, 2)
             poses = [mezcla(a, b, t) for t in ida] + [mezcla(a, b, 1 - t) for t in ida]
             peso = a.get('peso') or b.get('peso') or ''
             prompt = GYM_P.format(d=GYM_TXT[c[1]], w=PESO.get(peso, ''))
-        hondo, neg = None, NEG
+        hondo, neg, mat = None, NEG, None
         inf = calco.info(c[1]) if c[0] == 'gym' else None
         if inf:
             try: _, poses, hondo = calco.preparar(det, prof, inf, N, S)
@@ -569,15 +576,23 @@ def main():
             q, material = calco.EJ[c[1]]
             prompt = GYM_P.format(d=q.replace(' exercise', ''), w=(', ' + material) if material else '')
             neg = NEG_CALCO
+        elif c[0] == 'gym':
+            mat = material.imagenes(c[1], poses, S, puntos, peso)
+            if mat:
+                q, desc_mat = calco.EJ[c[1]]
+                prompt = GYM_P.format(d=GYM_TXT[c[1]], w=(', ' + desc_mat) if desc_mat else PESO.get(peso, ''))
+                neg = NEG_CALCO
         if time.time() - t0 > presupuesto:
             print('sin tiempo: se deja para la próxima vez', n, flush=True); break
         imgs = [esqueleto(p, S) for p in poses]
         # Hasta tres intentos (otra semilla y más fuerza del esqueleto); cada uno se revisa con un detector de posturas.
         bueno, notas, mejor = None, [], None
         for k, (semilla, fuerza) in enumerate([(1234 if c[0] != 'gym' else 4321, 1.0), (777, 1.25), (2024, 1.45)][int(os.environ.get('PRIMER', 0)):]):
-            if hay_calco:
-                cond = [imgs, hondo or [Image.new('RGB', (S, S), 'black')] * N]; fz = [fuerza, 0.65 if hondo else 0.0]
-            else: cond, fz = imgs, fuerza
+            negro = [Image.new('RGB', (S, S), 'black')] * N
+            cond, fz = [imgs], [fuerza]
+            if hay_calco: cond.append(hondo or negro); fz.append(0.65 if hondo else 0.0)
+            if hay_mat: cond.append(mat or negro); fz.append(0.8 if mat else 0.0)
+            if len(cond) == 1: cond, fz = imgs, fuerza
             out = pipe(prompt=prompt, negative_prompt=neg, conditioning_frames=cond, num_frames=N, width=S, height=S, num_inference_steps=PASOS, decode_chunk_size=2,
                        guidance_scale=GUIA, controlnet_conditioning_scale=fz, generator=torch.Generator().manual_seed(semilla), ip_adapter_image_embeds=ip)
             fr = out.frames[0]
