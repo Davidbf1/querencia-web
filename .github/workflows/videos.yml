@@ -14,7 +14,7 @@ on:
 permissions:
   contents: write
   actions: write
-concurrency: { group: videos, cancel-in-progress: false }
+concurrency: { group: "videos-${{ inputs.solo != '' }}", cancel-in-progress: false }
 env:
   PERSONA: ${{ inputs.persona }}
   TIPO: ${{ inputs.tipo }}
