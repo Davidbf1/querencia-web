@@ -27,4 +27,11 @@ jobs:
           git add .github/gen-cerebro/nombres.txt; git commit -m "Cerebro 3D: nombres de piezas" && git pull --rebase -q && git push
       - name: Construir
         if: inputs.modo == 'construir'
-        run: python3 .github/gen-cerebro/cerebro.py
+        run: |
+          pip install -q trimesh numpy fast-simplification scipy networkx
+          python3 .github/gen-cerebro/cerebro.py
+          git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
+          git add cerebro3d; git commit -m "Cerebro 3D: modelo" && git pull --rebase -q && git push
+          gh workflow run pages.yml --ref main || true
+        env:
+          GH_TOKEN: ${{ github.token }}
