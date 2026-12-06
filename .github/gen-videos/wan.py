@@ -16,7 +16,8 @@ FIJOS = {'colgado', 'pared', 'plancha', 'plancha-lateral'}  # posturas mantenida
 
 def inicio(clip, ruta):
     vid = os.path.join(RAIZ, 'videos', 'c', f'gym-{clip}.mp4')
-    if os.path.exists(vid):
+    desde_cero = 'lying' in MOV[clip].split(', she ')[0] or clip in os.environ.get('DESDE_CERO', '').split()
+    if os.path.exists(vid) and not desde_cero:
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', vid, '-frames:v', '1', ruta], check=True); return 'vídeo'
     # Sin imagen: la propia Wan lleva a la profesora (su retrato de pie) hasta la postura inicial y se usa el último fotograma.
     ref = os.path.join(D, 'referencias', 'principal-limpia.png')
@@ -55,7 +56,7 @@ for c in lista:
     crudo = os.path.join(OUT, f'gym-{c}-crudo.mp4'); final = os.path.join(OUT, f'gym-{c}.mp4')
     for intento in range(4):
         try:
-            animar(img, crudo, MOV[c], 3.0 if c in FIJOS else 5.0, 42 + intento); break
+            animar(img, crudo, MOV[c], 3.0 if c in FIJOS else 5.0, int(os.environ.get('SEMILLA', '42')) + intento); break
         except SystemExit as e:
             m = re.search(r'(\d+):(\d\d):(\d\d)', str(e))
             espera = int(m[1]) * 3600 + int(m[2]) * 60 + int(m[3]) + 30 if m else 120
