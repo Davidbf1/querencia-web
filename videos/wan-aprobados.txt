@@ -1,0 +1,2 @@
+gym-curl
+gym-sentadilla
