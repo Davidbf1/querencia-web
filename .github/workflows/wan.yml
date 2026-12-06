@@ -1,0 +1,49 @@
+name: Vídeos con Wan 2.2 (para revisar)
+# Genera los vídeos de ejercicios con Wan 2.2 I2V y los deja en la rama «revision» (wan/). Nada se publica sin revisar:
+# los aprobados se suben con wan-publicar.yml.
+on:
+  workflow_dispatch:
+    inputs:
+      solo: { description: 'Solo estos ejercicios (sin «gym-»); vacío = los que falten', required: false, default: '' }
+      max: { description: 'Máximo de vídeos en esta tanda', required: false, default: '12' }
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: wan, cancel-in-progress: false }
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Instalar
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q gradio_client pillow
+      - name: Ya hechos (en revisión o publicados con Wan)
+        run: |
+          git fetch -q origin revision || true
+          h=$(git ls-tree --name-only origin/revision wan/ 2>/dev/null | grep '\.mp4$' | xargs -n1 basename 2>/dev/null | sed 's/\.mp4$//' | tr '\n' ' ')
+          h="$h $(cat videos/wan-aprobados.txt 2>/dev/null | tr '\n' ' ')"
+          echo "HECHOS=$h" >> $GITHUB_ENV; echo "$h" | wc -w
+      - name: Generar
+        env: { HF_TOKEN: '${{ secrets.HF_TOKEN }}', SALIDA: 'sal/wan', RAIZ: '.' }
+        working-directory: .
+        run: |
+          cd .github/gen-videos
+          SALIDA=../../sal/wan RAIZ=../.. python3 wan.py ${{ inputs.solo && format('--solo {0}', inputs.solo) || '' }} --max ${{ inputs.max }}
+      - name: Subir a revision
+        if: always()
+        run: |
+          mkdir -p sal/wan; cd sal; rm -f wan/*-inicio.png
+          ls wan | head -40
+          git init -q -b revision && git config user.name "querencia-bot" && git config user.email "bot@users.noreply.github.com"
+          U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          for i in 1 2 3; do
+            git fetch -q "$U" revision && git reset -q --soft FETCH_HEAD || true
+            git add wan && git commit -qm "Wan: tanda ${{ github.run_id }}" || exit 0
+            git push -q "$U" HEAD:revision && exit 0; sleep 5
+          done

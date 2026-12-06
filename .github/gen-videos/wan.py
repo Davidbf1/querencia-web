@@ -1,0 +1,53 @@
+# Vídeos de ejercicios con Wan 2.2 I2V (Apache 2.0): anima la lámina en acuarela de cada ejercicio (o el primer fotograma
+# de su vídeo actual) según movimientos.json. Deja <clip>.mp4 y su hoja <clip>.png (8 fotogramas) en SALIDA para revisarlos.
+# Uso: python3 wan.py [--solo clip ...] [--max N]
+import json, os, re, subprocess, sys, time
+from i2v import animar
+
+D = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.environ.get('RAIZ', '.')
+OUT = os.environ.get('SALIDA', 'wan'); os.makedirs(OUT, exist_ok=True)
+HECHOS = set(os.environ.get('HECHOS', '').split())
+MOV = json.load(open(os.path.join(D, 'movimientos.json')))
+args = sys.argv[1:]
+solo = args[args.index('--solo') + 1:] if '--solo' in args else None
+maximo = int(args[args.index('--max') + 1]) if '--max' in args else 999
+FIJOS = {'colgado', 'pared', 'plancha', 'plancha-lateral'}  # posturas mantenidas: clip corto
+
+def inicio(clip, ruta):
+    lam = os.path.join(RAIZ, 'laminas', f'gym-{clip}.webp')
+    vid = os.path.join(RAIZ, 'videos', 'c', f'gym-{clip}.mp4')
+    if os.path.exists(lam):
+        from PIL import Image
+        Image.open(lam).convert('RGB').save(ruta); return 'lámina'
+    if os.path.exists(vid):
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', vid, '-frames:v', '1', ruta], check=True); return 'vídeo'
+    return None
+
+def hoja(mp4, png):
+    n = int(subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_packets',
+                            '-of', 'csv=p=0', mp4], capture_output=True, text=True).stdout.strip() or 8)
+    paso = max(1, (n + 7) // 8)
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', mp4, '-vf', f"select='not(mod(n\\,{paso}))',scale=200:-1,tile=8x1", '-frames:v', '1', png], check=True)
+
+lista = [c for c in sorted(MOV) if (c in solo if solo else f'gym-{c}' not in HECHOS)][:maximo]
+print(len(lista), 'ejercicios', flush=True)
+for c in lista:
+    img = os.path.join(OUT, f'gym-{c}-inicio.png'); fuente = inicio(c, img)
+    if not fuente: print('sin imagen de inicio', c, flush=True); continue
+    crudo = os.path.join(OUT, f'gym-{c}-crudo.mp4'); final = os.path.join(OUT, f'gym-{c}.mp4')
+    for intento in range(4):
+        try:
+            animar(img, crudo, MOV[c], 3.0 if c in FIJOS else 5.0, 42 + intento); break
+        except SystemExit as e:
+            m = re.search(r'(\d+):(\d\d):(\d\d)', str(e))
+            espera = int(m[1]) * 3600 + int(m[2]) * 60 + int(m[3]) + 30 if m else 120
+            print('espera', espera, 's', flush=True)
+            if espera > 3600: sys.exit('cuota agotada por hoy')
+            time.sleep(espera)
+    if not os.path.exists(crudo): continue
+    # H.264 para el móvil, a 24 fps con fotogramas intermedios suaves.
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', crudo, '-vf', "minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:vsbmc=1",
+                    '-c:v', 'libx264', '-crf', '23', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an', final], check=True)
+    os.remove(crudo); hoja(final, os.path.join(OUT, f'gym-{c}.png'))
+    print('hecho', c, fuente, flush=True)
