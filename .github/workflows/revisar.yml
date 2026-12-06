@@ -1,0 +1,34 @@
+name: Revisar vídeos de una ejecución
+# Saca 6 fotogramas de cada clip generado en otra ejecución y los deja en la rama «revision» (revision/<run>/<clip>.png),
+# para revisarlos antes de publicarlos con «de_run». No toca main ni la web.
+on:
+  workflow_dispatch:
+    inputs:
+      run: { description: 'Id de la ejecución de vídeos', required: true }
+permissions:
+  contents: write
+  actions: read
+jobs:
+  hojas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: res, pattern: 'res-*', merge-multiple: true, run-id: '${{ inputs.run }}', github-token: '${{ github.token }}' }
+      - name: Hojas de fotogramas
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          mkdir -p hojas
+          for f in $(find res -name '*.mp4'); do
+            n=$(basename "$f" .mp4); t=$(ffprobe -v error -count_packets -select_streams v:0 -show_entries stream=nb_read_packets -of csv=p=0 "$f")
+            paso=$(( (t + 5) / 6 )); [ "$paso" -lt 1 ] && paso=1
+            ffmpeg -loglevel error -y -i "$f" -vf "select='not(mod(n\,$paso))',scale=200:-1,tile=6x1" -frames:v 1 "hojas/$n.png"
+          done
+          find res -name 'fallidos*.txt' -exec cat {} + > hojas/fallidos.txt || true
+          ls hojas | head -50
+      - name: Subir a la rama revision
+        run: |
+          cd hojas
+          git init -q -b revision && git config user.name "querencia-bot" && git config user.email "bot@users.noreply.github.com"
+          mkdir -p "${{ inputs.run }}" && mv *.png fallidos.txt "${{ inputs.run }}/" 2>/dev/null || true
+          git add . && git commit -qm "Revisión ${{ inputs.run }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" revision
