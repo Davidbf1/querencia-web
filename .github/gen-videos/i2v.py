@@ -14,7 +14,7 @@ def animar(img, salida, mov, seg=3.0, semilla=42):
     ultimo = None
     for esp in ESPACIOS:
         try:
-            c = Client(esp, hf_token=os.environ.get('HF_TOKEN') or None, verbose=False)
+            c = Client(esp, token=os.environ.get('HF_TOKEN') or None, verbose=False)
             api = c.view_api(return_format='dict', print_info=False)
             nombre = next(iter(api['named_endpoints']))
             params = [p['parameter_name'] for p in api['named_endpoints'][nombre]['parameters']]
