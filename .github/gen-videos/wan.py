@@ -23,7 +23,10 @@ def inicio(clip, ruta):
     ref = os.path.join(D, 'referencias', 'principal-limpia.png')
     pos = MOV[clip].split(', she ')[0]
     prep = ruta.replace('.png', '-prep.mp4')
+    _m = os.environ.get('MODELO'); os.environ['MODELO'] = '5b'  # la preparación va con el modelo barato
     animar(ref, prep, f'She calmly moves into the starting position and ends {pos}, then stays still in that position.', 4.0, 7)
+    if _m is None: os.environ.pop('MODELO', None)
+    else: os.environ['MODELO'] = _m
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-sseof', '-0.1', '-i', prep, '-frames:v', '1', '-update', '1', ruta], check=True)
     return 'preparación'
 

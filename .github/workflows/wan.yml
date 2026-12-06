@@ -11,7 +11,7 @@ on:
 permissions:
   contents: write
   actions: write
-concurrency: { group: wan, cancel-in-progress: false }
+concurrency: { group: 'wan-${{ github.run_id }}', cancel-in-progress: false }
 jobs:
   generar:
     runs-on: ubuntu-latest
