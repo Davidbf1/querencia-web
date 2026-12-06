@@ -22,7 +22,12 @@ jobs:
       - name: Instalar
         run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
-          pip install -q gradio_client pillow
+          pip install -q gradio_client pillow modal
+      - name: Desplegar Wan en Modal
+        env: { MODAL_TOKEN_ID: '${{ secrets.MODAL_TOKEN_ID }}', MODAL_TOKEN_SECRET: '${{ secrets.MODAL_TOKEN_SECRET }}' }
+        run: |
+          if [ -z "$MODAL_TOKEN_ID" ]; then echo "::warning::Faltan los secretos MODAL_TOKEN_ID y MODAL_TOKEN_SECRET: se usan los Spaces gratuitos (con límite diario)"; exit 0; fi
+          cd .github/gen-videos && modal deploy modal_wan.py
       - name: Ya hechos (en revisión o publicados con Wan)
         run: |
           git fetch -q origin revision || true
@@ -30,7 +35,7 @@ jobs:
           h="$h $(cat videos/wan-aprobados.txt 2>/dev/null | tr '\n' ' ')"
           echo "HECHOS=$h" >> $GITHUB_ENV; echo "$h" | wc -w
       - name: Generar
-        env: { HF_TOKEN: '${{ secrets.HF_TOKEN }}', SALIDA: 'sal/wan', RAIZ: '.' }
+        env: { HF_TOKEN: '${{ secrets.HF_TOKEN }}', MODAL_TOKEN_ID: '${{ secrets.MODAL_TOKEN_ID }}', MODAL_TOKEN_SECRET: '${{ secrets.MODAL_TOKEN_SECRET }}' }
         working-directory: .
         run: |
           cd .github/gen-videos

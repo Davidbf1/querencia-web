@@ -10,7 +10,16 @@ ESTILO = ('Soft watercolor illustration animation, the same woman, same clothes,
 NEG = ('camera movement, zoom, pan, cut, scene change, extra limbs, extra person, deformed hands, morphing face, '
        'text, watermark, photorealistic, 3d render, flicker, blurry, cropped body')
 
+def animar_modal(img, salida, mov, seg, semilla):
+    import modal
+    f = modal.Cls.from_name('querencia-wan', 'Wan')()
+    mp4 = f.animar.remote(open(img, 'rb').read(), ESTILO + mov, NEG, float(seg), int(semilla))
+    open(salida, 'wb').write(mp4); print('ok (Modal)', salida, flush=True); return True
+
 def animar(img, salida, mov, seg=3.0, semilla=42):
+    if os.environ.get('MODAL_TOKEN_ID'):
+        try: return animar_modal(img, salida, mov, seg, semilla)
+        except Exception as e: print('Modal falla, pruebo los Spaces:', repr(e)[:300], flush=True)
     ultimo = None
     for esp in ESPACIOS:
         try:

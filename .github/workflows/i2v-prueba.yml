@@ -21,7 +21,7 @@ jobs:
       - name: Preparar
         run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
-          pip install -q gradio_client pillow
+          pip install -q gradio_client pillow modal
           mkdir -p sal
           if [ -f "laminas/${{ inputs.clip }}.webp" ]; then python3 -c "from PIL import Image;Image.open('laminas/${{ inputs.clip }}.webp').convert('RGB').save('sal/inicio.png')"
           else ffmpeg -loglevel error -y -i "videos/c/${{ inputs.clip }}.mp4" -frames:v 1 sal/inicio.png; fi
