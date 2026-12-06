@@ -1,8 +1,12 @@
 gym-arnold
+gym-bicicleta
+gym-bird-dog
 gym-curl
 gym-curl-concentrado
 gym-goblet
+gym-jalon
 gym-marcha
 gym-patada-gluteo
 gym-remo
+gym-remo-menton
 gym-sentadilla
