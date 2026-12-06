@@ -26,6 +26,18 @@ def inicio(clip, ruta):
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-sseof', '-0.1', '-i', prep, '-frames:v', '1', '-update', '1', ruta], check=True)
     return 'preparación'
 
+def encuadrar(ruta):
+    # Recorta a la figura y la deja grande y centrada en un cuadrado del color del fondo (las poses tumbadas salían diminutas).
+    from PIL import Image, ImageChops
+    im = Image.open(ruta).convert('RGB'); fondo = im.getpixel((4, 4))
+    dif = ImageChops.difference(im, Image.new('RGB', im.size, fondo)).convert('L').point(lambda v: 255 if v > 28 else 0)
+    caja = dif.getbbox()
+    if not caja: return
+    x0, y0, x1, y1 = caja; m = int(0.12 * max(x1 - x0, y1 - y0))
+    x0, y0, x1, y1 = max(0, x0 - m), max(0, y0 - m), min(im.width, x1 + m), min(im.height, y1 + m)
+    lado = max(x1 - x0, y1 - y0, 256); lienzo = Image.new('RGB', (lado, lado), fondo)
+    lienzo.paste(im.crop((x0, y0, x1, y1)), ((lado - (x1 - x0)) // 2, (lado - (y1 - y0)) // 2)); lienzo.save(ruta)
+
 def hoja(mp4, png):
     n = int(subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_packets',
                             '-of', 'csv=p=0', mp4], capture_output=True, text=True).stdout.strip() or 8)
@@ -39,6 +51,7 @@ for c in lista:
     try: fuente = inicio(c, img)
     except BaseException as e: print('sin inicio', c, repr(e)[:200], flush=True); continue
     if not fuente: print('sin imagen de inicio', c, flush=True); continue
+    encuadrar(img)
     crudo = os.path.join(OUT, f'gym-{c}-crudo.mp4'); final = os.path.join(OUT, f'gym-{c}.mp4')
     for intento in range(4):
         try:
