@@ -6,6 +6,8 @@ on:
     inputs:
       solo: { description: 'Solo estos ejercicios (sin «gym-»); vacío = los que falten', required: false, default: '' }
       max: { description: 'Máximo de vídeos en esta tanda', required: false, default: '12' }
+      modelo: { description: '5b (rápido) o 14b (más fiel, H100)', required: false, default: '14b' }
+      semilla: { description: 'Semilla base', required: false, default: '42' }
 permissions:
   contents: write
   actions: write
@@ -39,6 +41,7 @@ jobs:
         working-directory: .
         run: |
           cd .github/gen-videos
+          export MODELO=${{ inputs.modelo }} SEMILLA=${{ inputs.semilla }}
           SALIDA=../../sal/wan RAIZ=../.. python3 wan.py ${{ inputs.solo && format('--solo {0}', inputs.solo) || '' }} --max ${{ inputs.max }}
       - name: Subir a revision
         if: always()

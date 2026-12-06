@@ -12,7 +12,7 @@ NEG = ('camera movement, zoom, pan, cut, scene change, extra limbs, extra person
 
 def animar_modal(img, salida, mov, seg, semilla):
     import modal
-    f = modal.Cls.from_name('querencia-wan', 'Wan')()
+    f = modal.Cls.from_name('querencia-wan', 'Wan14' if os.environ.get('MODELO') == '14b' else 'Wan')()
     mp4 = f.animar.remote(open(img, 'rb').read(), ESTILO + mov, NEG, float(seg), int(semilla))
     open(salida, 'wb').write(mp4); print('ok (Modal)', salida, flush=True); return True
 
