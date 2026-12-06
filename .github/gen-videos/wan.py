@@ -17,12 +17,18 @@ FIJOS = {'colgado', 'pared', 'plancha', 'plancha-lateral'}  # posturas mantenida
 def inicio(clip, ruta):
     lam = os.path.join(RAIZ, 'laminas', f'gym-{clip}.webp')
     vid = os.path.join(RAIZ, 'videos', 'c', f'gym-{clip}.mp4')
+    if os.path.exists(vid):
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', vid, '-frames:v', '1', ruta], check=True); return 'vídeo'
     if os.path.exists(lam):
         from PIL import Image
         Image.open(lam).convert('RGB').save(ruta); return 'lámina'
-    if os.path.exists(vid):
-        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', vid, '-frames:v', '1', ruta], check=True); return 'vídeo'
-    return None
+    # Sin imagen: la propia Wan lleva a la profesora (su retrato de pie) hasta la postura inicial y se usa el último fotograma.
+    ref = os.path.join(D, 'referencias', 'principal-limpia.png')
+    pos = MOV[clip].split(', she ')[0]
+    prep = ruta.replace('.png', '-prep.mp4')
+    animar(ref, prep, f'She calmly moves into the starting position and ends {pos}, then stays still in that position.', 4.0, 7)
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-sseof', '-0.1', '-i', prep, '-frames:v', '1', '-update', '1', ruta], check=True)
+    return 'preparación'
 
 def hoja(mp4, png):
     n = int(subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_packets',
@@ -33,7 +39,9 @@ def hoja(mp4, png):
 lista = [c for c in sorted(MOV) if (c in solo if solo else f'gym-{c}' not in HECHOS)][:maximo]
 print(len(lista), 'ejercicios', flush=True)
 for c in lista:
-    img = os.path.join(OUT, f'gym-{c}-inicio.png'); fuente = inicio(c, img)
+    img = os.path.join(OUT, f'gym-{c}-inicio.png')
+    try: fuente = inicio(c, img)
+    except BaseException as e: print('sin inicio', c, repr(e)[:200], flush=True); continue
     if not fuente: print('sin imagen de inicio', c, flush=True); continue
     crudo = os.path.join(OUT, f'gym-{c}-crudo.mp4'); final = os.path.join(OUT, f'gym-{c}.mp4')
     for intento in range(4):

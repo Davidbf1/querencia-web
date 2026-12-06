@@ -38,7 +38,7 @@ jobs:
       - name: Subir a revision
         if: always()
         run: |
-          mkdir -p sal/wan; cd sal; rm -f wan/*-inicio.png
+          mkdir -p sal/wan; cd sal; rm -f wan/*-prep.mp4
           ls wan | head -40
           git init -q -b revision && git config user.name "querencia-bot" && git config user.email "bot@users.noreply.github.com"
           U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
