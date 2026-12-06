@@ -39,7 +39,7 @@ class Wan:
 # Wan 2.2 I2V A14B: mucho más fiel a la indicación de movimiento (dos expertos de 14B; necesita 80 GB).
 MODELO14 = 'Wan-AI/Wan2.2-I2V-A14B-Diffusers'
 
-@app.cls(image=imagen, gpu='H100', volumes={'/modelos': volumen}, timeout=1800, scaledown_window=300, max_containers=3)
+@app.cls(image=imagen, gpu='H100', volumes={'/modelos': volumen}, timeout=1800, scaledown_window=90, max_containers=3)
 class Wan14:
     @modal.enter()
     def cargar(self):
@@ -50,7 +50,7 @@ class Wan14:
         volumen.commit()
 
     @modal.method()
-    def animar(self, png: bytes, prompt: str, negativo: str, segundos: float = 5.0, semilla: int = 42, lado: int = 640, pasos: int = 40) -> bytes:
+    def animar(self, png: bytes, prompt: str, negativo: str, segundos: float = 5.0, semilla: int = 42, lado: int = 480, pasos: int = 24) -> bytes:
         import io, tempfile, torch
         from PIL import Image
         from diffusers.utils import export_to_video
