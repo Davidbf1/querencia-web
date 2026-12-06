@@ -43,12 +43,13 @@ jobs:
       - name: Subir a revision
         if: always()
         run: |
-          mkdir -p sal/wan; cd sal; rm -f wan/*-prep.mp4
-          ls wan | head -40
-          git init -q -b revision && git config user.name "querencia-bot" && git config user.email "bot@users.noreply.github.com"
+          mkdir -p sal/wan; rm -f sal/wan/*-prep.mp4; ls sal/wan | head -40
+          mv sal/wan nuevo-wan
+          cd sal && git init -q -b revision && git config user.name "querencia-bot" && git config user.email "bot@users.noreply.github.com"
           U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
           for i in 1 2 3; do
-            git fetch -q "$U" revision && git reset -q --soft FETCH_HEAD || true
+            git fetch -q "$U" revision && git reset -q --hard FETCH_HEAD || true
+            mkdir -p wan && cp -r ../nuevo-wan/. wan/
             git add wan && git commit -qm "Wan: tanda ${{ github.run_id }}" || exit 0
             git push -q "$U" HEAD:revision && exit 0; sleep 5
           done
