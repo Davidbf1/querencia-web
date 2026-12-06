@@ -1,53 +1,74 @@
 gym-aperturas [0.286, 1.0, 0.131]
+gym-bicicleta B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-bicicleta [1.0, 1.0, 1.0]
 gym-bicicleta v2 [1.0, 1.0, 1.0]
 gym-bicicleta v5 ['desaparece', 1.0, 'desaparece', 1.0, 'desaparece', 1.0]
 gym-bird-dog [0.157, 0.148, 0.134]
 gym-colgado [0.148, 0.113, 0.129]
+gym-crunch B RuntimeError('plan B sin calidad suficiente (0.387)')
 gym-crunch [1.0, 1.0, 1.0]
 gym-crunch v2 [1.0, 1.0, 1.0]
 gym-crunch v5 ['desaparece', 1.0, 'desaparece', 1.0, 'desaparece', 1.0]
+gym-crunch-inverso B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-crunch-inverso [1.0, 1.0, 1.0]
 gym-crunch-inverso v2 [1.0, 1.0, 1.0]
 gym-crunch-inverso v5 ['desaparece', 1.0, 'desaparece', 1.0, 'desaparece', 1.0]
 gym-curl v5 [0.045, 'quieto0.03', 0.047, 'quieto0.03', 0.046, 'quieto0.08']
+gym-curl-fem B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-curl-fem [1.0, 1.0, 1.0]
 gym-curl-fem v2 [1.0, 1.0, 1.0]
 gym-curl-fem v5 ['desaparece', 'corte3.2', 'desaparece', 1.0, 'desaparece', 1.0]
+gym-dead-bug B RuntimeError('plan B sin calidad suficiente (0.382)')
 gym-dead-bug [1.0, 1.0, 1.0]
 gym-dead-bug v2 [1.0, 1.0, 1.0]
 gym-dead-bug v5 ['desaparece', 1.0, 'desaparece', 1.0, 'desaparece', 1.0]
+gym-elev-piernas B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-elev-piernas v2 [1.0, 1.0, 1.0]
 gym-elev-piernas v5 ['desaparece', 'corte3.2', 'desaparece', 1.0, 'desaparece', 'corte3.1']
 gym-escaladores [0.124, 0.126, 0.134]
+gym-ext-cuad B RuntimeError('plan B sin calidad suficiente (0.138)')
 gym-ext-cuad v5 [0.084, 'quieto0.43']
 gym-ext-polea v5 [0.042, 'quieto0.03', 0.041, 'quieto0.04', 0.034, 'quieto0.03']
 gym-flexiones [1.0, 1.0, 1.0]
 gym-flexiones v5 ['desaparece', 'corte3.0', 'desaparece', 'corte3.0', 'desaparece', 1.0]
+gym-flexiones-declinadas B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-flexiones-declinadas [1.0, 1.0]
 gym-flexiones-declinadas v2 [1.0]
 gym-flexiones-declinadas v5 ['desaparece', 1.0, 'desaparece', 1.0, 'desaparece', 1.0]
+gym-flexiones-rodillas B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-flexiones-rodillas [1.0, 1.0]
 gym-flexiones-rodillas v2 [1.0, 0.14, 1.0]
 gym-flexiones-rodillas v5 [0.23]
+gym-fondos v5 [0.078, 'quieto0.42', 0.077, 'quieto0.33']
 gym-fondos-banco [0.122, 0.124]
 gym-patada-triceps v5 [0.101, 'quieto0.41', 0.088, 'quieto0.18', 'desaparece', 1.0]
+gym-pike B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-pike v5 ['desaparece', 1.0]
+gym-prensa B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-prensa v5 ['desaparece', 1.0]
+gym-press-banca B RuntimeError('plan B sin calidad suficiente (0.167)')
 gym-press-banca v3 [0.277]
 gym-press-banca v5 ['desaparece', 1.0, 0.05, 'quieto0.19']
 gym-press-inclinado v5 [0.101, 'quieto0.23', 0.072, 'quieto0.34', 'desaparece', 1.0]
+gym-puente B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-puente [1.0, 1.0]
 gym-puente v5 ['desaparece', 1.0]
+gym-pullover B RuntimeError('plan B sin calidad suficiente (0.294)')
 gym-pullover [0.383]
 gym-pullover v2 [0.369, 1.0, 1.0]
 gym-pullover v5 [0.35, 'desaparece', 1.0, 'desaparece', 1.0]
+gym-remo-invertido B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-remo-invertido v5 ['desaparece', 1.0]
+gym-russian B RuntimeError('plan B sin calidad suficiente (0.121)')
 gym-russian v3 [0.177]
 gym-russian v5 ['desaparece', 1.0, 'desaparece', 1.0]
 gym-sentadilla-barra v5 ['corte3.2', 'desaparece', 1.0]
+gym-superman B RuntimeError('plan B sin calidad suficiente (0.472)')
 gym-superman v5 [0.459]
+gym-tijera B RuntimeError('plan B sin calidad suficiente (0.158)')
 gym-tijera v3 [0.155]
+gym-tijera v5 [0.166, 0.165, 0.164]
+gym-tijeras B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-tijeras v5 ['desaparece', 1.0, 'desaparece', 1.0, 'desaparece', 1.0]
 gym-v-up v2 [0.41, 0.19]
 gym-woodchopper v5 [0.094, 'quieto0.14']
