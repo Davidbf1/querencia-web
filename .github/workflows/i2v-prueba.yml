@@ -1,0 +1,42 @@
+name: Prueba imagen a vídeo (Wan 2.2)
+# Anima el primer fotograma de un vídeo ya publicado (o una lámina) con Wan 2.2 I2V y deja el resultado y su hoja de
+# fotogramas en la rama «revision» (revision/i2v/). No publica nada en la web.
+on:
+  workflow_dispatch:
+    inputs:
+      clip: { description: 'Nombre del clip (p. ej. gym-crunch)', required: true }
+      movimiento: { description: 'Movimiento en inglés', required: true }
+      segundos: { description: 'Duración', required: false, default: '3' }
+permissions:
+  contents: write
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Preparar
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q gradio_client pillow
+          mkdir -p sal
+          if [ -f "laminas/${{ inputs.clip }}.webp" ]; then python3 -c "from PIL import Image;Image.open('laminas/${{ inputs.clip }}.webp').convert('RGB').save('sal/inicio.png')"
+          else ffmpeg -loglevel error -y -i "videos/c/${{ inputs.clip }}.mp4" -frames:v 1 sal/inicio.png; fi
+      - name: Animar
+        env: { HF_TOKEN: '${{ secrets.HF_TOKEN }}' }
+        run: python3 .github/gen-videos/i2v.py sal/inicio.png sal/${{ inputs.clip }}.mp4 "${{ inputs.movimiento }}" ${{ inputs.segundos }}
+      - name: Hoja y subida a revision
+        if: always()
+        run: |
+          cd sal
+          if [ -f "${{ inputs.clip }}.mp4" ]; then
+            t=$(ffprobe -v error -count_packets -select_streams v:0 -show_entries stream=nb_read_packets -of csv=p=0 "${{ inputs.clip }}.mp4"); paso=$(( (t + 7) / 8 ))
+            ffmpeg -loglevel error -y -i "${{ inputs.clip }}.mp4" -vf "select='not(mod(n\,$paso))',scale=200:-1,tile=8x1" -frames:v 1 "${{ inputs.clip }}.png"
+          fi
+          git init -q -b revision && git config user.name "querencia-bot" && git config user.email "bot@users.noreply.github.com"
+          git fetch -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" revision && git reset -q --soft FETCH_HEAD || true
+          mkdir -p i2v && mv *.png *.mp4 i2v/ 2>/dev/null || true
+          git add i2v && git commit -qm "i2v ${{ inputs.clip }}" && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:revision
