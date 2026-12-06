@@ -10,7 +10,7 @@ imagen = (modal.Image.debian_slim(python_version='3.11')
           .env({'HF_HOME': '/modelos'}))
 MODELO = 'Wan-AI/Wan2.2-TI2V-5B-Diffusers'
 
-@app.cls(image=imagen, gpu='L4', volumes={'/modelos': volumen}, timeout=1200, scaledown_window=300, max_containers=4)
+@app.cls(image=imagen, gpu='L40S', volumes={'/modelos': volumen}, timeout=1200, scaledown_window=300, max_containers=4)
 class Wan:
     @modal.enter()
     def cargar(self):
