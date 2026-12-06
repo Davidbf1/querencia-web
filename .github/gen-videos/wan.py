@@ -15,13 +15,9 @@ maximo = int(args[args.index('--max') + 1]) if '--max' in args else 999
 FIJOS = {'colgado', 'pared', 'plancha', 'plancha-lateral'}  # posturas mantenidas: clip corto
 
 def inicio(clip, ruta):
-    lam = os.path.join(RAIZ, 'laminas', f'gym-{clip}.webp')
     vid = os.path.join(RAIZ, 'videos', 'c', f'gym-{clip}.mp4')
     if os.path.exists(vid):
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', vid, '-frames:v', '1', ruta], check=True); return 'vídeo'
-    if os.path.exists(lam):
-        from PIL import Image
-        Image.open(lam).convert('RGB').save(ruta); return 'lámina'
     # Sin imagen: la propia Wan lleva a la profesora (su retrato de pie) hasta la postura inicial y se usa el último fotograma.
     ref = os.path.join(D, 'referencias', 'principal-limpia.png')
     pos = MOV[clip].split(', she ')[0]
@@ -58,4 +54,6 @@ for c in lista:
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', crudo, '-vf', "minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:vsbmc=1",
                     '-c:v', 'libx264', '-crf', '23', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an', final], check=True)
     os.remove(crudo); hoja(final, os.path.join(OUT, f'gym-{c}.png'))
+    # Lámina (imagen fija en acuarela) para la app: el primer fotograma del vídeo, ya con la postura correcta.
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', final, '-frames:v', '1', '-c:v', 'libwebp', '-quality', '82', os.path.join(OUT, f'gym-{c}.webp')], check=True)
     print('hecho', c, fuente, flush=True)

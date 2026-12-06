@@ -21,10 +21,15 @@ jobs:
           git fetch -q origin revision
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
-            for c in ${{ inputs.clips }}; do git show origin/revision:wan/$c.mp4 > videos/c/$c.mp4; echo $c >> videos/wan-aprobados.txt; done
+            mkdir -p laminas
+            for c in ${{ inputs.clips }}; do
+              git show origin/revision:wan/$c.mp4 > videos/c/$c.mp4; echo $c >> videos/wan-aprobados.txt
+              git show origin/revision:wan/$c.webp > laminas/$c.webp 2>/dev/null || rm -f laminas/$c.webp
+            done
+            python3 -c "import os,json;json.dump(sorted(f[:-5] for f in os.listdir('laminas') if f.endswith('.webp')),open('laminas/lista.json','w'))"
             sort -u -o videos/wan-aprobados.txt videos/wan-aprobados.txt
             python3 .github/gen-videos/videos.py --derivar videos/c videos
-            git add videos
+            git add videos laminas
             git diff --cached --quiet && exit 0
             git commit -qm "Vídeos Wan 2.2 aprobados: ${{ inputs.clips }}"
             git push -q origin HEAD:main && { gh workflow run pages.yml --ref main; exit 0; }
