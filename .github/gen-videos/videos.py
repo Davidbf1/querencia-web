@@ -706,6 +706,8 @@ def respaldo(trozo, trozos, solo=None):
             print('plan B fallido', n, e, flush=True)
             with open(os.path.join(OUT, f'fallidos-b{trozo}.txt'), 'a') as fh: fh.write(f'{n} B {e!r:.80}\n')
 
+UMBRAL_B = float(os.environ.get('UMBRAL_B', '0.12'))
+
 def plan_b(c, n, pipe, det, ip, S, OUT, material):
     import torch
     if True:
@@ -728,6 +730,8 @@ def plan_b(c, n, pipe, det, ip, S, OUT, material):
             print(' ', n, semilla, round(nota, 3), flush=True)
             if mejor is None or nota < mejor[0]: mejor = (nota, K)
             if nota <= UMBRAL: break
+        # Puerta de calidad: si ni la mejor semilla reproduce la pose, no se publica nada (la app muestra el avatar dibujado).
+        if mejor[0] > UMBRAL_B: raise RuntimeError(f'plan B sin calidad suficiente ({round(mejor[0], 3)})')
         K = mejor[1]
         if c[0] == 'quieta': frames, fps = respirar(K[0], 56), FPS * 2  # 2 s
         elif c[0] == 'paso': frames, fps = fundido(K, 20), FPS * 3     # ~2 s
