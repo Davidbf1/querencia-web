@@ -666,21 +666,11 @@ def guardar_mp4(frames, salida, fps):
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-framerate', str(fps), '-i', f'{d}/%04d.png', '-c:v', 'libx264', '-crf', '24',
                         '-pix_fmt', 'yuv420p', '-movflags', '+faststart', salida], check=True)
 
-def respaldo(trozo, trozos, solo=None):
+def motor_b():
+    """ControlNet OpenPose + DreamShaper 8 + LCM-LoRA + IP-Adapter (misma profesora) y el detector de poses."""
     import torch
     from diffusers import ControlNetModel, LCMScheduler, StableDiffusionControlNetPipeline
     from PIL import Image
-    torch.set_num_threads(os.cpu_count() or 4)
-    S = int(os.environ.get('LADO', 448))
-    OUT = os.environ.get('SALIDA', os.path.join(D, 'out', 'videos')); os.makedirs(OUT, exist_ok=True)
-    HECHOS = os.environ.get('HECHOS', OUT)
-    malos = todos_los_malos(os.environ.get('FALLIDOS'))
-    for f in os.listdir(OUT):
-        if f.startswith('fallidos-'): malos |= todos_los_malos(os.path.join(OUT, f))
-    hecho = lambda n: os.path.exists(os.path.join(OUT, n + '.mp4')) or os.path.exists(os.path.join(HECHOS, n + '.mp4'))
-    lista = [c for i, c in enumerate(clips()) if (nombre(c) in solo if solo else (i % trozos == trozo and nombre(c) in malos)) and not hecho(nombre(c))]
-    print(len(lista), 'clips por el plan B', flush=True)
-    if not lista: return
     cn = ControlNetModel.from_pretrained('lllyasviel/control_v11p_sd15_openpose', torch_dtype=torch.float32)
     pipe = StableDiffusionControlNetPipeline.from_pretrained('Lykon/dreamshaper-8', controlnet=cn, torch_dtype=torch.float32, safety_checker=None, requires_safety_checker=False)
     pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config)
@@ -696,6 +686,24 @@ def respaldo(trozo, trozos, solo=None):
     textos_largos(pipe)
     from controlnet_aux.open_pose import OpenposeDetector
     det = OpenposeDetector.from_pretrained('lllyasviel/Annotators')
+    return pipe, det, ip
+
+def respaldo(trozo, trozos, solo=None):
+    import torch
+    from diffusers import ControlNetModel, LCMScheduler, StableDiffusionControlNetPipeline
+    from PIL import Image
+    torch.set_num_threads(os.cpu_count() or 4)
+    S = int(os.environ.get('LADO', 448))
+    OUT = os.environ.get('SALIDA', os.path.join(D, 'out', 'videos')); os.makedirs(OUT, exist_ok=True)
+    HECHOS = os.environ.get('HECHOS', OUT)
+    malos = todos_los_malos(os.environ.get('FALLIDOS'))
+    for f in os.listdir(OUT):
+        if f.startswith('fallidos-'): malos |= todos_los_malos(os.path.join(OUT, f))
+    hecho = lambda n: os.path.exists(os.path.join(OUT, n + '.mp4')) or os.path.exists(os.path.join(HECHOS, n + '.mp4'))
+    lista = [c for i, c in enumerate(clips()) if (nombre(c) in solo if solo else (i % trozos == trozo and nombre(c) in malos)) and not hecho(nombre(c))]
+    print(len(lista), 'clips por el plan B', flush=True)
+    if not lista: return
+    pipe, det, ip = motor_b()
     import material
     t0 = time.time(); presupuesto = float(os.environ.get('MINUTOS_B', 1e9)) * 60
     for c in lista:
@@ -705,6 +713,41 @@ def respaldo(trozo, trozos, solo=None):
         except Exception as e:
             print('plan B fallido', n, e, flush=True)
             with open(os.path.join(OUT, f'fallidos-b{trozo}.txt'), 'a') as fh: fh.write(f'{n} B {e!r:.80}\n')
+
+def laminas(trozo, trozos, solo=None):
+    """Lámina en acuarela (imagen fija) de cada postura y ejercicio: el respaldo que nunca falta mientras no hay vídeo.
+    Se prueban hasta 8 semillas y se queda la que mejor reproduce la pose (OpenPose)."""
+    import torch
+    torch.set_num_threads(os.cpu_count() or 4)
+    S = int(os.environ.get('LADO', 448))
+    OUT = os.environ.get('SALIDA', os.path.join(D, 'out', 'laminas')); os.makedirs(OUT, exist_ok=True)
+    HECHOS = os.environ.get('HECHOS', OUT)
+    todos = [c for c in clips() if c[0] in ('quieta', 'gym')]
+    lista = [c for i, c in enumerate(todos) if (nombre(c) in solo if solo else i % trozos == trozo)
+             and not os.path.exists(os.path.join(OUT, nombre(c) + '.webp')) and not os.path.exists(os.path.join(HECHOS, nombre(c) + '.webp'))]
+    print(len(lista), 'láminas', flush=True)
+    if not lista: return
+    pipe, det, ip = motor_b()
+    import material
+    t0 = time.time(); presupuesto = float(os.environ.get('MINUTOS_L', 1e9)) * 60
+    semillas = [(1234, 1.0), (777, 1.2), (2024, 1.4), (55, 1.1), (9, 1.3), (31, 1.5), (4242, 1.2), (808, 1.6)]
+    for c in lista:
+        if time.time() - t0 > presupuesto: print('sin tiempo (láminas)', flush=True); break
+        n = nombre(c)
+        if c[0] == 'quieta': pose = FORMAS[c[1]]; prompt = YOGA_P.format(d=desc(c[1]))
+        else:
+            a = GYM[c[1]][0]
+            if c[1] in material.BANCO: a = material.en_banco(a)
+            pose = a; prompt = GYM_P.format(d=GYM_TXT[c[1]], w=PESO.get(a.get('peso') or '', ''))
+        e = esqueleto(pose, S); mejor = None
+        for k, (semilla, fuerza) in enumerate(semillas):
+            img = pipe(prompt=prompt, negative_prompt=NEG, image=e, width=S, height=S, num_inference_steps=8, guidance_scale=1.5,
+                       controlnet_conditioning_scale=fuerza, generator=torch.Generator().manual_seed(semilla), ip_adapter_image_embeds=ip).images[0]
+            nota = parecido(det, img, pose, S)
+            if mejor is None or nota < mejor[0]: mejor = (nota, img)
+            if nota <= UMBRAL * 0.7 or (k >= 3 and mejor[0] <= UMBRAL): break
+        mejor[1].save(os.path.join(OUT, n + '.webp'), 'WEBP', quality=82, method=6)
+        print('lámina', n, round(mejor[0], 3), '(dudosa)' if mejor[0] > UMBRAL else '', flush=True)
 
 UMBRAL_B = float(os.environ.get('UMBRAL_B', '0.12'))
 
@@ -762,6 +805,8 @@ def derivar(base, dest):
 
 if __name__ == '__main__':
     if sys.argv[1:2] == ['--derivar']: derivar(sys.argv[2], sys.argv[3])
+    elif sys.argv[1:2] == ['--laminas']:
+        laminas(int(sys.argv[2]), int(sys.argv[3]), sys.argv[sys.argv.index('--solo') + 1:] if '--solo' in sys.argv else None)
     elif sys.argv[1:2] == ['--respaldo']:
         respaldo(int(sys.argv[2]), int(sys.argv[3]), sys.argv[sys.argv.index('--solo') + 1:] if '--solo' in sys.argv else None)
     elif sys.argv[1:2] == ['--quedan']:

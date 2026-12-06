@@ -1,0 +1,75 @@
+name: Láminas en acuarela (posturas y ejercicios)
+# Una imagen fija en acuarela de cada postura y ejercicio, con la misma profesora que los vídeos (ControlNet OpenPose +
+# IP-Adapter, mejor de 8 semillas). Es lo que enseña la app mientras un vídeo no existe: así nunca falta la acuarela.
+on:
+  workflow_dispatch:
+    inputs:
+      solo: { description: 'Solo estas (p. ej. gym-crunch quieta-arbol); vacío = todas las que falten', required: false, default: '' }
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: laminas, cancel-in-progress: false }
+jobs:
+  pintar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        tipo: [gym, yoga]
+        trozo: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
+      - name: Lo ya hecho
+        run: |
+          git fetch -q --depth 1 origin main
+          mkdir -p hechos
+          for f in $(git ls-tree --name-only origin/main laminas/ 2>/dev/null); do touch hechos/$(basename $f); done
+          ls hechos | wc -l
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: hf-videos-2 }
+      - name: Instalar
+        run: |
+          pip install -q torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers==0.43.0 transformers==5.25.1 accelerate==1.16.0 peft==0.22.0 pillow controlnet_aux==0.0.10 onnxruntime
+      - name: Pintar
+        env: { HF_HUB_DISABLE_XET: '1', SALIDA: '${{ github.workspace }}/res/laminas', HECHOS: '${{ github.workspace }}/hechos', TIPO: '${{ matrix.tipo }}', MINUTOS_L: '300' }
+        run: |
+          if [ -n "${{ inputs.solo }}" ]; then
+            [ "${{ matrix.trozo }}" = 0 ] || exit 0
+            python .github/gen-videos/videos.py --laminas 0 1 --solo ${{ inputs.solo }}
+          else
+            python .github/gen-videos/videos.py --laminas ${{ matrix.trozo }} 10
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'laminas-${{ matrix.tipo }}-${{ matrix.trozo }}', path: res, if-no-files-found: ignore, retention-days: 7 }
+  subir:
+    needs: pintar
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/download-artifact@v4
+        with: { path: res, pattern: 'laminas-*', merge-multiple: true }
+      - name: Subir
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          git config user.name "querencia-bot"; git config user.email "bot@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p laminas; find res -name '*.webp' -exec cp {} laminas/ \;
+            # Lista de las que existen, para que la app sepa cuáles pedir.
+            python3 -c "import os,json;json.dump(sorted(f[:-5] for f in os.listdir('laminas') if f.endswith('.webp')),open('laminas/lista.json','w'))"
+            echo "láminas $(ls laminas/*.webp | wc -l)"
+            git add laminas
+            git diff --cached --quiet && exit 0
+            git commit -qm "Láminas en acuarela de posturas y ejercicios"
+            git push -q origin HEAD:main && { gh workflow run pages.yml --ref main; exit 0; }
+            sleep 10
+          done
+          exit 1
