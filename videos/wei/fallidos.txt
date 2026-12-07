@@ -1,0 +1,17 @@
+gym-aperturas B RuntimeError('plan B sin calidad suficiente (0.141)')
+gym-aperturas v5 [0.078, 'quieto0.50', 0.071, 'quieto0.45', 'desaparece', 1.0]
+gym-bird-dog B RuntimeError('plan B sin calidad suficiente (0.122)')
+gym-bird-dog v5 [0.236, 0.132, 0.101, 'quieto0.15']
+gym-crunch B RuntimeError('plan B sin calidad suficiente (1.0)')
+gym-crunch v5 ['desaparece', 1.0, 'desaparece', 1.0]
+gym-crunch-inverso B RuntimeError('plan B sin calidad suficiente (1.0)')
+gym-crunch-inverso v5 ['desaparece', 1.0, 'desaparece', 1.0]
+gym-curl-concentrado v5 [0.073, 'quieto0.04', 0.071, 'quieto0.01', 0.078, 'quieto0.00']
+gym-dead-bug B RuntimeError('plan B sin calidad suficiente (1.0)')
+gym-dead-bug v5 ['desaparece', 1.0, 'desaparece', 1.0, 'desaparece', 1.0]
+gym-dominada v5 [0.048, 'quieto0.45', 0.055, 'quieto0.43']
+gym-elev-piernas B RuntimeError('plan B sin calidad suficiente (1.0)')
+gym-elev-piernas v5 ['desaparece', 'corte4.3', 'desaparece', 1.0]
+gym-ext-cabeza v5 [0.108, 'quieto0.01', 0.078, 'quieto0.33']
+gym-face-pull v5 [0.058, 'quieto0.08']
+gym-pajaros v5 [0.059, 'quieto0.21']
