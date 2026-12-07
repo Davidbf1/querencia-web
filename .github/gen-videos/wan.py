@@ -50,7 +50,11 @@ def hoja(mp4, png):
     paso = max(1, (n + 7) // 8)
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', mp4, '-vf', f"select='not(mod(n\\,{paso}))',scale=200:-1,tile=8x1", '-frames:v', '1', png], check=True)
 
-lista = [c for c in sorted(MOV) if (c in solo if solo else N(c) not in HECHOS)][:maximo]
+# Los vídeos aprobados (videos/wan-aprobados.txt) nunca se vuelven a generar, ni con --solo, salvo FORZAR=1.
+_ap = set(open(os.path.join(RAIZ, 'videos', 'wan-aprobados.txt')).read().split()) if os.path.exists(os.path.join(RAIZ, 'videos', 'wan-aprobados.txt')) else set()
+if os.environ.get('FORZAR') != '1':
+    for _c in [c for c in MOV if N(c) in _ap]: print('ya aprobado, se salta', N(_c) if False else N(_c), flush=True)
+lista = [c for c in sorted(MOV) if (c in solo if solo else N(c) not in HECHOS) and (os.environ.get('FORZAR') == '1' or N(c) not in _ap)][:maximo]
 print(len(lista), 'ejercicios', flush=True)
 for c in lista:
     img = os.path.join(OUT, f'{N(c)}-inicio.png')
