@@ -34,6 +34,8 @@ gym-pike v5 ['desaparece', 1.0, 'desaparece', 1.0]
 gym-plancha v5 ['desaparece', 1.0, 'desaparece', 1.0, 'desaparece', 1.0]
 gym-prensa B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-prensa v5 ['desaparece', 1.0, 'desaparece', 1.0]
+gym-press-banca B RuntimeError('plan B sin calidad suficiente (0.13)')
+gym-press-banca v5 ['desaparece', 1.0, 'desaparece', 1.0]
 gym-press-frances v5 ['desaparece', 1.0, 'desaparece', 1.0, 0.069, 'quieto0.00']
 gym-puente B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-puente v5 ['desaparece', 1.0, 'desaparece', 1.0]
@@ -44,9 +46,13 @@ gym-remo v5 [0.062, 'quieto0.28', 0.047, 'quieto0.40', 0.041, 'quieto0.25']
 gym-remo-barra v5 [0.048, 'quieto0.43', 0.045, 'quieto0.48']
 gym-remo-invertido B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-remo-invertido v5 ['desaparece', 1.0, 'desaparece', 1.0, 'desaparece', 1.0]
+gym-rueda B RuntimeError('plan B sin calidad suficiente (1.0)')
+gym-rueda v5 ['desaparece', 1.0, 'desaparece', 1.0, 'desaparece', 1.0]
 gym-russian B RuntimeError('plan B sin calidad suficiente (0.325)')
 gym-russian v5 ['desaparece', 'corte4.3']
 gym-superman B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-superman v5 [0.396, 'desaparece', 1.0, 'desaparece', 1.0]
 gym-tijeras B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-tijeras v5 ['desaparece', 1.0, 'desaparece', 1.0, 'desaparece', 1.0]
+gym-v-up B RuntimeError('plan B sin calidad suficiente (0.416)')
+gym-v-up v5 [0.357, 0.342]
