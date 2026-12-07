@@ -8,15 +8,17 @@ D = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.environ.get('RAIZ', '.')
 OUT = os.environ.get('SALIDA', 'wan'); os.makedirs(OUT, exist_ok=True)
 HECHOS = set(os.environ.get('HECHOS', '').split())
-MOV = json.load(open(os.path.join(D, 'movimientos.json')))
+YOGA = os.environ.get('CATALOGO') == 'yoga'
+MOV = json.load(open(os.path.join(D, 'movimientos-yoga.json' if YOGA else 'movimientos.json')))
+N = (lambda c: c) if YOGA else (lambda c: f'gym-{c}')
 args = sys.argv[1:]
 solo = args[args.index('--solo') + 1:] if '--solo' in args else None
 maximo = int(args[args.index('--max') + 1]) if '--max' in args else 999
-FIJOS = {'colgado', 'pared', 'plancha', 'plancha-lateral'}  # posturas mantenidas: clip corto
+FIJOS = {'colgado', 'pared', 'plancha', 'plancha-lateral'} | (set(MOV) if YOGA else set())  # posturas mantenidas: clip corto
 
 def inicio(clip, ruta):
-    vid = os.path.join(RAIZ, 'videos', 'c', f'gym-{clip}.mp4')
-    desde_cero = 'lying' in MOV[clip].split(', she ')[0] or clip in os.environ.get('DESDE_CERO', '').split()
+    vid = os.path.join(RAIZ, 'videos', 'c', f'{N(clip)}.mp4')
+    desde_cero = YOGA or 'lying' in MOV[clip].split(', she ')[0] or clip in os.environ.get('DESDE_CERO', '').split()
     if os.path.exists(vid) and not desde_cero:
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', vid, '-frames:v', '1', ruta], check=True); return 'vídeo'
     # Sin imagen: la propia Wan lleva a la profesora (su retrato de pie) hasta la postura inicial y se usa el último fotograma.
@@ -48,15 +50,15 @@ def hoja(mp4, png):
     paso = max(1, (n + 7) // 8)
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', mp4, '-vf', f"select='not(mod(n\\,{paso}))',scale=200:-1,tile=8x1", '-frames:v', '1', png], check=True)
 
-lista = [c for c in sorted(MOV) if (c in solo if solo else f'gym-{c}' not in HECHOS)][:maximo]
+lista = [c for c in sorted(MOV) if (c in solo if solo else N(c) not in HECHOS)][:maximo]
 print(len(lista), 'ejercicios', flush=True)
 for c in lista:
-    img = os.path.join(OUT, f'gym-{c}-inicio.png')
+    img = os.path.join(OUT, f'{N(c)}-inicio.png')
     try: fuente = inicio(c, img)
     except BaseException as e: print('sin inicio', c, repr(e)[:200], flush=True); continue
     if not fuente: print('sin imagen de inicio', c, flush=True); continue
     encuadrar(img)
-    crudo = os.path.join(OUT, f'gym-{c}-crudo.mp4'); final = os.path.join(OUT, f'gym-{c}.mp4')
+    crudo = os.path.join(OUT, f'{N(c)}-crudo.mp4'); final = os.path.join(OUT, f'{N(c)}.mp4')
     for intento in range(4):
         try:
             animar(img, crudo, MOV[c], 3.0 if c in FIJOS else 5.0, int(os.environ.get('SEMILLA', '42')) + intento); break
@@ -70,7 +72,11 @@ for c in lista:
     # H.264 para el móvil, a 24 fps con fotogramas intermedios suaves.
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', crudo, '-vf', "minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:vsbmc=1",
                     '-c:v', 'libx264', '-crf', '23', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an', final], check=True)
-    os.remove(crudo); hoja(final, os.path.join(OUT, f'gym-{c}.png'))
+    os.remove(crudo); hoja(final, os.path.join(OUT, f'{N(c)}.png'))
     # Lámina (imagen fija en acuarela) para la app: el primer fotograma del vídeo, ya con la postura correcta.
-    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', final, '-frames:v', '1', '-c:v', 'libwebp', '-quality', '82', os.path.join(OUT, f'gym-{c}.webp')], check=True)
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', final, '-frames:v', '1', '-c:v', 'libwebp', '-quality', '82', os.path.join(OUT, f'{N(c)}.webp')], check=True)
     print('hecho', c, fuente, flush=True)
+    if YOGA and c.startswith('quieta-'):
+        # Lado contrario: el mismo vídeo volteado en horizontal (sin coste de GPU).
+        esp = os.path.join(OUT, f'{c}~.mp4')
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', final, '-vf', 'hflip', '-c:v', 'libx264', '-crf', '23', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an', esp], check=True)
