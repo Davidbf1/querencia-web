@@ -1,7 +1,7 @@
 # Vídeos de ejercicios con Wan 2.2 I2V (Apache 2.0): anima la lámina en acuarela de cada ejercicio (o el primer fotograma
 # de su vídeo actual) según movimientos.json. Deja <clip>.mp4 y su hoja <clip>.png (8 fotogramas) en SALIDA para revisarlos.
 # Uso: python3 wan.py [--solo clip ...] [--max N]
-import json, os, re, subprocess, sys, time
+import shutil, json, os, re, subprocess, sys, time
 from i2v import animar
 
 D = os.path.dirname(os.path.abspath(__file__))
@@ -17,8 +17,11 @@ maximo = int(args[args.index('--max') + 1]) if '--max' in args else 999
 FIJOS = {'colgado', 'pared', 'plancha', 'plancha-lateral'} | (set(MOV) if YOGA else set())  # posturas mantenidas: clip corto
 
 def inicio(clip, ruta):
+    _ini = json.load(open(os.path.join(D, 'inicios.json'))) if os.path.exists(os.path.join(D, 'inicios.json')) else {}
+    if clip in _ini:
+        shutil.copy(os.path.join(D, _ini[clip]), ruta); return 'referencia'
     vid = os.path.join(RAIZ, 'videos', 'c', f'{N(clip)}.mp4')
-    desde_cero = YOGA or 'lying' in MOV[clip].split(', she ')[0] or clip in os.environ.get('DESDE_CERO', '').split()
+    desde_cero = 'lying' in MOV[clip].split(', she ')[0] or clip in os.environ.get('DESDE_CERO', '').split()
     if os.path.exists(vid) and not desde_cero:
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', vid, '-frames:v', '1', ruta], check=True); return 'vídeo'
     # Sin imagen: la propia Wan lleva a la profesora (su retrato de pie) hasta la postura inicial y se usa el último fotograma.
