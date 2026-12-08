@@ -44,6 +44,8 @@ gym-pullover v5 ['desaparece', 1.0]
 gym-push-press v5 [0.019, 'quieto0.48', 0.03, 'quieto0.48', 0.02, 'quieto0.49']
 gym-remo v5 [0.065, 'quieto0.28']
 gym-remo-barra v5 [0.051, 'quieto0.30', 0.038, 'quieto0.38', 0.06, 'quieto0.39']
+gym-remo-invertido B RuntimeError('plan B sin calidad suficiente (1.0)')
+gym-remo-invertido v5 ['desaparece', 1.0, 'desaparece', 1.0]
 gym-rueda B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-rueda v5 ['desaparece', 1.0, 'desaparece', 1.0]
 gym-russian B RuntimeError('plan B sin calidad suficiente (1.0)')
@@ -51,5 +53,7 @@ gym-russian v5 ['desaparece', 'corte7.2']
 gym-superman B RuntimeError('plan B sin calidad suficiente (0.454)')
 gym-superman v5 ['desaparece', 1.0, 'desaparece', 'corte4.1']
 gym-tijera v5 [0.153, 0.155]
+gym-tijeras B RuntimeError('plan B sin calidad suficiente (1.0)')
+gym-tijeras v5 ['desaparece', 1.0, 'desaparece', 1.0, 'desaparece', 1.0]
 gym-v-up B RuntimeError('plan B sin calidad suficiente (1.0)')
 gym-v-up v5 ['desaparece', 1.0, 'desaparece', 'corte4.8']
