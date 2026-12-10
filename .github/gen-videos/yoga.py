@@ -41,6 +41,11 @@ def desde_app(o):
 for n, o in DATA.items():
     if n in M.MEDITA or n.startswith('_'): continue
     M.POS[n] = desde_app(o)
+# a mano: las dos que la conversión dejaba apelotonadas
+_J = M.pose((240, 222), 48, 56, [(322, 390), (330, 390)], [(234, 390), (238, 390)], flexb=(-1, -1), flexp=(1, -1)); _J.update(w=.15, lado=1)
+M.POS['flexion-adelante'] = M.apoya(_J, 392)
+_J = M.pose((240, 244), -90, -90, [(202, 388), (278, 388)], [(162, 390), (318, 390)], flexb=(1, -1), flexp=(-1, 1), esc=-.7); _J.update(w=1.0, lado=1)
+M.POS['pliegue-ancho'] = M.apoya(_J, 392)
 M.POS['cuello-izq'] = M.POS['sentado-cuello-izq']; M.POS['cuello-der'] = M.POS['sentado-cuello-der']
 YOGA = [n for n in M.POS if not n.startswith('_')]
 if __name__ == '__main__':

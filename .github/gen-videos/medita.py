@@ -33,7 +33,7 @@ def ik(root, target, l1, l2, flex):
 
 def esqueleto(J, resp=0.0):
     """J: cadera (x,y), tronco, cabeza y ángulos de cada hueso → puntos."""
-    tl = L['torso'] * (1 + 0.012 * resp)
+    tl = L['torso'] * (1 + 0.012 * resp) * J.get('esc', 1.0)
     hip = J['cadera']; t = J['tronco']
     cuello = pt(hip, t, tl)
     perp = t - 90
@@ -42,7 +42,7 @@ def esqueleto(J, resp=0.0):
     P = dict(cadera=hip, cuello=cuello,
              hI=pt(cuello, perp, hw), hD=pt(cuello, perp + 180, hw),
              cI=pt(hip, perp, L['cadera'] * w), cD=pt(hip, perp + 180, L['cadera'] * w))
-    P['cabeza'] = pt(cuello, J['cab'], L['cuello'])
+    P['cabeza'] = pt(cuello, J['cab'], L['cuello'] * J.get('esc', 1.0))
     for s in 'ID':
         P['codo' + s] = pt(P['h' + s], J['brazo' + s], L['brazo'])
         P['mano' + s] = pt(P['codo' + s], J['ante' + s], L['ante'])
@@ -50,9 +50,9 @@ def esqueleto(J, resp=0.0):
         P['pie' + s] = pt(P['rod' + s], J['tibia' + s], L['tibia'])
     return P
 
-def pose(cadera, tronco, cab, manos, pies, flexb=(1, -1), flexp=(-1, 1), rodillas=None):
+def pose(cadera, tronco, cab, manos, pies, flexb=(1, -1), flexp=(-1, 1), rodillas=None, esc=1.0):
     """Define una postura por dónde están las manos y los pies (cinemática inversa); rodillas: dónde caen (piernas cruzadas)."""
-    J = dict(cadera=cadera, tronco=tronco, cab=cab)
+    J = dict(cadera=cadera, tronco=tronco, cab=cab, esc=esc)
     P = esqueleto(dict(J, **{k: 0 for k in ['brazoI', 'anteI', 'brazoD', 'anteD', 'musloI', 'tibiaI', 'musloD', 'tibiaD']}))
     for i, s in enumerate('ID'):
         J['brazo' + s], J['ante' + s] = ik(P['h' + s], manos[i], L['brazo'], L['ante'], flexb[i])
@@ -62,7 +62,7 @@ def pose(cadera, tronco, cab, manos, pies, flexb=(1, -1), flexp=(-1, 1), rodilla
 
 def espejo(J):
     f = lambda a: 180 - a
-    o = dict(cadera=(S - J['cadera'][0], J['cadera'][1]), tronco=f(J['tronco']), cab=f(J['cab']), w=J.get('w', 1.0), lado=-J.get('lado', 1))
+    o = dict(cadera=(S - J['cadera'][0], J['cadera'][1]), tronco=f(J['tronco']), cab=f(J['cab']), w=J.get('w', 1.0), lado=-J.get('lado', 1), esc=J.get('esc', 1.0))
     for a, b in [('I', 'D'), ('D', 'I')]:
         for k in ['brazo', 'ante', 'muslo', 'tibia']: o[k + a] = f(J[k + b])
     return o
@@ -178,19 +178,20 @@ def dibuja(J, cfg, resp=0.0, key='', fondo=None, encima=None):
     capsula(d, [P['cI'], P['cD']], 34, SUIT)
     ci, cd = pt(P['cI'], J['tronco'] - 90, 9), pt(P['cD'], J['tronco'] + 90, 9)
     hi, hd = P['hI'], P['hD']
-    cin = pt(P['cadera'], J['tronco'], L['torso'] * .45)
+    td = ang(P['cadera'], P['cuello']); tlen = math.dist(P['cadera'], P['cuello'])
+    cin = pt(P['cadera'], td, tlen * .45)
     wi, wd = pt(cin, J['tronco'] - 90, 17), pt(cin, J['tronco'] + 90, 17)
     poly = [Pk(p) for p in [ci, wi, hi, hd, wd, cd]]
     d.polygon(poly, fill=SUIT, outline=OUT, width=int(1.5 * K))
     capsula(d, [P['hI'], P['hD']], 22, SUIT)
-    capsula(d, [pt(P['cadera'], J['tronco'], 14), pt(P['cuello'], J['tronco'] + 180, 12)], 30, SUIT, out=SUIT, luz=SUITL)
-    capsula(d, [P['cuello'], pt(P['cuello'], J['cab'], 9)], 11, piel)
+    capsula(d, [pt(P['cadera'], td, min(14, tlen * .14)), pt(P['cuello'], td + 180, min(12, tlen * .12))], 30, SUIT, out=SUIT, luz=SUITL)
+    capsula(d, [P['cuello'], pt(P['cuello'], J['cab'], 9 * (1 if J.get('esc', 1.0) >= 0 else -1))], 11, piel)
     # cabeza
     if cfg is not _spr.get('cfg' + key): _spr['cfg' + key] = cfg; _spr[key] = cabeza_sprite(cfg); _spr[key + 'p'] = perfil_sprite(cfg)
     w = J.get('w', 1.0); wf = min(1, max(0, (w - .3) / .5))
     pf = _spr[key + 'p'] if J.get('lado', 1) > 0 else _spr[key + 'p'].transpose(Image.FLIP_LEFT_RIGHT)
     spr = _spr[key] if wf >= 1 else pf if wf <= 0 else Image.blend(pf, _spr[key], wf)
-    spr = spr.rotate(-(J['cab'] + 90), resample=Image.BICUBIC)
+    spr = spr.rotate(-(J['cab'] + 90) + (180 if J.get('esc', 1.0) < 0 else 0), resample=Image.BICUBIC)
     cx, cy = Pk(P['cabeza'])
     im.paste(spr, (int(cx - spr.width / 2), int(cy - spr.height / 2)), spr)
     # brazos delante (de perfil, el brazo lejano va detrás del cuerpo)
@@ -223,6 +224,7 @@ def mezcla(A, B, t, arco=0):
         else: o[k] = lerp_ang(A[k], B[k], s)
     s = sm(t)
     o['w'] = A.get('w', 1.0) + (B.get('w', 1.0) - A.get('w', 1.0)) * s
+    o['esc'] = A.get('esc', 1.0) + (B.get('esc', 1.0) - A.get('esc', 1.0)) * s
     o['lado'] = A.get('lado', 1) if s < .5 else B.get('lado', 1)
     return o
 
