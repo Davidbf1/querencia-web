@@ -32,22 +32,38 @@
   #ficha .x { position: absolute; right: 10px; top: 6px; background: none; border: 0; color: var(--suave); font-size: 22px; }
   #cargando { position: fixed; inset: 0; display: grid; place-items: center; font-size: 16px; color: var(--suave); }
   #creditos { position: fixed; right: 12px; top: calc(44px + env(safe-area-inset-top)); font-size: 10px; color: rgba(239,234,248,.4); }
-  #marca { position: fixed; left: 0; right: 0; top: calc(10px + env(safe-area-inset-top)); display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 800; letter-spacing: .3px; pointer-events: none; }
+  #marca { position: fixed; left: 0; right: 0; top: calc(14px + env(safe-area-inset-top)); display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 800; letter-spacing: .3px; pointer-events: none; }
   #marca svg { width: 26px; height: 26px; border-radius: 7px; }
   #marca span { font-size: 16px; } #marca small { font-weight: 600; color: var(--suave); font-size: 14px; }
+  #modos { position: fixed; left: 10px; right: 10px; top: calc(56px + env(safe-area-inset-top)); display: flex; gap: 6px; z-index: 3; }
+  #modos button { flex: 1; border: 1.5px solid rgba(185,163,230,.6); background: rgba(25,19,42,.6); color: var(--texto); font-weight: 800; border-radius: 12px; padding: 8px 2px; font-size: 13px; backdrop-filter: blur(6px); }
+  #modos button.on { background: var(--lila); color: #19132a; border-color: var(--lila); }
+  #vistas { position: fixed; left: 10px; right: 10px; top: calc(98px + env(safe-area-inset-top)); display: flex; gap: 5px; justify-content: center; z-index: 3; flex-wrap: wrap; }
+  #vistas button { border: 0; background: rgba(25,19,42,.7); color: var(--suave); border-radius: 999px; padding: 5px 10px; font-size: 12px; font-weight: 700; }
+  #vistas button.on { background: rgba(245,181,162,.3); color: var(--texto); }
+  #guia { position: fixed; left: 14px; right: 14px; top: calc(130px + env(safe-area-inset-top)); text-align: center; font-size: 13px; color: var(--texto); background: rgba(25,19,42,.82); border-radius: 12px; padding: 8px 10px; pointer-events: none; z-index: 2; transition: opacity .6s; }
+  #etiquetas { position: fixed; inset: 0; pointer-events: none; z-index: 1; }
+  .et { position: absolute; transform: translate(-50%, -50%); pointer-events: auto; white-space: nowrap; font-size: 12px; font-weight: 800; color: #19132a; border-radius: 999px; padding: 3px 9px; box-shadow: 0 2px 8px rgba(0,0,0,.35); border: 1.5px solid rgba(255,255,255,.7); transition: opacity .25s; }
+  .et.lejos { opacity: .35; }
+  .foto #ui, .foto #modos, .foto #vistas, .foto #guia, .foto #marca, .foto #creditos { display: none !important; }
+  #creditos { top: auto !important; bottom: calc(4px + env(safe-area-inset-bottom)); }
 </style>
 </head>
 <body>
 <div id="marca"><svg viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6cc4"/><stop offset="1" stop-color="#5a3f8f"/></linearGradient><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6d8"/><stop offset="1" stop-color="#f2a493"/></linearGradient></defs><rect width="1024" height="1024" fill="url(#g)"/><path d="M382 560 H 642 A130 130 0 0 1 382 560 Z" fill="url(#s)"/><path d="M312 740 V480 A200 200 0 0 1 712 480 V740" fill="none" stroke="#fff" stroke-width="60" stroke-linecap="round"/></svg><span>Querencia</span><small>· Tu cerebro</small></div>
+<div id="modos" role="tablist"><button data-m="capas">Por capas</button><button data-m="zonas">Zonas</button><button data-m="dentro">Por dentro</button><button data-m="avanzado">Avanzado</button></div>
+<div id="vistas"><button data-v="lado">De lado</button><button data-v="frente">De frente</button><button data-v="arriba">Arriba</button><button data-v="abajo">Abajo</button><button data-v="detras">Detrás</button><button data-v="medial">Por la mitad</button></div>
+<div id="guia"></div>
+<div id="etiquetas"></div>
 <div id="cargando">Cargando el cerebro…</div>
 <div id="creditos">Modelo: BodyParts3D © DBCLS (CC BY-SA 2.1 JP)</div>
 <div id="ficha"><button class="x" aria-label="Cerrar">×</button><h2></h2><p></p><div class="det"></div><div class="acc"><button class="b" id="aislar">🔍 Aislar</button><button class="b2" id="vertodo">Ver todo</button></div></div>
 <div id="ui">
   <div id="capas"></div>
   <div id="fila">
-    <label for="sep">Separar</label>
+    <label for="sep" id="lsep">Separar</label>
     <input id="sep" type="range" min="0" max="1" step="0.001" value="0">
-    <button class="b" id="auto">▶ Por capas</button>
+    <button class="b" id="auto">▶ Animar</button>
     <button class="b" id="giro" aria-label="Girar">⟳</button>
   </div>
 </div>
@@ -123,14 +139,35 @@ const QUE_ES = {
   'Polígono de Willis (arterias)': 'Un anillo de arterias en la base del cerebro que reparte la sangre y da rutas alternativas.',
 };
 
+// ---------- Modos: cada pestaña enseña el cerebro de una forma ----------
+// capas: se separa por capas (de fuera adentro). zonas: solo la corteza, un color por lóbulo, con nombres.
+// dentro: la corteza se vuelve cristal y se ve lo de dentro; se puede cortar. avanzado: todo, con nombres y conexiones.
+const LOBULOS = ['Lóbulo frontal', 'Lóbulo parietal', 'Lóbulo temporal', 'Lóbulo occipital', 'Ínsula', 'Lóbulo límbico (cíngulo)', 'Cerebelo', 'Tronco del encéfalo'];
+const GRUPOS_DENTRO = {
+  limbico: { nombre: 'Emociones y memoria', color: '#7fd6d0' },
+  nucleos: { nombre: 'Núcleos profundos', color: '#8a6cc0' },
+  ventriculos: { nombre: 'Ventrículos', color: '#9cc3f0' },
+  tronco: { nombre: 'Tronco', color: '#f2a7c8' },
+  arterias: { nombre: 'Arterias', color: '#b3261e' },
+  blanca: { nombre: 'Fibras', color: '#efeaf8' },
+};
+const GUIA = {
+  capas: 'Mueve «Separar» o pulsa «Animar»: el cerebro se abre de fuera hacia dentro. Toca las capas de abajo para ocultarlas.',
+  zonas: 'Cada color es un lóbulo. Toca un nombre o una zona para saber qué hace. «Separar» aparta los lóbulos; «Hemisferios» divide en dos.',
+  dentro: 'La corteza es de cristal: ves lo que hay dentro. Elige un corte y muévelo para rebanar el cerebro.',
+  avanzado: 'Todas las piezas con su nombre. Toca una para ver con qué conecta (en melocotón) y aíslala.',
+};
+const VISTAS = { lado: [1, 0.12, 0.05], frente: [0, 0.1, 1], arriba: [0.001, 1, 0.08], abajo: [0.001, -1, 0.15], detras: [0, 0.15, -1], medial: [-1, 0.1, 0.05] };
+
 const escena = new THREE.Scene();
 const camara = new THREE.PerspectiveCamera(35, innerWidth / innerHeight, 0.01, 50);
 camara.position.set(0.9, 0.35, 2.2);
-const render = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+const render = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
 render.setPixelRatio(Math.min(devicePixelRatio, 2));
 render.setSize(innerWidth, innerHeight);
 render.toneMapping = THREE.NeutralToneMapping;
 render.outputColorSpace = THREE.SRGBColorSpace;
+render.localClippingEnabled = true;
 document.body.prepend(render.domElement);
 const pmrem = new THREE.PMREMGenerator(render);
 escena.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
@@ -140,18 +177,25 @@ const contra = new THREE.DirectionalLight(0xffd9c4, 0.6); contra.position.set(-2
 
 const ctl = new OrbitControls(camara, render.domElement);
 ctl.enableDamping = true; ctl.autoRotate = true; ctl.autoRotateSpeed = 1.2; ctl.enablePan = false;
-ctl.minDistance = 0.8; ctl.maxDistance = 7;
+ctl.minDistance = 0.6; ctl.maxDistance = 7;
 
-const piezas = []; let sep = 0, objetivo = 0, autoCapas = false, tAuto = 0, encuadre = true;
-ctl.addEventListener('start', () => { encuadre = false; });
+const params = new URLSearchParams(location.search);
+let modo = ['capas', 'zonas', 'dentro', 'avanzado'].includes(params.get('modo')) ? params.get('modo') : 'capas';
+const piezas = []; let sep = 0, objetivo = 0, autoAnim = false, tAuto = 0, encuadre = true, hemis = 0, hemisObj = 0, vistaDir = null, sinMitad = false;
+ctl.addEventListener('start', () => { encuadre = false; vistaDir = null; marcaVista(null); });
 const ocultas = new Set();
 const raiz = new THREE.Group(); escena.add(raiz);
+// Corte: un plano que rebana todas las piezas (solo en «Por dentro»).
+const plano = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 0.4); let corte = null, posCorte = 0.5;
+const EJES = { lado: new THREE.Vector3(-1, 0, 0), frente: new THREE.Vector3(0, 0, -1), arriba: new THREE.Vector3(0, -1, 0) };
+const RANGO = { lado: [-0.3, 0.3], frente: [-0.42, 0.3], arriba: [-0.45, 0.4] };
 
 const [gltf, info] = await Promise.all([
   new GLTFLoader().loadAsync('cerebro.glb'),
   fetch('piezas.json').then((r) => r.json()),
 ]);
 const porId = Object.fromEntries(info.piezas.map((p) => [p.id, p]));
+const nombreGrupo = (p) => (p.capa === 'tronco' ? 'Tronco del encéfalo' : p.nombre);
 gltf.scene.traverse((o) => {
   if (!o.isMesh) return;
   const p = porId[o.name] ?? porId[o.parent?.name]; if (!p) return;
@@ -160,49 +204,178 @@ gltf.scene.traverse((o) => {
     color: new THREE.Color(colorDe(p.id)), roughness: vidrio ? 0.05 : 0.42, metalness: 0, clearcoat: vidrio ? 1 : 0.6, clearcoatRoughness: 0.25,
     sheen: vidrio ? 0 : 0.15, sheenColor: new THREE.Color('#ffd6c9'), transparent: vidrio, opacity: vidrio ? 0.55 : 1, transmission: vidrio ? 0.4 : 0, ior: 1.33, side: THREE.DoubleSide,
   });
+  o.material.userData.base = { t: vidrio, op: vidrio ? 0.55 : 1 };
   o.geometry.deleteAttribute?.('color');
   o.geometry.computeVertexNormals();
+  o.geometry.computeBoundingSphere();
   const c = new THREE.Vector3(...p.centro);
   const dir = new THREE.Vector3(c.x, 0, c.z).normalize();
   const lado = p.lado === 'izq' ? -1 : p.lado === 'der' ? 1 : 0;
   const capa = CAPAS[p.capa];
-  const destino = new THREE.Vector3(lado * LATERAL[p.capa], capa.y, p.capa === 'cerebelo' ? -0.25 : p.capa === 'ventriculos' ? 0.05 : 0);
-  if (p.capa === 'corteza') destino.addScaledVector(dir, 0.14);
-  o.userData = { p, destino };
+  const dCapas = new THREE.Vector3(lado * LATERAL[p.capa], capa.y, p.capa === 'cerebelo' ? -0.25 : p.capa === 'ventriculos' ? 0.05 : 0);
+  if (p.capa === 'corteza') dCapas.addScaledVector(dir, 0.14);
+  // Zonas: cada lóbulo se aparta hacia fuera desde el centro del cerebro.
+  const dZonas = c.clone().sub(new THREE.Vector3(0, 0.02, -0.04)).normalize().multiplyScalar(0.2);
+  if (p.capa === 'cerebelo') dZonas.set(0, -0.1, -0.2);
+  if (p.capa === 'tronco') dZonas.set(0, -0.22, 0);
+  if (p.nombre.startsWith('Ínsula')) dZonas.multiplyScalar(2.2);
+  if (p.nombre.startsWith('Lóbulo límbico')) dZonas.set(0, 0.05, 0);
+  o.userData = { p, dCapas, dZonas, lado: p.lado === 'izq' ? 1 : p.lado === 'der' ? -1 : 0, grupo: nombreGrupo(p) };
+  o.material.clippingPlanes = [];
   piezas.push(o);
 });
 raiz.add(gltf.scene);
 document.getElementById('cargando').remove();
 
-// Capas (mostrar u ocultar)
-const cont = document.getElementById('capas');
-for (const [k, c] of Object.entries(CAPAS)) {
-  if (!piezas.some((o) => o.userData.p.capa === k)) continue;
-  const b = document.createElement('button'); b.className = 'chip'; b.innerHTML = `<i style="background:${c.color}"></i>${c.nombre}`;
-  b.onclick = () => { ocultas.has(k) ? ocultas.delete(k) : ocultas.add(k); b.classList.toggle('off'); visibles(); };
-  cont.appendChild(b);
+// ---------- Etiquetas flotantes ----------
+const capaEt = document.getElementById('etiquetas');
+const etiquetas = new Map(); // grupo → { div, mallas }
+for (const o of piezas) {
+  const g = o.userData.grupo;
+  if (!etiquetas.has(g)) {
+    const d = document.createElement('div'); d.className = 'et';
+    d.textContent = g.replace('Lóbulo límbico (cíngulo)', 'Cíngulo').replace('Polígono de Willis (arterias)', 'Arterias').replace('Protuberancia (puente)', 'Puente');
+    d.style.background = colorDe(o.userData.p.id);
+    d.onclick = () => elegir(etiquetas.get(g).mallas.find((m) => m.visible) ?? etiquetas.get(g).mallas[0]);
+    capaEt.appendChild(d); etiquetas.set(g, { div: d, mallas: [] });
+  }
+  etiquetas.get(g).mallas.push(o);
 }
-const barra = document.getElementById('sep');
-barra.oninput = () => { objetivo = +barra.value; encuadre = true; autoCapas = false; btnAuto.textContent = '▶ Por capas'; };
-const btnAuto = document.getElementById('auto');
-btnAuto.onclick = () => { autoCapas = !autoCapas; encuadre = true; tAuto = 0; btnAuto.textContent = autoCapas ? '❚❚ Pausa' : '▶ Por capas'; };
-document.getElementById('giro').onclick = () => { ctl.autoRotate = !ctl.autoRotate; };
+const ETIQ = {
+  capas: new Set(),
+  zonas: new Set(LOBULOS),
+  dentro: new Set(['Hipocampo', 'Amígdala', 'Tálamo', 'Hipotálamo', 'Hipófisis', 'Núcleo caudado', 'Putamen', 'Ventrículo lateral', 'Cuerpo calloso', 'Cerebelo', 'Tronco del encéfalo', 'Fórnix', 'Glándula pineal']),
+  avanzado: null, // todas
+};
+let mostrarNombres = true;
+const v = new THREE.Vector3(), cam = new THREE.Vector3(), ray = new THREE.Raycaster();
+let marco = 0;
+function colocarEtiquetas() {
+  marco++;
+  const set = ETIQ[modo];
+  camara.getWorldPosition(cam);
+  const ocupados = [];
+  for (const [g, e] of etiquetas) {
+    const visibles = e.mallas.filter((m) => m.visible);
+    if (!mostrarNombres || !visibles.length || (set && !set.has(g)) || (aislada && !visibles.includes(aisladaObj))) { e.div.style.display = 'none'; continue; }
+    // La malla más cercana a la cámara (el hemisferio que miras).
+    let mejor = null, dmin = Infinity;
+    for (const m of visibles) {
+      m.localToWorld(v.copy(m.geometry.boundingSphere.center));
+      const d = v.distanceTo(cam); if (d < dmin) { dmin = d; mejor = v.clone(); e.m = m; }
+    }
+    if (corte && modo === 'dentro' && plano.distanceToPoint(mejor) < -0.02) { e.div.style.display = 'none'; continue; }
+    const s = mejor.clone().project(camara);
+    if (s.z > 1) { e.div.style.display = 'none'; continue; }
+    const x = (s.x + 1) / 2 * innerWidth, y = (1 - s.y) / 2 * innerHeight;
+    // No se pisan: si choca con otra, se desplaza un poco hacia abajo.
+    const ancho = g.length * 3.6 + 22;
+    let yy = null;
+    for (const dy of [0, 20, -20, 40, -40]) { if (!ocupados.some(([ox, oy, ow]) => Math.abs(ox - x) < (ow + ancho) / 2 && Math.abs(oy - (y + dy)) < 20)) { yy = y + dy; break; } }
+    if (yy === null) { e.div.style.display = 'none'; continue; }
+    ocupados.push([x, yy, ancho]);
+    e.div.style.display = 'block'; e.div.style.left = x + 'px'; e.div.style.top = yy + 'px';
+    // Cada 12 fotogramas, si otra pieza la tapa, la etiqueta se atenúa (en «Zonas» se oculta).
+    if (marco % 12 === 0 && modo !== 'dentro') {
+      ray.set(cam, mejor.clone().sub(cam).normalize());
+      const hit = ray.intersectObjects(piezas.filter((o) => o.visible && !o.material.transparent), false)[0];
+      const tapada = hit && hit.object.userData.grupo !== g && hit.distance < dmin - 0.03;
+      e.div.classList.toggle('lejos', !!tapada);
+      e.oculta = tapada && modo !== 'capas';
+    }
+    if (e.oculta) e.div.style.display = 'none';
+  }
+}
 
-// Tocar una pieza: su nombre y para qué sirve; se resalta.
-// Con qué conecta: se resalta en melocotón. «Aislar» deja solo la pieza y sus conexiones.
+// ---------- Controles inferiores según el modo ----------
+const cont = document.getElementById('capas');
+const barra = document.getElementById('sep');
+const lsep = document.getElementById('lsep');
+const btnAuto = document.getElementById('auto');
+function chip(texto, color, activo, fn) {
+  const b = document.createElement('button'); b.className = 'chip' + (activo ? '' : ' off');
+  b.innerHTML = (color ? `<i style="background:${color}"></i>` : '') + texto; b.onclick = () => fn(b); cont.appendChild(b); return b;
+}
+function controles() {
+  cont.innerHTML = '';
+  if (modo === 'capas' || modo === 'avanzado') {
+    for (const [k, c] of Object.entries(CAPAS)) {
+      if (!piezas.some((o) => o.userData.p.capa === k)) continue;
+      chip(c.nombre, c.color, !ocultas.has(k), (b) => { ocultas.has(k) ? ocultas.delete(k) : ocultas.add(k); b.classList.toggle('off'); visibles(); });
+    }
+  }
+  if (modo === 'avanzado') chip('🏷 Nombres', null, mostrarNombres, (b) => { mostrarNombres = !mostrarNombres; b.classList.toggle('off'); });
+  if (modo === 'zonas') {
+    chip('◐ Hemisferios', null, hemisObj > 0, (b) => { hemisObj = hemisObj > 0 ? 0 : 1; b.classList.toggle('off'); encuadre = true; });
+    for (const n of LOBULOS) {
+      const m = piezas.find((o) => o.userData.grupo === n);
+      chip(n.replace('Lóbulo límbico (cíngulo)', 'Cíngulo'), colorDe(m.userData.p.id), true, () => elegir(etiquetas.get(n).mallas[0]));
+    }
+  }
+  if (modo === 'dentro') {
+    const botones = [];
+    for (const [k, t] of [[null, 'Sin corte'], ['lado', '✂ De lado'], ['frente', '✂ De frente'], ['arriba', '✂ Desde arriba']]) {
+      botones.push(chip(t, null, corte === k, (b) => { corte = k; posCorte = 0.5; barra.value = 0.5; botones.forEach((x) => x.classList.add('off')); b.classList.remove('off'); aplicaCorte(); if (k) mira(k === 'arriba' ? 'arriba' : k === 'frente' ? 'frente' : 'lado'); }));
+    }
+    for (const [k, c] of Object.entries(GRUPOS_DENTRO)) {
+      if (!piezas.some((o) => o.userData.p.capa === k)) continue;
+      chip(c.nombre, c.color, !ocultas.has(k), (b) => { ocultas.has(k) ? ocultas.delete(k) : ocultas.add(k); b.classList.toggle('off'); visibles(); });
+    }
+  }
+  lsep.textContent = modo === 'dentro' ? 'Corte' : modo === 'zonas' ? 'Separar lóbulos' : 'Separar';
+  barra.value = modo === 'dentro' ? posCorte : objetivo;
+  btnAuto.style.display = modo === 'dentro' ? 'none' : '';
+}
+barra.oninput = () => {
+  if (modo === 'dentro') { posCorte = +barra.value; aplicaCorte(); return; }
+  objetivo = +barra.value; encuadre = true; autoAnim = false; btnAuto.textContent = '▶ Animar';
+};
+btnAuto.onclick = () => { autoAnim = !autoAnim; encuadre = true; tAuto = 0; btnAuto.textContent = autoAnim ? '❚❚ Pausa' : '▶ Animar'; };
+document.getElementById('giro').onclick = () => { ctl.autoRotate = !ctl.autoRotate; };
+function aplicaCorte() {
+  const r = corte ? RANGO[corte] : null;
+  if (corte) { plano.normal.copy(EJES[corte]); plano.constant = r[0] + (r[1] - r[0]) * posCorte; }
+  for (const o of piezas) o.material.clippingPlanes = corte && modo === 'dentro' ? [plano] : [];
+}
+
+// ---------- Aspecto de cada pieza según el modo ----------
+function visibles() {
+  for (const o of piezas) {
+    const p = o.userData.p, m = o.material, b = m.userData.base;
+    let ver = !ocultas.has(p.capa), cristal = false;
+    if (modo === 'zonas') ver = ['corteza', 'cerebelo', 'tronco'].includes(p.capa);
+    if (modo === 'dentro') { cristal = p.capa === 'corteza'; if (p.capa === 'corteza') ver = true; }
+    if (sinMitad && o.userData.lado === 1) ver = false;
+    if (aislada) ver = o === aisladaObj;
+    o.visible = ver;
+    m.transparent = cristal || b.t; m.opacity = cristal ? 0.13 : b.op; m.depthWrite = !cristal && !b.t; m.needsUpdate = true;
+  }
+}
+function cambiaModo(nuevo) {
+  modo = nuevo; ocultas.clear(); aislada = null; aisladaObj = null; foco = null; elegir(null);
+  hemisObj = 0; corte = null; sinMitad = false;
+  objetivo = 0; autoAnim = false; btnAuto.textContent = '▶ Animar';
+  document.querySelectorAll('#modos button').forEach((b) => b.classList.toggle('on', b.dataset.m === modo));
+  document.getElementById('guia').textContent = GUIA[modo];
+  controles(); visibles(); aplicaCorte(); encuadre = true;
+  if (modo === 'zonas') mira('lado');
+  if (modo === 'avanzado') objetivo = 0.6;
+  const gu = document.getElementById('guia'); gu.style.opacity = 1; clearTimeout(gu._t); gu._t = setTimeout(() => { gu.style.opacity = 0; }, 7000);
+}
+document.querySelectorAll('#modos button').forEach((b) => { b.onclick = () => cambiaModo(b.dataset.m); });
+
+// ---------- Vistas rápidas ----------
+function marcaVista(k) { document.querySelectorAll('#vistas button').forEach((b) => b.classList.toggle('on', b.dataset.v === k)); }
+function mira(k) {
+  sinMitad = k === 'medial'; visibles();
+  vistaDir = new THREE.Vector3(...VISTAS[k]).normalize(); ctl.autoRotate = false; marcaVista(k); encuadre = true;
+}
+document.querySelectorAll('#vistas button').forEach((b) => { b.onclick = () => mira(b.dataset.v); });
+
+// ---------- Tocar una pieza: ficha con lo que hace ----------
 const ficha = document.getElementById('ficha'); let elegida = null, aislada = null, aisladaObj = null, foco = null;
 ficha.querySelector('.x').onclick = () => elegir(null);
 const conexiones = (n) => new Set((DETALLE[n]?.c ?? []).concat(Object.keys(DETALLE).filter((k) => DETALLE[k].c.includes(n))));
-function visibles() {
-  const con = aislada ? conexiones(aislada) : null;
-  for (const o of piezas) {
-    const n = o.userData.p.nombre, m = o.material;
-    if (!m.userData.base) m.userData.base = { t: m.transparent, op: m.opacity };
-    o.visible = aislada ? o === aisladaObj : !ocultas.has(o.userData.p.capa);
-    const fantasma = false;
-    m.transparent = fantasma || m.userData.base.t; m.opacity = fantasma ? 0.22 : m.userData.base.op; m.depthWrite = !fantasma; m.needsUpdate = true;
-  }
-}
 function resaltar(n) {
   const con = n ? conexiones(n) : new Set();
   for (const o of piezas) {
@@ -229,44 +402,60 @@ function elegir(o) {
 }
 function aislar(o) {
   aislada = o.userData.p.nombre; aisladaObj = o; visibles(); elegir(o);
-  // La cámara se acerca a la pieza elegida.
   o.updateWorldMatrix(true, false);
   const caja = new THREE.Box3().setFromObject(o);
   foco = caja.getCenter(new THREE.Vector3());
-  encuadre = false;
+  encuadre = false; vistaDir = null;
   camara.position.sub(ctl.target).setLength(Math.max(0.5, caja.getSize(new THREE.Vector3()).length() * 3.6)).add(foco);
 }
 document.getElementById('aislar').onclick = () => { if (elegida) aislar(elegida); };
 document.getElementById('vertodo').onclick = () => { aislada = null; aisladaObj = null; foco = null; encuadre = true; visibles(); resaltar(elegida?.userData.p.nombre); };
-const ray = new THREE.Raycaster(); let inicio = null;
+let inicio = null;
 render.domElement.addEventListener('pointerdown', (e) => { inicio = [e.clientX, e.clientY]; });
 render.domElement.addEventListener('pointerup', (e) => {
   if (!inicio || Math.hypot(e.clientX - inicio[0], e.clientY - inicio[1]) > 6) return;
   ray.setFromCamera(new THREE.Vector2((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1), camara);
-  const hit = ray.intersectObjects(piezas.filter((o) => o.visible), false)[0];
-  elegir(hit ? hit.object : null);
+  // En «Por dentro» la corteza de cristal no se puede tocar: se toca lo de dentro.
+  const tocables = piezas.filter((o) => o.visible && !(modo === 'dentro' && o.userData.p.capa === 'corteza'));
+  const hits = ray.intersectObjects(tocables, false).filter((h) => !(corte && modo === 'dentro' && plano.distanceToPoint(h.point) < 0));
+  elegir(hits[0] ? hits[0].object : null);
 });
 
 addEventListener('resize', () => { camara.aspect = innerWidth / innerHeight; camara.updateProjectionMatrix(); render.setSize(innerWidth, innerHeight); });
 const reloj = new THREE.Clock();
 const suave = (x) => x * x * (3 - 2 * x);
+cambiaModo(modo);
+if (params.get('vista')) mira(params.get('vista'));
+if (params.get('sep')) { objetivo = +params.get('sep'); sep = objetivo; }
+if (params.get('corte')) { corte = params.get('corte'); posCorte = +(params.get('pos') ?? 0.5); controles(); aplicaCorte(); }
+if (params.get('quieto')) ctl.autoRotate = false;
+if (params.get('foto')) document.body.classList.add('foto');
 render.setAnimationLoop(() => {
-  const dt = reloj.getDelta();
-  if (autoCapas) {
-    // Se abre, se queda abierto, se cierra y se queda cerrado: 12 s por ciclo.
+  const dt = Math.min(reloj.getDelta(), 0.1);
+  if (autoAnim) {
     tAuto = (tAuto + dt) % 12;
     objetivo = tAuto < 4 ? suave(tAuto / 4) : tAuto < 7 ? 1 : tAuto < 10 ? 1 - suave((tAuto - 7) / 3) : 0;
     barra.value = objetivo;
   }
   sep += (objetivo - sep) * Math.min(1, dt * 6);
-  for (const o of piezas) o.position.copy(o.userData.destino).multiplyScalar(sep);
-  // Mientras se abre o se cierra, la cámara se aleja o se acerca sola; si no, manda el dedo.
-  if (foco) ctl.target.lerp(foco, 0.12); else ctl.target.set(0, -0.12 + 0.25 * sep, 0);
-  if (encuadre) camara.position.setLength(THREE.MathUtils.lerp(camara.position.length(), 2.4 + sep * 3.4, 0.05));
+  hemis += (hemisObj - hemis) * Math.min(1, dt * 5);
+  for (const o of piezas) {
+    if (modo === 'zonas') o.position.copy(o.userData.dZonas).multiplyScalar(sep).add(new THREE.Vector3(o.userData.lado * 0.18 * hemis, 0, 0));
+    else if (modo === 'dentro') o.position.set(0, 0, 0);
+    else o.position.copy(o.userData.dCapas).multiplyScalar(sep);
+  }
+  const abierto = modo === 'zonas' ? sep * 0.6 + hemis * 0.4 : modo === 'dentro' ? 0 : sep;
+  if (foco) ctl.target.lerp(foco, 0.12); else ctl.target.lerp(new THREE.Vector3(0, (params.get('foto') ? 0.02 : -0.12) + (modo === 'zonas' ? 0.05 : 0.25) * abierto, 0), 0.2);
+  if (encuadre) {
+    const dist = THREE.MathUtils.lerp(camara.position.distanceTo(ctl.target), (2.9 + abierto * 2.6) * (params.get('foto') ? 0.74 : 1), 0.06);
+    const dir = vistaDir ? camara.position.clone().sub(ctl.target).normalize().lerp(vistaDir, 0.08).normalize() : camara.position.clone().sub(ctl.target).normalize();
+    camara.position.copy(ctl.target).addScaledVector(dir, dist);
+  }
   const alto = ficha.style.display === 'block' ? innerHeight * 0.24 : 0;
   if (alto) camara.setViewOffset(innerWidth, innerHeight, 0, alto, innerWidth, innerHeight); else camara.clearViewOffset();
   ctl.update();
   render.render(escena, camara);
+  colocarEtiquetas();
 });
 </script>
 </body>
