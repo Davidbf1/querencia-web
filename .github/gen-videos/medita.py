@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 S = 480; K = 2
 BG = (242, 236, 246); MAT = (214, 196, 222); MATL = (190, 168, 202)
-SUIT = (44, 43, 56); SUITL = (66, 64, 82); OUT = (22, 21, 30)
+SUIT = (44, 43, 56); SUITL = (66, 64, 82); SUITL2 = (32, 31, 42); OUT = (22, 21, 30)
 L = dict(torso=100, cuello=26, cab=17, hombro=26, cadera=15, brazo=55, ante=51, muslo=82, tibia=78)
 
 PERS = {
@@ -37,10 +37,11 @@ def esqueleto(J, resp=0.0):
     hip = J['cadera']; t = J['tronco']
     cuello = pt(hip, t, tl)
     perp = t - 90
-    hw = L['hombro'] * (1 + 0.008 * resp)
+    w = J.get('w', 1.0)
+    hw = L['hombro'] * (1 + 0.008 * resp) * w
     P = dict(cadera=hip, cuello=cuello,
              hI=pt(cuello, perp, hw), hD=pt(cuello, perp + 180, hw),
-             cI=pt(hip, perp, L['cadera']), cD=pt(hip, perp + 180, L['cadera']))
+             cI=pt(hip, perp, L['cadera'] * w), cD=pt(hip, perp + 180, L['cadera'] * w))
     P['cabeza'] = pt(cuello, J['cab'], L['cuello'])
     for s in 'ID':
         P['codo' + s] = pt(P['h' + s], J['brazo' + s], L['brazo'])
@@ -61,7 +62,7 @@ def pose(cadera, tronco, cab, manos, pies, flexb=(1, -1), flexp=(-1, 1), rodilla
 
 def espejo(J):
     f = lambda a: 180 - a
-    o = dict(cadera=(S - J['cadera'][0], J['cadera'][1]), tronco=f(J['tronco']), cab=f(J['cab']))
+    o = dict(cadera=(S - J['cadera'][0], J['cadera'][1]), tronco=f(J['tronco']), cab=f(J['cab']), w=J.get('w', 1.0), lado=-J.get('lado', 1))
     for a, b in [('I', 'D'), ('D', 'I')]:
         for k in ['brazo', 'ante', 'muslo', 'tibia']: o[k + a] = f(J[k + b])
     return o
@@ -139,17 +140,41 @@ def cabeza_sprite(cfg):
     d.arc([c - 4 * K, c + 6.5 * K, c + 4 * K, c + 11 * K], 25, 155, fill=cfg['boca'], width=int(1.8 * K))
     return im
 
+def perfil_sprite(cfg):
+    R = 17 * K; Z = 70 * K
+    im = Image.new('RGBA', (Z, Z), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = Z / 2
+    pelo = cfg['pelo']
+    if cfg.get('trenza'):
+        for i, (x, y) in enumerate([(-16, 2), (-22, 13), (-25, 25), (-26, 37)]):
+            r = (6.5 - i * .6) * K; d.ellipse([c + x * K - r, c + y * K - r, c + x * K + r, c + y * K + r], fill=pelo, outline=OUT, width=K)
+    d.ellipse([c - R - 1.5 * K, c - R - 1.5 * K, c + R + 1.5 * K, c + R + 1.5 * K], fill=OUT)
+    d.ellipse([c - R, c - R, c + R, c + R], fill=cfg['piel'])
+    d.ellipse([c + R - 4 * K, c - 1 * K, c + R + 2.5 * K, c + 5 * K], fill=cfg['piel'], outline=OUT, width=K)   # nariz
+    d.ellipse([c + R - 5 * K, c - 1.5 * K, c + R + 1 * K, c + 4 * K], fill=cfg['piel'])
+    ext = 4 * K if cfg.get('rizo') else 2 * K
+    d.pieslice([c - R - ext, c - R - ext, c + R + ext, c + R + ext], 150, 300, fill=pelo)
+    d.chord([c - R - ext, c - R - ext, c + R + ext * .6, c + R * .2], 180, 330, fill=pelo)
+    d.ellipse([c - 4 * K, c - 1 * K, c + 2 * K, c + 6 * K], fill=tuple(int(v * .85) for v in cfg['piel']))   # oreja
+    oj = cfg['ojos']; x = c + 9 * K; y = c + 1 * K
+    d.arc([x - 3.5 * K, y - 2.5 * K, x + 3.5 * K, y + 2.5 * K], 20, 160, fill=oj, width=int(1.6 * K))
+    d.arc([c + 7 * K, c + 8 * K, c + 15 * K, c + 12 * K], 20, 120, fill=cfg['boca'], width=int(1.8 * K))
+    return im
 _spr = {}
-def dibuja(J, cfg, resp=0.0, key=''):
+def dibuja(J, cfg, resp=0.0, key='', fondo=None, encima=None):
     P = esqueleto(J, resp)
     im = Image.new('RGB', (S * K, S * K), BG); d = ImageDraw.Draw(im)
     d.ellipse([Pk((36, 376)), Pk((444, 408))], fill=MAT, outline=MATL, width=K)
+    if fondo: fondo(d, P, J)
     piel = cfg['piel']
     # piernas (la de detrás primero), pelvis, tronco
+    w = J.get('w', 1.0)
     for s in 'DI':
-        capsula(d, [P['c' + s], P['rod' + s], P['pie' + s]], 24, SUIT, luz=SUITL)
+        capsula(d, [P['c' + s], P['rod' + s], P['pie' + s]], 24, SUITL2 if (s == 'D' and w < .5) else SUIT, luz=SUITL)
         a = ang(P['rod' + s], P['pie' + s]); pie = pt(P['pie' + s], a, 6)
         capsula(d, [P['pie' + s], pie], 13, piel)
+    if w < .5:
+        capsula(d, [P['hD'], P['codoD'], P['manoD']], 16, SUITL2)
+        a = ang(P['codoD'], P['manoD']); capsula(d, [P['manoD'], pt(P['manoD'], a, 4)], 11, tuple(int(v * .85) for v in piel))
     capsula(d, [P['cI'], P['cD']], 34, SUIT)
     ci, cd = pt(P['cI'], J['tronco'] - 90, 9), pt(P['cD'], J['tronco'] + 90, 9)
     hi, hd = P['hI'], P['hD']
@@ -161,15 +186,19 @@ def dibuja(J, cfg, resp=0.0, key=''):
     capsula(d, [pt(P['cadera'], J['tronco'], 14), pt(P['cuello'], J['tronco'] + 180, 12)], 30, SUIT, out=SUIT, luz=SUITL)
     capsula(d, [P['cuello'], pt(P['cuello'], J['cab'], 9)], 11, piel)
     # cabeza
-    if cfg is not _spr.get('cfg' + key): _spr['cfg' + key] = cfg; _spr[key] = cabeza_sprite(cfg)
-    spr = _spr[key].rotate(-(J['cab'] + 90), resample=Image.BICUBIC)
+    if cfg is not _spr.get('cfg' + key): _spr['cfg' + key] = cfg; _spr[key] = cabeza_sprite(cfg); _spr[key + 'p'] = perfil_sprite(cfg)
+    w = J.get('w', 1.0); wf = min(1, max(0, (w - .3) / .5))
+    pf = _spr[key + 'p'] if J.get('lado', 1) > 0 else _spr[key + 'p'].transpose(Image.FLIP_LEFT_RIGHT)
+    spr = _spr[key] if wf >= 1 else pf if wf <= 0 else Image.blend(pf, _spr[key], wf)
+    spr = spr.rotate(-(J['cab'] + 90), resample=Image.BICUBIC)
     cx, cy = Pk(P['cabeza'])
     im.paste(spr, (int(cx - spr.width / 2), int(cy - spr.height / 2)), spr)
-    # brazos delante
-    for s in 'ID':
+    # brazos delante (de perfil, el brazo lejano va detrás del cuerpo)
+    for s in ('I' if w < .5 else 'ID'):
         capsula(d, [P['h' + s], P['codo' + s], P['mano' + s]], 16, SUIT, luz=SUITL)
         a = ang(P['codo' + s], P['mano' + s]); m = pt(P['mano' + s], a, 4)
         capsula(d, [P['mano' + s], m], 11, piel)
+    if encima: encima(d, P, J)
     im = im.resize((S, S), Image.LANCZOS).filter(ImageFilter.GaussianBlur(.5))
     a = np.asarray(im, dtype=np.float32)
     return Image.fromarray(np.clip(a + RUIDO, 0, 255).astype(np.uint8))
@@ -192,6 +221,9 @@ def mezcla(A, B, t, arco=0):
             x = A[k][0] + (B[k][0] - A[k][0]) * s; y = A[k][1] + (B[k][1] - A[k][1]) * s - arco * math.sin(math.pi * s)
             o[k] = (x, y)
         else: o[k] = lerp_ang(A[k], B[k], s)
+    s = sm(t)
+    o['w'] = A.get('w', 1.0) + (B.get('w', 1.0) - A.get('w', 1.0)) * s
+    o['lado'] = A.get('lado', 1) if s < .5 else B.get('lado', 1)
     return o
 
 def nombre(p): return p
