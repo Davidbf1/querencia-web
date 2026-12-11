@@ -27,6 +27,8 @@ PERSONAS = {
     'hugo': ('the same fit man in his thirties, fair skin, short blond hair, light stubble, friendly expression', 'yoga gym', 'his'),
     'kofi': ('the same fit man in his thirties, very dark brown skin, short black hair, short black beard, friendly expression', 'yoga gym', 'his'),
     'freya': ('the same fit woman in her thirties, fair skin with freckles, long red hair in a ponytail, friendly expression', 'yoga gym', 'her'),
+    # Lía rehecha (más natural, como el resto): va a videos/lia/ y la app la usa en lugar de la de siempre al terminar.
+    'lia': ('the same serene woman in her thirties, warm olive skin, long dark brown hair in a loose braid, calm face with gentle expression', 'yoga gym', 'her'),
 }
 ORDEN_PERSONAS = ['', 'awa', 'wei', 'hugo', 'kofi', 'freya']
 PERSONA = os.environ.get('PERSONA', '')
@@ -282,7 +284,8 @@ PESO = {'barra': ', holding a barbell', 'mancuernas': ', holding dumbbells', 'ba
 # Cara: ojos cerrados con calma en yoga y mirada baja en el gimnasio; los ojos abiertos dibujados daban «mal rollo».
 CORTO = {'': 'woman with a long dark braid down her back, olive skin', 'awa': 'african woman in her thirties, very dark brown skin, curly black hair tied up in a bun',
          'wei': 'adult east asian man in his thirties, masculine face, broad shoulders, short black hair', 'hugo': 'muscular adult man in his thirties, masculine face, short blond hair, blond stubble beard',
-         'kofi': 'muscular adult african man in his thirties, very dark brown skin, short black hair, short black beard', 'freya': 'woman in her thirties with bright red hair in a ponytail, freckles'}
+         'kofi': 'muscular adult african man in his thirties, very dark brown skin, short black hair, short black beard', 'freya': 'woman in her thirties with bright red hair in a ponytail, freckles',
+         'lia': 'woman in her thirties, warm olive skin, long dark brown hair in a loose braid'}
 ROPA = 'white yoga pants' if PERSONAS[PERSONA][2] == 'his' else 'white leggings'
 # Ropa y fondo con el estilo de la app: minimalista y algo futurista, en lavanda, rosa y morado.
 TOP = 'wearing a sleek fitted white long-sleeved top with thin lavender trim, '
@@ -817,6 +820,7 @@ if __name__ == '__main__':
         print(sum(1 for c in clips() if nombre(c) not in hechos and nombre(c) not in imposibles))
     elif sys.argv[1:2] == ['--siguiente']:
         # «tipo persona» de la siguiente fase (persona vacía = la de siempre), o «fin».
-        i = FASES.index((PERSONA, TIPO)); print(' '.join(FASES[i + 1][::-1]).strip() if i + 1 < len(FASES) else 'fin')
+        if PERSONA not in ORDEN_PERSONAS: print(f'yoga {PERSONA}' if TIPO != 'yoga' else 'fin')  # rehecha suelta: gym, yoga y fin
+        else: i = FASES.index((PERSONA, TIPO)); print(' '.join(FASES[i + 1][::-1]).strip() if i + 1 < len(FASES) else 'fin')
     elif sys.argv[1:2] == ['--lista']: print('\n'.join(nombre(c) for c in clips())); print(len(clips()), file=sys.stderr)
     else: main()
