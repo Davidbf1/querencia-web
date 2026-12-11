@@ -22,13 +22,18 @@ def en_banco(p):
     return q
 
 
+# Lo que se lleva en la mano (mancuernas, barra, agarres de máquina) no se dibuja: el modelo lo hacía aparecer y
+# desaparecer entre fotogramas. Los vídeos enseñan el movimiento con las manos vacías; lo fijo (banco, barra de
+# dominadas, paralelas, asiento, cajón) sí se dibuja, porque no se mueve y sale estable.
+EN_MANO = {'mancuernas', 'mancuerna-pecho', 'barra', 'pecho'}
+
+
 def tipo(nombre, poses, peso=None):
     t = MATERIAL_EXTRA.get(nombre)
-    if t: return t
-    if peso: return peso
-    for p in poses:
-        if isinstance(p, dict) and p.get('peso'): return p['peso']
-    return None
+    if not t and peso: t = peso
+    if not t:
+        t = next((p['peso'] for p in poses if isinstance(p, dict) and p.get('peso')), None)
+    return None if t in EN_MANO else t
 
 
 def fijos(t, ks):

@@ -279,7 +279,19 @@ YOGA = {
   'bebe-feliz': 'happy baby pose, lying on her back holding her feet, knees bent',
 }
 GYM_TXT = {k: k.replace('-', ' ') for k in GYM}
-PESO = {'barra': ', holding a barbell', 'mancuernas': ', holding dumbbells', 'barra-alta': ', hanging from a pull-up bar', 'pecho': ', using a gym machine'}
+PESO = {'barra-alta': ', hanging from a pull-up bar'}
+# Sin nada en las manos (ver material.EN_MANO): ni pesas ni máquinas, que aparecían y desaparecían. Solo el apoyo fijo.
+MANOS_VACIAS = ', empty hands closed in loose fists'
+SIN_PESAS = ', dumbbell, dumbbells, barbell, weights, weight plate, kettlebell, gym machine, cable machine, rope, handle, object in hands, holding an object'
+APOYO = {'aperturas': 'lying on a flat gym bench', 'curl-concentrado': 'sitting on a gym bench', 'curl-predicador': 'sitting on a gym bench',
+         'curl-fem': 'lying face down on a gym bench', 'ext-cuad': 'sitting on a gym bench', 'prensa': 'sitting on a gym bench',
+         'pec-deck': 'sitting on a gym bench', 'jalon': 'sitting on a gym bench', 'press-banca': 'lying on a flat gym bench',
+         'press-frances': 'lying on a flat gym bench', 'press-inclinado': 'lying on an incline gym bench', 'press-mancuernas': 'lying on a flat gym bench',
+         'pullover': 'lying on a flat gym bench', 'remo': 'one knee on a gym bench', 'remo-sentado': 'sitting on the floor, legs extended', 'rueda': 'kneeling on a yoga mat'}
+def equipo(ej, txt):
+    """El texto del material sin nada que se lleve en la mano."""
+    if not any(w in txt for w in ('dumbbell', 'barbell', 'machine', 'cable', 'handle', 'rope', 'wheel', 'band')): return txt
+    return APOYO.get(ej, '')
 # El texto va por trozos de 75 «tokens» (embeber) para que CLIP lo lea entero: ropa, postura y persona siempre iguales.
 # Cara: ojos cerrados con calma en yoga y mirada baja en el gimnasio; los ojos abiertos dibujados daban «mal rollo».
 CORTO = {'': 'woman with a long dark braid down her back, olive skin', 'awa': 'african woman in her thirties, very dark brown skin, curly black hair tied up in a bun',
@@ -574,18 +586,24 @@ def main():
             prompt = GYM_P.format(d=GYM_TXT[c[1]], w=PESO.get(peso, ''))
         hondo, neg, mat = None, NEG, None
         inf = calco.info(c[1]) if c[0] == 'gym' else None
+        # Agarrado a una barra fija o a las paralelas las manos no van vacías.
+        vacias = '' if c[0] != 'gym' or material.tipo(c[1], poses, peso) in ('barra-alta', 'barra-baja', 'paralelas') else MANOS_VACIAS
         if inf:
             try: _, poses, hondo = calco.preparar(det, prof, inf, N, S)
             except Exception as e: print('calco fallido', n, e, flush=True); continue
-            q, equipo_txt = calco.EJ[c[1]]
-            prompt = GYM_P.format(d=q.replace(' exercise', ''), w=(', ' + equipo_txt) if equipo_txt else '')
-            neg = NEG_CALCO
+            q, equipo_txt = calco.EJ[c[1]]; equipo_txt = equipo(c[1], equipo_txt)
+            prompt = GYM_P.format(d=q.replace(' exercise', ''), w=((', ' + equipo_txt) if equipo_txt else '') + vacias)
+            neg = NEG_CALCO + SIN_PESAS
         elif c[0] == 'gym':
             mat = material.imagenes(c[1], poses, S, puntos, peso)
             if mat:
-                q, desc_mat = calco.EJ[c[1]]
-                prompt = GYM_P.format(d=GYM_TXT[c[1]], w=(', ' + desc_mat) if desc_mat else PESO.get(peso, ''))
-                neg = NEG_CALCO
+                q, desc_mat = calco.EJ[c[1]]; desc_mat = equipo(c[1], desc_mat)
+                prompt = GYM_P.format(d=GYM_TXT[c[1]], w=((', ' + desc_mat) if desc_mat else PESO.get(peso, '')) + vacias)
+                neg = NEG_CALCO + SIN_PESAS
+            else:
+                apoyo = equipo(c[1], calco.EJ.get(c[1], ('', ''))[1])
+                prompt = GYM_P.format(d=GYM_TXT[c[1]], w=((', ' + apoyo) if apoyo else PESO.get(peso, '')) + vacias)
+                neg = (NEG_CALCO if apoyo else NEG) + SIN_PESAS
         if time.time() - t0 > presupuesto:
             print('sin tiempo: se deja para la próxima vez', n, flush=True); break
         imgs = [esqueleto(p, S) for p in poses]
