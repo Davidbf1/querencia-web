@@ -354,7 +354,7 @@ def desc(f): return YOGA.get(f.rstrip('~'), f.rstrip('~').replace('-', ' ')).rep
 # ---------- Revisión automática: ¿la persona dibujada está en la postura que toca? ----------
 UMBRAL = float(os.environ.get('UMBRAL', 0.13))  # distancia media de las articulaciones (en fracción de la imagen); calibrado: bien ≈ 0.02–0.07
 # Los fallidos se marcan con la versión del criterio: los que fallaron con el criterio anterior (más estricto) se vuelven a intentar.
-CRITERIO = 'v5'
+CRITERIO = 'v6'
 def leer_malos(f):
     return {l.split()[0] for l in open(f) if len(l.split()) > 1 and l.split()[1] == CRITERIO} if f and os.path.exists(f) else set()
 def articulaciones(det, img, S):
@@ -521,7 +521,7 @@ def main():
     adapter = MotionAdapter.from_pretrained('wangfuyun/AnimateLCM', torch_dtype=torch.float32)
     cn = ControlNetModel.from_pretrained('lllyasviel/control_v11p_sd15_openpose', torch_dtype=torch.float32)
     # Con vídeo real que calcar (calco.py), un segundo ControlNet de profundidad: la barra, las pesas o la máquina salen donde están.
-    import calco
+    import calco, revisar
     hay_calco = any(c[0] == 'gym' and calco.info(c[1]) for c in lista)
     import material
     hay_mat = any(c[0] == 'gym' for c in lista)
@@ -609,7 +609,7 @@ def main():
         imgs = [esqueleto(p, S) for p in poses]
         # Hasta tres intentos (otra semilla y más fuerza del esqueleto); cada uno se revisa con un detector de posturas.
         bueno, notas, mejor = None, [], None
-        for k, (semilla, fuerza) in enumerate([(1234 if c[0] != 'gym' else 4321, 1.0), (777, 1.25), (2024, 1.45)][int(os.environ.get('PRIMER', 0)):]):
+        for k, (semilla, fuerza) in enumerate([(1234 if c[0] != 'gym' else 4321, 1.0), (777, 1.25), (2024, 1.45), (99, 1.15)][int(os.environ.get('PRIMER', 0)):]):
             negro = [Image.new('RGB', (S, S), 'black')] * N
             cond, fz = [imgs], [fuerza]
             if hay_calco: cond.append(hondo or negro); fz.append(0.65 if hondo else 0.0)
@@ -628,7 +628,12 @@ def main():
             notas.append(round(nota, 3) if salto < 3 else f'corte{salto:.1f}')
             mov = movimiento(det, fr, poses, S)
             if nota <= UMBRAL and mov < 0.5: notas.append(f'quieto{mov:.2f}'); nota = 1.0
-            if nota <= UMBRAL and salto < 3: bueno = fr; break
+            if nota <= UMBRAL and salto < 3:
+                # Revisión fotograma a fotograma (revisar.py): ningún brazo, pierna u objeto aparece, desaparece ni salta.
+                esperado = {j: all(puntos(p, S)[j] is not None for p in poses) for j in revisar.ARTIC}
+                problemas = revisar.revisar(det, fr, S, esperado, con_boca=False)
+                if not problemas: bueno = fr; break
+                notas.append('/'.join(problemas)); nota = max(nota, UMBRAL + 0.01)
             if salto < 3 and (mejor is None or nota < mejor[0]): mejor = (nota, fr)
             if time.time() - t0 > presupuesto: break
         if bueno is None:
@@ -640,10 +645,29 @@ def main():
         ojos = 'closed eyes as two small calm curves'
         # En el recorte de la cara la referencia (cuerpo entero) estorbaría: se apaga mientras se retoca.
         if ip: v2v.set_ip_adapter_scale(0.0)
-        bueno, _, _ = retocar_caras(v2v, det, bueno, poses, S, CORTO[PERSONA] + ', ' + CARA_P.format(ojos=ojos) + 'watercolor illustration, soft ink outlines', semilla, ip=ip)
+        # La cara se retoca y se revisa la boca (cerrada, no caída ni torcida); si sale mal, otra semilla. Sin una boca buena no se publica.
+        base, cara_ok = bueno, None
+        for s2 in (semilla, semilla + 11, semilla + 23):
+            hecho, _, _ = retocar_caras(v2v, det, base, poses, S, CORTO[PERSONA] + ', ' + CARA_P.format(ojos=ojos) + 'watercolor illustration, soft ink outlines', s2, ip=ip)
+            mb, _ = revisar.boca(det, hecho, revisar.cuerpo(det, hecho, S), S)
+            if not mb: cara_ok = hecho; break
+            notas.append('/'.join(mb))
+        if cara_ok is None:
+            print('MAL', n, notas, flush=True)
+            with open(os.path.join(OUT, f'fallidos-{trozo}.txt'), 'a') as fh: fh.write(f'{n} {CRITERIO} {notas}\n')
+            if ip: pipe.set_ip_adapter_scale(IP_FUERZA)
+            continue
+        bueno = cara_ok
         if ip: pipe.set_ip_adapter_scale(IP_FUERZA)
         # Entre cada par de fotogramas reales, dos intermedios inventados por RIFE (red de interpolación): 14 → 42 por segundo.
         intermedios(bueno, os.path.join(OUT, n + '.mp4'), FPS * 3)
+        # Los intermedios también se revisan: ahí un brazo o un objeto puede «parpadear».
+        m2 = revisar.manchas(revisar.leer_mp4(os.path.join(OUT, n + '.mp4'), 1)[1])[0]
+        if m2:
+            os.remove(os.path.join(OUT, n + '.mp4')); notas.append('intermedios: ' + '/'.join(m2))
+            print('MAL', n, notas, flush=True)
+            with open(os.path.join(OUT, f'fallidos-{trozo}.txt'), 'a') as fh: fh.write(f'{n} {CRITERIO} {notas}\n')
+            continue
         print('ok', n, notas, flush=True)
 
 # ---------- Plan B: que ningún vídeo falte ----------
@@ -760,10 +784,10 @@ def laminas(trozo, trozos, solo=None):
         else:
             a = GYM[c[1]][0]
             if c[1] in material.BANCO: a = material.en_banco(a)
-            pose = a; prompt = GYM_P.format(d=GYM_TXT[c[1]], w=PESO.get(a.get('peso') or '', ''))
+            pose = a; prompt = GYM_P.format(d=GYM_TXT[c[1]], w=PESO.get(a.get('peso') or '', '') + ('' if material.tipo(c[1], [a], a.get('peso')) in ('barra-alta', 'barra-baja', 'paralelas') else MANOS_VACIAS))
         e = esqueleto(pose, S); mejor = None
         for k, (semilla, fuerza) in enumerate(semillas):
-            img = pipe(prompt=prompt, negative_prompt=NEG, image=e, width=S, height=S, num_inference_steps=8, guidance_scale=1.5,
+            img = pipe(prompt=prompt, negative_prompt=NEG + (SIN_PESAS if c[0] == 'gym' else ''), image=e, width=S, height=S, num_inference_steps=8, guidance_scale=1.5,
                        controlnet_conditioning_scale=fuerza, generator=torch.Generator().manual_seed(semilla), ip_adapter_image_embeds=ip).images[0]
             nota = parecido(det, img, pose, S)
             if mejor is None or nota < mejor[0]: mejor = (nota, img)
@@ -785,11 +809,14 @@ def plan_b(c, n, pipe, det, ip, S, OUT, material):
             a, b = GYM[c[1]]
             if c[1] in material.BANCO: a, b = material.en_banco(a), material.en_banco(b)
             claves = [mezcla(a, b, t) for t in (0, .5, 1)]
-            prompt = GYM_P.format(d=GYM_TXT[c[1]], w=PESO.get(a.get('peso') or b.get('peso') or '', ''))
+            peso = a.get('peso') or b.get('peso') or ''
+            vacias = '' if material.tipo(c[1], [a, b], peso) in ('barra-alta', 'barra-baja', 'paralelas') else MANOS_VACIAS
+            prompt = GYM_P.format(d=GYM_TXT[c[1]], w=PESO.get(peso, '') + vacias)
+        neg_b = NEG + SIN_PESAS if c[0] == 'gym' else NEG
         conds = [esqueleto(p, S) for p in claves]
         mejor = None
         for semilla, fuerza in [(1234, 1.0), (777, 1.2), (2024, 1.4), (55, 1.1)]:
-            K = [pipe(prompt=prompt, negative_prompt=NEG, image=e, width=S, height=S, num_inference_steps=6, guidance_scale=1.5,
+            K = [pipe(prompt=prompt, negative_prompt=neg_b, image=e, width=S, height=S, num_inference_steps=6, guidance_scale=1.5,
                       controlnet_conditioning_scale=fuerza, generator=torch.Generator().manual_seed(semilla), ip_adapter_image_embeds=ip).images[0] for e in conds]
             nota = max(parecido(det, k, p, S) for k, p in zip(K, claves))
             print(' ', n, semilla, round(nota, 3), flush=True)
@@ -801,6 +828,10 @@ def plan_b(c, n, pipe, det, ip, S, OUT, material):
         if c[0] == 'quieta': frames, fps = respirar(K[0], 56), FPS * 2  # 2 s
         elif c[0] == 'paso': frames, fps = fundido(K, 20), FPS * 3     # ~2 s
         else: frames, fps = fundido(K + K[-2::-1], 30), FPS * 3        # ida y vuelta, ~3 s
+        # La misma revisión fotograma a fotograma: el fundido entre claves distintas puede hacer «aparecer» un brazo o un objeto.
+        import revisar
+        problemas = revisar.revisar(det, frames[::3], S) + revisar.manchas(frames)[0]
+        if problemas: raise RuntimeError(f'plan B con fallos: {sorted(set(problemas))}')
         guardar_mp4(frames, os.path.join(OUT, n + '.mp4'), fps)
         print('ok (plan B)', n, round(mejor[0], 3), flush=True)
 
