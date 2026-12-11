@@ -293,7 +293,7 @@ FONDO = 'plain very light lavender background, simple flat wash, clean empty spa
 PRON = 'him' if PERSONAS[PERSONA][2] == 'his' else 'her'
 CARA = 'calm' if PERSONAS[PERSONA][2] == 'his' else 'beautiful calm'
 # Corto (cabe en un trozo de CLIP): lo primero, cuerpo entero y la postura; la cara sencilla y con los ojos cerrados.
-CARA_SIMPLE = 'simple minimalist face drawn with few clean lines, closed eyes as two small calm curves, tiny simple nose and mouth'
+CARA_SIMPLE = 'simple minimalist face drawn with few clean lines, closed eyes as two small calm curves, tiny nose, small soft closed-lip smile'
 YOGA_P = ('full body wide shot, {d}, ' + CORTO[PERSONA] + ', ' + TOP + ROPA + ', ' + CARA_SIMPLE + ', '
           'on a thin lavender yoga mat, ' + FONDO)
 GYM_P = ('full body wide shot, doing {d} exercise{w}, ' + CORTO[PERSONA] + ', ' + TOP +
@@ -387,9 +387,10 @@ def parecido(det, img, p, S):
 # Como el «detailer» de las imágenes, pero en vídeo: se recorta la cara de cada fotograma siguiendo la cabeza, se
 # vuelve a dibujar ampliada (AnimateDiff vídeo a vídeo, todos los fotogramas a la vez para que no parpadee) y se pega
 # con el borde difuminado.
-CARA_P = ('simple minimalist symmetrical face drawn with few clean ink lines, {ojos}, tiny simple nose and mouth, flat soft skin tone, ' )
+# Boca: una sonrisa suave y cerrada (con «tiny mouth» salían bocas caídas o torcidas).
+CARA_P = ('simple minimalist symmetrical face drawn with few clean ink lines, {ojos}, tiny nose, small soft closed-lip smile with corners slightly up, flat soft skin tone, ' )
 CARA_NEG = ('deformed face, distorted face, asymmetric eyes, crossed eyes, extra eyes, mole, blemish, skin marks, scar, '
-            'mustache, ugly, bad anatomy, blurry, photo')
+            'mustache, ugly, bad anatomy, blurry, photo, frown, sad face, downturned mouth, drooping mouth, crooked mouth, open mouth, teeth')
 def centros_cara(det, frames, poses, S):
     """Centro y tamaño de la cara en cada fotograma: lo detectado (nariz, ojos, orejas) o, si no, el esqueleto guía."""
     import numpy as np
