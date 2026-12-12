@@ -32,8 +32,7 @@ jobs:
         env: { HF_HUB_DISABLE_XET: '1', SALIDA: '${{ github.workspace }}/res/platos', REHACER: '1' }
         run: |
           if [ -n "${{ inputs.solo }}" ]; then
-            [ "${{ matrix.trozo }}" = 0 ] || exit 0
-            python .github/gen-videos/platos.py --solo ${{ inputs.solo }}
+            TROZO=${{ matrix.trozo }} NTROZOS=20 python .github/gen-videos/platos.py --solo ${{ inputs.solo }}
           else
             python .github/gen-videos/platos.py --trozo ${{ matrix.trozo }} 20
           fi

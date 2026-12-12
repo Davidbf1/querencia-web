@@ -12,6 +12,8 @@ HECHOS = os.environ.get('HECHOS', OUT)
 REHACER = os.environ.get('REHACER') == '1'
 if sys.argv[1:2] == ['--solo']:
     ids = set(sys.argv[2:]); lista = [(k, x) for k, x in enumerate(platos) if x['id'] in ids]
+    # Lista larga repartida entre varias máquinas: TROZO=i NTROZOS=n se queda con uno de cada n.
+    if os.environ.get('NTROZOS'): i, n = int(os.environ['TROZO']), int(os.environ['NTROZOS']); lista = [x for j, x in enumerate(lista) if j % n == i]
 elif sys.argv[1:2] == ['--trozo']:
     i, n = int(sys.argv[2]), int(sys.argv[3]); lista = [(k, x) for k, x in enumerate(platos) if k % n == i]
 else:
