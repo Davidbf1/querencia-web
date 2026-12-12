@@ -1,5 +1,6 @@
 gym-aperturas B RuntimeError('plan B sin calidad suficiente (0.261)')
 gym-aperturas v5 ['desaparece', 1.0, 'desaparece', 1.0]
+gym-arnold v6 [0.045, 'desaparece muñeca d/salta muñeca d/salta muñeca i/silueta cambia de golpe', 0.028, 'salta muñeca d/salta muñeca i', 0.035, 'salta muñeca d/salta muñeca i/silueta cambia de golpe']
 gym-bicicleta B RuntimeError('plan B sin calidad suficiente (0.347)')
 gym-bicicleta v5 ['desaparece', 1.0, 'desaparece', 1.0]
 gym-bird-dog B RuntimeError('plan B sin calidad suficiente (0.135)')
