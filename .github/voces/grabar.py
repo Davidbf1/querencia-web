@@ -3,9 +3,11 @@
 # Whisper comprueba cada frase: si no se entiende lo escrito o la duración es rara, se repite con otra semilla.
 import sys, os, json, re, hashlib, time, unicodedata, numpy as np, soundfile as sf, torch, librosa
 D = os.path.dirname(os.path.abspath(__file__)); voz, k, n = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
+REP = os.environ.get('TEXTOS') == 'repesca'
 MIN = float(os.environ.get('MINUTOS', '300')); T0 = time.time()
 sha = lambda t: hashlib.sha1(t.encode()).hexdigest()[:16]
 hechos = set(open('hechos.txt').read().split()) if os.path.exists('hechos.txt') else set()
+if REP: hechos = set()     # se vuelven a grabar aunque ya estén
 textos = [t for t in json.load(open(f'{D}/{os.environ.get("TEXTOS", "textos")}.json'))[int(os.environ.get('DESDE') or 0):] if sha(t) not in hechos][k::n]
 print(len(textos), 'frases', flush=True)
 if not textos: sys.exit()
@@ -31,17 +33,20 @@ def wer(a, b):
         p, d[0] = d[0], i
         for j, y in enumerate(b, 1): p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (x != y))
     return d[-1] / max(1, len(a))
+import difflib
+fon = lambda s: ''.join(norm(s)).replace('qu', 'k').replace('c', 'k').replace('v', 'b').replace('h', '').replace('z', 's').replace('ll', 'y')
+cer = lambda a, b: 1 - difflib.SequenceMatcher(None, fon(a), fon(b), autojunk=False).ratio()   # parecido de sonido: los nombres en inglés nunca salen escritos igual
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dicho import dicho
 def una(t):
     t = dicho(t)
     best = None
-    for i in range(5):
-        torch.manual_seed(1234 + i * 7919)
+    for i in range(12 if REP else 5):
+        torch.manual_seed((98765 if REP else 1234) + i * 7919)
         w = m.generate(t, language_id='es', exaggeration=EX, cfg_weight=CFG).squeeze(0).cpu().numpy()
         w, _ = librosa.effects.trim(w, top_db=40); dur, c = len(w) / SR, len(t)
         txt = ' '.join(s.text for s in wm.transcribe(librosa.resample(w, orig_sr=SR, target_sr=16000), language='es', beam_size=1)[0])
-        e = wer(t, dicho(txt)); mal = not (c / 32 <= dur <= c / 7 + 1.0)
+        e = min(wer(t, dicho(txt)), 2 * cer(t, dicho(txt))) if REP else wer(t, dicho(txt)); mal = not (c / 32 <= dur <= c / 7 + 1.0)
         if best is None or e + mal < best[0]: best = (e + mal, w, txt)
         if e <= 0.12 and not mal: break
     return best
