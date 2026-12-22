@@ -1,1 +1,364 @@
-{"gim":{},"yoga":{},"m":[],"n":[],"escenas":{}}
+{
+ "gim": {
+  "barra": [
+   "gim-barra-1",
+   "gim-barra-2"
+  ],
+  "mancuernas": [
+   "gim-mancuernas-1",
+   "gim-mancuernas-2"
+  ],
+  "maquinas": [
+   "gim-maquinas-1",
+   "gim-maquinas-2"
+  ],
+  "funcional": [
+   "gim-funcional-1",
+   "gim-funcional-2"
+  ],
+  "suelo": [
+   "gim-suelo-1",
+   "gim-suelo-2"
+  ],
+  "parque": [
+   "gim-parque-1",
+   "gim-parque-2"
+  ],
+  "casa": [
+   "gim-casa-1",
+   "gim-casa-2"
+  ]
+ },
+ "yoga": {
+  "lia": [
+   "calma-lia-1",
+   "calma-lia-2",
+   "yoga3-lia"
+  ],
+  "awa": [
+   "calma-awa-1",
+   "calma-awa-2",
+   "yoga3-awa"
+  ],
+  "kofi": [
+   "calma-kofi-1",
+   "calma-kofi-2",
+   "yoga3-kofi"
+  ],
+  "hugo": [
+   "calma-hugo-1",
+   "calma-hugo-2",
+   "yoga3-hugo"
+  ],
+  "wei": [
+   "calma-wei-1",
+   "calma-wei-2",
+   "yoga3-wei"
+  ],
+  "freya": [
+   "calma-freya-1",
+   "calma-freya-2",
+   "yoga3-freya"
+  ]
+ },
+ "m": [
+  "medi-1",
+  "medi-2",
+  "medi-3",
+  "medi-4",
+  "medi-5",
+  "medi-6"
+ ],
+ "n": [
+  "mind-1",
+  "mind-2",
+  "mind-3",
+  "mind-4",
+  "mind-5",
+  "mind-6"
+ ],
+ "escenas": {
+  "gim-barra-1": [
+   0.66
+  ],
+  "gim-barra-2": [
+   0.68
+  ],
+  "gim-mancuernas-1": [
+   0.7
+  ],
+  "gim-mancuernas-2": [
+   0.72
+  ],
+  "gim-maquinas-1": [
+   0.72
+  ],
+  "gim-maquinas-2": [
+   0.74
+  ],
+  "gim-funcional-1": [
+   0.75
+  ],
+  "gim-funcional-2": [
+   0.66
+  ],
+  "gim-suelo-1": [
+   0.74
+  ],
+  "gim-suelo-2": [
+   0.62
+  ],
+  "gim-parque-1": [
+   0.78
+  ],
+  "gim-parque-2": [
+   0.72
+  ],
+  "gim-casa-1": [
+   0.77
+  ],
+  "gim-casa-2": [
+   0.88
+  ],
+  "calma-lia-1": [
+   0.745,
+   [
+    170,
+    196,
+    172
+   ]
+  ],
+  "calma-lia-2": [
+   0.75,
+   [
+    196,
+    178,
+    222
+   ]
+  ],
+  "yoga3-lia": [
+   0.62,
+   [
+    240,
+    196,
+    176
+   ]
+  ],
+  "calma-awa-1": [
+   0.66,
+   [
+    196,
+    178,
+    222
+   ]
+  ],
+  "calma-awa-2": [
+   0.62,
+   [
+    168,
+    206,
+    200
+   ]
+  ],
+  "yoga3-awa": [
+   0.66,
+   [
+    240,
+    196,
+    176
+   ]
+  ],
+  "calma-kofi-1": [
+   0.66,
+   [
+    196,
+    178,
+    222
+   ]
+  ],
+  "calma-kofi-2": [
+   0.64,
+   [
+    228,
+    208,
+    178
+   ]
+  ],
+  "yoga3-kofi": [
+   0.74,
+   [
+    178,
+    190,
+    226
+   ]
+  ],
+  "calma-hugo-1": [
+   0.6,
+   [
+    178,
+    190,
+    226
+   ]
+  ],
+  "calma-hugo-2": [
+   0.63,
+   [
+    240,
+    196,
+    176
+   ]
+  ],
+  "yoga3-hugo": [
+   0.73,
+   [
+    228,
+    208,
+    178
+   ]
+  ],
+  "calma-wei-1": [
+   0.73,
+   [
+    240,
+    196,
+    176
+   ]
+  ],
+  "calma-wei-2": [
+   0.74,
+   [
+    170,
+    196,
+    172
+   ]
+  ],
+  "yoga3-wei": [
+   0.8,
+   [
+    196,
+    178,
+    222
+   ]
+  ],
+  "calma-freya-1": [
+   0.68,
+   [
+    170,
+    196,
+    172
+   ]
+  ],
+  "calma-freya-2": [
+   0.68,
+   [
+    178,
+    190,
+    226
+   ]
+  ],
+  "yoga3-freya": [
+   0.64,
+   [
+    168,
+    206,
+    200
+   ]
+  ],
+  "medi-1": [
+   0.7,
+   [
+    236,
+    190,
+    206
+   ]
+  ],
+  "medi-2": [
+   0.77,
+   [
+    178,
+    190,
+    226
+   ]
+  ],
+  "medi-3": [
+   0.55,
+   [
+    196,
+    178,
+    222
+   ]
+  ],
+  "medi-4": [
+   0.79,
+   [
+    236,
+    190,
+    206
+   ]
+  ],
+  "medi-5": [
+   0.68,
+   [
+    178,
+    190,
+    226
+   ]
+  ],
+  "medi-6": [
+   0.45,
+   [
+    240,
+    196,
+    176
+   ]
+  ],
+  "mind-1": [
+   0.45,
+   [
+    168,
+    206,
+    200
+   ]
+  ],
+  "mind-2": [
+   0.75,
+   [
+    170,
+    196,
+    172
+   ]
+  ],
+  "mind-3": [
+   0.66,
+   [
+    178,
+    190,
+    226
+   ]
+  ],
+  "mind-4": [
+   0.4,
+   [
+    196,
+    178,
+    222
+   ]
+  ],
+  "mind-5": [
+   0.73,
+   [
+    240,
+    196,
+    176
+   ]
+  ],
+  "mind-6": [
+   0.62,
+   [
+    236,
+    190,
+    206
+   ]
+  ]
+ }
+}

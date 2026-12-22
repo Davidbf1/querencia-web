@@ -70,7 +70,7 @@ def pinta(f,st,fondo):
     F=np.clip(papel-A*255,0,255)
     pie=M[int(.70*T):int(.86*T)]*np.linspace(.15,1,int(.86*T)-int(.70*T),dtype=np.float32)[:,None]   # lo que está cerca del suelo da sombra
     col=cv2.GaussianBlur(pie.max(0)[None],(0,0),sigmaX=20,sigmaY=.1)[0]
-    so=col[None]*np.exp(-((YY-SUE[st])/11)**2)*.62*(1+.12*N2)
+    so=col[None]*np.exp(-((YY-SUE[st])/(T*(.017 if st=='calma' else .021)))**2)*(.62 if st=='calma' else 1.05)*(1+.12*N2)
     halo=np.clip(cv2.GaussianBlur(M,(0,0),16)*1.5,0,1)[...,None]*.34                              # el fondo se aclara un poco alrededor
     B=fondo+(papel-fondo)*halo;B=B*(1-so[...,None]*np.array((.40,.46,.24),np.float32))
     return F*M[...,None]+B*(1-M[...,None])
@@ -95,7 +95,7 @@ def clip(ent,sal,st,fondo,n=None):
     for f in X:p.stdin.write(np.clip(pinta(f,st,fondo),0,255).astype(np.uint8).tobytes())
     p.stdin.close();p.wait()
 def fondo(f,linea=0,col=None,claro=.30):
-    b=cv2.cvtColor(cv2.imread(f),cv2.COLOR_BGR2RGB);k=int(len(b)*.04);b=b[k:-k,k:-k];    # sin el borde del papel
+    b=cv2.cvtColor(cv2.imread(f),cv2.COLOR_BGR2RGB);H=len(b);b=b[:int(H*.915),int(H*.0425):int(H*.9575)];linea=linea/.915    # sin la franja de abajo (a veces sale una falsa firma)
     b=cv2.resize(b,(T,T),interpolation=cv2.INTER_AREA).astype(np.float32)
     b=suelo_alto(b,linea)
     b=cv2.GaussianBlur(b,(0,0),1.1*T/720)      # un punto desenfocado: da profundidad y pesa menos
