@@ -1,0 +1,42 @@
+name: Grabar voces rápidas (Kokoro y Piper)
+# Las mismas frases que «Grabar voces», con las voces ligeras. Se guardan en la rama «voces-<voz>».
+on:
+  workflow_dispatch:
+    inputs:
+      voces: { description: 'Lista JSON de voces', required: true, default: '["brisa","alex","santi","sara","pablo","david","daniela","mateo"]' }
+permissions: { contents: write }
+jobs:
+  grabar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy: { fail-fast: false, matrix: { voz: '${{ fromJSON(inputs.voces) }}' } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Lo ya grabado
+        run: |
+          git fetch -q --depth 1 origin voces-${{ matrix.voz }} 2>/dev/null && git ls-tree --name-only FETCH_HEAD ${{ matrix.voz }}/ | grep '\.ogg$' | xargs -n1 basename | sed 's/\.ogg//' > hechos.txt || true
+          touch hechos.txt; wc -l hechos.txt
+      - name: Instalar
+        run: |
+          pip install -q num2words soundfile numpy
+          H=https://huggingface.co/rhasspy/piper-voices/resolve/main/es
+          case ${{ matrix.voz }} in
+            brisa|alex|santi) pip install -q kokoro-onnx; for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -sfLO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done;;
+            sara|pablo) V=es_ES/sharvard/medium/es_ES-sharvard-medium;;
+            david) V=es_ES/davefx/medium/es_ES-davefx-medium;;
+            daniela) V=es_AR/daniela/high/es_AR-daniela-high;;
+            mateo) V=es_MX/claude/high/es_MX-claude-high;;
+          esac
+          if [ -n "$V" ]; then pip install -q piper-tts; curl -sfLO $H/$V.onnx; curl -sfLO $H/$V.onnx.json; fi; ls -la *.onnx
+      - name: Grabar
+        run: |
+          for k in 0 1; do OMP_NUM_THREADS=2 python .github/voces/grabar_rapida.py ${{ matrix.voz }} $k 2 & P="$P $!"; done; for p in $P; do wait $p; done; ls res/${{ matrix.voz }} | wc -l
+      - name: Guardar en su rama
+        run: |
+          U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git init -q -b voces-${{ matrix.voz }} r && cd r && git config user.name "querencia-bot" && git config user.email "bot@users.noreply.github.com"
+          git fetch -q --depth 1 "$U" voces-${{ matrix.voz }} && git reset -q --hard FETCH_HEAD || true
+          cp -r ../res/. . && git add -A && git commit -qm "Frases de ${{ matrix.voz }}" && git push -q "$U" HEAD:voces-${{ matrix.voz }}
