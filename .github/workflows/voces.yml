@@ -1,0 +1,59 @@
+name: Grabar voces (Chatterbox)
+# Graba en paralelo las frases de .github/voces/textos.json y las deja en la rama «voces-frases» (<voz>/<sha1>.ogg + .json).
+# No publica nada en la web: los audios se montan y revisan después. Lo ya grabado se salta.
+on:
+  workflow_dispatch:
+    inputs:
+      voz: { description: 'luna (la incluida) o una con referencia sintética en .github/voces/ref', required: true, default: 'luna' }
+      solo: { description: 'Solo el trozo 0, para probar (si/no)', required: false, default: 'no' }
+permissions:
+  contents: write
+concurrency: { group: 'voces-${{ inputs.voz }}', cancel-in-progress: false }
+jobs:
+  grabar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        trozo: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - if: inputs.solo == 'si' && matrix.trozo != 0
+        run: echo "NADA=1" >> $GITHUB_ENV
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
+      - name: Lo ya grabado
+        run: |
+          git fetch -q --depth 1 origin voces-frases 2>/dev/null && git ls-tree --name-only FETCH_HEAD ${{ inputs.voz }}/ | grep '\.ogg$' | xargs -n1 basename | sed 's/\.ogg//' > hechos.txt || true
+          touch hechos.txt; wc -l hechos.txt; lscpu | grep 'Model name'
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: hf-chatterbox-1 }
+      - name: Instalar
+        if: env.NADA != '1'
+        run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts==0.1.4 faster-whisper==1.2.1 "setuptools<80"
+      - name: Grabar
+        if: env.NADA != '1'
+        run: python .github/voces/grabar.py ${{ inputs.voz }} ${{ matrix.trozo }} 20
+      - uses: actions/upload-artifact@v4
+        if: always() && env.NADA != '1'
+        with: { name: 'voz-${{ matrix.trozo }}', path: res, if-no-files-found: ignore, retention-days: 7 }
+  juntar:
+    needs: grabar
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: nuevo, pattern: 'voz-*', merge-multiple: true }
+      - name: Subir a la rama voces-frases
+        run: |
+          U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git init -q -b voces-frases r && cd r && git config user.name "querencia-bot" && git config user.email "bot@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch -q --depth 1 "$U" voces-frases && git reset -q --hard FETCH_HEAD || true
+            cp -r ../nuevo/. . && git add -A && git commit -qm "Frases de ${{ inputs.voz }}" || exit 0
+            git push -q "$U" HEAD:voces-frases && exit 0; sleep 5
+          done; exit 1
