@@ -1,0 +1,36 @@
+name: Repintar clips en acuarela
+# Repinta los clips dibujados sobre escenarios en acuarela y los deja en la rama «clips-acuarela» para revisarlos antes de publicar.
+on:
+  workflow_dispatch:
+    inputs:
+      filtro: { description: 'Solo las salidas que contengan este texto', required: false, default: '' }
+permissions: { contents: write }
+concurrency: { group: acuarela, cancel-in-progress: false }
+jobs:
+  pintar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix: { trozo: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "videos\n.github\n" }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q "numpy<2.4" opencv-python-headless && (command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg))
+      - run: python .github/acuarela/hace.py ${{ matrix.trozo }} 20 "$FILTRO"
+        env: { FILTRO: '${{ inputs.filtro }}' }
+      - uses: actions/upload-artifact@v4
+        with: { name: 'clips-${{ matrix.trozo }}', path: sal, retention-days: 7, compression-level: 0 }
+  juntar:
+    needs: pintar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: nuevo, pattern: 'clips-*', merge-multiple: true }
+      - run: |
+          U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          cd nuevo && find . -name '*.mp4' | wc -l && du -sh . && git init -q -b clips-acuarela && git config user.name querencia-bot && git config user.email bot@users.noreply.github.com
+          # por conjuntos, para que ningún envío sea demasiado grande
+          for d in */; do git add "$d" && git commit -qm "Clips en acuarela: $d" && git push -qf "$U" HEAD:clips-acuarela; done
