@@ -6,7 +6,7 @@ D = os.path.dirname(os.path.abspath(__file__)); voz, k, n = sys.argv[1], int(sys
 MIN = float(os.environ.get('MINUTOS', '300')); T0 = time.time()
 sha = lambda t: hashlib.sha1(t.encode()).hexdigest()[:16]
 hechos = set(open('hechos.txt').read().split()) if os.path.exists('hechos.txt') else set()
-textos = [t for t in json.load(open(f'{D}/{os.environ.get("TEXTOS", "textos")}.json')) if sha(t) not in hechos][k::n]
+textos = [t for t in json.load(open(f'{D}/{os.environ.get("TEXTOS", "textos")}.json'))[int(os.environ.get('DESDE') or 0):] if sha(t) not in hechos][k::n]
 print(len(textos), 'frases', flush=True)
 if not textos: sys.exit()
 torch.set_num_threads(os.cpu_count())

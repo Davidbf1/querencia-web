@@ -6,6 +6,7 @@ on:
     inputs:
       voz: { description: 'luna (la incluida) o una con referencia sintética en .github/voces/ref', required: true, default: 'luna' }
       textos: { description: 'Lista de frases: textos (guías) o videos (narraciones)', required: false, default: 'textos' }
+      desde: { description: 'Saltar las primeras N frases', required: false, default: '0' }
       solo: { description: 'Solo el trozo 0, para probar (si/no)', required: false, default: 'no' }
 permissions:
   contents: write
@@ -40,7 +41,7 @@ jobs:
           pip install -q --no-deps chatterbox-tts==0.1.4
       - name: Grabar
         if: env.NADA != '1'
-        env: { TEXTOS: '${{ inputs.textos }}' }
+        env: { TEXTOS: '${{ inputs.textos }}', DESDE: '${{ inputs.desde }}' }
         run: python .github/voces/grabar.py ${{ inputs.voz }} ${{ matrix.trozo }} 20
       - uses: actions/upload-artifact@v4
         if: always() && env.NADA != '1'
