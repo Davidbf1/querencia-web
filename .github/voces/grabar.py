@@ -31,14 +31,22 @@ def wer(a, b):
         p, d[0] = d[0], i
         for j, y in enumerate(b, 1): p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (x != y))
     return d[-1] / max(1, len(a))
+from num2words import num2words
+ROM = {'I': 'uno', 'II': 'dos', 'III': 'tres', 'IV': 'cuatro'}
+def dicho(t):
+    # Lo que se le da a la voz: cifras y números romanos con letras (la clave del archivo sigue siendo el texto original).
+    t = re.sub(r'\b(guerrero) (I{1,3})\b', lambda m: f'{m[1]} {ROM[m[2]]}', t, flags=re.I)
+    t = re.sub(r'(\d+)-(\d+)', r'\1 a \2', t).replace('×', ' por ').replace(' · ', ', ')
+    return re.sub(r'\d+', lambda m: num2words(int(m[0]), lang='es'), t)
 def una(t):
+    t = dicho(t)
     best = None
     for i in range(5):
         torch.manual_seed(1234 + i * 7919)
         w = m.generate(t, language_id='es', exaggeration=EX, cfg_weight=CFG).squeeze(0).cpu().numpy()
         w, _ = librosa.effects.trim(w, top_db=40); dur, c = len(w) / SR, len(t)
         txt = ' '.join(s.text for s in wm.transcribe(librosa.resample(w, orig_sr=SR, target_sr=16000), language='es', beam_size=1)[0])
-        e = wer(t, txt); mal = not (c / 32 <= dur <= c / 7 + 1.0)
+        e = wer(t, dicho(txt)); mal = not (c / 32 <= dur <= c / 7 + 1.0)
         if best is None or e + mal < best[0]: best = (e + mal, w, txt)
         if e <= 0.12 and not mal: break
     return best
