@@ -107,3 +107,15 @@ curl|front view, standing, elbows close to the waist|arms straight down, closed 
 curl-concentrado|side view, sitting on a bench, leaning forward, elbow on the inner thigh|forearm hanging down, closed fist|elbow bent, fist up near the shoulder
 curl-inclinado|side view, sitting leaning back|arms hanging down, closed fists|elbows bent, fists up at the shoulders
 curl-predicador|side view, standing, upper arms resting on a high padded support in front|forearms stretched down, closed fists|elbows bent, fists near the face
+talon-una|side view|standing on one leg, other knee bent, foot behind|on tiptoes on one leg, heel high, other knee bent
+prensa-una|side view, reclined on a leg press machine seat, one foot on the floor|one knee bent, foot up on the platform|one leg stretched, foot up on the platform
+superman-alterno|side view, lying face down on a mat, arms stretched forward|resting on the floor|one arm and the opposite leg lifted off the floor
+toques-hombro|side view, high plank on a mat, straight body|both hands on the floor|one hand on the floor, other hand touching the shoulder
+arrastre|side view, high plank on a mat, straight body|one hand on the floor, one closed fist ahead|one hand on the floor, one closed fist under the chest
+plancha-rodillas|side view, forearm plank on the knees on a mat|forearms and knees on the floor, straight back|forearms and knees on the floor, straight back
+plancha-pierna|side view, forearm plank on a mat|both feet on the floor|one straight leg lifted high
+press-declinado|side view, lying on back on a decline bench, head low, knees hooked|elbows bent, closed fists above the chest|arms stretched up, closed fists
+hollow|side view, lying on back on a mat, arms stretched overhead|shoulders and straight legs slightly lifted|shoulders and straight legs lifted
+toques-talon|side view, lying on back on a mat, knees bent, shoulders lifted|arms along the body|one hand reaching the heel
+colgado-recto|side view, hanging from a bar with straight arms|legs hanging down|both straight legs raised horizontally
+fondos-asistidos|side view, between parallel bars, knees on a padded platform|elbows bent, body low|arms straight, body high

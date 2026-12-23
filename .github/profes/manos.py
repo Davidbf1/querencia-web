@@ -8,7 +8,9 @@ COMO = {'rezo': 'two hands pressed together in prayer position, straight fingers
 def como(n):
     if '__' in n: a, b, t = *n.split('_', 2)[2].rsplit('_', 1)[0].split('__'), int(n.rsplit('_', 1)[1]); n = b if t >= 50 else a          # a medio camino, lo de la postura más cercana
     return next((c for c in ('vientre', 'rezo', 'pecho', 'arriba', 'rodillas', 'cuello', 'montana', 'tumbado') if c in n), 'rodillas' if 'sentado' in n else 'montana')
-def pide(piel, ropa, que): return f'3d animated feature film still, close-up of {que}, anatomically perfect hand, five fingers, {piel}, {ropa}, soft cinematic light, detailed render'
+def pide(piel, ropa, que):
+    bien = 'anatomically correct feet, ankles, heels and toes, no hands' if que == COMO['pies'] else 'anatomically perfect hand, five fingers'
+    return f'3d animated feature film still, close-up of {que}, {bien}, {piel}, {ropa}, soft cinematic light, detailed render'
 def cajas(k, T=1024, pies=False):
     """Un cuadro por mano; si están juntas, uno para las dos."""
     k = np.asarray(k, float) * [T / 480, T / 480, 1]; H = []
@@ -56,6 +58,7 @@ def repasa(p, e, im, k, juez, semillas=(1, 2, 3), desde=2, todas=None, hechas=No
             q = repinta(p, ep if pie else e, g, m, s, desde); q += cv2.GaussianBlur(g.astype(np.float32) - q, (0, 0), 160)         # misma luz que alrededor
             q = np.clip(q, 0, 255); C.append((0 if pie else juez(q.astype(np.uint8)), s, q))
             if todas is not None: todas.append((g, q, j, s))
+        if pie and j not in elige: notas.append((round(n0, 2), 0, 0)); continue                        # sin detector de pies: solo entra el intento elegido a ojo
         n, s, q = (0, 0, ya[3]) if ya else max(C, key=lambda c: c[0]); notas.append((round(n0, 2), round(n, 2), s))
         if ya: x, y = ya[:2]; z = im[y - r:y + r, x - r:x + r]
         elif hechas is not None: hechas.append((x, y, r, q, angulo(k, x, y)))

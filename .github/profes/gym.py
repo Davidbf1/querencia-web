@@ -77,6 +77,22 @@ for _o in G['bicicleta']: _c, _h = _o['cuello'], _o['cabeza']; _o['brazos'] = [[
 # banco declinado: piernas dobladas sobre un rodillo y empeines debajo del otro
 for _o in G['crunch-declinado']: _o['piernas'] = [[[134, 118], [156, 149]]]
 for _o in G['tijera']: _o['frente'] = True
+# variantes que hacen otra cosa que el ejercicio de su grupo (primer brazo o pierna: el del fondo; segundo: el de delante)
+G['talones'][1].update(cabeza=(101, 28), cuello=(101, 46), cadera=(100, 98), brazos=[[[97, 74], [99, 96]]], piernas=[[[99, 137], [103, 174]]])
+G['talon-una'] = [cambia(o, brazos=[[(112, o['cuello'][1] + 24), (126, o['cuello'][1] + 34)]], piernas=[[(106, o['cadera'][1] + 38), (84, o['cadera'][1] + 60)], o['piernas'][0]]) for o in G['talones']]
+G['prensa-una'] = [cambia(o, piernas=[[(112, 143), (114, 182)], o['piernas'][0]]) for o in G['prensa']]
+_a, _z = G['superman']; G['superman-alterno'] = [cambia(_a, brazos=_a['brazos'] * 2, piernas=_a['piernas'] * 2), p((162, 167), (146, 171), (96, 178), [[(156, 163), (182, 152)], [(150, 178), (176, 180)]], [[(60, 179), (22, 180)], [(60, 169), (22, 158)]])]
+_a = G['flexiones'][0]; _m2 = [(140, 156), (140, 182)]; G['toques-hombro'] = [cambia(_a, brazos=[_m2, _m2]), cambia(_a, brazos=[_m2, [(156, 150), (147, 134)]])]; G['arrastre'] = [cambia(_a, brazos=[_m2, [(142, 156), (148, 180)]]), cambia(_a, brazos=[_m2, [(126, 156), (120, 180)]])]
+G['plancha-rodillas'] = [p((156, 145), (140, 150), (98, y), G['plancha'][0]['brazos'], [[(66, 183), (32, 184)]]) for y in (164, 159)]
+_a = G['plancha'][0]; G['plancha-pierna'] = [cambia(_a, piernas=_a['piernas'] * 2), cambia(_a, piernas=[_a['piernas'][0], [(66, 150), (30, 138)]])]
+_a = G['crunch-declinado'][0]; G['press-declinado'] = [cambia(_a, brazos=[[(54 + a, 160 - b), (54 + c, 160 - d)]]) for a, b, c, d in ((24, 8, 17, 25), (13, 28, 15, 53))]
+G['hollow'] = [p((38, 160), (54, 166), (100, 178), [[(32, 154), (8, 146)]], [[(138, 168), (174, 156)]]), p((40, 156), (55, 163), (100, 178), [[(34, 148), (12, 137)]], [[(138, 165), (173, 150)]])]
+G['toques-talon'] = [p((46, 152), (60, 161), (100, 178), [[(82, 171), (104, 172)]] * 2, [[(128, 146), (138, 184)]]), p((48, 151), (62, 160), (100, 178), [[(80, 170), (100, 170)], [(88, 172), (114, 178)]], [[(128, 146), (138, 184)]])]
+G['colgado-recto'] = [G['colgado'][0], cambia(G['colgado'][1], piernas=[[(138, 111), (175, 114)]])]
+G['fondos-asistidos'] = [cambia(o, piernas=[[(102, o['cadera'][1] + 39), (64, o['cadera'][1] + 41)]]) for o in G['fondos']]
+for _o in G['pistol']: _o['brazos'] = [[(118, 90), (142, 94)]]                                                          # las manos no se mueven del respaldo de la silla
+for _n in ('remo', 'curl-concentrado'):                                                                                 # a una mano: la otra se apoya en la rodilla
+    for _o in G[_n]: _k = _o['piernas'][0][0]; _c = _o['cuello']; _o['brazos'] = [[((_c[0] + _k[0]) / 2 - 8, (_c[1] + _k[1]) / 2), (_k[0] + 5, _k[1] - 8)], _o['brazos'][-1]]
 for _n in G: G[_n] = [{**_o, 'n': _n} for _o in G[_n]]
 _O = {}
 for _l in open(f'{D}/gym.txt'):
@@ -142,10 +158,10 @@ def grupos():
     return [(q, l, v) for (q, l), v in out.items()]
 # ---------- anatomía: huesos con medidas humanas (altura 160 en el dibujo); de frente un hueso puede verse más corto, nunca más largo
 BRAZO, ANTE, MUSLO, PIERNA = 27.5, 25., 39., 38.
-APOYA = {'flexiones', 'flexiones-rodillas', 'flexiones-inclinadas', 'flexiones-declinadas', 'flexion-pared', 'pike', 'pica-alta', 'escaladores', 'escalador-suspension', 'suspension', 'oso', 'bird-dog', 'gato-vaca', 'patada-gluteo', 'fondos-suelo', 'fondos-banco', 'fondos-pies-altos', 'remo-invertido', 'remo-puerta'}      # manos quietas en el suelo, la silla o la barra
-CUELGA = {'dominada', 'colgado', 'fondos'}; CODO = {'plancha', 'plancha-lateral'}
-FONDO = {'face-pull', 'aperturas', 'aperturas-banco', 'pajaros', 'crunch', 'bicicleta', 'crunch-declinado', 'crunch-maquina', 'sentadilla-barra', 'frontal', 'buenos-dias', 'plancha', 'plancha-lateral', 'superman'}      # de perfil, pero con los codos hacia quien mira
-ESTIRA = {'elev-frontal', 'elev-lateral', 'circulos', 'sentadilla', 'pistol', 'peso-muerto', 'pullover-polea'}; RODILLA = {'flexiones-rodillas', 'rueda'}                     # brazos siempre rectos · rodillas en el suelo
+APOYA = {'flexiones', 'flexiones-rodillas', 'flexiones-inclinadas', 'flexiones-declinadas', 'flexion-pared', 'pike', 'pica-alta', 'escaladores', 'escalador-suspension', 'suspension', 'oso', 'bird-dog', 'gato-vaca', 'patada-gluteo', 'fondos-suelo', 'fondos-banco', 'fondos-pies-altos', 'remo-invertido', 'remo-puerta', 'toques-hombro', 'arrastre', 'pistol'}      # manos quietas en el suelo, la silla o la barra
+CUELGA = {'dominada', 'colgado', 'colgado-recto', 'fondos', 'fondos-asistidos'}; CODO = {'plancha', 'plancha-lateral', 'plancha-rodillas', 'plancha-pierna'}
+FONDO = {'face-pull', 'aperturas', 'aperturas-banco', 'pajaros', 'crunch', 'bicicleta', 'crunch-declinado', 'crunch-maquina', 'sentadilla-barra', 'frontal', 'buenos-dias', 'plancha', 'plancha-lateral', 'superman', 'superman-alterno'}      # de perfil, pero con los codos hacia quien mira
+ESTIRA = {'elev-frontal', 'elev-lateral', 'circulos', 'sentadilla', 'peso-muerto', 'pullover-polea'}; RODILLA = {'flexiones-rodillas', 'rueda'}                     # brazos siempre rectos · rodillas en el suelo
 def _rumbo(a, b): d = math.hypot(b[0] - a[0], b[1] - a[1]) or 1e-6; return (b[0] - a[0]) / d, (b[1] - a[1]) / d, d
 def _codo(h, c, m, a, b, plano):
     """La articulación de en medio con h y m fijos: huesos a y b enteros (de perfil) o lo más cerca posible de donde estaba (de frente)."""
@@ -201,6 +217,34 @@ def puntos(o, hombre):
         k[b] = [r[0][0] + d[0] * ab * 1. + e, r[0][1], 1.]; k[m] = [r[1][0] + d[0] * ab * .6 + e, r[1][1], 1.]
         a, b, m = E17[1][i]; r = pi[min(i, len(pi) - 1)]; k[a] = [h[0] + d[0] * ca * s + g, h[1] + d[1] * ca * s, 1.]; k[b] = [r[0][0] + g, r[0][1], 1.]; k[m] = [r[1][0] + g, r[1][1] - (3 if r[1][1] > 176 else 0), 1.]
     return anatomia(k, o['n'], f)
+# ---------- apoyos: dónde está el suelo y a qué altura queda cada articulación cuando se apoya en él
+SUELO = 189.4; PIE = {'plano': 7.5, 'arriba': 5., 'empeine': 5., 'puntas': 13.}; EMPEINE = {'bird-dog', 'gato-vaca', 'patada-gluteo', 'rueda', 'flexiones-rodillas', 'plancha-rodillas'}
+def pie(k, i, n, suelo=SUELO, z=1., margen=12.):
+    """Cómo toca el suelo este pie: planta plana, talón con la punta arriba, empeine, dedos (plancha) o puntillas. None: está en el aire."""
+    if n in CUELGA or n in ('hiperextension', 'prensa', 'hack') or k[i][1] < suelo - 22 * z: return None
+    if n in ('talones', 'talones-sentado', 'talon-una') and k[i][1] < suelo - 10.5 * z: return 'puntillas' if k[i][0] > k[i - 2][0] - 10 * z else None
+    ux, uy, _ = _rumbo(k[i - 2], k[i]); mx, my = k[0][0] - k[3][0], k[0][1] - k[3][1]; l = math.hypot(mx, my) or 1; mx /= l; my /= l
+    t = 'plano' if uy > .5 else 'arriba' if my < -.5 or (my < .5 and ux * mx > 0) else 'empeine' if n in EMPEINE else 'puntas'
+    return t if k[i][1] > suelo - (PIE[t] + margen) * z else None
+def apoya(k, ej):
+    """Lo que está casi en el suelo se apoya de verdad en él; nada lo atraviesa."""
+    n = EJ[ej][0]; f = postura(ej)[0].get('frente')
+    if n in CUELGA: return k
+    def baja(i, h, m=7.):
+        if k[i][1] > SUELO - h - m: k[i][1] = SUELO - h
+    for i in (15, 16):
+        t = 'plano' if f and k[i][1] > 176 else None if f else pie(k, i, n, margen=8.)
+        if t in PIE: baja(i, PIE[t], 9.)
+    if f: return k
+    for i in (13, 14): baja(i, 6.5)
+    for i in (5, 6, 11, 12): baja(i, 10.)
+    for i in (7, 8): baja(i, 5., 5.)
+    if not material(ej) or n in APOYA or n == 'rueda':
+        for i in (9, 10): baja(i, 9. if material(ej) == 'rueda' else 4.5)
+    c = sum(k[i][1] for i in (0, 1, 3)) / 3; d = SUELO - 11.5 - c
+    if d < 7:
+        for i in range(5): k[i][1] += d
+    return k
 def _gira(a, b, t):
     """A medio camino: el tronco en línea recta; brazos y piernas giran, así no encogen."""
     k = [[a[i][0] * (1 - t) + b[i][0] * t, a[i][1] * (1 - t) + b[i][1] * t, min(a[i][2], b[i][2])] for i in range(17)]
@@ -225,10 +269,10 @@ def fondo(ej):
 def esqueleto(ej, t, hombre, lado=480):
     """Las articulaciones del ejercicio en el momento t (0 a 100), centradas en el lienzo con el mismo encuadre para todo el movimiento."""
     A, B = (puntos(o, hombre) for o in postura(ej)); T = [q for k in (A, B) for q in k if q[2]]; x0, x1, y0, y1 = min(q[0] for q in T), max(q[0] for q in T), min(q[1] for q in T), max(q[1] for q in T)
-    z = min(2.25, 340 / max(1, y1 - y0), 372 / max(1, x1 - x0)); cx = (x0 + x1) / 2; s = lado * .86; k = A if t == 0 else B if t == 100 else _gira(A, B, t / 100)
+    z = min(2.25, 340 / max(1, y1 - y0), 372 / max(1, x1 - x0)); cx = (x0 + x1) / 2; s = lado * .86; A, B = apoya(A, ej), apoya(B, ej); k = A if t == 0 else B if t == 100 else _gira(A, B, t / 100)
     if 0 < t < 100:                                                                                                  # nada atraviesa el suelo a medio camino
         for (a, b, m), l1, l2 in [(c, BRAZO, ANTE) for c in E17[0]] + [(c, MUSLO, PIERNA) for c in E17[1]]:
-            if k[m][1] > 183: k[m][1] = 182; k[b][0], k[b][1] = _codo(k[a], k[b], k[m], l1, l2, False)
+            if k[m][1] > 185: k[m][1] = 184.9; k[b][0], k[b][1] = _codo(k[a], k[b], k[m], l1, l2, False)
             k[b][1] = min(k[b][1], 183)
     D = fondo(ej)
     for i in D:

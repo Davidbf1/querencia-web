@@ -21,19 +21,28 @@ def maniqui(k,ej,f=None):
     c=P[:5][k[:5,2]>0].mean(0);ho=(P[5]+P[6])/2;ca=(P[11]+P[12])/2
     if f: cv2.fillConvexPoly(a,np.array([I(P[i]) for i in(5,6,12,11)]),1,cv2.LINE_AA);tramo(P[5],P[6],.12,.12);tramo(P[11],P[12],.16,.16)
     tramo(ho,ca,.2,.2);tramo(c,ho,.11,.12);cv2.circle(a,I(c),int(.115*e),1,-1,cv2.LINE_AA)
-    for A,B,C in((5,7,9),(6,8,10)): tramo(P[A],P[B],.1,.08);tramo(P[B],P[C],.08,.06);u=P[C]-P[B];u/=max(1,np.hypot(*u));cz=gym.EJ[ej][0] in('crunch','bicicleta','crunch-declinado','hiperextension') and np.hypot(*(c-P[C]))<.24*e;tramo(P[C],P[C]*.6+c*.4,.06,.05) if cz else tramo(P[C],P[C]+(np.array([.13,.03]) if gym.EJ[ej][0] in gym.APOYA-{'flexion-pared','remo-invertido','remo-puerta','fondos-banco','fondos-pies-altos','fondos-suelo'} else u*.12)*e,.065,.045)
+    for A,B,C in((5,7,9),(6,8,10)): tramo(P[A],P[B],.1,.08);tramo(P[B],P[C],.08,.06);u=P[C]-P[B];u/=max(1,np.hypot(*u));cz=gym.EJ[ej][0] in('crunch','bicicleta','crunch-declinado','hiperextension') and np.hypot(*(c-P[C]))<.24*e;tramo(P[C],P[C]*.6+c*.4,.06,.05) if cz else tramo(P[C],P[C]+(np.array([.13,.014]) if gym.EJ[ej][0] in gym.APOYA-{'flexion-pared','remo-invertido','remo-puerta','fondos-banco','fondos-pies-altos','fondos-suelo'} else u*.12)*e,.065,.045)
     mira=P[0]-P[3] if k[3,2]>0 else np.array([1.,0]);tr=ho-ca;n=gym.EJ[ej][0]
     for A,B,C in((11,13,15),(12,14,16)):
         tramo(P[A],P[B],.17,.12);tramo(P[B],P[C],.12,.075);u=P[C]-P[B];u/=max(1,np.hypot(*u));v=np.array([-u[1],u[0]])
         # la punta del pie va hacia donde mira la rodilla: el lado contrario al que se dobla; con la pierna recta, hacia donde se pliega la cadera
         rod=P[B]-(P[A]+P[C])/2;mu=(P[B]-P[A])/max(1,np.hypot(*(P[B]-P[A])));ref=rod if np.hypot(*rod)>.045*e else tr if abs(mu@tr)/np.hypot(*tr)<.93 else mira
         v=v if v@ref>0 else -v
-        le=.04*e if C==15 and 15 in gym.fondo(ej) else 0;so=piso(ej)-le-P[C][1]
-        if f: tramo(P[C],P[C]+u*.05*e,.08,.08)
-        elif n in('talones','talones-sentado') and so>.13*e: tramo(P[C]+u*.02*e,np.array([P[C][0]+.13*e,piso(ej)-le-(.03 if n=='talones' else .09)*e]),.075,.05)
+        t=gym.pie(P,C,n,piso(ej),e*.0104,16.) if not f else 'frente' if P[C][1]>piso(ej)-.2*e else None;s_=1. if v[0]>0 else -1.;x,y=P[C];F=y+gym.PIE.get(t,7.5)*.0104*e;D=lambda *q:[tramo(np.array(q[i][:2])*[1,1],np.array(q[i+1][:2]),q[i][2],q[i+1][2]) for i in range(len(q)-1)]
+        if t=='frente': b=1. if C==15 else -1.;D((x,y,.08),(x+b*.02*e,F-.05*e,.1),(x+b*.03*e,F-.045*e,.09))
+        elif t=='plano': D((x,y,.075),(x-s_*.015*e,F-.045*e,.085),(x-s_*.035*e,F-.04*e,.08));D((x-s_*.035*e,F-.04*e,.08),(x+s_*.15*e,F-.03*e,.055))
+        elif t=='empeine': d=1. if u[0]>0 else -1.;D((x,y,.08),(x+d*.17*e,F-.027*e,.05))
+        elif t=='puntas': d=1. if u[0]>0 else -1.;D((x+d*.03*e,y,.08),(x+d*.03*e,F-.035*e,.07),(x-d*.03*e,F-.027*e,.05))
+        elif t=='puntillas': F=piso(ej)-(.04*e if C==15 and 15 in gym.fondo(ej) else 0);D((x,y,.08),(x+.1*e,F-.035*e,.065),(x+.16*e,F-.027*e,.05))
+        elif f: tramo(P[C],P[C]+u*.05*e,.08,.08)
         elif n=='bulgara' and P[C][1]<P[B][1]: tramo(P[C],P[C]+np.array([-.17,.02])*e,.075,.05)          # empeine apoyado
         else: tramo(P[C]+u*.035*e,P[C]+u*.045*e+v*.15*e,.08,.05)
     return a
+def sombra(k, ej, a=None):
+    """Cuánto oscurece la persona el suelo (1024×1024×1, multiplica): marcada donde apoya, suave alrededor. Sin ella parece que flota."""
+    e = ppm(ej); F = piso(ej); a = maniqui(k, ej) if a is None else a; h = a > .5; hay = h.any(0); bajo = L - 1 - np.argmax(h[::-1], 0); g = np.clip((F - bajo) / e, 0, 9); y = np.arange(L, dtype=np.float32)[:, None]
+    fila = lambda v, b: cv2.GaussianBlur(v.astype(np.float32)[None], (0, 0), b * e)[0][None]
+    c = fila(np.where(hay, np.exp(-g / .035), 0), .018) * np.exp(-((y - F + .004 * e) / (.028 * e)) ** 2); m = fila(np.where(hay, np.exp(-g / .8), 0), .07) * np.exp(-((y - F) / (.075 * e)) ** 2); return (1 - np.clip(.5 * c + .42 * m, 0, .8))[..., None]
 def hueco(k, ej):
     """Dónde se puede pintar a la persona (128×128): el muñeco con el sitio justo para la ropa y el pelo. Así pies y manos solo caben donde deben."""
     e = ppm(ej); a = maniqui(k, ej); k = np.array(k, float); c = k[:5][k[:5, 2] > 0].mean(0)[:2] * E; cv2.circle(a, (int(c[0]), int(c[1] - .02 * e)), int(.17 * e), 1, -1)
@@ -45,7 +54,7 @@ def ppm(ej):
     """Cuántos píxeles (de 1024) mide un metro en este ejercicio."""
     A, B = (gym.puntos(o, True) for o in gym.postura(ej)); T = [q for k in (A, B) for q in k if q[2]]; x = [q[0] for q in T]; y = [q[1] for q in T]
     return min(2.25, 340 / max(1, max(y) - min(y)), 372 / max(1, max(x) - min(x))) * 100 / 1.04 * E
-def piso(ej): return (.86 * 480) * E + .075 * ppm(ej)                                       # el suelo queda bajo la planta del pie, no en el tobillo
+def piso(ej): return (.86 * 480) * E + (.0457 + .1 * (gym.EJ[ej][0] in gym.CUELGA)) * ppm(ej)                                       # el suelo queda bajo la planta del pie, no en el tobillo
 class Lienzo:
     """Capa transparente donde se va colocando el material de un fotograma."""
     def __init__(s): s.c = np.zeros((L, L, 4), np.float32)
@@ -61,19 +70,23 @@ class Lienzo:
         t = np.linspace(0, 1, 40)[:, None]; P = np.array(a) * (1 - t) + np.array(b) * t; P[:, 1] += (4 * t * (1 - t))[:, 0] * cuelga; z = np.zeros((L, L), np.uint8); P = (P * 16).astype(np.int32)
         cv2.polylines(z, [P], False, 255, max(1, int(round(g))), cv2.LINE_AA, 4); al = z.astype(np.float32)[..., None] / 255; z2 = np.zeros((L, L), np.uint8); cv2.polylines(z2, [P - [int(g * 4), int(g * 4)]], False, 255, max(1, int(g * .3)), cv2.LINE_AA, 4)
         col = np.array(color, np.float32) * (1 + .5 * z2[..., None].astype(np.float32) / 255); w = np.concatenate([np.clip(col, 0, 255) * al, al], 2); s.c = w + s.c * (1 - al)
+BASE = {'prensa-una': 'prensa', 'colgado-recto': 'colgado', 'press-declinado': 'crunch-declinado', 'fondos-asistidos': 'fondos'}; UNA = {'curl-concentrado', 'remo', 'arrastre'}      # misma máquina que… · a una sola mano
+def _una(k, ej):
+    if gym.EJ[ej][0] == 'prensa-una': k[[13, 15]] = k[[14, 16]]                                              # la plataforma sigue a la pierna que empuja
+    return k
 def coloca(ej, k, solo_fijo=False):
     """(capa de detrás, capa de las manos, puntos donde los dedos tapan el mango) para unas articulaciones en 480."""
-    k = np.array(k, float)[:, :2] * E; e = ppm(ej); n = gym.EJ[ej][0]; mat = gym.material(ej); f = bool(gym.G[n][0].get('frente')); tr, de = Lienzo(), Lienzo(); H, F = [], []
+    k = _una(np.array(k, float)[:, :2] * E, ej); e = ppm(ej); n = gym.EJ[ej][0]; f = bool(gym.G[n][0].get('frente')); una = n in UNA; n = BASE.get(n, n); mat = gym.material(ej); tr, de = Lienzo(), Lienzo(); H, F = [], []
     for c, m in ((7, 9), (8, 10)): u = k[m] - k[c]; u = u / max(1, np.hypot(*u)); F.append(u); H.append(k[m] + u * .085 * e)
     def barra(q, f_): at.lejos('barra-perfil', q, f_, .02); z = Lienzo(); z.pon('barra-perfil', q, f_); de.c = z.c * (np.arange(L)[None, :, None] <= q[0] + .02 * f_)
-    at = Lienzo(); H = np.array(H); mid = H.mean(0); suelo = piso(ej); H[:, 1] = np.minimum(H[:, 1], suelo - .055 * e) if mat == 'mancuerna' else H[:, 1]; dedos = [tuple(h) for h in H]; ac, banda = (150, 156, 168), (214, 92, 70)
+    at = Lienzo(); H = np.array(H)[1:] if una else np.array(H); F = F[1:] if una else F; mid = H.mean(0); suelo = piso(ej); H[:, 1] = np.minimum(H[:, 1], suelo - .055 * e) if mat == 'mancuerna' else H[:, 1]; dedos = [tuple(h) for h in H]; ac, banda = (150, 156, 168), (214, 92, 70)
     def espalda(q, bajo, fuera, f_):
         a, b = (k[5] + k[6]) / 2, (k[11] + k[12]) / 2; u = (b - a) / np.hypot(*(b - a)); v = np.array([-u[1], u[0]]); v = v if v[0] < 0 or v[1] < -.8 else -v; de.pon(q, a + u * bajo * e + v * fuera * e, f_, math.degrees(math.atan2(-u[0], u[1])))
     if mat in ('mancuerna', 'botella', 'botella-una', 'mochilas'):
-        ac_ = de; dedos = dedos if f else dedos[1:]
+        ac_ = de; dedos = dedos if f or una else dedos[1:]
         for i, h in enumerate(H):
             if i and mat == 'botella-una': dedos = dedos[:1]; break
-            de = at if not f and i == 0 else ac_                                     # la del brazo de allá asoma por detrás del cuerpo
+            de = at if not f and i == 0 and not una else ac_                                     # la del brazo de allá asoma por detrás del cuerpo
             u = F[i]; lat = abs(u[0]); ang = math.degrees(math.atan2(u[1], u[0])) - 90; ang = (ang + 90) % 180 - 90
             if mat == 'mancuerna': j = min(5, max(0, int(round((.2 + lat * 1.1) / 1.3 * 5)))) if f else 3; de.pon(f'mancuerna-{j}', h, e, ang if lat < .75 else 0, espejo=bool(i) and f)
             elif mat == 'botella': de.pon('botella', h, e, ang if lat < .75 else 0)
@@ -140,6 +153,8 @@ def coloca(ej, k, solo_fijo=False):
     if ej == 'elevacion-de-talones-en-maquina': ho = (k[5] + k[6]) / 2; at.linea([gym.esqueleto(ej, 0, True)[11][0] * E - .5 * e, ho[1] + .05 * e], ho + [0, -.05 * e], .045 * e, gr); de.pon('rodillo', ho + [0, -.07 * e], e)
     if n in ('suspension', 'escalador-suspension'):
         for q in (k[15], k[16]): de.linea(q + [-.02 * e, -.02 * e], [(gym.esqueleto(ej, 0, True)[15][0]) * E, suelo - 2.2 * e], .022 * e, (40, 42, 50)); de.pon('asa', q + [0, .05 * e], e * 1.1, 180)
+    if ej == 'fondos-en-maquina-asistida': c = [(ro[0] + ti[0]) / 2, ro[1] + .1 * e]; at.linea(c, [c[0], suelo], .06 * e, gr); at.pon('asiento', c, e, sx=1.1)
+    if n == 'abductores': [de.pon('rodillo', k[i] + [d * .1 * e, 0], e * 1.1, 90) for i, d in ((13, 1), (14, -1))]
     if n == 'pec-deck': [de.pon('rodillo', h + [0, .02 * e], e * 1.1, 90) for h in H]
     if n in ('ext-cuad', 'femoral-sentado', 'curl-fem', 'prensa', 'suspension', 'escalador-suspension'): dedos = [tuple(q) for q in (k[15], k[16])] if n != 'prensa' else []
     return tr.c, de.c, at.c, dedos, e
@@ -148,7 +163,7 @@ def PU(ej):
     q = max(gym.esqueleto(ej, t, True)[9][0] for t in (0, 100)) * E; return q + dict(zip(('ext-polea', 'pallof', 'patada-polea', 'face-pull'), (.33, .26, .24, .5))).get(gym.EJ[ej][0], .4) * ppm(ej)
 def fijo(ej, k):
     """Lo que no se mueve en todo el ejercicio (bancos, barras, máquinas): entra en el gimnasio antes de pintar a la persona. Se coloca con la primera postura."""
-    k = np.array(k, float)[:, :2] * E; e = ppm(ej); n = gym.EJ[ej][0]; casa = gym.EJ[ej][2] == 'casa'; s = Lienzo(); Y = piso(ej); f = bool(gym.G[n][0].get('frente')); pie = (34, 35, 41)
+    k = _una(np.array(k, float)[:, :2] * E, ej); e = ppm(ej); n = gym.EJ[ej][0]; casa = gym.EJ[ej][2] == 'casa'; s = Lienzo(); Y = piso(ej); f = bool(gym.G[n][0].get('frente')); n = BASE.get(n, n); pie = (34, 35, 41)
     ho, ca, ma, ti, ro = ((k[a] + k[a + 1]) / 2 for a in (5, 11, 9, 15, 13)); tr, de, *_ = coloca(ej, k / E, True); poste = lambda x, y0, y1: s.linea([x, y0], [x, y1], .05 * e, pie)
     def cojin(a, b, sep, pieza='cojin', largo=.8, extra=0.):
         """Una colchoneta por debajo (o por detrás) del tramo a→b, separada lo que abulta el cuerpo."""
@@ -156,6 +171,13 @@ def fijo(ej, k):
     def silla(x, y, espejo=False): s.pon('silla', [x, Y], e, espejo=espejo, sy=(Y - y) / (.485 * e))      # y: donde se apoya el cuerpo (10 cm bajo la cadera, 4 bajo la muñeca, 7 bajo el tobillo)
     def banco(x, y, **o): s.pon('banco', [x, Y], e, sy=(Y - y) / (.485 * e), **o)
     def asiento(x, y): poste(x, y, Y); s.linea([x - .22 * e, Y], [x + .22 * e, Y], .05 * e, pie); s.pon('asiento', [x, y], e)
+    if 'mat' in gym.TX.get(n, [''])[0].replace(',', ' ').split():                                              # esterilla: todo lo de suelo va encima
+        A = np.maximum(*(maniqui(gym.esqueleto(ej, t, True), ej) for t in (0, 100))); xs = np.where(A[int(Y - .5 * e):].max(0) > .5)[0]; x0, x1 = max(-60, xs.min() - .1 * e), min(L + 60, xs.max() + .1 * e); q = np.array([[x0 + .07 * e, Y - .13 * e], [x1 + .07 * e, Y - .13 * e], [x1, Y + .07 * e], [x0, Y + .07 * e]])
+        for d, c in ((.02 * e, (44, 62, 74)), (0, (78, 112, 126))): z = np.zeros((L, L), np.float32); cv2.fillConvexPoly(z, np.round(q + [0, d]).astype(np.int32), 1, cv2.LINE_AA); s.c = np.concatenate([np.array(c, np.float32) * z[..., None], z[..., None]], 2) + s.c * (1 - z[..., None])
+    if n == 'pistol': s.pon('silla', [ma[0] + .2 * e, Y - .05 * e], e, espejo=True, sy=(Y - .05 * e - ma[1] - .03 * e) / (.95 * e))
+    if ej == 'press-en-smith':
+        for d in (-1, 1): poste(L / 2 + d * .4 * e, Y - 2.35 * e, Y); s.linea([L / 2 + d * .4 * e - .16 * e, Y], [L / 2 + d * .4 * e + .16 * e, Y], .06 * e, pie)
+        s.linea([L / 2 - .4 * e, Y - 2.33 * e], [L / 2 + .4 * e, Y - 2.33 * e], .05 * e, pie)
     if n.endswith('-banco') and n != 'fondos-banco' or n == 'curl-fem':
         iz = ho[0] < ca[0]; y = max(ho[1], ca[1]) + .1 * e; banco((ho[0] + ro[0]) / 2 + .1 * e if n == 'curl-fem' else ca[0] + (-.6 if iz else .6) * e, y, espejo=not iz, sx=1.04)
         if n == 'curl-fem': q = ro + [-.02 * e, .13 * e]; s.linea(q, [q[0] + .3 * e, q[1] + .04 * e], .05 * e, pie)
@@ -174,11 +196,11 @@ def fijo(ej, k):
         else: asiento(ca[0], ca[1] + .13 * e)
     elif n in ('talones-sentado', 'curl-concentrado'):
         silla(ca[0] - .03 * e, ca[1] + .1 * e, True) if casa else banco(ca[0] - .3 * e, ca[1] + .1 * e)
-        if n == 'talones-sentado': s.pon('cajon', [ti[0] + .13 * e, Y], e, sx=.42, sy=.13)
     elif n == 'hiperextension': c = ca + [-.02 * e, .16 * e]; poste(c[0] - .02 * e, c[1], Y); s.linea([ti[0] - .1 * e, Y], [c[0] + .3 * e, Y], .05 * e, pie); s.linea([ti[0] - .02 * e, ti[1] + .05 * e], [c[0], c[1] + .1 * e], .045 * e, pie); s.pon('asiento', c, e, -40); s.pon('rodillo', ti + [-.02 * e, -.13 * e], e)
     elif n == 'crunch-declinado':
         u = (ca - ho) / np.hypot(*(ca - ho)); v = np.array([-u[1], u[0]]); b, c = ho - u * .32 * e, ca + u * .1 * e; w = ro + [-.01 * e, .13 * e]; pata = c[0] + .06 * e
         s.linea(c + v * .16 * e, w, .05 * e, pie); poste(pata, (c + v * .16 * e)[1], Y); s.linea(b + v * .16 * e, [(b + v * .16 * e)[0], Y], .05 * e, pie); s.linea([b[0] - .1 * e, Y], [ti[0] + .1 * e, Y], .05 * e, pie); s.linea(w, ti + [.1 * e, -.09 * e], .04 * e, pie); cojin(b, c, .15); s.pon('rodillo', w, e); s.pon('rodillo', ti + [.1 * e, -.09 * e], e)
+    elif n == 'curl-predicador' and casa: c = (k[7] + k[8]) / 2; s.pon('mesa', [c[0] + .42 * e, Y], e, sx=.62, sy=(Y - c[1] - .05 * e) / (.97 * e))
     elif n == 'curl-predicador': c = (k[7] + k[5]) / 2 + [.02 * e, .13 * e]; poste(c[0] + .02 * e, c[1], Y); s.linea([c[0] - .3 * e, Y], [c[0] + .3 * e, Y], .05 * e, pie); s.pon('cojin', c + [.04 * e, .03 * e], e, 40, sx=.6)
     elif n in ('dominada', 'colgado'): h = Y - (min(k[9][1], k[10][1]) - .03 * e); s.pon('dominadas-frente' if f else 'dominadas-perfil', [L / 2 if f else ma[0], Y], e, sy=h / (2.2 * e), sx=1.05)
     elif n == 'fondos':
@@ -206,7 +228,7 @@ def fijo(ej, k):
     elif n in ('suspension', 'escalador-suspension'): x = ti[0] - .05 * e; poste(x - .5 * e, Y - 2.2 * e, Y); s.linea([x - .75 * e, Y], [x - .1 * e, Y], .05 * e, pie); s.linea([x - .52 * e, Y - 2.2 * e], [x + .05 * e, Y - 2.2 * e], .05 * e, pie)
     if np.any(tr[..., 3]): s.c = s.c + tr * (1 - s.c[..., 3:])
     return s.c
-def lleva(ej): return bool(gym.material(ej)) or gym.EJ[ej][0] in ('ext-cuad', 'femoral-sentado', 'curl-fem', 'prensa', 'suspension', 'escalador-suspension', 'pec-deck', 'press-maquina', 'triceps-maquina', 'crunch-maquina', 'hack') or ej in ('curl-en-maquina', 'curl-scott-en-maquina', 'elevacion-de-talones-en-maquina')
+def lleva(ej): return bool(gym.material(ej)) or BASE.get(gym.EJ[ej][0], gym.EJ[ej][0]) in ('ext-cuad', 'femoral-sentado', 'curl-fem', 'prensa', 'suspension', 'escalador-suspension', 'pec-deck', 'abductores', 'press-maquina', 'triceps-maquina', 'crunch-maquina', 'hack') or ej in ('curl-en-maquina', 'curl-scott-en-maquina', 'elevacion-de-talones-en-maquina', 'fondos-en-maquina-asistida')
 def tinte(im): luz = im.reshape(-1, 3).astype(np.float32).mean(0); return np.clip(luz / max(1, luz.mean()), .75, 1.3) ** .6 * np.clip(luz.mean() / 95, .72, 1.12)
 def escena(plano, ej, k0):
     """El gimnasio vacío con sus aparatos ya colocados y su sombra en el suelo."""

@@ -26,7 +26,7 @@ hip-thrust-con-barra|thrust|doing a hip thrust, upper back on a bench, barbell o
 patada-de-gluteo-a-cuatro-apoyos|patada-gluteo|on hands and knees on a mat, kicking one leg back and up, side view|casa
 patada-de-gluteo-en-polea|patada-polea|doing a cable glute kickback, holding a cable machine, side view|gym
 elevacion-de-talones|talones|doing standing calf raises on tiptoes, side view|casa
-elevacion-de-talones-a-una-pierna|talones|doing a one leg calf raise on tiptoes, side view|casa
+elevacion-de-talones-a-una-pierna|talon-una|doing a one leg calf raise on tiptoes, side view|casa
 elevacion-de-talones-en-maquina|talones|doing calf raises on a standing calf machine, side view|gym
 elevacion-de-talones-sentado|talones-sentado|sitting on a bench doing seated calf raises, weight on the knees, side view|gym
 abduccion-de-pierna-de-pie|abduccion|standing, lifting one straight leg to the side, front view|casa
@@ -39,12 +39,12 @@ peso-muerto-con-garrafa|peso-muerto|doing a deadlift holding a big water jug, si
 peso-muerto|peso-muerto|doing a barbell deadlift with colorful plates, side view|gym
 peso-muerto-rumano|peso-muerto|doing a romanian deadlift with dumbbells, side view|gym
 prensa-de-piernas|prensa|sitting on a leg press machine pushing the platform with both feet, side view|gym
-prensa-a-una-pierna|prensa|sitting on a leg press machine pushing the platform with one foot, side view|gym
+prensa-a-una-pierna|prensa-una|sitting on a leg press machine pushing the platform with one foot, side view|gym
 extension-de-cuadriceps-en-maquina|ext-cuad|sitting on a leg extension machine, extending the knees, side view|gym
 curl-femoral-tumbado|curl-fem|lying face down on a leg curl machine, side view|gym
 curl-femoral-sentado|femoral-sentado|sitting on a seated leg curl machine, side view|gym
 superman|superman|lying face down on a mat, superman exercise, arms and legs lifted, side view|casa
-superman-alterno|superman|lying face down on a mat, lifting one arm and the opposite leg, side view|casa
+superman-alterno|superman-alterno|lying face down on a mat, lifting one arm and the opposite leg, side view|casa
 extension-lumbar-tumbado|superman|lying face down on a mat, lifting the chest, side view|casa
 y-t-w-tumbado|superman|lying face down on a mat, arms lifted in a Y shape, side view|casa
 hiperextension-lumbar|hiperextension|doing back extensions on a roman chair bench, side view|gym
@@ -82,8 +82,8 @@ pullover-con-mochila|pullover|lying on the back on a mat, moving a small backpac
 pullover-con-garrafa|pullover|lying on the back on a mat, moving a water jug overhead, side view|casa
 pullover-con-mancuerna|pullover-banco|lying on a low bench, dumbbell pullover, side view|gym
 pullover-en-polea|pullover-polea|standing, straight arm cable pulldown on a cable machine, side view|gym
-face-pull-con-banda|face-pull|pulling an elastic band toward the face, elbows high, front view|casa
-face-pull-en-polea|face-pull|doing a cable face pull with a rope, elbows high, front view|gym
+face-pull-con-banda|face-pull|pulling an elastic band toward the face, elbows high, side view|casa
+face-pull-en-polea|face-pull|doing a cable face pull with a rope, elbows high, side view|gym
 pallof-press|pallof|doing a pallof press at a cable machine, arms forward, side view|gym
 encogimiento-de-trapecio-con-mochilas|encogimientos|standing shoulder shrugs holding two backpacks, front view|casa
 encogimientos-con-mochilas|encogimientos|standing shoulder shrugs, a backpack in each hand, front view|casa
@@ -109,14 +109,14 @@ flexiones-con-pies-elevados|flexiones-declinadas|doing push-ups with feet raised
 fondos-entre-dos-sillas|fondos|doing dips between two sturdy chairs, side view|casa
 fondos-en-paralelas|fondos|doing dips on parallel bars, side view|gym
 fondos-con-lastre|fondos|doing weighted dips on parallel bars, plate on a belt, side view|gym
-fondos-en-maquina-asistida|fondos|doing assisted dips on a dip machine, side view|gym
+fondos-en-maquina-asistida|fondos-asistidos|doing assisted dips on a dip machine, side view|gym
 aperturas-con-botellas|aperturas|lying on the back on a mat, chest fly with water bottles, side view|casa
 aperturas-con-mancuernas|aperturas-banco|lying on a low bench, dumbbell chest fly, side view|gym
 aperturas-inclinadas|press-inclinado|lying back on an incline bench, dumbbell chest fly, side view|gym
 aperturas-en-polea-tumbado|aperturas-banco|lying on a low bench between cables, chest fly, side view|gym
 press-con-mochila-en-el-suelo|press-banca|lying on the back on a mat, pressing a backpack up, side view|casa
 press-de-banca-con-barra|press-banca-banco|lying on a low bench press, pressing a barbell up, side view|gym
-press-declinado|press-banca-banco|lying on a decline bench, pressing a barbell up, side view|gym
+press-declinado|press-declinado|lying on a decline bench, pressing a barbell up, side view|gym
 press-en-maquina|press-maquina|sitting on a chest press machine pushing the handles forward, side view|gym
 press-cerrado|press-banca-banco|lying on a low bench, close grip barbell press, side view|gym
 press-cerrado-en-el-suelo-con-mochila|press-banca|lying on the back on a mat, close grip press with a backpack, side view|casa
@@ -133,17 +133,17 @@ cruce-de-poleas-bajo|cruce-bajo|standing between two cable machines, low to high
 cruce-de-poleas-alto|cruce-alto|standing between two cable machines, high to low cable fly, front view|gym
 pec-deck|pec-deck|sitting on a pec deck machine, front view|gym
 plancha|plancha|forearm plank on a mat, side view|casa
-plancha-con-toques-de-hombro|flexiones|high plank on a mat, straight arms, side view|casa
-plancha-con-rodillas|plancha|forearm plank on the knees, on a mat, side view|casa
-plancha-con-elevacion-de-pierna|plancha|forearm plank lifting one leg, on a mat, side view|casa
+plancha-con-toques-de-hombro|toques-hombro|high plank on a mat, straight arms, side view|casa
+plancha-con-rodillas|plancha-rodillas|forearm plank on the knees, on a mat, side view|casa
+plancha-con-elevacion-de-pierna|plancha-pierna|forearm plank lifting one leg, on a mat, side view|casa
 plancha-con-lastre|plancha|forearm plank with a weight plate on the back, side view|gym
 plancha-en-suspension|suspension|high plank with the feet in suspension straps, side view|gym
-plancha-con-arrastre|flexiones|high plank next to a dumbbell, straight arms, side view|gym
+plancha-con-arrastre|arrastre|high plank next to a dumbbell, straight arms, side view|gym
 plancha-a-flexion|flexiones|moving from plank to push-up on a mat, side view|casa
 plancha-lateral|plancha-lateral|side plank on one forearm on a mat, front view|casa
 crunch|crunch|lying on the back on a mat, knees bent, abdominal crunch, hands behind head, side view|casa
-hollow-hold|v-up|lying on the back on a mat, hollow body hold, arms and legs lifted, side view|casa
-toques-de-talon|crunch|lying on the back on a mat, knees bent, reaching the heels, side view|casa
+hollow-hold|hollow|lying on the back on a mat, hollow body hold, arms and legs lifted, side view|casa
+toques-de-talon|toques-talon|lying on the back on a mat, knees bent, reaching the heels, side view|casa
 crunch-en-maquina|crunch-maquina|sitting on an abdominal crunch machine, side view|gym
 crunch-declinado|crunch-declinado|doing sit-ups on a decline bench, side view|gym
 abdominal-en-banco-romano|crunch-declinado|doing sit-ups on a decline abdominal bench, hands behind head, side view|gym
@@ -168,7 +168,7 @@ marcha-rapida-o-bici-estatica|marcha|marching in place with high knees, front vi
 saltos-de-tijera|tijera|doing jumping jacks, front view|casa
 rueda-con-toalla|rueda|kneeling on a mat, sliding hands forward on a towel, side view|casa
 rueda-abdominal|rueda|kneeling on a mat, rolling an ab wheel forward, side view|gym
-elevacion-de-piernas-colgado|colgado|hanging from a pull-up bar, raising the legs, side view|gym
+elevacion-de-piernas-colgado|colgado-recto|hanging from a pull-up bar, raising the legs, side view|gym
 elevacion-de-rodillas-colgado|colgado|hanging from a pull-up bar, raising the knees, side view|gym
 woodchopper-en-polea-alta|woodchopper|doing a cable woodchopper, pulling a cable diagonally, front view|gym
 flexiones-en-pica|pike|doing pike push-ups, hips high, side view|casa
@@ -212,9 +212,9 @@ extension-sobre-la-cabeza-con-mancuerna|ext-cabeza|standing, overhead triceps ex
 extension-inclinada-con-mancuerna|triceps-inclinado|lying back on an incline bench, dumbbell triceps extension, side view|gym
 patada-de-triceps-con-botellas|patada-triceps|bent over, triceps kickback with a water bottle, side view|casa
 patada-de-triceps-en-polea|patada-triceps|bent over, cable triceps kickback, side view|gym
-extension-con-banda-hacia-abajo|ext-polea|standing, pushing an elastic band down, elbows at the waist, front view|casa
-extension-a-una-mano-con-banda|ext-polea|standing, triceps pushdown with an elastic band, front view|casa
-extension-en-polea-con-cuerda|ext-polea|standing at a cable machine, rope triceps pushdown, front view|gym
+extension-con-banda-hacia-abajo|ext-polea|standing, pushing an elastic band down, elbows at the waist, side view|casa
+extension-a-una-mano-con-banda|ext-polea|standing, triceps pushdown with an elastic band, side view|casa
+extension-en-polea-con-cuerda|ext-polea|standing at a cable machine, rope triceps pushdown, side view|gym
 triceps-en-maquina|triceps-maquina|sitting on a triceps dip machine pushing the handles down, side view|gym
 curl-con-botellas|curl|standing biceps curl with two water bottles, front view|casa
 curl-martillo-con-botellas|curl|standing hammer curl with two water bottles, front view|casa
