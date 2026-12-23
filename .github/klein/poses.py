@@ -1,4 +1,5 @@
 """poses.py: de cada base aprobada (ref/ok/<grupo>.webp) saca la lista de posturas, un solo gesto por imagen. Escribe listas/poses.json.
+Las manos nunca se tapan entre sí (superpuestas se funden): una en el pecho y otra en el vientre.
 Uso: python3 poses.py [grupo …]   (sin grupos, todos los de ref/ok)"""
 import json, os, sys
 A = os.path.dirname(os.path.abspath(__file__))
@@ -6,7 +7,7 @@ S = "Same picture, same person, same face, same clothes, same place, same camera
 C = "Only the head changes: it leans sideways, the ear toward the shoulder on the {} of the picture, eyes closed, face still to the camera. Both arms and both hands stay exactly where they are, resting on the knees."
 P = {
  'rezo': "Only the arms change: both hands are joined palm to palm in front of the chest, fingers together pointing up, elbows relaxed at the sides.",
- 'pecho': "Only the arms change: both hands rest flat on the middle of the chest, one over the other, elbows relaxed.",
+ 'pecho': "Only the arms change: one hand rests flat on the upper chest and the other hand rests flat on the belly, far apart, one above and one below, so each hand is seen whole and separate against the clothes, elbows relaxed at the sides.",
  'vientre': "Only the arms change: both hands rest flat on the belly, side by side, elbows relaxed at the sides.",
  'arriba': "Only the arms change: both arms are stretched straight up above the head, palms facing each other, fingers together, shoulders relaxed.",
  'cuello-izq': C.format('left'), 'cuello-der': C.format('right')}
