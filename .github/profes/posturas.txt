@@ -3,6 +3,7 @@ sentadilla|side view|standing upright, both arms stretched forward|deep squat, t
 pistol|side view|standing on one leg, arms stretched forward|deep one leg squat, other leg stretched forward, arms stretched forward
 sumo|front view, legs wide apart|standing, hands together at the belly|deep wide squat, hands together at the chest
 salto|side view|half squat, arms swung back|jumping in the air, body straight, arms raised overhead
+hack|side view, back flat on an inclined pad|legs almost straight, fists beside the shoulders|knees deeply bent, back still flat on the pad, fists beside the shoulders
 pared|side view, back against a wall|standing, arms at sides|wall sit, thighs horizontal, back flat on the wall
 goblet|side view|standing, both fists together at the chest|deep squat, both fists together at the chest
 sentadilla-barra|side view|standing, fists at the shoulders, elbows bent|deep squat, fists at the shoulders, elbows bent
@@ -41,7 +42,7 @@ jalon|front view, sitting on a gym seat|both arms raised high overhead in a V, c
 dominada|front view, hanging in the air from a high horizontal bar|arms stretched up holding the bar, feet in the air|chin above the bar, elbows bent, feet in the air
 pullover|side view, lying on back on a mat, knees bent|arms stretched behind the head|arms stretched straight up
 pullover-polea|side view, standing, slightly leaning forward|straight arms raised in front of the face, closed fists|straight arms down at the thighs, closed fists
-face-pull|front view, standing|fists in front of the belly|elbows high and wide, fists beside the face
+face-pull|side view, standing|both arms stretched forward at face height, fists closed|elbows high and back, fists beside the face
 pallof|side view, standing|both fists together at the chest|both arms stretched forward, fists together
 encogimientos|front view, standing, arms straight down, closed fists|shoulders relaxed|shoulders shrugged up to the ears
 flexiones|side view, on hands and toes, body straight|high plank, arms straight|chest close to the floor, elbows bent
@@ -77,7 +78,7 @@ escaladores|side view, high plank on hands, arms straight|one knee forward under
 escalador-suspension|side view, high plank on hands, feet hanging in straps|legs straight|both knees under the chest
 marcha|front view, standing, arms bent as in running|one knee lifted high|the other knee lifted high
 tijera|front view|standing, feet together, arms at sides|jumping jack, legs apart, both arms raised overhead
-rueda|side view, kneeling on a mat|torso upright, arms forward and down|torso stretched forward, arms stretched on the floor ahead
+rueda|side view, kneeling on a mat|on knees, arms straight down, fists near the floor|torso stretched forward, arms stretched on the floor ahead
 colgado|side view, hanging in the air from a high bar, arms stretched up|legs hanging straight|both knees lifted to the chest
 woodchopper|front view, standing, both fists together|arms raised high to one side|arms down to the opposite hip
 pike|side view, hips high, body in an inverted V, hands and feet on the floor|arms straight|elbows bent, head near the floor
@@ -100,7 +101,7 @@ press-frances|side view, lying on back on a mat, knees bent|arms stretched strai
 triceps-inclinado|side view, lying back on an inclined bench|elbows pointing up, fists behind the head|arms stretched up, closed fists
 ext-cabeza|side view, standing|arms stretched straight up overhead, fists together|elbows pointing up, fists behind the neck
 patada-triceps|side view, bent forward, flat back|elbow at the waist, forearm hanging down, closed fist|arm stretched back along the body, closed fist
-ext-polea|front view, standing, elbows close to the waist|forearms up, fists at the chest|arms stretched down, fists at the thighs
+ext-polea|side view, standing, elbows close to the waist|forearms up, fists at the chest|arms stretched down, fists at the thighs
 triceps-maquina|side view, sitting upright on a gym seat with backrest|elbows bent, fists at the waist|arms pushed down straight, fists beside the hips
 curl|front view, standing, elbows close to the waist|arms straight down, closed fists facing forward|elbows bent, fists up at the shoulders
 curl-concentrado|side view, sitting on a bench, leaning forward, elbow on the inner thigh|forearm hanging down, closed fist|elbow bent, fist up near the shoulder

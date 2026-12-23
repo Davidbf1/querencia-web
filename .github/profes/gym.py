@@ -63,6 +63,17 @@ G['remo-sentado'] = _remo(143, 152); G['remo-sentado-en-casa'] = _remo(178, 182)
 G['pike'] = [p((143, 165), (138, 150), (101, 109), [[[150, 166], [160, 185]]], [[[77, 146], [52, 185]]]), p((168, 173), (152, 164), (113, 124), [[[134, 176], [158, 185]]], [[[85, 150], [52, 185]]])]
 G['pica-alta'] = [p((142, 152), (138, 136), (104, 92), [[[146, 160], [150, 185]]], [[[76, 114], [46, 136]]]), p((166, 173), (151, 160), (114, 118), [[[132, 172], [150, 185]]], [[[80, 128], [46, 136]]])]
 G['bulgara'][1]['piernas'][1][1] = [56, 140]
+# de lado, mirando a la polea (de frente, la máquina quedaba a la espalda)
+_dp = [[[99, 147], [99, 185]]]
+G['face-pull'] = [p((101, 38), (99, 56), (99, 108), [[[124, 58], [150, 52]]], _dp), p((99, 38), (97, 56), (99, 108), [[[84, 62], [106, 46]]], _dp)]
+G['ext-polea'] = [p((102, 39), (100, 57), (98, 108), [[[99, 86], [121, 74]]], _dp), p((102, 39), (100, 57), (98, 108), [[[97, 86], [106, 109]]], _dp)]
+G['hack'] = [p((63, 44), (71, 62), (92, 110), [[[82, 84], [88, 62]]], [[[110, 145], [118, 185]]]), p((80, 82), (88, 100), (108, 147), [[[99, 122], [105, 100]]], [[[143, 157], [118, 185]]])]      # espalda en el respaldo inclinado, que baja por su carril
+G['salto'][1]['brazos'] = [[(lambda c: [c[0] + 3, c[1] - 30])(G['salto'][1]['cuello']), (lambda c: [c[0] + 5, c[1] - 56])(G['salto'][1]['cuello'])]]
+G['rueda'] = [p((144, 120), (128, 126), (78, 141), [[[130, 152], [132, 177]]], [[[70, 179], [36, 182]]]), p((160, 162), (146, 156), (104, 140), [[[168, 167], [188, 177]]], [[[70, 179], [36, 182]]])]
+G['pike'][0] = p((160, 146), (148, 133), (98, 110), [[[149, 158], [150, 185]]], [[[86, 146], [76, 185]]]); G['pike'][1] = p((168, 172), (153, 158), (112, 120), [[[131, 172], [150, 185]]], [[[94, 152], [76, 185]]])
+for _n in ('russian',): G[_n] = [(lambda o, a: {**o, **{c: (o[c][0], o[c][1] + a) for c in ('cabeza', 'cuello', 'cadera')}, **{c: [[(x, y + a) for x, y in m] for m in o[c]] for c in ('brazos', 'piernas')}})(o, 178 - o['cadera'][1]) for o in G[_n]]
+_n0, _h0 = G['bicicleta'][0]['cuello'], G['bicicleta'][0]['cabeza']
+for _o in G['bicicleta']: _c, _h = _o['cuello'], _o['cabeza']; _o['brazos'] = [[(_c[0] + 8, _c[1] - 25), (_h[0] + 1, _h[1] - 8)]]              # manos junto a la cabeza
 # banco declinado: piernas dobladas sobre un rodillo y empeines debajo del otro
 for _o in G['crunch-declinado']: _o['piernas'] = [[[134, 118], [156, 149]]]
 for _o in G['tijera']: _o['frente'] = True
@@ -133,7 +144,7 @@ def grupos():
 BRAZO, ANTE, MUSLO, PIERNA = 27.5, 25., 39., 38.
 APOYA = {'flexiones', 'flexiones-rodillas', 'flexiones-inclinadas', 'flexiones-declinadas', 'flexion-pared', 'pike', 'pica-alta', 'escaladores', 'escalador-suspension', 'suspension', 'oso', 'bird-dog', 'gato-vaca', 'patada-gluteo', 'fondos-suelo', 'fondos-banco', 'fondos-pies-altos', 'remo-invertido', 'remo-puerta'}      # manos quietas en el suelo, la silla o la barra
 CUELGA = {'dominada', 'colgado', 'fondos'}; CODO = {'plancha', 'plancha-lateral'}
-FONDO = {'aperturas', 'aperturas-banco', 'pajaros', 'crunch', 'bicicleta', 'crunch-declinado', 'crunch-maquina', 'sentadilla-barra', 'frontal', 'buenos-dias', 'plancha', 'plancha-lateral', 'superman'}      # de perfil, pero con los codos hacia quien mira
+FONDO = {'face-pull', 'aperturas', 'aperturas-banco', 'pajaros', 'crunch', 'bicicleta', 'crunch-declinado', 'crunch-maquina', 'sentadilla-barra', 'frontal', 'buenos-dias', 'plancha', 'plancha-lateral', 'superman'}      # de perfil, pero con los codos hacia quien mira
 ESTIRA = {'elev-frontal', 'elev-lateral', 'circulos', 'sentadilla', 'pistol', 'peso-muerto', 'pullover-polea'}; RODILLA = {'flexiones-rodillas', 'rueda'}                     # brazos siempre rectos · rodillas en el suelo
 def _rumbo(a, b): d = math.hypot(b[0] - a[0], b[1] - a[1]) or 1e-6; return (b[0] - a[0]) / d, (b[1] - a[1]) / d, d
 def _codo(h, c, m, a, b, plano):
@@ -201,14 +212,32 @@ def _gira(a, b, t):
     if fijos:
         dx, dy = (sum((a[i][j] * (1 - t) + b[i][j] * t) - k[i][j] for i in fijos) / len(fijos) for j in (0, 1)); k = [[x + dx, y + dy, z] for x, y, z in k]
     return k
+JUNTAS = {'mancuerna-vertical', 'mochila', 'garrafa', 'balon', 'disco', 'rueda', 'polea', 'toalla', 'botella-una'}      # una sola cosa cogida con las dos manos
+BR = {5: (3, -1), 7: (4, -1.5), 9: (5.5, -3), 6: (-3, 0), 8: (-4, 0), 10: (-5.5, 0)}; PI = {11: (3, -1), 13: (5.5, -2.5), 15: (7.5, -4), 12: (-3, 0), 14: (-5.5, 0), 16: (-7.5, 0)}
+def fondo(ej):
+    """De perfil se ven los dos lados del cuerpo: cuánto se adelanta y sube cada articulación del lado de allá (izquierdo) y cuánto se atrasa la de acá."""
+    P = postura(ej); A = P[0]; d = {}; una = lambda c: all(len(o[c]) < 2 or all(math.hypot(a[0] - b[0], a[1] - b[1]) < 14 for a, b in zip(*o[c][:2])) for o in P)      # las dos piernas (o brazos) van juntas todo el ejercicio
+    if A.get('frente'): return d
+    ma = 1.5 if material(ej) in JUNTAS or A['n'] in ('pallof', 'russian', 'goblet') else 5.5
+    if una('brazos'): d.update({5: (3, -1), 7: ((3 + ma) / 2, -1.5), 9: (ma, -ma * .55), 6: (-3, 0), 8: (-(3 + ma) / 2, 0), 10: (-ma, 0)})
+    if una('piernas'): d.update(PI)
+    return d
 def esqueleto(ej, t, hombre, lado=480):
     """Las articulaciones del ejercicio en el momento t (0 a 100), centradas en el lienzo con el mismo encuadre para todo el movimiento."""
     A, B = (puntos(o, hombre) for o in postura(ej)); T = [q for k in (A, B) for q in k if q[2]]; x0, x1, y0, y1 = min(q[0] for q in T), max(q[0] for q in T), min(q[1] for q in T), max(q[1] for q in T)
-    z = min(2.25, 340 / max(1, y1 - y0), 400 / max(1, x1 - x0)); cx = (x0 + x1) / 2; s = lado * .86; k = A if t == 0 else B if t == 100 else _gira(A, B, t / 100)
+    z = min(2.25, 340 / max(1, y1 - y0), 372 / max(1, x1 - x0)); cx = (x0 + x1) / 2; s = lado * .86; k = A if t == 0 else B if t == 100 else _gira(A, B, t / 100)
     if 0 < t < 100:                                                                                                  # nada atraviesa el suelo a medio camino
         for (a, b, m), l1, l2 in [(c, BRAZO, ANTE) for c in E17[0]] + [(c, MUSLO, PIERNA) for c in E17[1]]:
             if k[m][1] > 183: k[m][1] = 182; k[b][0], k[b][1] = _codo(k[a], k[b], k[m], l1, l2, False)
             k[b][1] = min(k[b][1], 183)
+    D = fondo(ej)
+    for i in D:
+        if i % 2: k[i][:2] = k[i + 1][:2] = [(k[i][0] + k[i + 1][0]) / 2, max(k[i][1], k[i + 1][1])]
+    if not postura(ej)[0].get('frente'):                                                                             # zancadas y subidas: cuando los pies se juntan, también se distinguen los dos
+        for (a, b), F in (((9, 10), BR), ((15, 16), PI)):
+            w = max(0, 1 - math.hypot(k[a][0] - k[b][0], k[a][1] - k[b][1]) / 18) if a not in D else 0
+            if w: D = {**D, **{i: (x * w, y * w) for i, (x, y) in F.items()}}
+    for i, (dx, dy) in D.items(): k[i][0] += dx; k[i][1] += dy
     return [[(q[0] - cx) * z + lado / 2, s - (185 - q[1]) * z, q[2]] for q in k]
 if __name__ == '__main__':
     if sys.argv[1] == 'hoja':

@@ -5,14 +5,14 @@ m1_awa_sentado-rodillas: izq der
 m1_awa_sentado-vientre: juntas
 m1_awa_sentado: juntas
 m1_freya_sentado-cuello-der: izq
-m1_freya_sentado: pies
+m1_freya_sentado: juntas y pies
 m1_wei_sentado-arriba: izq der
 m1_wei_sentado-cuello-der: izq der
 m1_lia_sentado-cuello-der: izq
 m1_lia_sentado-cuello-izq: der
 m1_lia_sentado-rodillas: izq der
 m1_lia_sentado-vientre: juntas
-m1_lia_sentado: juntas
+m1_lia_sentado: juntas y pies
 m1_lia_tumbado: izq der
 m2_awa_montana: izq der
 m2_awa_sentado-cuello-der: izq der
@@ -27,3 +27,13 @@ m2_kofi_sentado-cuello-izq: izq der
 m2_kofi_sentado-rodillas: der
 m2_kofi_sentado-vientre: juntas
 m2_kofi_tumbado-vientre: juntas
+m1_wei_tumbado-vientre: juntas
+m1_wei_tumbado: izq der
+m1_awa_tumbado-vientre: juntas, y la camiseta debe cubrir la barriga
+m1_awa_sentado-arriba: izq der
+m1_wei_sentado: juntas y pies
+m1_kofi_sentado: juntas y pies
+m2_wei_sentado: juntas y pies
+m2_awa_sentado: juntas y pies
+m2_lia_sentado: juntas y pies
+n2_lia_sentado: juntas

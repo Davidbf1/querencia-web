@@ -1,7 +1,7 @@
 # ejercicio | postura | qué se ve | lugar
 sentadilla|sentadilla|doing a bodyweight squat, arms forward, side view|casa
 sentadilla-a-una-pierna-asistida|pistol|doing a one leg squat holding a chair in front, side view|casa
-sentadilla-hack|sentadilla|doing a hack squat on a hack squat machine, back on the pad, side view|gym
+sentadilla-hack|hack|doing a hack squat on a hack squat machine, back on the pad, side view|gym
 sentadilla-sumo|sumo|doing a wide sumo squat, hands together, front view|casa
 sentadilla-con-salto|salto|doing a jump squat, side view|casa
 sentadilla-isometrica-en-la-pared|pared|doing a wall sit, back flat against the wall, side view|casa
