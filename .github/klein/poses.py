@@ -11,5 +11,5 @@ P = {
  'arriba': "Only the arms change: both arms are stretched straight up above the head, palms facing each other, fingers together, shoulders relaxed.",
  'cuello-izq': C.format('left'), 'cuello-der': C.format('right')}
 G = sys.argv[1:] or sorted(f[:-5] for f in os.listdir(f'{A}/ref/ok'))
-J = [dict(n=f'{g}_{k}-{s}', texto=S.format(v), ref=[f'ref/ok/{g}.webp'], w=1024, h=1024, lado=1024, sem=s) for s in (1, 2) for k, v in P.items() for g in G]
+J = [dict(n=f'{g}_{k}-{s}', texto=S.format(v), ref=[f'.github/klein/ref/ok/{g}.webp'], w=1024, h=1024, lado=1024, sem=s) for s in (1, 2) for k, v in P.items() for g in G]
 json.dump(J, open(f'{A}/listas/poses.json', 'w'), indent=0); print(len(J), 'imágenes de', len(G), 'grupos')
