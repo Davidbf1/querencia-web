@@ -79,17 +79,27 @@ class Mano(Pieza):
         v = sum(self.w[:, i:i + 1] * (self.v @ R.T + t) for i, (R, t) in G.items()); self.puntas = {f: G[self.i[f'finger{f}-3']][0] @ self.t[self.i[f'finger{f}-3']] + G[self.i[f'finger{f}-3']][1] for f in '12345'}
         return self.M @ v / self.largo                                          # la muñeca en el origen y la mano mide 1
 DORSO_AL_REVES = False
-def normales(v, f): n = np.cross(v[f[:, 1]] - v[f[:, 0]], v[f[:, 2]] - v[f[:, 0]]); N = np.zeros_like(v); [np.add.at(N, f[:, i], n) for i in range(3)]; return N / np.maximum(np.linalg.norm(N, axis=1, keepdims=True), 1e-9)
+def normales(v, f): n = np.cross(v[f[:, 1]] - v[f[:, 0]], v[f[:, 2]] - v[f[:, 0]]); N = np.stack([sum(np.bincount(f[:, i], n[:, j], len(v)) for i in range(3)) for j in range(3)], 1); return N / np.maximum(np.linalg.norm(N, axis=1, keepdims=True), 1e-9)
+try: from numba import njit
+except ImportError: njit = lambda **k: (lambda f: f)
+@njit(cache=True, fastmath=False)
+def _pinta(P, f, at, Z, I, B, q):
+    T = Z.shape[0]; na = at.shape[1]
+    for i in range(len(f)):
+        i0, i1, i2 = f[i, 0], f[i, 1], f[i, 2]; ax, ay, az = P[i0, 0], P[i0, 1], P[i0, 2]; bx, by, bz = P[i1, 0], P[i1, 1], P[i1, 2]; cx, cy, cz = P[i2, 0], P[i2, 1], P[i2, 2]; ar = (bx - ax) * (cy - ay) - (by - ay) * (cx - ax)
+        if abs(ar) <= 1e-9: continue
+        x0 = max(int(np.floor(min(ax, bx, cx))), 0); y0 = max(int(np.floor(min(ay, by, cy))), 0); x1 = min(int(np.ceil(max(ax, bx, cx))) + 1, T); y1 = min(int(np.ceil(max(ay, by, cy))) + 1, T)
+        for y in range(y0, y1):
+            Y = y + .5
+            for x in range(x0, x1):
+                X = x + .5; l1 = ((X - ax) * (cy - ay) - (Y - ay) * (cx - ax)) / ar; l2 = ((bx - ax) * (Y - ay) - (by - ay) * (X - ax)) / ar; l0 = 1 - l1 - l2
+                if l0 < -1e-6 or l1 < -1e-6 or l2 < -1e-6: continue
+                z = l0 * az + l1 * bz + l2 * cz
+                if z > Z[y, x]:
+                    Z[y, x] = z; I[y, x] = q
+                    for j in range(na): B[y, x, j] = l0 * at[i0, j] + l1 * at[i1, j] + l2 * at[i2, j]
 def traza(piezas, T):
     """piezas: [(v en píxeles con y hacia abajo y z hacia quien mira, f, atributos)] → profundidad, normal, atributos y pieza de cada píxel."""
-    Z = np.full((T, T), -1e9); I = np.full((T, T), -1, int); na = max(p[2].shape[1] for p in piezas); B = np.zeros((T, T, 3 + na))
-    for q, (v, f, at) in enumerate(piezas):
-        s = v * [1, -1, 1]; N = normales(s, f); at = np.hstack([N, at, np.zeros((len(v), na - at.shape[1]))]); P = v[f]; ar = (P[:, 1, 0] - P[:, 0, 0]) * (P[:, 2, 1] - P[:, 0, 1]) - (P[:, 1, 1] - P[:, 0, 1]) * (P[:, 2, 0] - P[:, 0, 0]); lo = np.floor(P[:, :, :2].min(1)).astype(int); hi = np.ceil(P[:, :, :2].max(1)).astype(int) + 1
-        for i in np.nonzero(np.abs(ar) > 1e-9)[0]:
-            x0, y0 = np.maximum(lo[i], 0); x1, y1 = np.minimum(hi[i], T)
-            if x0 >= x1 or y0 >= y1: continue
-            a, b, c = P[i]; X = np.arange(x0, x1) + .5; Y = (np.arange(y0, y1) + .5)[:, None]; l1 = ((X - a[0]) * (c[1] - a[1]) - (Y - a[1]) * (c[0] - a[0])) / ar[i]; l2 = ((b[0] - a[0]) * (Y - a[1]) - (b[1] - a[1]) * (X - a[0])) / ar[i]; l0 = 1 - l1 - l2; ok = (l0 >= -1e-6) & (l1 >= -1e-6) & (l2 >= -1e-6)
-            if not ok.any(): continue
-            z = l0 * a[2] + l1 * b[2] + l2 * c[2]; ok &= z > Z[y0:y1, x0:x1]
-            if ok.any(): yy, xx = np.nonzero(ok); A3 = at[f[i]]; B[yy + y0, xx + x0] = l0[ok][:, None] * A3[0] + l1[ok][:, None] * A3[1] + l2[ok][:, None] * A3[2]; Z[yy + y0, xx + x0] = z[ok]; I[yy + y0, xx + x0] = q
+    Z = np.full((T, T), -1e9); I = np.full((T, T), -1, np.int64); na = max(p[2].shape[1] for p in piezas); B = np.zeros((T, T, 3 + na))
+    for q, (v, f, at) in enumerate(piezas): v = np.ascontiguousarray(v, float); f = np.ascontiguousarray(f, np.int64); _pinta(v, f, np.ascontiguousarray(np.hstack([normales(v * [1, -1, 1], f), at, np.zeros((len(v), na - at.shape[1]))]), float), Z, I, B, q)
     return Z, I, B
