@@ -1,0 +1,305 @@
+# Miniaturas (meditaciones, juegos, tests, bandas y chakras). Las de los sonidos salen de sus propias escenas.
+## mini-ch-1
+a single red poppy flower with roots in warm red earth, red tones
+## mini-ch-4
+a small heart shaped wreath of fresh green leaves, emerald green tones
+## mini-ch-7
+a single violet lotus flower with golden light, violet tones
+## mini-q-cronotipo
+a sky half sunrise and half starry night with an owl on a branch
+## mini-j-ajedrez
+chess knight and queen wooden pieces on a board
+## mini-j-burbujas
+transparent soap bubbles floating over a meadow
+## mini-q-carino
+two hearts made of rose petals on a wooden table
+## mini-m-rain-8
+a rose with raindrops under a gentle rain, soft light
+## mini-m-montana-6
+majestic mountain peak above clouds with a violet sky
+## mini-m-lago-7
+perfectly still lake mirror under an aurora sky
+## mini-m-miedo-6
+small warm lantern in a forest, safe light
+## mini-m-noche-gratitud-6
+night sky with a bright star over calm rooftops, grateful peaceful
+## mini-m-cansancio-7
+a soft pillow and a folded blanket on a sofa by the window at sunset
+## mini-m-enfado-cuerpo-6
+red and orange clouds turning into a calm blue sky
+## mini-m-compasion-dificil-7
+a small wooden bridge between two flowered river banks
+## mini-m-presente-3
+a single small daisy
+## mini-m-respiracion-5
+dandelion seeds floating in a gentle breeze
+## mini-m-cuerpo-8
+smooth river stones in a row on soft sand, warm light
+## mini-m-compasion-5
+a small candle flame among flowers
+## mini-m-pensamientos-6
+soft clouds drifting across a wide blue sky with a kite
+## mini-m-dormir-10
+bed under a moonlit window with floating dream particles
+## mini-m-gratitud-5
+warm rising sun with golden rays through a window
+## mini-m-bondad-8
+many paper lanterns rising into the evening sky
+## mini-m-caminar-5
+path of stepping stones through a quiet forest
+## mini-m-comer-3
+colorful fruits on a table with soft studio light
+## mini-m-relajacion-10
+a lilo floating on calm turquoise water under starlight
+## mini-m-cuadrada-5
+a square zen sand garden seen from above with raked lines
+## mini-m-lugar-8
+imagined tranquil island with trees and calm water
+## mini-m-despertar-4
+soft sunrise through curtains with golden dust in the air
+## mini-m-preocupacion-6
+small folded paper notes in a wooden box on a table
+## mini-m-ancla-2
+an old ship anchor resting on a calm beach
+## mini-m-enfado-5
+storm clouds opening to show a calm blue sky with light rays
+## mini-t-respiracion
+a tree with airy branches moving in the wind, seeds floating
+## mini-t-cuerpo
+warm sunlight over soft hills shaped like gentle waves
+## mini-t-presencia
+single drop falling into water with perfect concentric light rings
+## mini-t-compasion
+two pink roses leaning on each other
+## mini-t-sueno
+crescent moon among soft clouds and stars
+## mini-b-delta
+deep dark blue night ocean with slow long waves
+## mini-b-theta
+violet twilight sky over misty hills
+## mini-b-alfa
+calm teal lake at dawn
+## mini-b-beta
+bright golden sunbeams over a wheat field
+## mini-b-gamma
+sparkling sunlight on bright turquoise water
+## mini-ch-2
+a single orange marigold flower floating on water, orange tones
+## mini-ch-3
+a single yellow sunflower under the sun, yellow tones
+## mini-ch-5
+a single sky blue bellflower with a clear blue sky, blue tones
+## mini-ch-6
+a single indigo iris flower under a starry night, deep indigo tones
+## mini-m-sonidos-5
+wind chimes hanging from a tree branch in a garden
+## mini-m-cinco-sentidos-5
+an orange, a flower, a small bell, a feather and a candle on a table
+## mini-m-mano-5
+a ladybug on a green leaf in soft light
+## mini-m-nubes-6
+soft clouds drifting across a wide violet sky
+## mini-m-etiquetar-5
+paper labels floating gently in the air
+## mini-m-cuerpo-emocion-6
+a small glowing lamp shaped like a heart on a quiet window sill
+## mini-m-cafe-5
+steaming cup of tea on a wooden table by a rainy window
+## mini-m-ducha-5
+fresh water falling over green leaves and white flowers
+## mini-m-platos-5
+soap bubbles over a kitchen sink in warm light
+## mini-m-puertas-5
+an open garden door with light and flowers
+## mini-m-semaforo-5
+three round stones red amber and green on soft moss
+## mini-m-respirar-cuerpo-6
+soft ripples expanding on calm water
+## mini-m-atencion-abierta-8
+open sky over a calm plain at twilight
+## mini-m-impulso-5
+a single calm ocean wave rolling with sunlight
+## mini-m-autocompasion-6
+a cozy blanket, a warm mug and a small bouquet
+## mini-m-valores-6
+compass resting on moss
+## mini-m-cuerpo-cama-8
+soft bed with moonlight through a window, deep calm
+## mini-m-cierre-dia-5
+candle flame in a calm room at night
+## mini-m-playa-7
+calm beach at sunset with gentle waves
+## mini-m-bosque-7
+sunlit path through a tall green forest
+## mini-m-rio-7
+leaves floating on a calm river in the forest
+## mini-m-cielo-estrellado-8
+starry night sky over a meadow with the milky way
+## mini-m-luz-calida-6
+warm golden light over a quiet meadow
+## mini-m-casa-segura-7
+cozy small cabin warmly in the snow
+## mini-m-globo-5
+a single balloon floating up into a pastel sky
+## mini-m-abrazo-5
+two birds resting close together on a branch
+## mini-m-energia-5
+sunrise rays over mountains
+## mini-m-animo-6
+small green sprout growing from soil in a ray of light
+## mini-m-valentia-5
+a small lantern on a mountain path
+## mini-m-perdon-7
+a white dove flying over calm water
+## mini-m-gratitud-cuerpo-6
+flowers blooming in a soft garden of light
+## mini-m-amanecer-5
+gentle dawn over a misty valley
+## mini-m-atardecer-6
+orange and violet sunset over calm hills
+## mini-m-lluvia-7
+rain falling softly on a window with warm light inside
+## mini-m-montana-nieve-6
+snowy mountain peak under a clear blue sky
+## mini-m-jardin-6
+zen garden with a small fountain and flowers
+## mini-m-faro-6
+lighthouse beam over a calm night sea
+## mini-m-pajaros-5
+small birds on a branch at sunrise
+## mini-m-hogar-6
+warm living room with a lamp and plants at evening
+## mini-m-familia-6
+a group of birds in a nest on a flowering branch
+## mini-m-ola-ansiedad-6
+a large calm ocean wave in slow motion, soft light
+## mini-m-tristeza-7
+gentle rain over a quiet blue lake with a small boat
+## mini-m-estudio-5
+an open book with soft light on a desk
+## mini-m-examen-5
+a calm pencil and paper with a soft glow, tidy desk
+## mini-m-deportista-5
+running track at sunrise with soft light
+## mini-m-despues-deporte-5
+water bottle and towel on a bench in soft morning light
+## mini-m-mediodia-5
+sunlit park bench under a tree at noon
+## mini-m-trafico-5
+view from a train window of a calm landscape passing by
+## mini-m-pantallas-5
+a closed laptop beside a window with a distant green horizon
+## mini-m-sin-sueno-8
+crescent moon over a sleeping town
+## mini-m-despertar-suave-5
+curtains with morning sunlight
+## mini-m-lluvia-fuego-7
+fireplace with a blanket and rain on the window
+## mini-m-luna-6
+full moon reflected on a calm lake
+## mini-m-nubes-cuerpo-6
+a fluffy cloud shaped like a bed in a pastel sky
+## mini-m-mar-profundo-7
+calm deep blue underwater scene with light rays
+## mini-m-estrella-6
+a single bright star in a violet nebula
+## mini-t-sonidos
+soft concentric sound ripples over still water at dusk
+## mini-t-emociones
+colourful autumn and spring flowers mixing in one bouquet
+## mini-t-foco
+a single beam of light on a small white flower in the forest
+## mini-t-gratitud
+a basket of fresh flowers and fruit in morning light
+## mini-t-bosque
+ancient forest with tall trees and soft mist
+## mini-t-mar
+endless calm sea horizon at golden hour
+## mini-t-montana
+a majestic mountain above the clouds
+## mini-t-luz
+soft radiant light filling a white room with a plant
+## mini-t-animo
+sun breaking through clouds over green fields
+## mini-t-calma-ansiedad
+gentle waves washing on a quiet shore at dawn
+## mini-j-memoria
+two matching butterflies on pale flowers
+## mini-j-secuencia
+a row of small coloured bells on a branch
+## mini-j-colores
+a painter palette with bright paint and brushes
+## mini-j-numeros
+an abacus with wooden coloured beads
+## mini-j-puzle
+wooden jigsaw puzzle pieces on a table
+## mini-j-palabras
+an envelope with a wax seal and a dried flower
+## mini-j-calculo
+apples and oranges arranged on a wooden balance scale
+## mini-j-emociones
+two friendly theatre masks, one smiling and one sad, with ribbons and flowers
+## mini-j-sudoku
+a tidy grid of square wooden tiles with small flowers
+## mini-j-laberinto
+a green garden hedge maze seen from above
+## mini-j-luces
+a string of warm light bulbs in a garden at dusk
+## mini-j-hanoi
+a stack of wooden rings of different sizes on a peg
+## mini-j-codigo
+an old brass padlock and key among flowers
+## mini-j-sopa
+a magnifying glass over a flower
+## mini-j-intruso
+a red tulip among many white tulips
+## mini-j-digitos
+a string of pearls and coloured beads
+## mini-j-dosmil
+stacked pastel wooden cubes
+## mini-j-nonograma
+blue and white ceramic mosaic tiles
+## mini-j-mandala
+a round mandala made of flower petals seen from above
+## mini-j-espejo
+an oval hand mirror with flowers
+## mini-j-reaccion
+a hummingbird hovering by a flower
+## mini-j-cuenta
+a flock of colourful birds on a wire
+## mini-j-tubos
+glass bottles with coloured water in a row by a window
+## mini-j-tuberias
+a small stone fountain with flowing water
+## mini-j-degradado
+sunset sky gradient over the sea
+## mini-j-patron
+a patchwork quilt with simple coloured patterns
+## mini-j-ola
+a curling turquoise ocean wave
+## mini-j-anagrama
+blank wooden blocks scattered on a table with a plant
+## mini-j-camino
+stepping stones crossing a clear stream
+## mini-q-cinco-grandes
+a brass compass on an old map
+## mini-q-inteligencias
+a rainbow over a blooming meadow
+## mini-q-descanso
+a hammock between two trees in the shade
+## mini-q-valores
+an orange heart-shaped stone on moss
+## mini-q-conflicto
+two trees whose branches meet over a river
+## mini-q-fortalezas
+a strong oak tree on a hill
+## mini-q-voz-interior
+a songbird singing on a branch
+## mini-q-decisiones
+a forest path that splits in two
+## mini-q-energia
+a bright sun over a field of sunflowers
+## mini-q-afrontar
+a lighthouse with waves at its base
+## mini-q-tiempo
+an hourglass with sand beside dried flowers

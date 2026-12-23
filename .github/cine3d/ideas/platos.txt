@@ -1,0 +1,2009 @@
+# Platos del recetario: los últimos en pintarse.
+## plato-ensalada-garbanzos
+fresh mixed salad, generous portion, with chickpeas, tomato, tuna, served on a white ceramic plate, on a wooden table by a window
+## plato-merluza-horno
+oven roasted hake fish fillet with zucchini, with hake fish fillet, zucchini, bell pepper, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-crema-calabacin
+smooth creamy vegetable puree soup, filling the bowl, with zucchini, potatoes, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-pollo-brocoli
+grilled broccoli with chicken breast, with broccoli, chicken breast, brown rice, served on a white ceramic plate, on a wooden table by a window
+## plato-tortilla-espinacas
+thick round spanish omelette, with egg, spinach, mushrooms, served on a white ceramic plate, on a wooden table by a window
+## plato-lentejas-verduras
+spanish lentil stew, many brown lentils in broth, with lentils, carrot, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-yogur-frutos
+yogurt, with greek yogurt, mixed berries, walnuts, served in a full ceramic bowl, on a wooden table by a window
+## plato-tofu-salteado
+stir-fried tofu with broccoli, with tofu, broccoli, bell pepper, brown rice, served on a white ceramic plate, on a wooden table by a window
+## plato-bowl-pollo
+healthy bowl with grain base and toppings arranged in sections, with white rice, chicken breast, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-pasta-atun
+cooked pasta, with pasta, tomato, tuna, served on a white ceramic plate, on a wooden table by a window
+## plato-salmon-boniato
+sweet potato with salmon fillet, with sweet potato, salmon fillet, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-avena-platano
+smooth creamy vegetable puree soup, filling the bowl, with milk, banana, rolled oats, served in a full ceramic bowl, on a wooden table by a window
+## plato-revuelto-pan
+soft scrambled eggs, with egg, whole wheat bread, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-quinoa-garbanzos
+quinoa with chickpeas, with quinoa, chickpeas, tofu, zucchini, served on a white ceramic plate, on a wooden table by a window
+## plato-ternera-patata
+fresh mixed salad, generous portion, with potatoes, beef, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-batido-yogur
+smoothie in a glass, with greek yogurt, milk, banana, in a tall clear glass, on a wooden table by a window
+## plato-hummus-crudites
+carrot with hummus, with carrot, hummus, whole wheat bread, served on a white ceramic plate, on a wooden table by a window
+## plato-alubias-espinacas
+spanish white bean stew, many cooked white beans in a reddish broth, with white beans, spinach, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-arroz-verduras
+brown rice with zucchini, with brown rice, zucchini, egg, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-tostada-aguacate
+slice of toasted bread topped with, with avocado, whole wheat bread, egg, on a wooden board, on a wooden table by a window
+## plato-merluza-patata
+fresh mixed salad, generous portion, with potatoes, hake fish fillet, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-pollo-quinoa
+oven roasted chicken breast with quinoa, with chicken breast, quinoa, zucchini, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-pollo-verduras-asadas
+grilled oven roasted chicken breast with zucchini, with chicken breast, zucchini, bell pepper, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-pollo-ensalada-fresca
+grilled fresh mixed salad, generous portion, with chicken breast, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-pollo-patata-y-judias-verdes
+grilled potatoes with chicken breast, with potatoes, chicken breast, green beans, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-pollo-arroz-integral-y-brocoli
+grilled chicken breast with brown rice, with chicken breast, brown rice, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-pollo-cuscus-con-verduras
+grilled chicken breast with couscous, with chicken breast, couscous, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-pollo-boniato-asado-y-espinacas
+grilled oven roasted sweet potato with chicken breast, with sweet potato, chicken breast, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-pavo-verduras-asadas
+grilled oven roasted turkey breast with zucchini, with turkey breast, zucchini, bell pepper, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-pavo-ensalada-fresca
+grilled fresh mixed salad, generous portion, with turkey breast, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-pavo-patata-y-judias-verdes
+grilled potatoes with turkey breast, with potatoes, turkey breast, green beans, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-pavo-arroz-integral-y-brocoli
+grilled turkey breast with brown rice, with turkey breast, brown rice, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-pavo-cuscus-con-verduras
+grilled turkey breast with couscous, with turkey breast, couscous, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-pavo-boniato-asado-y-espinacas
+grilled oven roasted sweet potato with turkey breast, with sweet potato, turkey breast, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-ternera-verduras-asadas
+grilled oven roasted beef with zucchini, with beef, zucchini, bell pepper, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-ternera-ensalada-fresca
+grilled fresh mixed salad, generous portion, with beef, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-ternera-patata-y-judias-verdes
+grilled potatoes with beef, with potatoes, beef, green beans, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-ternera-arroz-integral-y-brocoli
+grilled beef with brown rice, with beef, brown rice, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-ternera-cuscus-con-verduras
+grilled beef with couscous, with beef, couscous, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-ternera-boniato-asado-y-espinacas
+grilled oven roasted sweet potato with beef, with sweet potato, beef, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-lomo-verduras-asadas
+grilled oven roasted pork loin with zucchini, with pork loin, zucchini, bell pepper, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-lomo-ensalada-fresca
+grilled fresh mixed salad, generous portion, with pork loin, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-lomo-patata-y-judias-verdes
+grilled potatoes with pork loin, with potatoes, pork loin, green beans, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-lomo-arroz-integral-y-brocoli
+grilled pork loin with brown rice, with pork loin, brown rice, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-lomo-cuscus-con-verduras
+grilled pork loin with couscous, with pork loin, couscous, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-lomo-boniato-asado-y-espinacas
+grilled oven roasted sweet potato with pork loin, with sweet potato, pork loin, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-salmon-verduras-asadas
+grilled oven roasted salmon fillet with zucchini, with salmon fillet, zucchini, bell pepper, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-salmon-ensalada-fresca
+grilled fresh mixed salad, generous portion, with salmon fillet, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-salmon-patata-y-judias-verdes
+grilled potatoes with salmon fillet, with potatoes, salmon fillet, green beans, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-salmon-arroz-integral-y-brocoli
+grilled salmon fillet with brown rice, with salmon fillet, brown rice, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-salmon-cuscus-con-verduras
+grilled salmon fillet with couscous, with salmon fillet, couscous, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-salmon-boniato-asado-y-espinacas
+grilled oven roasted sweet potato with salmon fillet, with sweet potato, salmon fillet, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-merluza-verduras-asadas
+grilled oven roasted hake fish fillet with zucchini, with hake fish fillet, zucchini, bell pepper, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-merluza-ensalada-fresca
+grilled fresh mixed salad, generous portion, with hake fish fillet, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-merluza-patata-y-judias-verdes
+grilled potatoes with hake fish fillet, with potatoes, hake fish fillet, green beans, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-merluza-arroz-integral-y-brocoli
+grilled hake fish fillet with brown rice, with hake fish fillet, brown rice, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-merluza-cuscus-con-verduras
+grilled hake fish fillet with couscous, with hake fish fillet, couscous, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-merluza-boniato-asado-y-espinacas
+grilled oven roasted sweet potato with hake fish fillet, with sweet potato, hake fish fillet, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-bacalao-verduras-asadas
+grilled oven roasted cod fillet with zucchini, with cod fillet, zucchini, bell pepper, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-bacalao-ensalada-fresca
+grilled fresh mixed salad, generous portion, with cod fillet, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-bacalao-patata-y-judias-verdes
+grilled potatoes with cod fillet, with potatoes, cod fillet, green beans, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-bacalao-arroz-integral-y-brocoli
+grilled cod fillet with brown rice, with cod fillet, brown rice, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-bacalao-cuscus-con-verduras
+grilled cod fillet with couscous, with cod fillet, couscous, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-bacalao-boniato-asado-y-espinacas
+grilled oven roasted sweet potato with cod fillet, with sweet potato, cod fillet, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-sardinas-verduras-asadas
+grilled oven roasted sardines with zucchini, with sardines, zucchini, bell pepper, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-sardinas-ensalada-fresca
+grilled fresh mixed salad, generous portion, with sardines, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-sardinas-patata-y-judias-verdes
+grilled potatoes with sardines, with potatoes, sardines, green beans, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-sardinas-arroz-integral-y-brocoli
+grilled sardines with brown rice, with sardines, brown rice, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-sardinas-cuscus-con-verduras
+grilled sardines with couscous, with sardines, couscous, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-sardinas-boniato-asado-y-espinacas
+grilled oven roasted sweet potato with sardines, with sweet potato, sardines, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-caballa-verduras-asadas
+grilled oven roasted mackerel with zucchini, with mackerel, zucchini, bell pepper, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-caballa-ensalada-fresca
+grilled fresh mixed salad, generous portion, with mackerel, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-caballa-patata-y-judias-verdes
+grilled potatoes with mackerel, with potatoes, mackerel, green beans, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-caballa-arroz-integral-y-brocoli
+grilled mackerel with brown rice, with mackerel, brown rice, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-caballa-cuscus-con-verduras
+grilled mackerel with couscous, with mackerel, couscous, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-caballa-boniato-asado-y-espinacas
+grilled oven roasted sweet potato with mackerel, with sweet potato, mackerel, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-gambas-verduras-asadas
+grilled oven roasted prawns with zucchini, with prawns, zucchini, bell pepper, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-gambas-ensalada-fresca
+grilled fresh mixed salad, generous portion, with prawns, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-gambas-patata-y-judias-verdes
+grilled potatoes with prawns, with potatoes, prawns, green beans, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-gambas-arroz-integral-y-brocoli
+grilled prawns with brown rice, with prawns, brown rice, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-gambas-cuscus-con-verduras
+grilled prawns with couscous, with prawns, couscous, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-gambas-boniato-asado-y-espinacas
+grilled oven roasted sweet potato with prawns, with sweet potato, prawns, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-calamar-verduras-asadas
+grilled oven roasted squid with zucchini, with squid, zucchini, bell pepper, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-calamar-ensalada-fresca
+grilled fresh mixed salad, generous portion, with squid, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-calamar-patata-y-judias-verdes
+grilled potatoes with squid, with potatoes, squid, green beans, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-calamar-arroz-integral-y-brocoli
+grilled squid with brown rice, with squid, brown rice, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-calamar-cuscus-con-verduras
+grilled squid with couscous, with squid, couscous, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-calamar-boniato-asado-y-espinacas
+grilled oven roasted sweet potato with squid, with sweet potato, squid, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-tofu-verduras-asadas
+grilled oven roasted tofu with zucchini, with tofu, zucchini, bell pepper, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-tofu-ensalada-fresca
+grilled fresh mixed salad, generous portion, with tofu, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-tofu-patata-y-judias-verdes
+grilled potatoes with tofu, with potatoes, tofu, green beans, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-tofu-arroz-integral-y-brocoli
+grilled tofu with brown rice, with tofu, brown rice, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-tofu-cuscus-con-verduras
+grilled tofu with couscous, with tofu, couscous, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-tofu-boniato-asado-y-espinacas
+grilled oven roasted sweet potato with tofu, with sweet potato, tofu, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-tempeh-verduras-asadas
+grilled oven roasted tempeh with zucchini, with tempeh, zucchini, bell pepper, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-tempeh-ensalada-fresca
+grilled fresh mixed salad, generous portion, with tempeh, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-tempeh-patata-y-judias-verdes
+grilled potatoes with green beans, with potatoes, green beans, tempeh, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-tempeh-arroz-integral-y-brocoli
+grilled brown rice with broccoli, with brown rice, broccoli, tempeh, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-tempeh-cuscus-con-verduras
+grilled couscous with tempeh, with couscous, tempeh, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-plancha-tempeh-boniato-asado-y-espinacas
+grilled oven roasted sweet potato with tempeh, with sweet potato, tempeh, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-pollo-arroz-integral
+stir-fried brown rice with chicken breast, with brown rice, chicken breast, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-pollo-quinoa
+stir-fried quinoa with chicken breast, with quinoa, chicken breast, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-pollo-fideos
+stir-fried cooked pasta, with pasta, chicken breast, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-pollo-cuscus
+stir-fried couscous with chicken breast, with couscous, chicken breast, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-pavo-arroz-integral
+stir-fried brown rice with turkey breast, with brown rice, turkey breast, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-pavo-quinoa
+stir-fried quinoa with turkey breast, with quinoa, turkey breast, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-pavo-fideos
+stir-fried cooked pasta, with pasta, turkey breast, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-pavo-cuscus
+stir-fried couscous with turkey breast, with couscous, turkey breast, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-ternera-arroz-integral
+stir-fried brown rice with beef, with brown rice, beef, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-ternera-quinoa
+stir-fried quinoa with beef, with quinoa, beef, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-ternera-fideos
+stir-fried cooked pasta, with pasta, beef, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-ternera-cuscus
+stir-fried couscous with beef, with couscous, beef, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-lomo-arroz-integral
+stir-fried brown rice with pork loin, with brown rice, pork loin, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-lomo-quinoa
+stir-fried quinoa with pork loin, with quinoa, pork loin, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-lomo-fideos
+stir-fried cooked pasta, with pasta, pork loin, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-lomo-cuscus
+stir-fried couscous with pork loin, with couscous, pork loin, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-gambas-arroz-integral
+stir-fried brown rice with prawns, with brown rice, prawns, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-gambas-quinoa
+stir-fried quinoa with prawns, with quinoa, prawns, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-gambas-fideos
+stir-fried cooked pasta, with pasta, prawns, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-gambas-cuscus
+stir-fried couscous with prawns, with couscous, prawns, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-calamar-arroz-integral
+stir-fried brown rice with squid, with brown rice, squid, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-calamar-quinoa
+stir-fried quinoa with squid, with quinoa, squid, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-calamar-fideos
+stir-fried cooked pasta, with pasta, squid, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-calamar-cuscus
+stir-fried couscous with squid, with couscous, squid, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-tofu-arroz-integral
+stir-fried brown rice with tofu, with brown rice, tofu, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-tofu-quinoa
+stir-fried quinoa with tofu, with quinoa, tofu, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-tofu-fideos
+stir-fried cooked pasta, with pasta, tofu, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-tofu-cuscus
+stir-fried couscous with tofu, with couscous, tofu, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-tempeh-arroz-integral
+stir-fried brown rice with tempeh, with brown rice, tempeh, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-tempeh-quinoa
+stir-fried quinoa with tempeh, with quinoa, tempeh, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-tempeh-fideos
+stir-fried cooked pasta, with pasta, tempeh, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-salteado-tempeh-cuscus
+stir-fried couscous with tempeh, with couscous, tempeh, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-crema-calabacin-huevo-cocido
+spanish chickpea stew, many chickpeas in broth, with zucchini, potatoes, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-calabacin-garbanzos-crujientes
+smooth creamy vegetable puree soup, filling the bowl, with zucchini, chickpeas, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-calabacin-queso-fresco-y-tostada
+smooth creamy vegetable puree soup, filling the bowl, with zucchini, potatoes, fresh cheese, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-calabacin-gambas-salteadas
+smooth creamy vegetable puree soup, filling the bowl, with zucchini, prawns, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-calabaza-huevo-cocido
+spanish chickpea stew, many chickpeas in broth, with pumpkin, potatoes, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-calabaza-garbanzos-crujientes
+smooth creamy vegetable puree soup, filling the bowl, with pumpkin, chickpeas, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-calabaza-queso-fresco-y-tostada
+smooth creamy vegetable puree soup, filling the bowl, with pumpkin, potatoes, fresh cheese, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-calabaza-gambas-salteadas
+smooth creamy vegetable puree soup, filling the bowl, with pumpkin, prawns, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-puerro-huevo-cocido
+spanish chickpea stew, many chickpeas in broth, with leek, potatoes, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-puerro-garbanzos-crujientes
+smooth creamy vegetable puree soup, filling the bowl, with leek, chickpeas, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-puerro-queso-fresco-y-tostada
+smooth creamy vegetable puree soup, filling the bowl, with leek, potatoes, fresh cheese, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-puerro-gambas-salteadas
+smooth creamy vegetable puree soup, filling the bowl, with leek, prawns, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-zanahoria-huevo-cocido
+spanish chickpea stew, many chickpeas in broth, with carrot, potatoes, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-zanahoria-garbanzos-crujientes
+smooth creamy vegetable puree soup, filling the bowl, with carrot, chickpeas, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-zanahoria-queso-fresco-y-tostada
+smooth creamy vegetable puree soup, filling the bowl, with carrot, potatoes, fresh cheese, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-zanahoria-gambas-salteadas
+smooth creamy vegetable puree soup, filling the bowl, with carrot, prawns, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-coliflor-huevo-cocido
+spanish chickpea stew, many chickpeas in broth, with cauliflower, potatoes, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-coliflor-garbanzos-crujientes
+smooth creamy vegetable puree soup, filling the bowl, with cauliflower, chickpeas, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-coliflor-queso-fresco-y-tostada
+smooth creamy vegetable puree soup, filling the bowl, with cauliflower, potatoes, fresh cheese, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-coliflor-gambas-salteadas
+smooth creamy vegetable puree soup, filling the bowl, with cauliflower, prawns, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-brocoli-huevo-cocido
+spanish chickpea stew, many chickpeas in broth, with broccoli, potatoes, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-brocoli-garbanzos-crujientes
+smooth creamy vegetable puree soup, filling the bowl, with broccoli, chickpeas, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-brocoli-queso-fresco-y-tostada
+smooth creamy vegetable puree soup, filling the bowl, with broccoli, potatoes, fresh cheese, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-brocoli-gambas-salteadas
+smooth creamy vegetable puree soup, filling the bowl, with broccoli, prawns, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-espinacas-huevo-cocido
+spanish chickpea stew, many chickpeas in broth, with spinach, potatoes, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-espinacas-garbanzos-crujientes
+smooth creamy vegetable puree soup, filling the bowl, with spinach, chickpeas, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-espinacas-queso-fresco-y-tostada
+smooth creamy vegetable puree soup, filling the bowl, with spinach, potatoes, fresh cheese, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-espinacas-gambas-salteadas
+smooth creamy vegetable puree soup, filling the bowl, with spinach, prawns, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-champinones-huevo-cocido
+spanish chickpea stew, many chickpeas in broth, with mushrooms, potatoes, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-champinones-garbanzos-crujientes
+smooth creamy vegetable puree soup, filling the bowl, with mushrooms, chickpeas, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-champinones-queso-fresco-y-tostada
+smooth creamy vegetable puree soup, filling the bowl, with mushrooms, potatoes, fresh cheese, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-champinones-gambas-salteadas
+smooth creamy vegetable puree soup, filling the bowl, with mushrooms, prawns, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-guisantes-huevo-cocido
+spanish chickpea stew, many chickpeas in broth, with peas, potatoes, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-guisantes-garbanzos-crujientes
+smooth creamy vegetable puree soup, filling the bowl, with peas, chickpeas, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-guisantes-queso-fresco-y-tostada
+smooth creamy vegetable puree soup, filling the bowl, with peas, potatoes, fresh cheese, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-guisantes-gambas-salteadas
+smooth creamy vegetable puree soup, filling the bowl, with peas, prawns, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-esparragos-huevo-cocido
+spanish chickpea stew, many chickpeas in broth, with green asparagus, potatoes, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-esparragos-garbanzos-crujientes
+smooth creamy vegetable puree soup, filling the bowl, with green asparagus, chickpeas, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-esparragos-queso-fresco-y-tostada
+smooth creamy vegetable puree soup, filling the bowl, with green asparagus, potatoes, fresh cheese, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-esparragos-gambas-salteadas
+smooth creamy vegetable puree soup, filling the bowl, with green asparagus, prawns, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-revuelto-espinacas
+soft scrambled eggs, with egg, spinach, whole wheat bread, on a wooden board, on a wooden table by a window
+## plato-tortilla-champinones
+thick round spanish omelette, with egg, mushrooms, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-revuelto-champinones
+soft scrambled eggs, with egg, mushrooms, whole wheat bread, on a wooden board, on a wooden table by a window
+## plato-tortilla-calabacin-y-cebolla
+thick round spanish omelette, with zucchini, egg, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-revuelto-calabacin-y-cebolla
+soft scrambled eggs, with zucchini, egg, whole wheat bread, on a wooden board, on a wooden table by a window
+## plato-tortilla-patata-y-cebolla
+thick round spanish omelette, with potatoes, egg, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-revuelto-patata-y-cebolla
+soft scrambled eggs, with potatoes, egg, whole wheat bread, on a wooden board, on a wooden table by a window
+## plato-tortilla-esparragos-trigueros
+thick round spanish omelette, with egg, green asparagus, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-revuelto-esparragos-trigueros
+soft scrambled eggs, with egg, green asparagus, whole wheat bread, on a wooden board, on a wooden table by a window
+## plato-tortilla-pimientos
+thick round spanish omelette, with egg, bell pepper, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-revuelto-pimientos
+soft scrambled eggs, with egg, bell pepper, whole wheat bread, on a wooden board, on a wooden table by a window
+## plato-tortilla-alcachofas
+thick round spanish omelette, with egg, artichoke, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-revuelto-alcachofas
+soft scrambled eggs, with egg, artichoke, whole wheat bread, on a wooden board, on a wooden table by a window
+## plato-tortilla-gambas-y-ajo
+thick round spanish omelette, with egg, prawns, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-revuelto-gambas-y-ajo
+soft scrambled eggs, with egg, prawns, whole wheat bread, on a wooden board, on a wooden table by a window
+## plato-tortilla-atun-y-tomate
+thick round spanish omelette, with tomato, egg, tuna, served on a white ceramic plate, on a wooden table by a window
+## plato-revuelto-atun-y-tomate
+soft scrambled eggs, with egg, tomato, tuna, on a wooden board, on a wooden table by a window
+## plato-tortilla-guisantes-y-jamon
+thick round spanish omelette, with egg, peas, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-revuelto-guisantes-y-jamon
+soft scrambled eggs, with egg, peas, whole wheat bread, on a wooden board, on a wooden table by a window
+## plato-tortilla-berenjena
+thick round spanish omelette, with eggplant, egg, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-revuelto-berenjena
+soft scrambled eggs, with eggplant, egg, whole wheat bread, on a wooden board, on a wooden table by a window
+## plato-tortilla-puerro
+thick round spanish omelette, with egg, leek, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-revuelto-puerro
+soft scrambled eggs, with egg, leek, whole wheat bread, on a wooden board, on a wooden table by a window
+## plato-lentejas-con-espinacas
+spanish lentil stew, many brown lentils in broth, with lentils, spinach, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-lentejas-con-calabaza
+spanish lentil stew, many brown lentils in broth, with lentils, pumpkin, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-lentejas-al-curry-suave
+spanish lentil stew, many brown lentils in broth, with lentils, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-ensalada-templada-de-lentejas
+spanish lentil stew, many brown lentils in broth, with lentils, tomato, cucumber, served in a full ceramic bowl, on a wooden table by a window
+## plato-lentejas-con-arroz
+spanish lentil stew, many brown lentils in broth, with lentils, brown rice, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-lentejas-con-pollo
+spanish lentil stew, many brown lentils in broth, with lentils, chicken breast, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-garbanzos-con-verduras
+spanish chickpea stew, many chickpeas in broth, with chickpeas, carrot, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-garbanzos-con-espinacas
+spanish chickpea stew, many chickpeas in broth, with chickpeas, spinach, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-garbanzos-con-calabaza
+spanish chickpea stew, many chickpeas in broth, with chickpeas, pumpkin, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-garbanzos-al-curry-suave
+curry with sauce, with chickpeas, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-ensalada-templada-de-garbanzos
+fresh mixed salad, generous portion, with chickpeas, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-garbanzos-con-arroz
+spanish chickpea stew, many chickpeas in broth, with chickpeas, brown rice, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-garbanzos-con-pollo
+spanish chickpea stew, many chickpeas in broth, with chickpeas, chicken breast, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-alubias-con-verduras
+spanish white bean stew, many cooked white beans in a reddish broth, with white beans, carrot, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-alubias-con-calabaza
+spanish white bean stew, many cooked white beans in a reddish broth, with white beans, pumpkin, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-alubias-al-curry-suave
+spanish white bean stew, many cooked white beans in a reddish broth, with white beans, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-ensalada-templada-de-alubias
+spanish white bean stew, many cooked white beans in a reddish broth, with white beans, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-alubias-con-arroz
+spanish white bean stew, many cooked white beans in a reddish broth, with white beans, brown rice, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-alubias-con-pollo
+spanish white bean stew, many cooked white beans in a reddish broth, with white beans, chicken breast, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-pasta-integral-con-tomate-y-atun
+cooked pasta, with pasta, tomato, tuna, served on a white ceramic plate, on a wooden table by a window
+## plato-pasta-integral-con-verduras-de-temporada
+cooked pasta, with pasta, zucchini, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-pasta-integral-con-gambas-y-ajo
+cooked pasta, with pasta, prawns, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-pasta-integral-con-pollo-y-champinones
+cooked pasta, with pasta, chicken breast, mushrooms, served on a white ceramic plate, on a wooden table by a window
+## plato-pasta-integral-con-pesto-de-espinacas-y-nueces
+cooked pasta, with pasta, spinach, walnuts, served on a white ceramic plate, on a wooden table by a window
+## plato-pasta-integral-con-bolonesa-de-lentejas
+spanish lentil stew, many brown lentils in broth, with pasta, tomato, lentils, served in a full ceramic bowl, on a wooden table by a window
+## plato-arroz-integral-con-tomate-y-atun
+brown rice with tomato, with brown rice, tomato, tuna, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-arroz-integral-con-verduras-de-temporada
+brown rice with zucchini, with brown rice, zucchini, tomato, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-arroz-integral-con-gambas-y-ajo
+brown rice with prawns, with brown rice, prawns, spinach, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-arroz-integral-con-pollo-y-champinones
+brown rice with chicken breast, with brown rice, chicken breast, mushrooms, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-arroz-integral-con-pesto-de-espinacas-y-nueces
+brown rice with spinach, with brown rice, spinach, walnuts, aged cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-arroz-integral-con-bolonesa-de-lentejas
+spanish lentil stew, many brown lentils in broth, with brown rice, tomato, lentils, served in a full ceramic bowl, on a wooden table by a window
+## plato-quinoa-con-tomate-y-atun
+quinoa with tomato, with quinoa, tomato, tuna, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-quinoa-con-verduras-de-temporada
+quinoa with zucchini, with quinoa, zucchini, tomato, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-quinoa-con-gambas-y-ajo
+quinoa with prawns, with quinoa, prawns, spinach, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-quinoa-con-pollo-y-champinones
+quinoa with chicken breast, with quinoa, chicken breast, mushrooms, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-quinoa-con-pesto-de-espinacas-y-nueces
+quinoa with spinach, with quinoa, spinach, walnuts, aged cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-quinoa-con-bolonesa-de-lentejas
+spanish lentil stew, many brown lentils in broth, with quinoa, tomato, lentils, served in a full ceramic bowl, on a wooden table by a window
+## plato-cuscus-con-tomate-y-atun
+couscous with tomato, with couscous, tomato, tuna, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-cuscus-con-verduras-de-temporada
+couscous with zucchini, with couscous, zucchini, tomato, eggplant, served on a white ceramic plate, on a wooden table by a window
+## plato-cuscus-con-gambas-y-ajo
+couscous with prawns, with couscous, prawns, spinach, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-cuscus-con-pollo-y-champinones
+couscous with chicken breast, with couscous, chicken breast, mushrooms, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-cuscus-con-pesto-de-espinacas-y-nueces
+couscous with spinach, with couscous, spinach, walnuts, aged cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-cuscus-con-bolonesa-de-lentejas
+spanish lentil stew, many brown lentils in broth, with couscous, tomato, lentils, served in a full ceramic bowl, on a wooden table by a window
+## plato-gachas-de-avena-platano-y-crema-de-cacahuete
+smooth creamy vegetable puree soup, filling the bowl, with milk, banana, rolled oats, served in a full ceramic bowl, on a wooden table by a window
+## plato-gachas-de-avena-frutos-rojos-y-nueces
+porridge, with milk, mixed berries, rolled oats, served in a full ceramic bowl, on a wooden table by a window
+## plato-gachas-de-avena-manzana-canela-y-almendras
+porridge, with milk, apple, rolled oats, served in a full ceramic bowl, on a wooden table by a window
+## plato-gachas-de-avena-kiwi-y-chia
+porridge, with milk, kiwi, rolled oats, served in a full ceramic bowl, on a wooden table by a window
+## plato-gachas-de-avena-pera-y-nueces
+porridge, with milk, pear, rolled oats, served in a full ceramic bowl, on a wooden table by a window
+## plato-gachas-de-avena-fresas-y-chocolate-negro
+porridge, with milk, strawberries, rolled oats, served in a full ceramic bowl, on a wooden table by a window
+## plato-yogur-griego-platano-y-crema-de-cacahuete
+smooth creamy vegetable puree soup, filling the bowl, with greek yogurt, banana, peanut butter, served in a full ceramic bowl, on a wooden table by a window
+## plato-yogur-griego-manzana-canela-y-almendras
+yogurt, with greek yogurt, apple, almonds, served in a full ceramic bowl, on a wooden table by a window
+## plato-yogur-griego-kiwi-y-chia
+yogurt, with greek yogurt, kiwi, chia seeds, served in a full ceramic bowl, on a wooden table by a window
+## plato-yogur-griego-pera-y-nueces
+yogurt, with greek yogurt, pear, walnuts, served in a full ceramic bowl, on a wooden table by a window
+## plato-yogur-griego-fresas-y-chocolate-negro
+yogurt, with greek yogurt, strawberries, dark chocolate, served in a full ceramic bowl, on a wooden table by a window
+## plato-tostada-de-queso-fresco-platano-y-crema-de-cacahuete
+smooth creamy vegetable puree soup, filling the bowl, with banana, whole wheat bread, fresh cheese, on a wooden board, on a wooden table by a window
+## plato-tostada-de-queso-fresco-frutos-rojos-y-nueces
+slice of toasted bread topped with, with mixed berries, whole wheat bread, fresh cheese, on a wooden board, on a wooden table by a window
+## plato-tostada-de-queso-fresco-manzana-canela-y-almendras
+slice of toasted bread topped with, with apple, whole wheat bread, fresh cheese, on a wooden board, on a wooden table by a window
+## plato-tostada-de-queso-fresco-kiwi-y-chia
+slice of toasted bread topped with, with kiwi, whole wheat bread, fresh cheese, on a wooden board, on a wooden table by a window
+## plato-tostada-de-queso-fresco-pera-y-nueces
+slice of toasted bread topped with, with pear, whole wheat bread, fresh cheese, on a wooden board, on a wooden table by a window
+## plato-tostada-de-queso-fresco-fresas-y-chocolate-negro
+slice of toasted bread topped with, with strawberries, whole wheat bread, fresh cheese, on a wooden board, on a wooden table by a window
+## plato-kefir-con-avena-platano-y-crema-de-cacahuete
+smooth creamy vegetable puree soup, filling the bowl, with kefir, banana, rolled oats, served in a full ceramic bowl, on a wooden table by a window
+## plato-kefir-con-avena-frutos-rojos-y-nueces
+kefir with mixed berries, with kefir, mixed berries, rolled oats, walnuts, served in a full ceramic bowl, on a wooden table by a window
+## plato-kefir-con-avena-manzana-canela-y-almendras
+kefir with apple, with kefir, apple, rolled oats, almonds, served in a full ceramic bowl, on a wooden table by a window
+## plato-kefir-con-avena-kiwi-y-chia
+kefir with kiwi, with kefir, kiwi, rolled oats, chia seeds, served in a full ceramic bowl, on a wooden table by a window
+## plato-kefir-con-avena-pera-y-nueces
+kefir with pear, with kefir, pear, rolled oats, walnuts, served in a full ceramic bowl, on a wooden table by a window
+## plato-kefir-con-avena-fresas-y-chocolate-negro
+kefir with strawberries, with kefir, strawberries, rolled oats, dark chocolate, served in a full ceramic bowl, on a wooden table by a window
+## plato-papillote-merluza-calabacin-y-zanahoria
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with hake fish fillet, potatoes, zucchini, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-merluza-puerro-y-pimiento
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with hake fish fillet, potatoes, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-merluza-tomate-cebolla-y-aceitunas
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with hake fish fillet, potatoes, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-bacalao-calabacin-y-zanahoria
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with cod fillet, potatoes, zucchini, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-bacalao-puerro-y-pimiento
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with cod fillet, potatoes, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-bacalao-tomate-cebolla-y-aceitunas
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with cod fillet, potatoes, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-salmon-calabacin-y-zanahoria
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with salmon fillet, potatoes, zucchini, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-salmon-puerro-y-pimiento
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with salmon fillet, potatoes, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-salmon-tomate-cebolla-y-aceitunas
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with salmon fillet, potatoes, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-caballa-calabacin-y-zanahoria
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with mackerel, potatoes, zucchini, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-caballa-puerro-y-pimiento
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with mackerel, potatoes, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-caballa-tomate-cebolla-y-aceitunas
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with mackerel, potatoes, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-wrap-pollo-con-lechuga-y-salsa-de-yogur
+wrap rolled and cut in half showing filling, with chicken breast, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-bocadillo-pollo-con-lechuga-y-salsa-de-yogur
+sandwich, with chicken breast, whole wheat bread, tomato, on a wooden board, on a wooden table by a window
+## plato-wrap-pavo-queso-fresco-y-espinacas
+wrap rolled and cut in half showing filling, with turkey breast, wheat tortilla wrap, fresh cheese, on a wooden board, on a wooden table by a window
+## plato-bocadillo-pavo-queso-fresco-y-espinacas
+sandwich, with turkey breast, whole wheat bread, fresh cheese, on a wooden board, on a wooden table by a window
+## plato-wrap-atun-tomate-y-aceitunas
+wrap rolled and cut in half showing filling, with tuna, tomato, wheat tortilla wrap, on a wooden board, on a wooden table by a window
+## plato-bocadillo-atun-tomate-y-aceitunas
+sandwich, with whole wheat bread, tuna, tomato, on a wooden board, on a wooden table by a window
+## plato-wrap-hummus-y-verduras-crujientes
+wrap rolled and cut in half showing filling, with wheat tortilla wrap, hummus, carrot, on a wooden board, on a wooden table by a window
+## plato-bocadillo-hummus-y-verduras-crujientes
+sandwich, with whole wheat bread, hummus, carrot, on a wooden board, on a wooden table by a window
+## plato-wrap-tofu-marinado-y-pimientos
+marinated wrap rolled and cut in half showing filling, with tofu, wheat tortilla wrap, bell pepper, on a wooden board, on a wooden table by a window
+## plato-bocadillo-tofu-marinado-y-pimientos
+marinated sandwich, with tofu, whole wheat bread, bell pepper, on a wooden board, on a wooden table by a window
+## plato-wrap-huevo-aguacate-y-tomate
+wrap rolled and cut in half showing filling, with wheat tortilla wrap, egg, tomato, on a wooden board, on a wooden table by a window
+## plato-bocadillo-huevo-aguacate-y-tomate
+sandwich, with whole wheat bread, egg, tomato, on a wooden board, on a wooden table by a window
+## plato-gazpacho-andaluz
+andalusian gazpacho: cold red tomato soup in a bowl with chopped cucumber and pepper on top, with tomato, cucumber, bell pepper, served in a full ceramic bowl, on a wooden table by a window
+## plato-salmorejo-con-huevo-y-jamon
+salmorejo: thick cold orange tomato cream topped with chopped boiled egg and ham, with tomato, whole wheat bread, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-pisto-con-huevo
+pisto: cooked stewed chopped red tomato, zucchini and pepper with a fried egg with runny yolk on top, with tomato, zucchini, eggplant, served in a full ceramic bowl, on a wooden table by a window
+## plato-paella-de-verduras
+spanish paella in a wide shallow paella pan, saffron yellow rice, with white rice, green beans, bell pepper, served in a full ceramic bowl, on a wooden table by a window
+## plato-paella-mixta
+spanish paella in a wide shallow paella pan, saffron yellow rice, with white rice, chicken breast, prawns, served in a full ceramic bowl, on a wooden table by a window
+## plato-cocido-ligero
+spanish chickpea stew, many chickpeas in broth, with chickpeas, potatoes, cabbage, served in a full ceramic bowl, on a wooden table by a window
+## plato-lentejas-estofadas-con-un-toque-de-chorizo
+spanish lentil stew, many brown lentils in broth, with lentils, potatoes, bell pepper, served in a full ceramic bowl, on a wooden table by a window
+## plato-porrusalda-con-bacalao
+porrusalda: leek and potato soup with flakes of cod, with potatoes, leek, cod fillet, served on a white ceramic plate, on a wooden table by a window
+## plato-escalivada-con-sardinas-sobre-pan
+slices of toasted bread topped with roasted red pepper strips, roasted eggplant strips and small sardine fillets, with eggplant, bell pepper, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-merluza-en-salsa-verde
+hake fish fillet with potatoes, with hake fish fillet, potatoes, peas, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-pollo-al-ajillo-con-patatas-al-horno
+oven roasted with garlic chicken thigh with potatoes, with chicken thigh, potatoes, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-berenjena-rellena-de-carne-y-tomate
+stuffed eggplant with beef, with eggplant, beef, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-pimientos-rellenos-de-arroz-y-atun
+stuffed bell pepper with white rice, with bell pepper, white rice, tuna, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-ensaladilla-ligera-con-yogur
+russian salad, creamy potato salad with mayonnaise, tuna and peas, with potatoes, tuna, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-marmitako-de-bonito
+basque marmitako: tuna chunks and potato cubes stew in red pepper broth, with potatoes, fresh tuna steak, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-sopa-castellana-de-ajo-con-huevo
+soup with broth filling the bowl, with egg, whole wheat bread, serrano ham, served in a full ceramic bowl, on a wooden table by a window
+## plato-ajoblanco-con-uvas
+ajoblanco: cold white almond and garlic soup with green grapes on top, with grapes, almonds, whole wheat bread, served on a white ceramic plate, on a wooden table by a window
+## plato-arroz-a-la-cubana-con-tomate-casero
+mound of white rice topped with a fried egg, fried banana slices and red tomato sauce beside, with white rice, tomato, banana, served on a white ceramic plate, on a wooden table by a window
+## plato-mejillones-al-vapor-con-limon
+steamed mussels with whole wheat bread, with mussels, whole wheat bread, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-huevos-a-la-flamenca
+eggs baked in tomato sauce with peas and chorizo in a clay dish, with tomato, egg, potatoes, served on a white ceramic plate, on a wooden table by a window
+## plato-menestra-de-verduras-con-jamon
+menestra: mixed cooked vegetables stew with artichokes, peas, green beans, carrots and small pieces of ham, with artichoke, green beans, peas, served in a full ceramic bowl, on a wooden table by a window
+## plato-bacalao-a-la-vizcaina
+cod in red vizcaina pepper sauce, with cod fillet, bell pepper, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-albondigas-de-pollo-en-salsa-de-tomate
+meatballs in sauce, with chicken breast, tomato, white rice, served on a white ceramic plate, on a wooden table by a window
+## plato-papas-arrugadas-con-mojo-rojo-y-caballa
+canarian papas arrugadas: many small whole wrinkled potatoes with salt crust, a small bowl of red mojo sauce and a grilled mackerel fillet, with potatoes, mackerel, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-calamares-encebollados-con-arroz
+with caramelized onion squid with onion, with squid, onion, white rice, served on a white ceramic plate, on a wooden table by a window
+## plato-conejo-al-ajillo-con-ensalada
+with garlic fresh mixed salad, generous portion, with rabbit, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-potaje-de-garbanzos-con-bacalao-y-espinacas
+spanish chickpea stew, many chickpeas in broth, with chickpeas, spinach, cod fillet, served in a full ceramic bowl, on a wooden table by a window
+## plato-coliflor-gratinada-con-jamon
+oven roasted cauliflower with milk, with cauliflower, milk, mozzarella, serrano ham, served on a white ceramic plate, on a wooden table by a window
+## plato-ternera-guisada-con-patatas
+beef stew: chunks of braised beef with potato cubes and carrot in brown gravy, with potatoes, beef, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-brochetas-de-pollo-y-verduras-con-cuscus
+skewers grilled skewers, with chicken breast, couscous, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-hamburguesa-casera-de-lentejas
+spanish lentil stew, many brown lentils in broth, with lentils, whole wheat bread, tomato, burger seen from the side, on a wooden table by a window
+## plato-pizza-casera-de-verduras
+pizza, with wheat tortilla wrap, tomato, mushrooms, whole pizza seen from above, on a wooden table by a window
+## plato-poke-de-salmon-y-mango
+poke bowl: rice with raw fish cubes, avocado, cucumber, edamame, sesame seeds, with white rice, salmon fillet, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-bol-verde-de-yogur-kiwi-y-espinacas
+yogurt, with greek yogurt, banana, kiwi, served in a full ceramic bowl, on a wooden table by a window
+## plato-tortitas-de-avena-y-platano
+pancakes, with banana, mixed berries, egg, on a small dessert plate, on a wooden table by a window
+## plato-pan-con-tomate-y-jamon
+tomato with whole wheat bread, with tomato, whole wheat bread, serrano ham, served on a white ceramic plate, on a wooden table by a window
+## plato-manzana-asada-con-canela-y-yogur
+oven roasted baked apple with cinnamon and walnuts, with apple, yogurt, walnuts, served in a full ceramic bowl, on a wooden table by a window
+## plato-bolitas-energeticas-de-datil-y-avena
+dates with rolled oats, with dates, rolled oats, peanut butter, cocoa, served in a full ceramic bowl, on a wooden table by a window
+## plato-tostada-de-hummus-tomate-y-huevo
+slice of toasted bread topped with, with whole wheat bread, tomato, egg, on a wooden board, on a wooden table by a window
+## plato-batido-de-fresa-platano-y-bebida-de-soja
+smoothie in a glass, with soy milk, strawberries, banana, in a tall clear glass, on a wooden table by a window
+## plato-ensalada-de-pasta-mozzarella-y-tomate
+fresh mixed salad, generous portion, with pasta, tomato, mozzarella, served in a full ceramic bowl, on a wooden table by a window
+## plato-tallarines-de-calabacin-con-gambas
+cooked pasta, with zucchini, prawns, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-mediterranea-pollo
+fresh mixed salad, generous portion, with chicken breast, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-mediterranea-pavo
+fresh mixed salad, generous portion, with turkey breast, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-mediterranea-atun
+fresh mixed salad, generous portion, with tomato, tuna, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-mediterranea-huevo
+fresh mixed salad, generous portion, with tomato, egg, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-mediterranea-garbanzos
+fresh mixed salad, generous portion, with chickpeas, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-mediterranea-gambas
+fresh mixed salad, generous portion, with prawns, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-mediterranea-tofu
+fresh mixed salad, generous portion, with tofu, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-mediterranea-salmon
+fresh mixed salad, generous portion, with salmon fillet, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-rucula-y-parmesano-pollo
+fresh mixed salad, generous portion, with chicken breast, tomato, arugula, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-rucula-y-parmesano-pavo
+fresh mixed salad, generous portion, with turkey breast, tomato, arugula, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-rucula-y-parmesano-atun
+fresh mixed salad, generous portion, with tomato, tuna, arugula, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-rucula-y-parmesano-huevo
+fresh mixed salad, generous portion, with egg, tomato, arugula, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-rucula-y-parmesano-garbanzos
+fresh mixed salad, generous portion, with chickpeas, tomato, arugula, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-rucula-y-parmesano-gambas
+fresh mixed salad, generous portion, with prawns, tomato, arugula, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-rucula-y-parmesano-tofu
+fresh mixed salad, generous portion, with tofu, tomato, arugula, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-rucula-y-parmesano-salmon
+fresh mixed salad, generous portion, with salmon fillet, tomato, arugula, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-espinacas-y-fresas-pollo
+fresh mixed salad, generous portion, with chicken breast, strawberries, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-espinacas-y-fresas-pavo
+fresh mixed salad, generous portion, with turkey breast, strawberries, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-espinacas-y-fresas-atun
+fresh mixed salad, generous portion, with strawberries, tuna, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-espinacas-y-fresas-huevo
+fresh mixed salad, generous portion, with egg, strawberries, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-espinacas-y-fresas-garbanzos
+fresh mixed salad, generous portion, with chickpeas, strawberries, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-espinacas-y-fresas-gambas
+fresh mixed salad, generous portion, with prawns, strawberries, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-espinacas-y-fresas-tofu
+fresh mixed salad, generous portion, with tofu, strawberries, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-espinacas-y-fresas-salmon
+fresh mixed salad, generous portion, with salmon fillet, strawberries, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-col-y-zanahoria-pollo
+fresh mixed salad, generous portion, with chicken breast, cabbage, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-col-y-zanahoria-pavo
+fresh mixed salad, generous portion, with turkey breast, cabbage, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-col-y-zanahoria-atun
+fresh mixed salad, generous portion, with cabbage, tuna, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-col-y-zanahoria-huevo
+fresh mixed salad, generous portion, with egg, cabbage, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-col-y-zanahoria-garbanzos
+fresh mixed salad, generous portion, with chickpeas, cabbage, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-col-y-zanahoria-gambas
+fresh mixed salad, generous portion, with prawns, cabbage, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-col-y-zanahoria-tofu
+fresh mixed salad, generous portion, with tofu, cabbage, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-col-y-zanahoria-salmon
+fresh mixed salad, generous portion, with salmon fillet, cabbage, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-remolacha-y-feta-pollo
+fresh mixed salad, generous portion, with chicken breast, beetroot, lamb's lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-remolacha-y-feta-pavo
+fresh mixed salad, generous portion, with turkey breast, beetroot, lamb's lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-remolacha-y-feta-atun
+fresh mixed salad, generous portion, with beetroot, tuna, lamb's lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-remolacha-y-feta-huevo
+fresh mixed salad, generous portion, with egg, beetroot, lamb's lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-remolacha-y-feta-garbanzos
+fresh mixed salad, generous portion, with chickpeas, beetroot, lamb's lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-remolacha-y-feta-gambas
+fresh mixed salad, generous portion, with prawns, beetroot, lamb's lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-remolacha-y-feta-tofu
+fresh mixed salad, generous portion, with tofu, beetroot, lamb's lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-remolacha-y-feta-salmon
+fresh mixed salad, generous portion, with salmon fillet, beetroot, lamb's lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-aguacate-y-maiz-pollo
+fresh mixed salad, generous portion, with chicken breast, tomato, avocado, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-aguacate-y-maiz-pavo
+fresh mixed salad, generous portion, with turkey breast, tomato, avocado, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-aguacate-y-maiz-atun
+fresh mixed salad, generous portion, with tomato, tuna, avocado, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-aguacate-y-maiz-huevo
+fresh mixed salad, generous portion, with egg, tomato, avocado, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-aguacate-y-maiz-garbanzos
+fresh mixed salad, generous portion, with chickpeas, tomato, avocado, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-aguacate-y-maiz-gambas
+fresh mixed salad, generous portion, with prawns, tomato, avocado, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-aguacate-y-maiz-tofu
+fresh mixed salad, generous portion, with tofu, tomato, avocado, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-aguacate-y-maiz-salmon
+fresh mixed salad, generous portion, with salmon fillet, tomato, avocado, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-pasta-pollo
+fresh mixed salad, generous portion, with chicken breast, pasta, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-ensalada-de-pasta-pavo
+fresh mixed salad, generous portion, with turkey breast, pasta, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-ensalada-de-pasta-atun
+fresh mixed salad, generous portion, with pasta, tomato, tuna, served in a full ceramic bowl, on a wooden table by a window
+## plato-ensalada-de-pasta-huevo
+fresh mixed salad, generous portion, with pasta, egg, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-ensalada-de-pasta-garbanzos
+fresh mixed salad, generous portion, with chickpeas, pasta, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-ensalada-de-pasta-gambas
+fresh mixed salad, generous portion, with prawns, pasta, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-ensalada-de-pasta-tofu
+fresh mixed salad, generous portion, with tofu, pasta, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-ensalada-de-pasta-salmon
+fresh mixed salad, generous portion, with salmon fillet, pasta, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-ensalada-de-quinoa-pollo
+fresh mixed salad, generous portion, with chicken breast, quinoa, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-quinoa-pavo
+fresh mixed salad, generous portion, with turkey breast, quinoa, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-quinoa-atun
+fresh mixed salad, generous portion, with quinoa, tomato, tuna, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-quinoa-huevo
+fresh mixed salad, generous portion, with quinoa, egg, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-quinoa-garbanzos
+fresh mixed salad, generous portion, with chickpeas, quinoa, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-quinoa-gambas
+fresh mixed salad, generous portion, with prawns, quinoa, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-quinoa-tofu
+fresh mixed salad, generous portion, with tofu, quinoa, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-quinoa-salmon
+fresh mixed salad, generous portion, with salmon fillet, quinoa, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-bol-pollo-arroz-integral
+healthy bowl with grain base and toppings arranged in sections, with chicken breast, brown rice, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-salmon-arroz-integral
+healthy bowl with grain base and toppings arranged in sections, with salmon fillet, brown rice, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-tofu-arroz-integral
+healthy bowl with grain base and toppings arranged in sections, with tofu, brown rice, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-garbanzos-arroz-integral
+healthy bowl with grain base and toppings arranged in sections, with chickpeas, brown rice, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-huevo-arroz-integral
+healthy bowl with grain base and toppings arranged in sections, with brown rice, egg, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-atun-arroz-integral
+healthy bowl with grain base and toppings arranged in sections, with brown rice, tuna, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-gambas-arroz-integral
+healthy bowl with grain base and toppings arranged in sections, with prawns, brown rice, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-ternera-arroz-integral
+healthy bowl with grain base and toppings arranged in sections, with beef, brown rice, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-pollo-quinoa
+healthy bowl with grain base and toppings arranged in sections, with chicken breast, quinoa, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-salmon-quinoa
+healthy bowl with grain base and toppings arranged in sections, with salmon fillet, quinoa, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-tofu-quinoa
+healthy bowl with grain base and toppings arranged in sections, with tofu, quinoa, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-garbanzos-quinoa
+healthy bowl with grain base and toppings arranged in sections, with chickpeas, quinoa, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-huevo-quinoa
+healthy bowl with grain base and toppings arranged in sections, with quinoa, egg, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-atun-quinoa
+healthy bowl with grain base and toppings arranged in sections, with quinoa, tomato, tuna, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-gambas-quinoa
+healthy bowl with grain base and toppings arranged in sections, with prawns, quinoa, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-ternera-quinoa
+healthy bowl with grain base and toppings arranged in sections, with beef, quinoa, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-pollo-boniato-asado
+oven roasted healthy bowl with grain base and toppings arranged in sections, with sweet potato, chicken breast, spinach, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-salmon-boniato-asado
+oven roasted healthy bowl with grain base and toppings arranged in sections, with sweet potato, salmon fillet, spinach, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-tofu-boniato-asado
+oven roasted healthy bowl with grain base and toppings arranged in sections, with sweet potato, tofu, spinach, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-garbanzos-boniato-asado
+oven roasted healthy bowl with grain base and toppings arranged in sections, with sweet potato, chickpeas, spinach, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-huevo-boniato-asado
+oven roasted healthy bowl with grain base and toppings arranged in sections, with sweet potato, egg, spinach, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-atun-boniato-asado
+oven roasted healthy bowl with grain base and toppings arranged in sections, with sweet potato, tuna, spinach, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-gambas-boniato-asado
+oven roasted healthy bowl with grain base and toppings arranged in sections, with sweet potato, prawns, spinach, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-ternera-boniato-asado
+oven roasted healthy bowl with grain base and toppings arranged in sections, with sweet potato, beef, spinach, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-pollo-cuscus
+healthy bowl with grain base and toppings arranged in sections, with chicken breast, couscous, zucchini, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-salmon-cuscus
+healthy bowl with grain base and toppings arranged in sections, with salmon fillet, couscous, zucchini, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-tofu-cuscus
+healthy bowl with grain base and toppings arranged in sections, with tofu, couscous, zucchini, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-garbanzos-cuscus
+healthy bowl with grain base and toppings arranged in sections, with chickpeas, couscous, zucchini, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-huevo-cuscus
+healthy bowl with grain base and toppings arranged in sections, with couscous, egg, zucchini, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-atun-cuscus
+healthy bowl with grain base and toppings arranged in sections, with couscous, tuna, zucchini, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-gambas-cuscus
+healthy bowl with grain base and toppings arranged in sections, with prawns, couscous, zucchini, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-ternera-cuscus
+healthy bowl with grain base and toppings arranged in sections, with beef, couscous, zucchini, served in a full ceramic bowl, on a wooden table by a window
+## plato-pollo-al-curry-suave
+curry with sauce, with chicken breast, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-pavo-al-curry-suave
+curry with sauce, with turkey breast, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-ternera-al-curry-suave
+curry with sauce, with beef, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-tofu-al-curry-suave
+curry with sauce, with tofu, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-merluza-al-curry-suave
+curry with sauce, with hake fish fillet, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-gambas-al-curry-suave
+curry with sauce, with prawns, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-pollo-estilo-chili
+chili stew with red beans and tomato, with chicken breast, tomato, white beans, served in a full ceramic bowl, on a wooden table by a window
+## plato-pavo-estilo-chili
+chili stew with red beans and tomato, with turkey breast, tomato, white beans, served in a full ceramic bowl, on a wooden table by a window
+## plato-ternera-estilo-chili
+chili stew with red beans and tomato, with beef, tomato, white beans, served in a full ceramic bowl, on a wooden table by a window
+## plato-garbanzos-estilo-chili
+chili stew with red beans and tomato, with chickpeas, tomato, white beans, served in a full ceramic bowl, on a wooden table by a window
+## plato-lentejas-estilo-chili
+chili stew with red beans and tomato, with lentils, tomato, white beans, served in a full ceramic bowl, on a wooden table by a window
+## plato-tofu-estilo-chili
+chili stew with red beans and tomato, with tofu, tomato, white beans, served in a full ceramic bowl, on a wooden table by a window
+## plato-merluza-estilo-chili
+chili stew with red beans and tomato, with hake fish fillet, tomato, white beans, served in a full ceramic bowl, on a wooden table by a window
+## plato-gambas-estilo-chili
+chili stew with red beans and tomato, with prawns, tomato, white beans, served in a full ceramic bowl, on a wooden table by a window
+## plato-pollo-estofado-con-verduras
+stew with vegetables in sauce, with chicken breast, potatoes, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-pavo-estofado-con-verduras
+stew with vegetables in sauce, with turkey breast, potatoes, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-ternera-estofado-con-verduras
+stew with vegetables in sauce, with beef, potatoes, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-garbanzos-estofado-con-verduras
+stew with vegetables in sauce, with chickpeas, potatoes, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-lentejas-estofado-con-verduras
+stew with vegetables in sauce, with lentils, potatoes, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-tofu-estofado-con-verduras
+stew with vegetables in sauce, with tofu, potatoes, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-merluza-estofado-con-verduras
+stew with vegetables in sauce, with hake fish fillet, potatoes, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-gambas-estofado-con-verduras
+stew with vegetables in sauce, with prawns, potatoes, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-pollo-al-ajillo-con-pimenton
+with garlic chicken breast with potatoes, with chicken breast, potatoes, lettuce, bell pepper, served in a full ceramic bowl, on a wooden table by a window
+## plato-pavo-al-ajillo-con-pimenton
+with garlic turkey breast with potatoes, with turkey breast, potatoes, lettuce, bell pepper, served in a full ceramic bowl, on a wooden table by a window
+## plato-ternera-al-ajillo-con-pimenton
+with garlic beef with potatoes, with beef, potatoes, lettuce, bell pepper, served in a full ceramic bowl, on a wooden table by a window
+## plato-garbanzos-al-ajillo-con-pimenton
+with garlic chickpeas with potatoes, with chickpeas, potatoes, lettuce, bell pepper, served in a full ceramic bowl, on a wooden table by a window
+## plato-lentejas-al-ajillo-con-pimenton
+with garlic spanish lentil stew, many brown lentils in broth, with lentils, potatoes, lettuce, served in a full ceramic bowl, on a wooden table by a window
+## plato-tofu-al-ajillo-con-pimenton
+with garlic tofu with potatoes, with tofu, potatoes, lettuce, bell pepper, served in a full ceramic bowl, on a wooden table by a window
+## plato-merluza-al-ajillo-con-pimenton
+with garlic hake fish fillet with potatoes, with hake fish fillet, potatoes, lettuce, bell pepper, served in a full ceramic bowl, on a wooden table by a window
+## plato-gambas-al-ajillo-con-pimenton
+with garlic prawns with potatoes, with prawns, potatoes, lettuce, bell pepper, served in a full ceramic bowl, on a wooden table by a window
+## plato-pollo-en-salsa-de-almendras
+chicken breast with potatoes, with chicken breast, potatoes, green beans, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-pavo-en-salsa-de-almendras
+turkey breast with potatoes, with turkey breast, potatoes, green beans, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-ternera-en-salsa-de-almendras
+beef with potatoes, with beef, potatoes, green beans, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-garbanzos-en-salsa-de-almendras
+chickpeas with potatoes, with chickpeas, potatoes, green beans, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-lentejas-en-salsa-de-almendras
+spanish lentil stew, many brown lentils in broth, with lentils, potatoes, green beans, served in a full ceramic bowl, on a wooden table by a window
+## plato-tofu-en-salsa-de-almendras
+tofu with potatoes, with tofu, potatoes, green beans, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-merluza-en-salsa-de-almendras
+hake fish fillet with potatoes, with hake fish fillet, potatoes, green beans, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-gambas-en-salsa-de-almendras
+prawns with potatoes, with prawns, potatoes, green beans, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-pollo-tikka-con-yogur
+curry with sauce, with chicken breast, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-pavo-tikka-con-yogur
+curry with sauce, with turkey breast, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-ternera-tikka-con-yogur
+curry with sauce, with beef, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-garbanzos-tikka-con-yogur
+curry with sauce, with chickpeas, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-lentejas-tikka-con-yogur
+spanish lentil stew, many brown lentils in broth, with lentils, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-tofu-tikka-con-yogur
+curry with sauce, with tofu, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-merluza-tikka-con-yogur
+curry with sauce, with hake fish fillet, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-gambas-tikka-con-yogur
+curry with sauce, with prawns, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-tacos-de-pollo
+tacos, with chicken breast, corn tortilla, tomato, on a wooden board, on a wooden table by a window
+## plato-tacos-de-pavo
+tacos, with turkey breast, corn tortilla, tomato, on a wooden board, on a wooden table by a window
+## plato-tacos-de-ternera
+tacos, with beef, corn tortilla, tomato, on a wooden board, on a wooden table by a window
+## plato-tacos-de-lomo-de-cerdo
+tacos, with pork loin, corn tortilla, tomato, on a wooden board, on a wooden table by a window
+## plato-tacos-de-tofu
+tacos, with tofu, corn tortilla, tomato, on a wooden board, on a wooden table by a window
+## plato-tacos-de-garbanzos
+tacos, with chickpeas, corn tortilla, tomato, on a wooden board, on a wooden table by a window
+## plato-tacos-de-gambas
+tacos, with prawns, corn tortilla, tomato, on a wooden board, on a wooden table by a window
+## plato-tacos-de-atun
+tacos, with tuna, corn tortilla, tomato, on a wooden board, on a wooden table by a window
+## plato-fajitas-de-pollo
+fajitas: flour tortillas with strips of beef, peppers and onion, with chicken breast, bell pepper, wheat tortilla wrap, on a wooden board, on a wooden table by a window
+## plato-fajitas-de-pavo
+fajitas: flour tortillas with strips of beef, peppers and onion, with turkey breast, bell pepper, wheat tortilla wrap, on a wooden board, on a wooden table by a window
+## plato-fajitas-de-ternera
+fajitas: flour tortillas with strips of beef, peppers and onion, with beef, bell pepper, wheat tortilla wrap, on a wooden board, on a wooden table by a window
+## plato-fajitas-de-lomo-de-cerdo
+fajitas: flour tortillas with strips of beef, peppers and onion, with pork loin, bell pepper, wheat tortilla wrap, on a wooden board, on a wooden table by a window
+## plato-fajitas-de-tofu
+fajitas: flour tortillas with strips of beef, peppers and onion, with tofu, bell pepper, wheat tortilla wrap, on a wooden board, on a wooden table by a window
+## plato-fajitas-de-garbanzos
+fajitas: flour tortillas with strips of beef, peppers and onion, with chickpeas, bell pepper, wheat tortilla wrap, on a wooden board, on a wooden table by a window
+## plato-fajitas-de-gambas
+fajitas: flour tortillas with strips of beef, peppers and onion, with prawns, bell pepper, wheat tortilla wrap, on a wooden board, on a wooden table by a window
+## plato-fajitas-de-atun
+fajitas: flour tortillas with strips of beef, peppers and onion, with bell pepper, tuna, wheat tortilla wrap, on a wooden board, on a wooden table by a window
+## plato-quesadilla-de-pollo
+quesadilla cut in triangles with melted cheese and mushrooms, with chicken breast, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-quesadilla-de-pavo
+quesadilla cut in triangles with melted cheese and mushrooms, with turkey breast, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-quesadilla-de-ternera
+quesadilla cut in triangles with melted cheese and mushrooms, with beef, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-quesadilla-de-lomo-de-cerdo
+quesadilla cut in triangles with melted cheese and mushrooms, with pork loin, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-quesadilla-de-tofu
+quesadilla cut in triangles with melted cheese and mushrooms, with tofu, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-quesadilla-de-garbanzos
+quesadilla cut in triangles with melted cheese and mushrooms, with chickpeas, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-quesadilla-de-gambas
+quesadilla cut in triangles with melted cheese and mushrooms, with prawns, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-quesadilla-de-atun
+quesadilla cut in triangles with melted cheese and mushrooms, with tuna, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-berenjena-rellena-de-atun-y-tomate
+stuffed eggplant with tuna, with eggplant, tuna, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-berenjena-rellena-de-ternera-y-cebolla
+stuffed eggplant with beef, with eggplant, beef, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-berenjena-rellena-de-arroz-y-queso
+stuffed eggplant with white rice, with eggplant, white rice, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-berenjena-rellena-de-quinoa-y-garbanzos
+stuffed eggplant with quinoa, with eggplant, quinoa, chickpeas, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-berenjena-rellena-de-tofu-y-espinacas
+stuffed eggplant with tofu, with eggplant, tofu, spinach, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-calabacin-rellena-de-atun-y-tomate
+stuffed zucchini with tuna, with zucchini, tuna, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-calabacin-rellena-de-ternera-y-cebolla
+stuffed zucchini with beef, with zucchini, beef, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-calabacin-rellena-de-arroz-y-queso
+stuffed zucchini with white rice, with zucchini, white rice, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-calabacin-rellena-de-quinoa-y-garbanzos
+stuffed zucchini with quinoa, with zucchini, quinoa, chickpeas, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-calabacin-rellena-de-tofu-y-espinacas
+stuffed zucchini with tofu, with zucchini, tofu, spinach, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-pimiento-rellena-de-atun-y-tomate
+stuffed bell pepper with tuna, with bell pepper, tuna, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-pimiento-rellena-de-ternera-y-cebolla
+stuffed bell pepper with beef, with bell pepper, beef, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-pimiento-rellena-de-arroz-y-queso
+stuffed bell pepper with white rice, with bell pepper, white rice, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-pimiento-rellena-de-quinoa-y-garbanzos
+stuffed bell pepper with quinoa, with bell pepper, quinoa, chickpeas, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-pimiento-rellena-de-tofu-y-espinacas
+stuffed bell pepper with tofu, with bell pepper, tofu, spinach, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-tomate-rellena-de-atun-y-tomate
+stuffed tomato with tuna, with tomato, tuna, onion, aged cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-tomate-rellena-de-ternera-y-cebolla
+stuffed tomato with beef, with tomato, beef, onion, mozzarella, served on a white ceramic plate, on a wooden table by a window
+## plato-tomate-rellena-de-arroz-y-queso
+stuffed tomato with white rice, with tomato, white rice, onion, mozzarella, served on a white ceramic plate, on a wooden table by a window
+## plato-tomate-rellena-de-quinoa-y-garbanzos
+stuffed tomato with quinoa, with tomato, quinoa, chickpeas, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-tomate-rellena-de-tofu-y-espinacas
+stuffed tomato with tofu, with tomato, tofu, spinach, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-champinon-portobello-rellena-de-atun-y-tomate
+stuffed mushrooms with tuna, with mushrooms, tuna, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-champinon-portobello-rellena-de-ternera-y-cebolla
+stuffed mushrooms with beef, with mushrooms, beef, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-champinon-portobello-rellena-de-arroz-y-queso
+stuffed mushrooms with white rice, with mushrooms, white rice, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-champinon-portobello-rellena-de-quinoa-y-garbanzos
+stuffed mushrooms with quinoa, with mushrooms, quinoa, chickpeas, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-champinon-portobello-rellena-de-tofu-y-espinacas
+stuffed mushrooms with tofu, with mushrooms, tofu, spinach, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-calabaza-rellena-de-atun-y-tomate
+stuffed pumpkin with tuna, with pumpkin, tuna, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-calabaza-rellena-de-ternera-y-cebolla
+stuffed pumpkin with beef, with pumpkin, beef, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-calabaza-rellena-de-arroz-y-queso
+stuffed pumpkin with white rice, with pumpkin, white rice, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-calabaza-rellena-de-quinoa-y-garbanzos
+stuffed pumpkin with quinoa, with pumpkin, quinoa, chickpeas, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-calabaza-rellena-de-tofu-y-espinacas
+stuffed pumpkin with tofu, with pumpkin, tofu, spinach, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-merluza-al-horno-limon-y-eneldo
+oven roasted hake fish fillet with potatoes, with hake fish fillet, potatoes, served on a white ceramic plate, on a wooden table by a window
+## plato-merluza-al-horno-tomate-y-albahaca
+oven roasted hake fish fillet with sweet potato, with hake fish fillet, sweet potato, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-merluza-al-horno-ajo-y-perejil
+oven roasted hake fish fillet with potatoes, with hake fish fillet, potatoes, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-merluza-al-horno-soja-y-jengibre
+oven roasted hake fish fillet with sweet potato, with hake fish fillet, sweet potato, spring onion, served on a white ceramic plate, on a wooden table by a window
+## plato-merluza-al-horno-costra-de-almendras
+oven roasted hake fish fillet with potatoes, with hake fish fillet, potatoes, almonds, served on a white ceramic plate, on a wooden table by a window
+## plato-merluza-al-horno-verduras-mediterraneas
+oven roasted hake fish fillet with sweet potato, with hake fish fillet, sweet potato, zucchini, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-bacalao-al-horno-limon-y-eneldo
+oven roasted cod fillet with potatoes, with cod fillet, potatoes, served on a white ceramic plate, on a wooden table by a window
+## plato-bacalao-al-horno-tomate-y-albahaca
+oven roasted cod fillet with sweet potato, with cod fillet, sweet potato, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-bacalao-al-horno-ajo-y-perejil
+oven roasted cod fillet with potatoes, with cod fillet, potatoes, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-bacalao-al-horno-soja-y-jengibre
+oven roasted cod fillet with sweet potato, with cod fillet, sweet potato, spring onion, served on a white ceramic plate, on a wooden table by a window
+## plato-bacalao-al-horno-costra-de-almendras
+oven roasted cod fillet with potatoes, with cod fillet, potatoes, almonds, served on a white ceramic plate, on a wooden table by a window
+## plato-bacalao-al-horno-verduras-mediterraneas
+oven roasted cod fillet with sweet potato, with cod fillet, sweet potato, zucchini, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-salmon-al-horno-limon-y-eneldo
+oven roasted salmon fillet with potatoes, with salmon fillet, potatoes, served on a white ceramic plate, on a wooden table by a window
+## plato-salmon-al-horno-tomate-y-albahaca
+oven roasted salmon fillet with sweet potato, with salmon fillet, sweet potato, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-salmon-al-horno-ajo-y-perejil
+oven roasted salmon fillet with potatoes, with salmon fillet, potatoes, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-salmon-al-horno-soja-y-jengibre
+oven roasted salmon fillet with sweet potato, with salmon fillet, sweet potato, spring onion, served on a white ceramic plate, on a wooden table by a window
+## plato-salmon-al-horno-costra-de-almendras
+oven roasted salmon fillet with potatoes, with salmon fillet, potatoes, almonds, served on a white ceramic plate, on a wooden table by a window
+## plato-salmon-al-horno-verduras-mediterraneas
+oven roasted salmon fillet with sweet potato, with salmon fillet, sweet potato, zucchini, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-caballa-al-horno-limon-y-eneldo
+oven roasted mackerel with potatoes, with mackerel, potatoes, served on a white ceramic plate, on a wooden table by a window
+## plato-caballa-al-horno-tomate-y-albahaca
+oven roasted mackerel with sweet potato, with mackerel, sweet potato, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-caballa-al-horno-ajo-y-perejil
+oven roasted mackerel with potatoes, with mackerel, potatoes, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-caballa-al-horno-soja-y-jengibre
+oven roasted mackerel with sweet potato, with mackerel, sweet potato, spring onion, served on a white ceramic plate, on a wooden table by a window
+## plato-caballa-al-horno-costra-de-almendras
+oven roasted mackerel with potatoes, with mackerel, potatoes, almonds, served on a white ceramic plate, on a wooden table by a window
+## plato-caballa-al-horno-verduras-mediterraneas
+oven roasted mackerel with sweet potato, with mackerel, sweet potato, zucchini, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-sardinas-al-horno-limon-y-eneldo
+oven roasted sardines with potatoes, with sardines, potatoes, served on a white ceramic plate, on a wooden table by a window
+## plato-sardinas-al-horno-tomate-y-albahaca
+oven roasted sardines with sweet potato, with sardines, sweet potato, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-sardinas-al-horno-ajo-y-perejil
+oven roasted sardines with potatoes, with sardines, potatoes, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-sardinas-al-horno-soja-y-jengibre
+oven roasted sardines with sweet potato, with sardines, sweet potato, spring onion, served on a white ceramic plate, on a wooden table by a window
+## plato-sardinas-al-horno-costra-de-almendras
+oven roasted sardines with potatoes, with sardines, potatoes, almonds, served on a white ceramic plate, on a wooden table by a window
+## plato-sardinas-al-horno-verduras-mediterraneas
+oven roasted sardines with sweet potato, with sardines, sweet potato, zucchini, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-bonito-al-horno-limon-y-eneldo
+oven roasted fresh tuna steak with potatoes, with fresh tuna steak, potatoes, served on a white ceramic plate, on a wooden table by a window
+## plato-bonito-al-horno-tomate-y-albahaca
+oven roasted fresh tuna steak with sweet potato, with fresh tuna steak, sweet potato, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-bonito-al-horno-ajo-y-perejil
+oven roasted fresh tuna steak with potatoes, with fresh tuna steak, potatoes, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-bonito-al-horno-soja-y-jengibre
+oven roasted fresh tuna steak with sweet potato, with fresh tuna steak, sweet potato, spring onion, served on a white ceramic plate, on a wooden table by a window
+## plato-bonito-al-horno-costra-de-almendras
+oven roasted fresh tuna steak with potatoes, with fresh tuna steak, potatoes, almonds, served on a white ceramic plate, on a wooden table by a window
+## plato-bonito-al-horno-verduras-mediterraneas
+oven roasted fresh tuna steak with sweet potato, with fresh tuna steak, sweet potato, zucchini, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-shakshuka-ligera
+shakshuka: eggs poached in red tomato and pepper sauce in a pan, bread beside, with tomato, egg, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-huevos-al-plato-con-espinacas
+egg with spinach, with egg, spinach, fresh cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-huevos-poche-con-aguacate
+egg with avocado, with egg, avocado, whole wheat bread, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-frittata-de-verduras
+egg with zucchini, with egg, zucchini, mushrooms, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-omelette-de-champinones-y-queso
+egg with mushrooms, with egg, mushrooms, mozzarella, served on a white ceramic plate, on a wooden table by a window
+## plato-huevos-cocidos-rellenos-de-atun
+stuffed spanish chickpea stew, many chickpeas in broth, with egg, tuna, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-huevos-a-la-mexicana
+egg with tomato, with egg, tomato, bell pepper, spring onion, served on a white ceramic plate, on a wooden table by a window
+## plato-tortilla-de-patatas-ligera-al-horno
+oven roasted spanish potato omelette, thick round golden tortilla, one slice cut, with egg, potatoes, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-revuelto-de-gambas-y-ajetes
+soft scrambled eggs, with egg, prawns, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-huevos-en-cocotte-con-tomate
+egg with tomato, with egg, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-sopa-de-pollo-y-fideos
+cooked pasta, with chicken breast, pasta, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-minestrone
+italian minestrone vegetable soup with pasta and beans, with zucchini, white beans, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-sopa-de-lentejas-rojas-y-calabaza
+spanish lentil stew, many brown lentils in broth, with lentils, pumpkin, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-sopa-de-pescado-ligera
+soup with broth filling the bowl, with hake fish fillet, tomato, potatoes, served in a full ceramic bowl, on a wooden table by a window
+## plato-sopa-de-miso-con-tofu-y-setas
+soup with broth filling the bowl, with tofu, wild mushrooms, spinach, served in a full ceramic bowl, on a wooden table by a window
+## plato-sopa-de-cebolla-ligera
+soup with broth filling the bowl, with onion, whole wheat bread, aged cheese, served in a full ceramic bowl, on a wooden table by a window
+## plato-gazpacho-de-sandia
+andalusian gazpacho: cold red tomato soup in a bowl with chopped cucumber and pepper on top, with watermelon, tomato, cucumber, served in a full ceramic bowl, on a wooden table by a window
+## plato-salmorejo-de-remolacha
+salmorejo: thick cold orange tomato cream topped with chopped boiled egg and ham, with beetroot, tomato, whole wheat bread, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-de-calabacin-y-queso
+smooth creamy vegetable puree soup, filling the bowl, with zucchini, potatoes, fresh cheese, served in a full ceramic bowl, on a wooden table by a window
+## plato-vichyssoise-ligera
+leek with potatoes, with leek, potatoes, yogurt, served in a full ceramic bowl, on a wooden table by a window
+## plato-risotto-de-setas-con-arroz-integral
+creamy risotto, with brown rice, wild mushrooms, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-arroz-meloso-de-pollo-y-verduras
+white rice with chicken breast, with white rice, chicken breast, tomato, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-fideua-ligera-de-gambas
+pasta with prawns, with pasta, prawns, tomato, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-lasana-de-calabacin
+a slice of lasagna with layers of pasta and sauce, with zucchini, tomato, beef, served on a white ceramic plate, on a wooden table by a window
+## plato-canelones-de-espinacas-y-requeson
+pasta with tomato, with pasta, tomato, spinach, ricotta, served on a white ceramic plate, on a wooden table by a window
+## plato-espaguetis-a-la-puttanesca-ligera
+cooked pasta, with pasta, tomato, tuna, served on a white ceramic plate, on a wooden table by a window
+## plato-pasta-con-pesto-de-rucula
+cooked pasta, with pasta, arugula, almonds, served on a white ceramic plate, on a wooden table by a window
+## plato-macarrones-integrales-con-verduras
+cooked pasta, with pasta, zucchini, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-pasta-al-limon-con-gambas
+cooked pasta, with pasta, prawns, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-arroz-con-atun-y-huevo
+fresh mixed salad, generous portion, with white rice, tomato, tuna, served on a white ceramic plate, on a wooden table by a window
+## plato-arroz-con-verduras-al-horno
+oven roasted white rice with eggplant, with white rice, eggplant, tomato, chickpeas, served on a white ceramic plate, on a wooden table by a window
+## plato-arroz-caldoso-de-verduras
+soupy brothy spanish rice, rice grains floating in plenty of broth, with vegetables, with white rice, artichoke, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-fabada-ligera-con-pavo
+fabada asturiana: white bean stew with chorizo and pork, with white beans, turkey breast, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-garbanzos-con-bacalao-y-espinacas
+spanish chickpea stew, many chickpeas in broth, with chickpeas, cod fillet, spinach, served in a full ceramic bowl, on a wooden table by a window
+## plato-alubias-blancas-con-verduras
+spanish white bean stew, many cooked white beans in a reddish broth, with white beans, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-caldo-gallego-ligero
+cabbage with potatoes, with cabbage, potatoes, white beans, serrano ham, served in a full ceramic bowl, on a wooden table by a window
+## plato-lentejas-con-arroz-y-verduras
+spanish lentil stew, many brown lentils in broth, with lentils, white rice, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-potaje-de-verduras-y-garbanzos
+spanish chickpea stew, many chickpeas in broth, with chickpeas, pumpkin, green beans, served in a full ceramic bowl, on a wooden table by a window
+## plato-tortitas-de-calabacin-y-huevo
+pancakes, with zucchini, egg, rolled oats, on a small dessert plate, on a wooden table by a window
+## plato-socca-de-garbanzo-tortita-de-harina-de-garbanzo
+chickpeas with egg, with chickpeas, egg, spring onion, on a small dessert plate, on a wooden table by a window
+## plato-tortitas-de-avena-y-yogur-con-fruta
+pancakes, with yogurt, mixed berries, egg, on a small dessert plate, on a wooden table by a window
+## plato-tortitas-de-espinacas
+pancakes, with egg, spinach, fresh cheese, on a small dessert plate, on a wooden table by a window
+## plato-tortitas-de-platano-y-avena
+pancakes, with banana, egg, rolled oats, on a small dessert plate, on a wooden table by a window
+## plato-pancakes-de-requeson-y-fresas
+ricotta with strawberries, with ricotta, strawberries, egg, rolled oats, on a small dessert plate, on a wooden table by a window
+## plato-pudin-de-chia-y-fresas
+chia pudding in a glass with kiwi cubes on top, with milk, strawberries, chia seeds, served on a white ceramic plate, on a wooden table by a window
+## plato-pudin-de-chia-y-mango
+chia pudding in a glass with kiwi cubes on top, with soy milk, mango, chia seeds, served on a white ceramic plate, on a wooden table by a window
+## plato-mousse-de-aguacate-y-cacao
+chocolate mousse, with avocado, banana, milk, served on a white ceramic plate, on a wooden table by a window
+## plato-platano-helado-con-cacao
+ice cream scoops, with banana, peanut butter, cocoa, in a cup, on a wooden table by a window
+## plato-peras-al-horno-con-canela
+oven roasted pear with yogurt, with pear, yogurt, walnuts, served on a white ceramic plate, on a wooden table by a window
+## plato-melocoton-a-la-plancha-con-yogur
+grilled yogurt, with peach, greek yogurt, almonds, served in a full ceramic bowl, on a wooden table by a window
+## plato-macedonia-con-yogur-y-menta
+fruit salad of chopped fruit, with yogurt, orange, apple, served in a full ceramic bowl, on a wooden table by a window
+## plato-tosta-de-requeson-y-fresas
+slice of toasted bread topped with, with strawberries, ricotta, whole wheat bread, served on a white ceramic plate, on a wooden table by a window
+## plato-galletas-de-avena-y-platano
+cookies, with banana, rolled oats, dark chocolate, on a small dessert plate, on a wooden table by a window
+## plato-brownie-de-alubias-y-cacao
+small chocolate brownie with banana slices, with white beans, egg, dates, on a small dessert plate, on a wooden table by a window
+## plato-barritas-de-avena-y-frutos-secos
+rolled oats with dates, with rolled oats, dates, almonds, peanut butter, served in a full ceramic bowl, on a wooden table by a window
+## plato-granola-casera-con-yogur
+yogurt, with yogurt, mixed berries, rolled oats, served in a full ceramic bowl, on a wooden table by a window
+## plato-higos-con-queso-fresco-y-nueces
+figs with fresh cheese, with figs, fresh cheese, walnuts, served on a white ceramic plate, on a wooden table by a window
+## plato-paletas-de-yogur-y-frutas
+yogurt, with yogurt, strawberries, banana, served in a full ceramic bowl, on a wooden table by a window
+## plato-sandia-con-feta-y-menta
+watermelon with feta cheese, with watermelon, feta cheese, pistachios, served on a white ceramic plate, on a wooden table by a window
+## plato-batido-verde-de-espinacas-y-kiwi
+smoothie in a glass, with soy milk, banana, kiwi, in a tall clear glass, on a wooden table by a window
+## plato-batido-de-fresa-y-platano
+smoothie in a glass, with soy milk, strawberries, banana, in a tall clear glass, on a wooden table by a window
+## plato-batido-de-mango-y-yogur
+smoothie in a glass, with mango, yogurt, milk, in a tall clear glass, on a wooden table by a window
+## plato-batido-de-avena-cacao-y-platano
+smoothie in a glass, with milk, banana, rolled oats, in a tall clear glass, on a wooden table by a window
+## plato-batido-de-frutos-rojos-y-kefir
+smoothie in a glass, with kefir, mixed berries, banana, in a tall clear glass, on a wooden table by a window
+## plato-batido-de-pina-y-coco
+smoothie in a glass, with pineapple, yogurt, soy milk, in a tall clear glass, on a wooden table by a window
+## plato-batido-de-melocoton-y-yogur
+smoothie in a glass, with peach, yogurt, milk, in a tall clear glass, on a wooden table by a window
+## plato-batido-de-aguacate-y-platano
+smoothie in a glass, with milk, banana, avocado, in a tall clear glass, on a wooden table by a window
+## plato-batido-de-cacao-y-cacahuete
+smoothie in a glass, with milk, banana, peanut butter, in a tall clear glass, on a wooden table by a window
+## plato-zumo-verde-de-manzana-zanahoria-y-naranja
+glass of fresh juice, with orange, apple, carrot, in a tall clear glass, on a wooden table by a window
+## plato-tosta-de-aguacate-y-tomate
+slice of toasted bread topped with, with whole wheat bread, avocado, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-tosta-de-hummus-y-pepino
+slice of toasted bread topped with, with whole wheat bread, hummus, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-tosta-de-queso-fresco-y-fresas
+slice of toasted bread topped with, with fresh cheese, strawberries, whole wheat bread, served on a white ceramic plate, on a wooden table by a window
+## plato-tosta-de-atun-y-tomate
+slice of toasted bread topped with, with whole wheat bread, tuna, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-tosta-de-salmon-ahumado-y-queso-fresco
+slice of toasted bread topped with, with whole wheat bread, fresh cheese, smoked salmon, served on a white ceramic plate, on a wooden table by a window
+## plato-tosta-de-jamon-y-tomate
+slice of toasted bread topped with, with tomato, whole wheat bread, serrano ham, served on a white ceramic plate, on a wooden table by a window
+## plato-tosta-de-tahini-y-platano
+slice of toasted bread topped with, with banana, whole wheat bread, tahini, served on a white ceramic plate, on a wooden table by a window
+## plato-tosta-de-requeson-y-higos
+slice of toasted bread topped with, with ricotta, figs, whole wheat bread, served on a white ceramic plate, on a wooden table by a window
+## plato-tosta-de-crema-de-cacahuete-y-manzana
+smooth creamy vegetable puree soup, filling the bowl, with apple, whole wheat bread, peanut butter, served in a full ceramic bowl, on a wooden table by a window
+## plato-tosta-de-huevo-cocido-y-rucula
+spanish chickpea stew, many chickpeas in broth, with whole wheat bread, egg, arugula, served in a full ceramic bowl, on a wooden table by a window
+## plato-yogur-helado-de-frutos-rojos
+ice cream scoops, with greek yogurt, mixed berries, honey, in a cup, on a wooden table by a window
+## plato-manzana-asada-con-canela-y-nueces
+oven roasted baked apple with cinnamon and walnuts, with apple, yogurt, walnuts, served on a white ceramic plate, on a wooden table by a window
+## plato-brownie-de-avena-y-platano-en-taza
+small chocolate brownie with banana slices, with banana, egg, rolled oats, on a small dessert plate, on a wooden table by a window
+## plato-trufas-de-datil-y-cacao
+dates with almonds, with dates, almonds, cocoa, shredded coconut, served on a white ceramic plate, on a wooden table by a window
+## plato-crema-de-skyr-y-platano-con-canela
+smooth creamy vegetable puree soup, filling the bowl, with skyr, banana, milk, served in a full ceramic bowl, on a wooden table by a window
+## plato-tarta-de-queso-ligera-en-vaso
+cake slice, with ricotta, strawberries, greek yogurt, on a small dessert plate, on a wooden table by a window
+## plato-polos-de-mango-y-yogur
+yogurt, with mango, yogurt, served in a full ceramic bowl, on a wooden table by a window
+## plato-bizcocho-de-zanahoria-en-taza
+sponge cake, with carrot, egg, rolled oats, on a small dessert plate, on a wooden table by a window
+## plato-fresas-con-chocolate-negro
+strawberries with dark chocolate, with strawberries, dark chocolate, served on a white ceramic plate, on a wooden table by a window
+## plato-compota-de-manzana-y-pera
+apple with pear, with apple, pear, yogurt, served on a white ceramic plate, on a wooden table by a window
+## plato-galletas-de-avena-platano-y-chocolate
+cookies, with banana, rolled oats, dark chocolate, on a small dessert plate, on a wooden table by a window
+## plato-helado-de-mango-y-coco
+ice cream scoops, with mango, coconut milk, in a cup, on a wooden table by a window
+## plato-macedonia-con-zumo-de-naranja-y-pistachos
+glass of fresh juice, with orange, strawberries, kiwi, in a tall clear glass, on a wooden table by a window
+## plato-crema-casera-de-cacao-y-avellanas-con-pan
+whole wheat bread with hazelnuts, with whole wheat bread, hazelnuts, dates, cocoa, served in a full ceramic bowl, on a wooden table by a window
+## plato-arroz-con-leche-ligero
+spanish rice pudding, bowl full of creamy rice pudding with visible rice grains, cinnamon dusted, with milk, white rice, honey, served in a full ceramic bowl, on a wooden table by a window
+## plato-yogur-con-higos-nueces-y-miel
+yogurt, with greek yogurt, figs, walnuts, served in a full ceramic bowl, on a wooden table by a window
+## plato-hamburguesa-casera-completa
+burger, with ground beef, burger bun, tomato, burger seen from the side, on a wooden table by a window
+## plato-pizza-margarita-casera
+pizza, with mozzarella, tomato sauce, whole pizza seen from above, on a wooden table by a window
+## plato-pasta-a-la-carbonara
+cooked pasta, with pasta, egg, bacon, served on a white ceramic plate, on a wooden table by a window
+## plato-huevos-rotos-con-patatas-y-jamon
+fried eggs, with potatoes, egg, serrano ham, served on a white ceramic plate, on a wooden table by a window
+## plato-lasana-de-carne
+a slice of lasagna with layers of pasta and sauce, with pasta, ground beef, tomato sauce, served on a white ceramic plate, on a wooden table by a window
+## plato-nachos-con-queso-alubias-y-guacamole
+spanish white bean stew, many cooked white beans in a reddish broth, with corn tortilla, avocado, white beans, served on a white ceramic plate, on a wooden table by a window
+## plato-perrito-caliente-con-cebolla-y-patatas
+hot dog in a bun, with white bread, chorizo, onion, on a wooden board, on a wooden table by a window
+## plato-croquetas-de-jamon
+golden breaded croquettes, with milk, serrano ham, egg, served on a white plate, on a wooden table by a window
+## plato-pollo-empanado-crujiente-con-patatas
+potatoes with chicken breast, with potatoes, chicken breast, egg, white bread, on a wooden board, on a wooden table by a window
+## plato-tortilla-de-patatas-jugosa
+spanish potato omelette, thick round golden tortilla, one slice cut, with potatoes, egg, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-sandwich-mixto-con-huevo
+sandwich, with white bread, egg, serrano ham, on a wooden board, on a wooden table by a window
+## plato-arroz-frito-tres-delicias
+chinese fried rice with peas, carrot, egg and ham pieces, with white rice, egg, peas, served on a white ceramic plate, on a wooden table by a window
+## plato-macarrones-gratinados-con-chorizo
+oven roasted cooked pasta, with pasta, tomato sauce, chorizo, served on a white ceramic plate, on a wooden table by a window
+## plato-fajitas-de-pollo-con-queso
+fajitas: flour tortillas with strips of beef, peppers and onion, with chicken breast, wheat tortilla wrap, bell pepper, on a wooden board, on a wooden table by a window
+## plato-brownie-de-chocolate
+small chocolate brownie with banana slices, with dark chocolate, egg, butter, on a small dessert plate, on a wooden table by a window
+## plato-tarta-de-queso-al-horno-una-porcion
+oven roasted cake slice, with cream cheese, whipped cream, egg, on a small dessert plate, on a wooden table by a window
+## plato-tiramisu-en-vaso
+tiramisu, with mascarpone, ladyfingers, egg, on a small dessert plate, on a wooden table by a window
+## plato-tortitas-americanas-con-miel-y-nata
+pancakes, with milk, egg, whipped cream, on a small dessert plate, on a wooden table by a window
+## plato-flan-de-huevo-casero
+spanish flan custard with caramel sauce, with milk, egg, on a small dessert plate, on a wooden table by a window
+## plato-arroz-con-leche-tradicional
+spanish rice pudding, bowl full of creamy rice pudding with visible rice grains, cinnamon dusted, with milk, white rice, whipped cream, served in a full ceramic bowl, on a wooden table by a window
+## plato-natillas-con-galleta
+spanish natillas vanilla custard in a cup with cinnamon and a biscuit, with milk, egg, biscuits, on a small dessert plate, on a wooden table by a window
+## plato-crepes-con-chocolate
+pancakes, with milk, egg, milk chocolate, on a small dessert plate, on a wooden table by a window
+## plato-galletas-de-mantequilla-con-chocolate
+cookies, with butter, dark chocolate, egg, on a small dessert plate, on a wooden table by a window
+## plato-copa-de-helado-con-chocolate-y-almendras
+ice cream scoops, with vanilla ice cream, milk chocolate, almonds, in a cup, on a wooden table by a window
+## plato-torrijas
+spanish torrijas: golden soaked bread slices with honey and cinnamon, with milk, white bread, egg, served on a white ceramic plate, on a wooden table by a window
+## plato-magdalenas-caseras-dos
+spanish muffins magdalenas, with egg, milk, on a small dessert plate, on a wooden table by a window
+## plato-bizcocho-de-yogur-una-porcion
+sponge cake, with yogurt, egg, on a small dessert plate, on a wooden table by a window
+## plato-chocolate-caliente-con-nata
+milk with dark chocolate, with milk, dark chocolate, whipped cream, in a tall clear glass, on a wooden table by a window
+## plato-mousse-de-chocolate
+chocolate mousse in small glasses, with whipped cream, dark chocolate, egg, served on a white ceramic plate, on a wooden table by a window
+## plato-tarta-fina-de-manzana-y-hojaldre
+cake slice, with apple, puff pastry, butter, on a small dessert plate, on a wooden table by a window
+## plato-hamburguesa-doble-con-queso-y-beicon
+burger, with ground beef, burger bun, cheddar, burger seen from the side, on a wooden table by a window
+## plato-cheeseburger-clasica
+ground beef with burger bun, with ground beef, burger bun, tomato, cheddar, served on a white ceramic plate, on a wooden table by a window
+## plato-hamburguesa-de-pollo-crujiente
+burger, with chicken breast, burger bun, egg, burger seen from the side, on a wooden table by a window
+## plato-hamburguesa-barbacoa-con-cebolla
+burger, with ground beef, burger bun, onion, burger seen from the side, on a wooden table by a window
+## plato-perrito-caliente-clasico
+hot dog in a bun, with sausage, white bread, onion, on a wooden board, on a wooden table by a window
+## plato-perrito-con-beicon-y-queso
+sausage with white bread, with sausage, white bread, bacon, cheddar, on a wooden board, on a wooden table by a window
+## plato-bocadillo-de-calamares
+sandwich, with squid, white bread, mayonnaise, on a wooden board, on a wooden table by a window
+## plato-bocadillo-de-lomo-con-queso
+sandwich, with pork loin, white bread, bell pepper, on a wooden board, on a wooden table by a window
+## plato-bocadillo-de-tortilla-de-patatas
+spanish potato omelette, thick round golden tortilla, one slice cut, with potatoes, egg, white bread, on a wooden board, on a wooden table by a window
+## plato-sandwich-mixto-a-la-plancha
+grilled sandwich, with white bread, serrano ham, cheddar, on a wooden board, on a wooden table by a window
+## plato-sandwich-club
+sandwich, with white bread, chicken breast, egg, on a wooden board, on a wooden table by a window
+## plato-san-jacobo-con-patatas
+potatoes with pork loin, with potatoes, pork loin, egg, serrano ham, served on a white ceramic plate, on a wooden table by a window
+## plato-pizza-de-pepperoni
+pizza, with mozzarella, tomato sauce, pepperoni, whole pizza seen from above, on a wooden table by a window
+## plato-pizza-cuatro-quesos
+pizza, with mozzarella, cheddar, feta cheese, whole pizza seen from above, on a wooden table by a window
+## plato-pizza-barbacoa-de-pollo
+pizza, with mozzarella, chicken breast, onion, whole pizza seen from above, on a wooden table by a window
+## plato-pizza-de-jamon-y-champinones
+pizza, with mozzarella, tomato sauce, mushrooms, whole pizza seen from above, on a wooden table by a window
+## plato-pizza-de-beicon-y-huevo
+pizza, with mozzarella, egg, tomato sauce, whole pizza seen from above, on a wooden table by a window
+## plato-calzone-de-jamon-y-queso
+mozzarella with serrano ham, with mozzarella, serrano ham, tomato sauce, served on a white ceramic plate, on a wooden table by a window
+## plato-macarrones-con-queso-gratinados
+oven roasted cooked pasta, with pasta, milk, cheddar, served on a white ceramic plate, on a wooden table by a window
+## plato-pasta-a-la-bolonesa
+cooked pasta, with pasta, ground beef, tomato sauce, served on a white ceramic plate, on a wooden table by a window
+## plato-kebab-de-pollo-en-pan-de-pita
+chicken breast with pita bread, with chicken breast, pita bread, yogurt, tomato, on a wooden board, on a wooden table by a window
+## plato-durum-de-ternera
+beef with wheat tortilla wrap, with beef, wheat tortilla wrap, yogurt, tomato, on a wooden board, on a wooden table by a window
+## plato-burrito-de-carne-y-queso
+ground beef with white rice, with ground beef, white rice, wheat tortilla wrap, white beans, on a wooden board, on a wooden table by a window
+## plato-tacos-de-carne-picada
+tacos, with ground beef, corn tortilla, tomato, on a wooden board, on a wooden table by a window
+## plato-quesadillas-de-queso-y-pollo
+quesadilla cut in triangles with melted cheese and mushrooms, with wheat tortilla wrap, chicken breast, cheddar, on a wooden board, on a wooden table by a window
+## plato-patatas-fritas-con-queso-y-beicon
+potatoes with cheddar, with potatoes, cheddar, bacon, served on a white plate, on a wooden table by a window
+## plato-patatas-fritas-caseras-con-ketchup
+potatoes with ketchup, with potatoes, ketchup, served on a white plate, on a wooden table by a window
+## plato-nuggets-de-pollo-con-patatas
+potatoes with chicken nuggets, with potatoes, chicken nuggets, ketchup, served on a white plate, on a wooden table by a window
+## plato-alitas-de-pollo-fritas
+chicken thigh with ketchup, with chicken thigh, ketchup, served on a white plate, on a wooden table by a window
+## plato-pollo-frito-crujiente
+chicken thigh with egg, with chicken thigh, egg, served on a white ceramic plate, on a wooden table by a window
+## plato-fish-and-chips
+potatoes with hake fish fillet, with potatoes, hake fish fillet, served on a white ceramic plate, on a wooden table by a window
+## plato-empanadillas-de-atun
+puff pastry with tuna, with puff pastry, tuna, tomato sauce, egg, on a wooden board, on a wooden table by a window
+## plato-torrijas-de-pan
+spanish torrijas: golden soaked bread slices with honey and cinnamon, with milk, white bread, egg, served on a white ceramic plate, on a wooden table by a window
+## plato-tarta-de-queso-al-horno
+oven roasted cake slice, with cream cheese, egg, whipped cream, on a small dessert plate, on a wooden table by a window
+## plato-tiramisu
+tiramisu, with mascarpone, ladyfingers, egg, on a small dessert plate, on a wooden table by a window
+## plato-cookies-con-pepitas-de-chocolate
+butter with milk chocolate, with butter, milk chocolate, egg, served on a white ceramic plate, on a wooden table by a window
+## plato-tortitas-con-sirope-y-nata
+pancakes, with milk, egg, chocolate syrup, on a small dessert plate, on a wooden table by a window
+## plato-gofre-con-helado
+ice cream scoops, with milk, vanilla ice cream, egg, in a cup, on a wooden table by a window
+## plato-donut-glaseado-casero
+croissant with chocolate syrup, with croissant, chocolate syrup, on a small dessert plate, on a wooden table by a window
+## plato-napolitana-de-chocolate
+puff pastry with milk chocolate, with puff pastry, milk chocolate, egg, served on a white ceramic plate, on a wooden table by a window
+## plato-crepes-con-crema-de-cacao
+smooth creamy vegetable puree soup, filling the bowl, with milk, egg, chocolate hazelnut spread, on a small dessert plate, on a wooden table by a window
+## plato-churros-con-chocolate
+milk with milk chocolate, with milk, milk chocolate, on a small dessert plate, on a wooden table by a window
+## plato-copa-de-helado-con-galleta-y-sirope
+ice cream scoops, with vanilla ice cream, biscuits, chocolate syrup, in a cup, on a wooden table by a window
+## plato-banana-split
+banana with vanilla ice cream, with banana, vanilla ice cream, chocolate syrup, whipped cream, served on a white ceramic plate, on a wooden table by a window
+## plato-tarta-de-chocolate
+cake slice, with milk chocolate, egg, butter, on a small dessert plate, on a wooden table by a window
+## plato-magdalenas-clasicas
+spanish muffins magdalenas, with egg, milk, on a small dessert plate, on a wooden table by a window
+## plato-flan-de-huevo
+spanish flan custard with caramel sauce, with milk, egg, on a small dessert plate, on a wooden table by a window
+## plato-natillas-caseras
+spanish natillas vanilla custard in a cup with cinnamon and a biscuit, with milk, egg, biscuits, on a small dessert plate, on a wooden table by a window
+## plato-pastel-de-manzana
+apple with puff pastry, with apple, puff pastry, butter, on a small dessert plate, on a wooden table by a window
+## plato-crema-catalana
+milk with egg, with milk, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-profiteroles-con-chocolate
+whipped cream with egg, with whipped cream, egg, butter, chocolate syrup, served on a white ceramic plate, on a wooden table by a window
+## plato-cheesecake-de-fresa-en-vaso
+strawberries with cream cheese, with strawberries, cream cheese, biscuits, whipped cream, on a small dessert plate, on a wooden table by a window
+## plato-batido-de-chocolate-con-helado
+smoothie in a glass, with milk, vanilla ice cream, chocolate syrup, in a cup, on a wooden table by a window
+## plato-pan-con-crema-de-cacao-y-avellanas
+smooth creamy vegetable puree soup, filling the bowl, with white bread, chocolate hazelnut spread, served in a full ceramic bowl, on a wooden table by a window
+## plato-tarta-de-zanahoria
+cake slice, with carrot, egg, cream cheese, on a small dessert plate, on a wooden table by a window
+## plato-palmeras-de-hojaldre
+puff pastry with vegetables, with puff pastry, served on a white ceramic plate, on a wooden table by a window
+## plato-arroz-con-leche-clasico
+spanish rice pudding, bowl full of creamy rice pudding with visible rice grains, cinnamon dusted, with milk, white rice, served in a full ceramic bowl, on a wooden table by a window
+## plato-bizcocho-de-yogur
+sponge cake, with yogurt, egg, on a small dessert plate, on a wooden table by a window
+## plato-pan-de-platano
+banana with egg, with banana, egg, butter, served on a white ceramic plate, on a wooden table by a window
+## plato-cupcake-de-vainilla
+egg with butter, with egg, butter, whipped cream, served on a white ceramic plate, on a wooden table by a window
+## plato-milhojas-de-crema
+milk with puff pastry, with milk, puff pastry, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-sundae-de-chocolate-y-fresas
+vanilla ice cream with strawberries, with vanilla ice cream, strawberries, chocolate syrup, served on a white ceramic plate, on a wooden table by a window
+## plato-pad-thai-de-gambas
+pad thai: stir-fried rice noodles with shrimp, egg, bean sprouts, peanuts and lime wedge, with pasta, prawns, egg, served on a white ceramic plate, on a wooden table by a window
+## plato-pollo-teriyaki-con-arroz
+glazed teriyaki chicken pieces with sesame over white rice and broccoli, with white rice, chicken thigh, broccoli, served on a white ceramic plate, on a wooden table by a window
+## plato-ramen-de-pollo-y-huevo
+japanese ramen bowl: noodles in broth with sliced chicken, halved soft boiled egg, mushrooms and spring onion, with pasta, chicken breast, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-sushi-bowl-de-salmon
+poke bowl: rice with raw fish cubes, avocado, cucumber, edamame, sesame seeds, with white rice, salmon fillet, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-curry-verde-de-pollo-con-coco
+thai green curry with chicken and vegetables in green coconut sauce, rice beside, with coconut milk, white rice, chicken breast, served in a full ceramic bowl, on a wooden table by a window
+## plato-dal-de-lentejas-rojas
+indian red lentil dal, yellow creamy lentils, with rice, with lentils, brown rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-pollo-tikka-masala
+chicken tikka masala: chicken chunks in orange creamy tomato sauce, basmati rice, with chicken breast, tomato, white rice, served on a white ceramic plate, on a wooden table by a window
+## plato-chana-masala-de-garbanzos
+chana masala: chickpea curry in red tomato sauce with spinach and rice, with chickpeas, tomato, white rice, served on a white ceramic plate, on a wooden table by a window
+## plato-bibimbap-de-ternera
+korean bibimbap bowl: rice topped with sections of beef, spinach, carrot, mushrooms and a fried egg in the center, with white rice, beef, egg, served on a white ceramic plate, on a wooden table by a window
+## plato-gyozas-de-verduras-al-vapor
+steamed pan-fried japanese gyoza dumplings with crispy bottoms, with cabbage, carrot, wild mushrooms, served on a white ceramic plate, on a wooden table by a window
+## plato-pho-de-ternera
+vietnamese pho: noodle soup with thin beef slices, herbs and onion, with pasta, beef, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-tofu-mapo-suave
+mapo tofu: tofu cubes in red spicy sauce with minced meat, rice beside, with tofu, white rice, ground beef, served on a white ceramic plate, on a wooden table by a window
+## plato-yakisoba-de-verduras-y-pollo
+yakisoba stir-fried noodles with chicken, cabbage and carrot, with pasta, chicken breast, cabbage, served on a white ceramic plate, on a wooden table by a window
+## plato-poke-de-atun-y-mango
+poke bowl: rice with raw fish cubes, avocado, cucumber, edamame, sesame seeds, with white rice, fresh tuna steak, mango, served on a white ceramic plate, on a wooden table by a window
+## plato-tempeh-salteado-con-anacardos
+stir-fried tempeh with brown rice, with tempeh, brown rice, broccoli, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-sopa-miso-con-tofu
+miso soup with tofu cubes, mushrooms and spring onion, with tofu, wild mushrooms, spinach, served in a full ceramic bowl, on a wooden table by a window
+## plato-tacos-de-pescado
+soft corn tacos filled with fish or mushrooms, shredded cabbage and avocado, with hake fish fillet, corn tortilla, cabbage, on a wooden board, on a wooden table by a window
+## plato-burrito-bowl-de-frijoles
+burrito bowl: rice, black beans, corn, tomato salsa and avocado in sections, with white rice, white beans, tomato, on a wooden board, on a wooden table by a window
+## plato-ceviche-de-corvina
+peruvian ceviche: raw white fish cubes marinated in lime with red onion, sweet potato and corn, with hake fish fillet, sweet potato, sweet corn, served on a white ceramic plate, on a wooden table by a window
+## plato-chili-con-carne
+chili stew with red beans and tomato, with white beans, tomato, ground beef, served in a full ceramic bowl, on a wooden table by a window
+## plato-chili-sin-carne
+chili stew with red beans and tomato, with white beans, tomato, lentils, served in a full ceramic bowl, on a wooden table by a window
+## plato-arepas-de-pollo-y-aguacate
+venezuelan arepas stuffed with shredded chicken and avocado, with chicken breast, corn tortilla, avocado, served on a white ceramic plate, on a wooden table by a window
+## plato-quesadillas-de-champinones
+quesadilla cut in triangles with melted cheese and mushrooms, with mushrooms, wheat tortilla wrap, mozzarella, on a wooden board, on a wooden table by a window
+## plato-causa-limena-de-atun
+peruvian causa: layered yellow mashed potato terrine with tuna and avocado, with potatoes, tuna, avocado, served on a white ceramic plate, on a wooden table by a window
+## plato-feijoada-ligera
+brazilian feijoada: black bean stew with pork, white rice and orange slices, with white beans, white rice, pork loin, served on a white ceramic plate, on a wooden table by a window
+## plato-huevos-rancheros
+huevos rancheros: fried eggs on corn tortillas with red tomato sauce, beans and avocado, with tomato, egg, white beans, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-cesar-con-pollo
+caesar salad with romaine lettuce, grilled chicken slices, croutons and parmesan, with chicken breast, lettuce, yogurt, served on a white ceramic plate, on a wooden table by a window
+## plato-shakshuka
+shakshuka: eggs poached in red tomato and pepper sauce in a pan, bread beside, with tomato, egg, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-falafel-con-salsa-de-yogur
+falafel balls in pita bread with tomato and yogurt sauce, with chickpeas, pita bread, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-musaka-griega
+greek moussaka slice: layers of eggplant and meat sauce with golden bechamel top, with eggplant, tomato, milk, served on a white ceramic plate, on a wooden table by a window
+## plato-tabule-de-cuscus
+tabbouleh: couscous salad with finely chopped tomato, cucumber, parsley and mint, with couscous, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-griega
+greek salad: tomato, cucumber, red onion, kalamata olives and a block of feta cheese, with tomato, cucumber, feta cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-tajin-de-pollo-con-ciruelas
+moroccan chicken tagine with prunes and almonds, couscous beside, with chicken thigh, couscous, ciruela, served on a white ceramic plate, on a wooden table by a window
+## plato-harira-marroqui
+moroccan harira soup with lentils, chickpeas and tomato, with tomato, lentils, chickpeas, served on a white ceramic plate, on a wooden table by a window
+## plato-kofta-de-cordero-o-ternera
+grilled kofta meat skewers with pita and yogurt sauce, with ground beef, pita bread, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-hummus-de-remolacha-con-crudites
+pink beetroot hummus with carrot and cucumber sticks, with chickpeas, carrot, beetroot, served on a white ceramic plate, on a wooden table by a window
+## plato-baba-ganoush-con-pan-de-pita
+baba ganoush eggplant dip with olive oil and pita bread, with eggplant, pita bread, tahini, served on a white ceramic plate, on a wooden table by a window
+## plato-risotto-de-setas
+creamy risotto, with white rice, wild mushrooms, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-pasta-al-pesto-con-judias-y-patata
+cooked pasta, with pasta, potatoes, green beans, served on a white ceramic plate, on a wooden table by a window
+## plato-pisto-manchego-con-huevo
+pisto: cooked stewed chopped red tomato, zucchini and pepper with a fried egg with runny yolk on top, with tomato, zucchini, bell pepper, served in a full ceramic bowl, on a wooden table by a window
+## plato-paella-de-marisco
+spanish paella in a wide shallow paella pan, saffron yellow rice, with white rice, prawns, mussels, served in a full ceramic bowl, on a wooden table by a window
+## plato-fabada-ligera
+fabada asturiana: white bean stew with chorizo and pork, with white beans, pork loin, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-pulpo-a-la-gallega-con-patata
+pulpo a la gallega: octopus slices on potato slices with paprika and olive oil, on a wooden plate, with potatoes, squid, served on a white ceramic plate, on a wooden table by a window
+## plato-escalivada-con-anchoas
+slices of toasted bread topped with roasted red pepper strips, roasted eggplant strips and small sardine fillets, with eggplant, bell pepper, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-lentejas-veganas-con-curry-y-boniato
+spanish lentil stew, many brown lentils in broth, with lentils, sweet potato, coconut milk, served in a full ceramic bowl, on a wooden table by a window
+## plato-bowl-vegano-de-quinoa-y-tofu
+quinoa with tofu, with quinoa, tofu, avocado, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-albondigas-veganas-en-salsa-de-tomate
+meatballs in sauce, with tomato, lentils, pasta, served on a white ceramic plate, on a wooden table by a window
+## plato-hamburguesa-de-garbanzos-y-remolacha
+burger, with chickpeas, burger bun, beetroot, burger seen from the side, on a wooden table by a window
+## plato-curry-de-garbanzos-y-espinacas
+curry with sauce, with chickpeas, white rice, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-tacos-veganos-de-setas
+soft corn tacos filled with fish or mushrooms, shredded cabbage and avocado, with wild mushrooms, corn tortilla, avocado, on a wooden board, on a wooden table by a window
+## plato-seitan-encebollado
+with caramelized onion potatoes with seitan, with potatoes, seitan, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-pasta-cremosa-de-anacardos-y-brocoli
+cooked pasta, with pasta, broccoli, anacardos, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-vegana-de-lentejas-y-mango
+spanish lentil stew, many brown lentils in broth, with lentils, mango, bell pepper, served in a full ceramic bowl, on a wooden table by a window
+## plato-tofu-revuelto-con-verduras
+soft scrambled eggs, with tofu, tomato, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-guiso-de-alubias-con-calabaza
+spanish white bean stew, many cooked white beans in a reddish broth, with white beans, pumpkin, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-wrap-vegano-de-hummus-y-verduras
+rolled tortilla wrap cut in half, with wheat tortilla wrap, hummus, cucumber, on a wooden board, on a wooden table by a window
+## plato-buddha-bowl-de-boniato-y-garbanzos
+sweet potato with chickpeas, with sweet potato, chickpeas, spinach, avocado, served on a white ceramic plate, on a wooden table by a window
+## plato-crema-de-calabaza-y-jengibre-vegana
+smooth creamy vegetable puree soup, filling the bowl, with pumpkin, carrot, coconut milk, served in a full ceramic bowl, on a wooden table by a window
+## plato-tortilla-de-patatas-y-calabacin
+spanish potato omelette, thick round golden tortilla, one slice cut, with potatoes, egg, zucchini, served on a white ceramic plate, on a wooden table by a window
+## plato-arroz-con-pollo-y-verduras-sin-gluten
+white rice with chicken thigh, with white rice, chicken thigh, green beans, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-salmon-con-quinoa-y-esparragos
+salmon fillet with quinoa, with salmon fillet, quinoa, green asparagus, served on a white ceramic plate, on a wooden table by a window
+## plato-crepes-de-trigo-sarraceno-con-espinacas
+pancakes, with milk, quinoa, egg, on a small dessert plate, on a wooden table by a window
+## plato-pollo-al-limon-con-patatas
+potatoes with chicken thigh, with potatoes, chicken thigh, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-arroz-y-atun
+fresh mixed salad, generous portion, with white rice, tuna, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-pan-de-quinoa-y-semillas
+quinoa with egg, with quinoa, egg, chia seeds, sunflower seeds, served on a white ceramic plate, on a wooden table by a window
+## plato-polenta-con-verduras-asadas
+oven roasted sweet corn with eggplant, with sweet corn, eggplant, bell pepper, zucchini, served on a white ceramic plate, on a wooden table by a window
+## plato-tortitas-de-platano-sin-harina
+pancakes, with banana, egg, mixed berries, on a small dessert plate, on a wooden table by a window
+## plato-pechuga-rellena-de-espinacas-y-queso
+stuffed chicken breast with sweet potato, with chicken breast, sweet potato, spinach, fresh cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-bol-de-skyr-con-avena-y-nueces
+healthy bowl with grain base and toppings arranged in sections, with skyr, strawberries, rolled oats, served in a full ceramic bowl, on a wooden table by a window
+## plato-tortilla-de-claras-con-pavo-y-champinones
+thick round spanish omelette, with egg, mushrooms, turkey breast, served on a white ceramic plate, on a wooden table by a window
+## plato-ternera-salteada-con-edamame
+beef with brown rice, with beef, brown rice, edamame, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-lentejas-huevo-y-atun
+spanish lentil stew, many brown lentils in broth, with lentils, tuna, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-batido-de-proteina-casero-de-cacao
+smoothie in a glass, with milk, fresh cheese, banana, in a tall clear glass, on a wooden table by a window
+## plato-merluza-con-garbanzos-y-espinacas
+hake fish fillet with chickpeas, with hake fish fillet, chickpeas, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-pavo-al-curry-con-arroz-basmati
+curry with sauce, with turkey breast, white rice, yogurt, served in a full ceramic bowl, on a wooden table by a window
+## plato-requeson-con-miel-y-nueces
+ricotta with walnuts, with ricotta, walnuts, honey, served on a white ceramic plate, on a wooden table by a window
+## plato-tempeh-a-la-plancha-con-verduras
+grilled tempeh with quinoa, with tempeh, quinoa, zucchini, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-brochetas-de-pollo-y-pina
+skewers grilled skewers, with chicken breast, white rice, pineapple, served on a white ceramic plate, on a wooden table by a window
+## plato-brochetas-de-gambas-y-calabacin
+skewers grilled skewers, with prawns, zucchini, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-brochetas-de-tofu-y-verduras
+skewers grilled skewers, with tofu, mushrooms, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-parrillada-de-verduras-con-romesco
+grilled vegetables platter: eggplant, zucchini, peppers and asparagus with romesco sauce, with eggplant, zucchini, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-sardinas-a-la-brasa-con-ensalada
+fresh mixed salad, generous portion, with sardines, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-secreto-de-cerdo-con-pimientos
+pork loin with potatoes, with pork loin, potatoes, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-caballa-a-la-plancha-con-escalivada
+grilled escalivada, strips of roasted red pepper and eggplant with onion, with mackerel, eggplant, bell pepper, served on a white ceramic plate, on a wooden table by a window
+## plato-croquetas-de-pollo-al-horno
+oven roasted golden breaded croquettes, with milk, chicken breast, egg, served on a white plate, on a wooden table by a window
+## plato-pure-de-verduras-con-pollo
+smooth creamy vegetable puree soup, filling the bowl, with potatoes, chicken breast, zucchini, served on a white ceramic plate, on a wooden table by a window
+## plato-mini-pizzas-de-pan-de-pita
+small pita pizzas with tomato, melted cheese, ham and mushrooms, with pita bread, mozzarella, tomato sauce, whole pizza seen from above, on a wooden table by a window
+## plato-albondigas-de-pescado-en-salsa
+meatballs in sauce, with hake fish fillet, tomato, white rice, served on a white ceramic plate, on a wooden table by a window
+## plato-macarrones-con-tomate-y-atun
+cooked pasta, with pasta, tuna, tomato sauce, served on a white ceramic plate, on a wooden table by a window
+## plato-crema-suave-de-pescado-y-verduras
+hake fish fillet with potatoes, with hake fish fillet, potatoes, leek, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-natillas-de-vainilla
+spanish natillas vanilla custard in a cup with cinnamon and a biscuit, with milk, egg, on a small dessert plate, on a wooden table by a window
+## plato-porridge-de-avena-con-manzana-y-canela
+porridge, with milk, apple, rolled oats, served in a full ceramic bowl, on a wooden table by a window
+## plato-overnight-oats-de-mango
+overnight oats in a glass jar with yogurt and mango cubes, with yogurt, milk, mango, served on a white ceramic plate, on a wooden table by a window
+## plato-tostada-de-requeson-higos-y-nueces
+slice of toasted bread topped with, with whole wheat bread, ricotta, figs, on a wooden board, on a wooden table by a window
+## plato-smoothie-bowl-de-frutos-rojos
+pink berry smoothie bowl topped with oats and coconut, with mixed berries, yogurt, banana, in a tall clear glass, on a wooden table by a window
+## plato-tostada-de-salmon-ahumado-y-aguacate
+slice of toasted bread topped with, with whole wheat bread, smoked salmon, avocado, on a wooden board, on a wooden table by a window
+## plato-pudin-de-chia-con-kiwi
+chia pudding in a glass with kiwi cubes on top, with soy milk, kiwi, chia seeds, served on a white ceramic plate, on a wooden table by a window
+## plato-muffins-de-avena-y-arandanos
+oat muffins with blueberries, with banana, rolled oats, egg, on a small dessert plate, on a wooden table by a window
+## plato-kefir-con-granola-casera
+kefir with pear, with kefir, pear, rolled oats, almonds, served on a white ceramic plate, on a wooden table by a window
+## plato-bocadillo-de-pavo-tomate-y-queso-fresco
+sandwich, with whole wheat bread, turkey breast, tomato, on a wooden board, on a wooden table by a window
+## plato-ensalada-de-quinoa-aguacate-y-maiz
+fresh mixed salad, generous portion, with quinoa, tomato, white beans, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-pasta-mediterranea
+fresh mixed salad, generous portion, with pasta, tomato, cucumber, served in a full ceramic bowl, on a wooden table by a window
+## plato-ensalada-templada-de-setas-y-queso-de-cabra
+fresh mixed salad, generous portion, with wild mushrooms, lamb's lettuce, aged cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-espinacas-fresas-y-nueces
+fresh mixed salad, generous portion, with strawberries, spinach, fresh cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-garbanzos-con-bacalao
+spanish chickpea stew, many chickpeas in broth, with chickpeas, cod fillet, bell pepper, served in a full ceramic bowl, on a wooden table by a window
+## plato-ensalada-de-pollo-manzana-y-apio
+fresh mixed salad, generous portion, with chicken breast, apple, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-melon-jamon-y-menta
+fresh mixed salad, generous portion, with melon, fresh cheese, serrano ham, served on a white ceramic plate, on a wooden table by a window
+## plato-ensalada-de-sandia-y-feta
+fresh mixed salad, generous portion, with watermelon, cucumber, feta cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-crema-de-guisantes-y-menta
+smooth creamy vegetable puree soup, filling the bowl, with peas, potatoes, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-sopa-de-pollo-con-fideos
+cooked pasta, with chicken breast, pasta, carrot, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-de-coliflor-al-curry
+smooth creamy vegetable puree soup, filling the bowl, with cauliflower, milk, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-sopa-de-tomate-asado
+oven roasted soup with broth filling the bowl, with tomato, onion, whole wheat bread, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-de-zanahoria-y-naranja
+smooth creamy vegetable puree soup, filling the bowl, with carrot, orange, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-sopa-de-ajo-castellana
+spanish garlic soup with bread and a poached egg, with egg, white bread, serrano ham, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-de-esparragos
+smooth creamy vegetable puree soup, filling the bowl, with green asparagus, milk, leek, served in a full ceramic bowl, on a wooden table by a window
+## plato-caldo-de-verduras-reconfortante
+carrot with chickpeas, with carrot, chickpeas, leek, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-manzana-asada-con-canela
+oven roasted baked apple with cinnamon and walnuts, with apple, walnuts, honey, served on a white ceramic plate, on a wooden table by a window
+## plato-mousse-de-chocolate-y-aguacate
+chocolate mousse in small glasses, with avocado, banana, soy milk, served on a white ceramic plate, on a wooden table by a window
+## plato-helado-de-platano-y-cacahuete
+ice cream scoops, with banana, peanut butter, in a cup, on a wooden table by a window
+## plato-peras-al-vino-especiadas
+pears poached in red wine with cinnamon, with pear, honey, served on a white ceramic plate, on a wooden table by a window
+## plato-yogur-con-mango-y-coco
+yogurt, with greek yogurt, mango, shredded coconut, served in a full ceramic bowl, on a wooden table by a window
+## plato-brochetas-de-fruta-con-chocolate
+skewers fruit skewers with strawberries, banana and kiwi drizzled with chocolate, with strawberries, banana, kiwi, served on a white ceramic plate, on a wooden table by a window
+## plato-bizcocho-de-zanahoria-y-nueces
+sponge cake, with carrot, egg, walnuts, on a small dessert plate, on a wooden table by a window
+## plato-fresas-con-yogur-y-menta
+yogurt, with strawberries, yogurt, served in a full ceramic bowl, on a wooden table by a window
+## plato-pollo-al-ajillo-con-patatas-panaderas
+with garlic potatoes with chicken thigh, with potatoes, chicken thigh, onion, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-conejo-al-horno-con-hierbas
+oven roasted rabbit with potatoes, with rabbit, potatoes, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-mejillones-a-la-marinera
+mussels with tomato, with mussels, tomato, onion, white bread, served on a white ceramic plate, on a wooden table by a window
+## plato-calamares-en-su-tinta-con-arroz
+squid with white rice, with squid, white rice, onion, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-alcachofas-con-jamon
+artichoke with serrano ham, with artichoke, serrano ham, garlic, served on a white ceramic plate, on a wooden table by a window
+## plato-lubina-a-la-sal-con-ensalada
+fresh mixed salad, generous portion, with hake fish fillet, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+## plato-berenjenas-rellenas-de-carne
+stuffed eggplant with ground beef, with eggplant, ground beef, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-arroz-con-leche-vegano-de-coco
+spanish rice pudding, bowl full of creamy rice pudding with visible rice grains, cinnamon dusted, with coconut milk, soy milk, white rice, served in a full ceramic bowl, on a wooden table by a window
+## plato-torrijas-al-horno
+oven roasted spanish torrijas: golden soaked bread slices with honey and cinnamon, with milk, white bread, egg, served on a white ceramic plate, on a wooden table by a window
+## plato-sopa-de-lentejas-rojas-y-zanahoria
+spanish lentil stew, many brown lentils in broth, with lentils, carrot, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-pollo-a-la-cerveza-con-champinones
+chicken thigh with white rice, with chicken thigh, white rice, mushrooms, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-pollo-al-horno-con-verduras-asadas
+oven roasted chicken breast with zucchini, with chicken breast, zucchini, bell pepper, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-pollo-al-horno-con-pure-de-boniato
+oven roasted smooth creamy vegetable puree soup, filling the bowl, with sweet potato, chicken breast, served on a white ceramic plate, on a wooden table by a window
+## plato-pollo-a-la-plancha-con-quinoa-y-espinacas
+grilled chicken breast with quinoa, with chicken breast, quinoa, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-pollo-al-horno-con-patatas-al-romero
+oven roasted potatoes with chicken breast, with potatoes, chicken breast, served on a white ceramic plate, on a wooden table by a window
+## plato-pollo-a-la-plancha-con-ensalada-de-tomate-y-pepino
+grilled fresh mixed salad, generous portion, with chicken breast, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-pollo-a-la-plancha-con-judias-verdes-salteadas
+grilled green beans with chicken breast, with green beans, chicken breast, served on a white ceramic plate, on a wooden table by a window
+## plato-pavo-al-horno-con-verduras-asadas
+oven roasted turkey breast with zucchini, with turkey breast, zucchini, bell pepper, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-pavo-al-horno-con-pure-de-boniato
+oven roasted smooth creamy vegetable puree soup, filling the bowl, with sweet potato, turkey breast, served on a white ceramic plate, on a wooden table by a window
+## plato-pavo-a-la-plancha-con-quinoa-y-espinacas
+grilled turkey breast with quinoa, with turkey breast, quinoa, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-pavo-al-horno-con-patatas-al-romero
+oven roasted potatoes with turkey breast, with potatoes, turkey breast, served on a white ceramic plate, on a wooden table by a window
+## plato-pavo-a-la-plancha-con-ensalada-de-tomate-y-pepino
+grilled fresh mixed salad, generous portion, with turkey breast, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-pavo-a-la-plancha-con-judias-verdes-salteadas
+grilled green beans with turkey breast, with green beans, turkey breast, served on a white ceramic plate, on a wooden table by a window
+## plato-salmon-al-horno-con-verduras-asadas
+oven roasted salmon fillet with zucchini, with salmon fillet, zucchini, bell pepper, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-salmon-al-horno-con-pure-de-boniato
+oven roasted smooth creamy vegetable puree soup, filling the bowl, with sweet potato, salmon fillet, served on a white ceramic plate, on a wooden table by a window
+## plato-salmon-a-la-plancha-con-quinoa-y-espinacas
+grilled salmon fillet with quinoa, with salmon fillet, quinoa, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-salmon-al-horno-con-patatas-al-romero
+oven roasted potatoes with salmon fillet, with potatoes, salmon fillet, served on a white ceramic plate, on a wooden table by a window
+## plato-salmon-a-la-plancha-con-ensalada-de-tomate-y-pepino
+grilled fresh mixed salad, generous portion, with salmon fillet, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-salmon-a-la-plancha-con-judias-verdes-salteadas
+grilled green beans with salmon fillet, with green beans, salmon fillet, served on a white ceramic plate, on a wooden table by a window
+## plato-merluza-al-horno-con-verduras-asadas
+oven roasted hake fish fillet with zucchini, with hake fish fillet, zucchini, bell pepper, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-merluza-al-horno-con-pure-de-boniato
+oven roasted smooth creamy vegetable puree soup, filling the bowl, with sweet potato, hake fish fillet, served on a white ceramic plate, on a wooden table by a window
+## plato-merluza-a-la-plancha-con-quinoa-y-espinacas
+grilled hake fish fillet with quinoa, with hake fish fillet, quinoa, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-merluza-al-horno-con-patatas-al-romero
+oven roasted potatoes with hake fish fillet, with potatoes, hake fish fillet, served on a white ceramic plate, on a wooden table by a window
+## plato-merluza-a-la-plancha-con-ensalada-de-tomate-y-pepino
+grilled fresh mixed salad, generous portion, with hake fish fillet, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-merluza-a-la-plancha-con-judias-verdes-salteadas
+grilled green beans with hake fish fillet, with green beans, hake fish fillet, served on a white ceramic plate, on a wooden table by a window
+## plato-bacalao-al-horno-con-verduras-asadas
+oven roasted cod fillet with zucchini, with cod fillet, zucchini, bell pepper, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-bacalao-al-horno-con-pure-de-boniato
+oven roasted smooth creamy vegetable puree soup, filling the bowl, with sweet potato, cod fillet, served on a white ceramic plate, on a wooden table by a window
+## plato-bacalao-a-la-plancha-con-quinoa-y-espinacas
+grilled cod fillet with quinoa, with cod fillet, quinoa, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-bacalao-al-horno-con-patatas-al-romero
+oven roasted potatoes with cod fillet, with potatoes, cod fillet, served on a white ceramic plate, on a wooden table by a window
+## plato-bacalao-a-la-plancha-con-ensalada-de-tomate-y-pepino
+grilled fresh mixed salad, generous portion, with cod fillet, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-bacalao-a-la-plancha-con-judias-verdes-salteadas
+grilled green beans with cod fillet, with green beans, cod fillet, served on a white ceramic plate, on a wooden table by a window
+## plato-lomo-al-horno-con-verduras-asadas
+oven roasted pork loin with zucchini, with pork loin, zucchini, bell pepper, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-lomo-al-horno-con-pure-de-boniato
+oven roasted smooth creamy vegetable puree soup, filling the bowl, with sweet potato, pork loin, served on a white ceramic plate, on a wooden table by a window
+## plato-lomo-a-la-plancha-con-quinoa-y-espinacas
+grilled pork loin with quinoa, with pork loin, quinoa, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-lomo-al-horno-con-patatas-al-romero
+oven roasted potatoes with pork loin, with potatoes, pork loin, served on a white ceramic plate, on a wooden table by a window
+## plato-lomo-a-la-plancha-con-ensalada-de-tomate-y-pepino
+grilled fresh mixed salad, generous portion, with pork loin, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-lomo-a-la-plancha-con-judias-verdes-salteadas
+grilled green beans with pork loin, with green beans, pork loin, served on a white ceramic plate, on a wooden table by a window
+## plato-ternera-al-horno-con-verduras-asadas
+oven roasted beef with zucchini, with beef, zucchini, bell pepper, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-ternera-al-horno-con-pure-de-boniato
+oven roasted smooth creamy vegetable puree soup, filling the bowl, with sweet potato, beef, served on a white ceramic plate, on a wooden table by a window
+## plato-ternera-a-la-plancha-con-quinoa-y-espinacas
+grilled beef with quinoa, with beef, quinoa, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-ternera-al-horno-con-patatas-al-romero
+oven roasted potatoes with beef, with potatoes, beef, served on a white ceramic plate, on a wooden table by a window
+## plato-ternera-a-la-plancha-con-ensalada-de-tomate-y-pepino
+grilled fresh mixed salad, generous portion, with beef, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-ternera-a-la-plancha-con-judias-verdes-salteadas
+grilled green beans with beef, with green beans, beef, served on a white ceramic plate, on a wooden table by a window
+## plato-tofu-al-horno-con-verduras-asadas
+oven roasted tofu with zucchini, with tofu, zucchini, bell pepper, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-tofu-al-horno-con-pure-de-boniato
+oven roasted smooth creamy vegetable puree soup, filling the bowl, with sweet potato, tofu, served on a white ceramic plate, on a wooden table by a window
+## plato-tofu-a-la-plancha-con-quinoa-y-espinacas
+grilled tofu with quinoa, with tofu, quinoa, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-tofu-al-horno-con-patatas-al-romero
+oven roasted potatoes with tofu, with potatoes, tofu, served on a white ceramic plate, on a wooden table by a window
+## plato-tofu-a-la-plancha-con-ensalada-de-tomate-y-pepino
+grilled fresh mixed salad, generous portion, with tofu, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-tofu-a-la-plancha-con-judias-verdes-salteadas
+grilled green beans with tofu, with green beans, tofu, served on a white ceramic plate, on a wooden table by a window
+## plato-gambas-al-horno-con-verduras-asadas
+oven roasted prawns with zucchini, with prawns, zucchini, bell pepper, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-gambas-al-horno-con-pure-de-boniato
+oven roasted smooth creamy vegetable puree soup, filling the bowl, with sweet potato, prawns, served on a white ceramic plate, on a wooden table by a window
+## plato-gambas-a-la-plancha-con-quinoa-y-espinacas
+grilled quinoa with prawns, with quinoa, prawns, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-gambas-al-horno-con-patatas-al-romero
+oven roasted potatoes with prawns, with potatoes, prawns, served on a white ceramic plate, on a wooden table by a window
+## plato-gambas-a-la-plancha-con-ensalada-de-tomate-y-pepino
+grilled fresh mixed salad, generous portion, with prawns, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-gambas-a-la-plancha-con-judias-verdes-salteadas
+grilled green beans with prawns, with green beans, prawns, served on a white ceramic plate, on a wooden table by a window
+## plato-caballa-al-horno-con-verduras-asadas
+oven roasted mackerel with zucchini, with mackerel, zucchini, bell pepper, onion, served on a white ceramic plate, on a wooden table by a window
+## plato-caballa-al-horno-con-pure-de-boniato
+oven roasted smooth creamy vegetable puree soup, filling the bowl, with sweet potato, mackerel, served on a white ceramic plate, on a wooden table by a window
+## plato-caballa-a-la-plancha-con-quinoa-y-espinacas
+grilled mackerel with quinoa, with mackerel, quinoa, spinach, served on a white ceramic plate, on a wooden table by a window
+## plato-caballa-al-horno-con-patatas-al-romero
+oven roasted potatoes with mackerel, with potatoes, mackerel, served on a white ceramic plate, on a wooden table by a window
+## plato-caballa-a-la-plancha-con-ensalada-de-tomate-y-pepino
+grilled fresh mixed salad, generous portion, with mackerel, tomato, cucumber, served on a white ceramic plate, on a wooden table by a window
+## plato-caballa-a-la-plancha-con-judias-verdes-salteadas
+grilled green beans with mackerel, with green beans, mackerel, served on a white ceramic plate, on a wooden table by a window
+## plato-crema-de-brocoli-con-picatostes
+smooth creamy vegetable puree soup, filling the bowl, with broccoli, potatoes, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-de-puerro-con-picatostes
+smooth creamy vegetable puree soup, filling the bowl, with leek, potatoes, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-de-champinones-con-picatostes
+smooth creamy vegetable puree soup, filling the bowl, with mushrooms, potatoes, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-de-espinacas-con-picatostes
+smooth creamy vegetable puree soup, filling the bowl, with spinach, potatoes, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-de-berenjena-asada-con-picatostes
+oven roasted smooth creamy vegetable puree soup, filling the bowl, with eggplant, potatoes, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-de-col-y-patata-con-picatostes
+smooth creamy vegetable puree soup, filling the bowl, with cabbage, potatoes, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-de-remolacha-con-picatostes
+smooth creamy vegetable puree soup, filling the bowl, with beetroot, potatoes, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-crema-de-alcachofa-con-picatostes
+smooth creamy vegetable puree soup, filling the bowl, with artichoke, potatoes, onion, served in a full ceramic bowl, on a wooden table by a window
+## plato-tortilla-francesa-de-calabacin-y-queso
+folded french omelette with vegetables and cheese, with egg, zucchini, fresh cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-tortilla-francesa-de-champinones-y-queso
+folded french omelette with vegetables and cheese, with egg, mushrooms, fresh cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-tortilla-francesa-de-esparragos-y-queso
+folded french omelette with vegetables and cheese, with egg, green asparagus, fresh cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-tortilla-francesa-de-pimientos-y-queso
+folded french omelette with vegetables and cheese, with egg, bell pepper, fresh cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-tortilla-francesa-de-alcachofas-y-queso
+folded french omelette with vegetables and cheese, with egg, artichoke, fresh cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-tortilla-francesa-de-espinacas-y-queso
+folded french omelette with vegetables and cheese, with egg, spinach, fresh cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-tortilla-francesa-de-setas-y-queso
+folded french omelette with vegetables and cheese, with egg, wild mushrooms, fresh cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-tortilla-francesa-de-guisantes-y-queso
+folded french omelette with vegetables and cheese, with egg, peas, fresh cheese, served on a white ceramic plate, on a wooden table by a window
+## plato-bol-de-arroz-con-pollo-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with white rice, chicken breast, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-quinoa-con-pollo-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with quinoa, chicken breast, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-cuscus-con-pollo-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with couscous, chicken breast, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-arroz-con-salmon-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with white rice, salmon fillet, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-quinoa-con-salmon-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with quinoa, salmon fillet, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-cuscus-con-salmon-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with couscous, salmon fillet, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-arroz-con-tofu-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with white rice, tofu, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-quinoa-con-tofu-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with quinoa, tofu, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-cuscus-con-tofu-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with couscous, tofu, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-arroz-con-garbanzos-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with white rice, chickpeas, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-quinoa-con-garbanzos-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with quinoa, chickpeas, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-cuscus-con-garbanzos-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with couscous, chickpeas, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-arroz-con-huevo-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with white rice, egg, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-quinoa-con-huevo-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with quinoa, egg, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-cuscus-con-huevo-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with couscous, egg, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-arroz-con-gambas-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with white rice, prawns, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-quinoa-con-gambas-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with quinoa, prawns, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-bol-de-cuscus-con-gambas-aguacate-y-verduras
+healthy bowl with grain base and toppings arranged in sections, with couscous, prawns, avocado, served in a full ceramic bowl, on a wooden table by a window
+## plato-wrap-de-pollo-con-verduras-crujientes
+wrap rolled and cut in half showing filling, with chicken breast, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-wrap-de-pavo-con-verduras-crujientes
+wrap rolled and cut in half showing filling, with turkey breast, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-wrap-de-atun-con-verduras-crujientes
+wrap rolled and cut in half showing filling, with tuna, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-wrap-de-salmon-ahumado-con-verduras-crujientes
+wrap rolled and cut in half showing filling, with wheat tortilla wrap, smoked salmon, tomato, on a wooden board, on a wooden table by a window
+## plato-wrap-de-hummus-con-verduras-crujientes
+wrap rolled and cut in half showing filling, with wheat tortilla wrap, hummus, tomato, on a wooden board, on a wooden table by a window
+## plato-wrap-de-tofu-con-verduras-crujientes
+wrap rolled and cut in half showing filling, with tofu, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-wrap-de-huevo-con-verduras-crujientes
+wrap rolled and cut in half showing filling, with egg, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-wrap-de-ternera-con-verduras-crujientes
+wrap rolled and cut in half showing filling, with beef, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
+## plato-papillote-de-salmon-con-calabacin-y-zanahoria
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with salmon fillet, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-de-salmon-con-puerro-y-patata
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with salmon fillet, potatoes, leek, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-de-salmon-con-esparragos-y-limon
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with salmon fillet, green asparagus, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-de-merluza-con-calabacin-y-zanahoria
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with hake fish fillet, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-de-merluza-con-puerro-y-patata
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with hake fish fillet, potatoes, leek, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-de-merluza-con-esparragos-y-limon
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with hake fish fillet, green asparagus, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-de-bacalao-con-calabacin-y-zanahoria
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with cod fillet, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-de-bacalao-con-puerro-y-patata
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with cod fillet, potatoes, leek, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-de-bacalao-con-esparragos-y-limon
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with cod fillet, green asparagus, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-de-pollo-con-calabacin-y-zanahoria
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with chicken breast, zucchini, carrot, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-de-pollo-con-puerro-y-patata
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with chicken breast, potatoes, leek, served on a white ceramic plate, on a wooden table by a window
+## plato-papillote-de-pollo-con-esparragos-y-limon
+en papillote fish fillet with vegetables in an opened parchment paper parcel, with chicken breast, green asparagus, served on a white ceramic plate, on a wooden table by a window
+## plato-lentejas-con-espinacas-y-huevo
+spanish lentil stew, many brown lentils in broth, with lentils, spinach, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-lentejas-con-setas
+spanish lentil stew, many brown lentils in broth, with lentils, wild mushrooms, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-lentejas-con-bacalao
+spanish lentil stew, many brown lentils in broth, with lentils, cod fillet, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-garbanzos-con-espinacas-y-huevo
+spanish chickpea stew, many chickpeas in broth, with chickpeas, spinach, egg, served in a full ceramic bowl, on a wooden table by a window
+## plato-garbanzos-con-setas
+spanish chickpea stew, many chickpeas in broth, with chickpeas, wild mushrooms, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-garbanzos-con-bacalao
+spanish chickpea stew, many chickpeas in broth, with chickpeas, cod fillet, tomato, served in a full ceramic bowl, on a wooden table by a window
+## plato-alubias-con-espinacas-y-huevo
+spanish white bean stew, many cooked white beans in a reddish broth, with white beans, spinach, egg, served on a white ceramic plate, on a wooden table by a window
+## plato-alubias-con-setas
+spanish white bean stew, many cooked white beans in a reddish broth, with white beans, wild mushrooms, tomato, served on a white ceramic plate, on a wooden table by a window
+## plato-alubias-con-bacalao
+spanish white bean stew, many cooked white beans in a reddish broth, with white beans, cod fillet, tomato, served on a white ceramic plate, on a wooden table by a window

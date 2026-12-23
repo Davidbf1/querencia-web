@@ -1,7 +1,10 @@
 # Láminas de los vídeos en estilo de película de animación 3D: una imagen pensada para cada escena (ideas/*.txt).
 # SDXL-Lightning (4 pasos) en CPU. Uso: python pinta.py <trozo> <trozos> [filtro]  → sal/<vídeo>-<nn>-<huella>.webp
 import glob, hashlib, os, sys, time
-D = os.path.dirname(os.path.abspath(__file__)); W, H = 768, 1344
+D = os.path.dirname(os.path.abspath(__file__)); 
+TAM = {'mini': (1024, 1024), 'portada': (1536, 640), 'cerebroimg': (1344, 768), 'plato': (896, 672)}      # lo demás, en vertical
+tam = lambda v: TAM.get(v.split('-')[0], (768, 1344))
+ORDEN = [('sonido', 'fondo'), ('mini', 'portada', 'cerebroimg'), ('zona', 'larga-cerebro', 'neuro')]          # lo que antes se puede publicar, primero; los platos, al final
 ESTILO = '3d animated feature film still, {}, cinematic soft lighting, rich harmonious colors, highly detailed render'
 def ideas(d=f'{D}/ideas'):
     """[(vídeo, escena, idea, nombre)]. La huella cambia con la idea: así el móvil no enseña una imagen vieja guardada."""
@@ -16,7 +19,7 @@ def ideas(d=f'{D}/ideas'):
 if __name__ == '__main__':
     k, n = int(sys.argv[1]), int(sys.argv[2]); fil = sys.argv[3] if len(sys.argv) > 3 else ''; T0 = time.time(); os.makedirs('sal', exist_ok=True)
     hechas = set(open('hechas.txt').read().split()) if os.path.exists('hechas.txt') else set()
-    L = sorted((x for x in ideas() if x[2][0] != '@' and fil in x[3]), key=lambda x: not any(z in x[0] for z in ('zona', 'cerebro', 'neuro')))   # el cerebro, primero
+    L = sorted((x for x in ideas() if x[2][0] != '@' and fil in x[3]), key=lambda x: 9 if x[0].startswith('plato-') else next((i for i, z in enumerate(ORDEN) if x[0].startswith(z)), 5))
     L = [x for x in L if x[3] not in hechas]                                       # todas las máquinas parten de la misma lista de hechas: así nunca pintan lo mismo
     if k < 0: print(len(L)); sys.exit()                                             # «pinta.py -1 1»: solo cuenta lo que falta
     L = L[k::n]
@@ -40,5 +43,5 @@ if __name__ == '__main__':
     for x, (a, b) in zip(L, E):
         if time.time() - T0 > float(os.environ.get('MINUTOS', 300)) * 60: print('sin tiempo'); break
         t = time.time(); sem = int(hashlib.sha1(x[3].encode()).hexdigest()[:8], 16) % 10 ** 6                      # cada escena, su semilla: nadie se repite
-        p(prompt_embeds=a, pooled_prompt_embeds=b, num_inference_steps=4, guidance_scale=0, width=W, height=H, generator=torch.Generator().manual_seed(sem)).images[0].save(f'sal/{x[3]}.webp', quality=84, method=6)
+        p(prompt_embeds=a, pooled_prompt_embeds=b, num_inference_steps=4, guidance_scale=0, width=tam(x[0])[0], height=tam(x[0])[1], generator=torch.Generator().manual_seed(sem)).images[0].save(f'sal/{x[3]}.webp', quality=84, method=6)
         print(x[3], round(time.time() - t), 's', flush=True)

@@ -1,0 +1,79 @@
+# Portadas de cada sección: apaisadas y con aire.
+## portada-calma
+a quiet mountain lake at dusk, smooth reflections, a small wooden pier, water lilies
+## portada-respira
+calm misty lake at dawn with soft mountains and a gentle breeze over tall reeds
+## portada-meditaciones
+a single open lotus flower floating on still water at sunrise, glowing mist
+## portada-sonidos
+ocean waves rolling gently on a shore under a peach sky, a large seashell on the sand in the foreground
+## portada-frecuencias
+flowing aurora ribbons of light over a quiet night landscape, lavender and teal waves in the sky
+## portada-conocerme
+an ornate round mirror among flowers reflecting a bright sky
+## portada-animo
+soft sun breaking through colourful clouds after the rain, faint rainbow over meadows
+## portada-diario
+an open blank notebook with a fountain pen, a cup of tea and lavender sprigs on a wooden table near a window
+## portada-suenos
+a large bright crescent moon in a dark indigo starry night sky above sleeping hills and a small cottage with a lit window, nocturne, night
+## portada-chakras
+a gentle rainbow arching over a meadow of wildflowers, red to violet, after the rain
+## portada-cuestionarios
+a tidy desk with blank paper sheets, a pencil and a small potted plant in morning light
+## portada-explorar
+a winding path through flower hills towards a glowing horizon
+## portada-estados
+dreamlike sky with layered clouds, floating petals and soft light rays, surreal and gentle
+## portada-aprende
+a stack of old books with a reading lamp and flowers by a sunlit window
+## portada-frases
+sunrise over a field of wildflowers with small birds flying
+## portada-ajustes
+a cozy workshop table with small brass gears, a screwdriver and a warm lamp
+## portada-apoyo
+two empty wooden chairs side by side under a large blossoming tree, warm light
+## portada-asistente
+a lit window of a small cosy cottage at dusk among trees, welcoming light
+## portada-cerebro
+a large tree whose rounded crown resembles a glowing human brain, colourful leaves in pink, violet, blue and green, sunset hills
+## portada-corazon
+a heart shape made of wildflowers and leaves on a wooden table
+## portada-ciclo
+moon phases in an arc above a branch of pink cherry blossoms, night to dawn sky
+## portada-grafica
+rolling hills forming gentle rising waves, sun above, layered colours, tiny path
+## portada-hablar
+two steaming cups of tea on a small table by a window with rain outside, cosy
+## portada-naturaleza
+a sunlit forest clearing with ferns and a small stream
+## portada-libro
+an open book with flowers and butterflies rising from its blank pages
+## portada-eneagrama
+nine different flowers arranged in a circle on a wooden table
+## portada-yoga
+a rolled yoga mat and a folded blanket on a wooden terrace overlooking misty mountains at sunrise
+## portada-pensamientos
+fluffy clouds passing slowly over a calm sea, one kite in the sky
+## portada-mindfulness
+a dewdrop on a green leaf, close up, soft garden behind
+## portada-midia
+a sunny breakfast table with fruit, tea and a small vase of flowers by an open window
+## portada-programas
+stepping stones crossing a calm stream towards a blooming garden
+## portada-ejercicio
+running shoes, a skipping rope and a water bottle on grass in a park in the morning
+## portada-comida
+a colourful mediterranean spread with tomatoes, olive oil, bread, fruit and greens on a table
+## portada-juegos
+wooden puzzle pieces, marbles and origami birds on a table, playful still life
+## portada-plan
+a small lighthouse on a cliff shining over a calm sea at dusk
+## portada-videos
+a bright empty wooden studio room with large windows, plants and a yoga mat
+## portada-cuerpomente
+a bowl of fresh fruit, a jug of water and a rolled towel beside a garden window
+## portada-yoconocer
+an old compass and a blank map with dried flowers on a table
+## portada-buzon
+a pretty letterbox on a garden gate with envelopes and climbing roses
