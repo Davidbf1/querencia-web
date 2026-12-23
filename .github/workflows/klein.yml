@@ -8,10 +8,11 @@ on:
       rama: { description: 'Rama de salida', required: true }
       maquinas: { description: 'Máquinas a la vez', required: false, default: '18' }
       filtro: { description: 'Solo las que contengan este texto', required: false, default: '' }
+      tam: { description: 'Imágenes por trozo', required: false, default: '30' }
       vuelta: { description: 'Número de vuelta (automático)', required: false, default: '1' }
 permissions: { contents: write, actions: write }
 concurrency: { group: 'klein-${{ inputs.rama }}', cancel-in-progress: false }
-env: { QUE: '${{ inputs.que }}', RAMA: '${{ inputs.rama }}', FILTRO: '${{ inputs.filtro }}', TOPE: '${{ inputs.maquinas }}' }
+env: { QUE: '${{ inputs.que }}', RAMA: '${{ inputs.rama }}', FILTRO: '${{ inputs.filtro }}', TOPE: '${{ inputs.maquinas }}', TROZO: '${{ inputs.tam }}' }
 jobs:
   reparte:
     runs-on: ubuntu-latest
@@ -24,7 +25,7 @@ jobs:
           P=$(git ls-remote origin "refs/heads/$RAMA" | cut -f1); echo "punto=$P" >> "$GITHUB_OUTPUT"
           touch hechas.txt; [ -z "$P" ] || (git fetch -q --depth 1 --filter=blob:none origin $P && git ls-tree --name-only FETCH_HEAD | sed -E 's/\.(webp|json)$//' | sort -u > hechas.txt)
           N=$(python3 .github/klein/pinta.py "$QUE" -1 1 sal "$FILTRO"); echo "faltan $N"
-          python3 -c "print('trozos='+str(list(range(min(int('$TOPE'),($N+6-1)//6)))))" >> "$GITHUB_OUTPUT"
+          python3 -c "print('trozos='+str(list(range(min(250,-(-$N//int('$TROZO')))))))" >> "$GITHUB_OUTPUT"
   pintar:
     needs: reparte
     if: needs.reparte.outputs.trozos != '[]'
@@ -32,6 +33,7 @@ jobs:
     timeout-minutes: 340
     strategy:
       fail-fast: false
+      max-parallel: ${{ fromJSON(inputs.maquinas) }}     # muchos trozos pequeños: si una máquina se aparta, entra otra en su lugar
       matrix: { trozo: '${{ fromJSON(needs.reparte.outputs.trozos) }}' }
     steps:
       - id: m
@@ -62,5 +64,5 @@ jobs:
     if: ${{ always() && !cancelled() && needs.reparte.outputs.trozos != '[]' && fromJSON(inputs.vuelta) < 15 }}
     runs-on: ubuntu-latest
     steps:
-      - run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/klein.yml/dispatches" -f ref=main -f "inputs[vuelta]=$(( ${{ inputs.vuelta }} + 1 ))" -f "inputs[que]=$QUE" -f "inputs[rama]=$RAMA" -f "inputs[filtro]=$FILTRO" -f "inputs[maquinas]=$TOPE"
+      - run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/klein.yml/dispatches" -f ref=main -f "inputs[vuelta]=$(( ${{ inputs.vuelta }} + 1 ))" -f "inputs[que]=$QUE" -f "inputs[rama]=$RAMA" -f "inputs[filtro]=$FILTRO" -f "inputs[maquinas]=$TOPE" -f "inputs[tam]=$TROZO"
         env: { GH_TOKEN: '${{ github.token }}' }
