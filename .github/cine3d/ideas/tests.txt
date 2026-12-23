@@ -39,16 +39,16 @@ a short bridge of two planks before a longer bridge of nine
 a match burning for one minute in the dark
 a swing with one single child mitten on it
 a tea strainer and two dark tea leaves
-a footprint in the sand being looked at by a small crab
+a single footprint in wet sand on a quiet beach at sunrise, gentle wave behind
 a knitted scarf that grows one row each week with changing colors
 an elevator with a doctor holding the door open
 ## cuestionario-gad2
 two cats with raised fur on a roof in the wind
 a small lighthouse blinking twice and a bigger one behind
-one minute drawn as a dragonfly over a pond
+a small hourglass with golden sand on a stone beside a quiet pond with water lilies
 a spoon trembling inside a glass on a train
 a gate with two locks, three points of light over it
-a shadow of a rabbit that looks like a wolf, only a hint
+a brass compass resting on an open paper map on a wooden desk, soft morning light
 stepping stones of clouds joined with a dotted line of birds
 a woman with a hat full of wind taking shelter in a doctor's porch
 ## cuestionario-scoff
@@ -117,7 +117,7 @@ a label blown away from a statue by the wind
 a portrait being repainted with kinder light season after season
 a bent little tree with a stake and a caring gardener
 ## test-cinco-grandes
-five animals playing a string quintet, fox, bee, parrot, dove and turtle
+five string instruments of different sizes standing in a circle on a wooden stage, warm spotlight
 a homemade kaleidoscope on a kitchen table
 a door in the clouds with a girl stepping with one foot
 an ant architect with a ruler and a siesta hammock ready
@@ -137,7 +137,7 @@ a drummer making the raindrops dance over pots
 a carpenter dancing with a plank and shavings flying
 a girl in the middle of a playground quarrel as a peaceful knot being untied
 a man rowing alone in a lake inside his own chest
-a botanist talking to a snail among ferns
+a botanist's notebook with pressed leaves and a magnifying glass on moss among ferns, green light
 twenty four seeds in an egg carton on a sunny balcony
 a round person, a square box and a laughing gap between
 a single match shaped as a little rocket ready to be tried
@@ -171,7 +171,7 @@ a noisy city being covered with a big glass cake dome
 a backpack full of unsaid things opened by a river
 twelve pillows stacked as in the tale of the princess
 a set of drawers floating in space without a cabinet
-a cat and a dog sleeping in absolutely opposite postures
+one ginger cat stretched out asleep on a sofa and one round cushion beside it, afternoon sun
 ## test-valores
 a hot air balloon whose burner has six flames
 a hand drawn compass on a napkin with coffee
@@ -187,7 +187,7 @@ two friends comparing the color of their balloons in the sky
 ## test-conflicto
 two goats on a narrow bridge looking at each other with humor
 five masks of commedia hung with ribbons
-a lion with a very polite tie talking on a stool
+one lion standing calmly on a rock, full side view, golden savanna light
 two chefs with a single pot tasting and adding spices
 a tree giving away all its shade and its fruit until bare, a hand watering it
 a carpet with a big lump under it and a tea table on top
@@ -199,8 +199,8 @@ a paper boat of peace set on a puddle between two boots
 six medallions buried in a vegetable garden, soil on them
 an artisan's blueprint drawn with a stick on the beach
 a cat opening a box inside a box inside a box
-a snail with a small flag close to the top of a wall
-a man lending his umbrella to a wet dog
+one snail near the top of a garden stone wall, side view, sunrise behind
+an open umbrella resting on the grass sheltering one small wet puppy sitting, soft rain
 a cheerful grandfather with a red foam nose making a baby laugh in a sunny kitchen
 a girl counting fireflies in a jar and letting them go
 a tiny knight whose knees shake in front of a large library door
@@ -249,7 +249,7 @@ a holiday postcard taped on top of a leaking pipe
 a nap, a bowl of soup and a stretch drawn as sandbags of a dam
 ten drops falling in a wooden bucket
 a sister holding a mirror from a better angle
-a single thought pinned like a butterfly made of paper
+one small paper note pinned to a cork board lit by a warm lamp, everything else empty
 ## test-tiempo
 a white rabbit and a sloth sharing a pocket watch
 a hand puppet of Father Time a little loose

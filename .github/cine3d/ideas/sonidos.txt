@@ -52,9 +52,9 @@ smooth white snowy field under a pale sky, minimal and quiet
 soft white silk fabric flowing in slow waves, bright light
 old vintage radio on a white shelf, soft glow, pale room
 ## sonido-ballenas
-a humpback whale swimming in deep blue water, light rays from above
-whale mother and calf near the surface, seen from below, calm ocean
-one humpback whale swimming under clear blue water, rays of sunlight from above
+rays of sunlight entering deep blue ocean water, the soft silhouette of one whale far away seen from the side
+calm surface of a blue ocean at dawn with one whale tail rising from the water far away
+one whale tail going down into a calm golden sea at sunset, water drops shining
 ## sonido-hojas
 autumn path covered with dry golden leaves, wind lifting some
 close view of crisp red and brown leaves on the ground, acorns
@@ -77,7 +77,7 @@ stack of books by an armchair, blanket, reading light
 quiet library aisle with tall shelves, ladder, dust in sunbeams
 ## sonido-ronroneo
 a fluffy ginger cat curled asleep on a wool blanket, soft light
-close view of a happy sleeping grey cat face, whiskers, sunbeam
+one grey cat sleeping curled up on a soft blanket in a sunbeam
 two kittens sleeping together in a basket by a window
 ## sonido-tren
 night train compartment with a bed, moonlit countryside through the window
@@ -126,7 +126,7 @@ beach grass on dunes moving in the wind, blue sea behind
 ## sonido-tormenta-chimenea
 living room with fireplace lit while lightning glows outside the window
 armchair, tea and fire, heavy rain on a big window
-dog sleeping by the fire, storm at the window
+a stone fireplace with burning logs inside, one dog sleeping on a rug in front, rain on the window
 ## sonido-amanecer-campo
 sunrise over wheat fields, dew, birds flying
 farmhouse with a rooster and fruit trees at dawn, golden mist
