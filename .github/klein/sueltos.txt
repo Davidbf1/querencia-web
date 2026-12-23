@@ -1,0 +1,410 @@
+ensalada-garbanzos: a bowl of chickpea salad with flaked tuna, diced red tomato, green lettuce and thin onion
+merluza-horno: a baked white hake fillet over roasted strips of zucchini, red pepper and onion
+crema-calabacin: a bowl of smooth pale green zucchini cream topped with chopped boiled egg
+pollo-brocoli: a sliced golden grilled chicken breast with steamed green broccoli florets and a mound of brown rice
+lentejas-verduras: a bowl of brown lentil stew with small cubes of carrot, red pepper and tomato
+yogur-frutos: a bowl of thick white Greek yogurt topped with raspberries, blueberries, blackberries and chopped walnuts
+tofu-salteado: golden tofu cubes stir-fried with red pepper, broccoli and onion, beside a mound of brown rice
+bowl-pollo: a bowl of white rice with sliced grilled chicken, avocado slices and cherry tomatoes
+pasta-atun: a plate of short pasta with tomato sauce and flaked tuna, with a little grated cheese on top
+salmon-boniato: a grilled pink salmon fillet on a bed of spinach with roasted orange sweet potato cubes
+avena-platano: a bowl of creamy oatmeal with banana slices and a spoonful of peanut butter on top
+quinoa-garbanzos: a bowl of quinoa with chickpeas, golden tofu cubes, red pepper and zucchini
+ternera-patata: a grilled beef steak with golden roasted potatoes and a lettuce and tomato salad
+batido-yogur: a tall glass of thick cream-colored banana and oat smoothie
+hummus-crudites: a bowl of beige hummus with a thread of olive oil and paprika, with raw carrot sticks and toasted whole wheat bread strips
+alubias-espinacas: a bowl of white beans stewed with wilted spinach, onion and tomato
+arroz-verduras: a plate of brown rice sautéed with scrambled egg, red pepper, zucchini and carrot cubes
+tostada-aguacate: a slice of whole wheat toast with mashed green avocado, sliced boiled egg and tomato slices
+merluza-patata: a grilled white hake fillet with boiled potato slices and a lettuce and tomato salad
+pollo-quinoa: sliced grilled chicken breast over quinoa with sautéed zucchini and red pepper
+lentejas-con-espinacas: a bowl of brown lentil stew with wilted green spinach and tomato
+lentejas-con-calabaza: a bowl of brown lentil stew with orange pumpkin cubes and red pepper
+ensalada-templada-de-lentejas: a plate of brown lentils tossed with diced tomato, cucumber, red pepper and onion, topped with boiled egg quarters
+lentejas-con-arroz: a bowl of brown lentils stewed with brown rice, carrot cubes and tomato
+lentejas-con-pollo: a bowl of brown lentil stew with pieces of tender chicken and red pepper in tomato sauce
+garbanzos-con-verduras: a bowl of chickpea stew with carrot slices, red pepper and tomato
+garbanzos-con-espinacas: a bowl of chickpeas stewed with wilted green spinach in a light tomato sauce
+garbanzos-con-calabaza: a bowl of chickpea stew with orange pumpkin cubes and red pepper
+ensalada-templada-de-garbanzos: a plate of chickpeas tossed with diced tomato, cucumber, red pepper and onion, topped with boiled egg quarters
+garbanzos-con-arroz: a bowl of chickpeas stewed with brown rice, carrot cubes and tomato
+garbanzos-con-pollo: a bowl of chickpea stew with pieces of tender chicken and red pepper in tomato sauce
+alubias-con-verduras: a bowl of white bean stew with carrot slices, red pepper and tomato
+alubias-con-calabaza: a bowl of white bean stew with orange pumpkin cubes and red pepper
+ensalada-templada-de-alubias: a plate of white beans tossed with diced tomato, cucumber, red pepper and onion, topped with boiled egg quarters
+alubias-con-arroz: a bowl of white beans stewed with brown rice, carrot cubes and tomato
+alubias-con-pollo: a bowl of white bean stew with pieces of tender chicken and red pepper in tomato sauce
+gazpacho-andaluz: a bowl of smooth cold red gazpacho soup topped with tiny cubes of cucumber, green pepper and tomato
+salmorejo-con-huevo-y-jamon: a bowl of thick smooth orange-pink salmorejo cream topped with chopped boiled egg and small strips of cured ham
+pisto-con-huevo: a plate of pisto, stewed diced zucchini, eggplant and red pepper in tomato, with one fried egg on top
+paella-de-verduras: a paella pan of thin yellow rice with green beans, red pepper strips, artichoke quarters peas and tomato
+paella-mixta: a paella pan of thin yellow rice with chicken pieces, whole pink prawns, squid rings, red pepper strips and peas
+cocido-ligero: a bowl of chickpeas in clear broth with a piece of chicken thigh, carrot, potato, cabbage and leek
+lentejas-estofadas-con-un-toque-de-chorizo: a clay bowl of brown lentil stew with carrot, potato, red pepper and a few slices of red chorizo
+porrusalda-con-bacalao: a bowl of light broth with leek rounds, potato chunks, carrot and white flakes of cod
+escalivada-con-sardinas-sobre-pan: a long slice of toasted whole wheat bread topped with strips of roasted red pepper and eggplant and two sardine fillets
+merluza-en-salsa-verde: a white hake steak in thin green parsley sauce with peas and potato slices, in a clay dish
+pollo-al-ajillo-con-patatas-al-horno: golden chicken thighs with sliced toasted garlic and roasted potato wedges
+pimientos-rellenos-de-arroz-y-atun: two roasted red peppers standing, stuffed with rice, tuna and tomato
+ensaladilla-ligera-con-yogur: a mound of creamy potato salad with small cubes of potato and carrot, peas, tuna, chopped boiled egg and green olives
+marmitako-de-bonito: a bowl of potato chunks and pieces of cooked white tuna in a reddish tomato and pepper broth
+sopa-castellana-de-ajo-con-huevo: a clay bowl of reddish garlic broth with soaked bread slices, a poached egg and small ham strips
+ajoblanco-con-uvas: a bowl of smooth white cold almond soup topped with green grapes and a thread of olive oil
+arroz-a-la-cubana-con-tomate-casero: a round mound of white rice with red tomato sauce, one fried egg and a fried banana half
+mejillones-al-vapor-con-limon: a bowl of open steamed black mussels with orange flesh, lemon wedges and a slice of whole wheat bread
+huevos-a-la-flamenca: a clay dish with two baked eggs in tomato sauce with peas, red pepper strips, potato cubes and pieces of ham
+menestra-de-verduras-con-jamon: a plate of cooked artichoke hearts, green beans, peas, carrots and asparagus with small strips of ham
+bacalao-a-la-vizcaina: a white cod loin covered in smooth dark red pepper sauce, with potato slices
+albondigas-de-pollo-en-salsa-de-tomate: chicken meatballs in red tomato sauce with a mound of white rice
+papas-arrugadas-con-mojo-rojo-y-caballa: small wrinkled whole potatoes with salt crust, a little bowl of red mojo sauce and a grilled mackerel fillet
+calamares-encebollados-con-arroz: squid rings cooked with golden soft onion strips, beside a mound of white rice
+conejo-al-ajillo-con-ensalada: golden pieces of rabbit meat with sliced garlic and a lettuce and tomato salad
+potaje-de-garbanzos-con-bacalao-y-espinacas: a clay bowl of chickpea stew with white cod flakes, spinach and boiled egg quarters
+coliflor-gratinada-con-jamon: a baking dish of cauliflower florets in white sauce with golden melted cheese and small ham pieces
+ternera-guisada-con-patatas: a bowl of tender beef chunks in brown tomato sauce with potato chunks, carrot slices and peas
+brochetas-de-pollo-y-verduras-con-cuscus: two grilled skewers with chicken cubes, red pepper, onion, zucchini and mushrooms on a bed of couscous
+hamburguesa-casera-de-lentejas: a burger with a thick brown lentil patty, lettuce and tomato in a whole wheat bun
+pizza-casera-de-verduras: a thin round pizza with tomato, melted mozzarella, sliced mushrooms, red pepper strips and black olives
+poke-de-salmon-y-mango: a poke bowl with white rice, cubes of raw pink salmon, avocado, cucumber, grated carrot and mango cubes in sections
+tortitas-de-avena-y-platano: a small stack of oat pancakes with mixed berries on top and a thread of honey
+pan-con-tomate-y-jamon: a slice of toasted whole wheat bread rubbed with grated tomato and covered with thin slices of cured Spanish ham
+manzana-asada-con-canela-y-yogur: a whole baked red apple with cinnamon, with a spoonful of white yogurt and walnuts
+bolitas-energeticas-de-datil-y-avena: six small round brown date and oat balls dusted with cocoa on a small plate
+tostada-de-hummus-tomate-y-huevo: a slice of whole wheat toast with beige hummus, tomato slices and boiled egg slices
+batido-de-fresa-platano-y-bebida-de-soja: a tall glass of pink strawberry and banana smoothie
+tallarines-de-calabacin-con-gambas: a plate of long thin green zucchini noodles with pink peeled prawns and cherry tomatoes
+shakshuka-ligera: a small pan of red tomato and pepper sauce with two poached eggs in it
+huevos-al-plato-con-espinacas: a clay dish with two baked eggs on a bed of spinach with small cubes of fresh white cheese
+huevos-poche-con-aguacate: whole wheat toast with mashed avocado and two poached eggs, with tomato slices
+frittata-de-verduras: a thick round golden frittata with visible zucchini slices, mushrooms and onion, one wedge cut
+omelette-de-champinones-y-queso: a folded golden omelette filled with sliced mushrooms and melted cheese
+huevos-cocidos-rellenos-de-atun: six halves of boiled egg filled with creamy tuna and yolk, with a little tomato
+huevos-a-la-mexicana: soft scrambled eggs with diced red tomato, green pepper and spring onion
+tortilla-de-patatas-ligera-al-horno: a thick round golden Spanish potato omelette with one wedge cut showing potato slices
+huevos-en-cocotte-con-tomate: a small white ramekin with tomato sauce and one baked egg on top
+sopa-de-pollo-y-fideos: a bowl of clear golden broth with thin short noodles, shredded chicken, carrot and celery
+minestrone: a bowl of Italian vegetable soup with zucchini, carrot, green beans, white beans, tomato and small pasta
+sopa-de-lentejas-rojas-y-calabaza: a bowl of thick orange red-lentil and pumpkin soup
+sopa-de-pescado-ligera: a bowl of light orange tomato fish broth with white hake pieces, peeled prawns and potato
+sopa-de-miso-con-tofu-y-setas: a bowl of cloudy miso broth with white tofu cubes, sliced mushrooms, spinach and spring onion rings
+sopa-de-cebolla-ligera: a bowl of brown onion soup with a slice of toasted bread covered in melted cheese on top
+gazpacho-de-sandia: a bowl of smooth cold pinkish-red watermelon gazpacho with tiny cubes of watermelon and cucumber on top
+salmorejo-de-remolacha: a bowl of thick smooth bright magenta beetroot cream with a thread of olive oil
+crema-de-calabacin-y-queso: a bowl of smooth pale green zucchini cream with a spoonful of fresh white cheese and a slice of toast
+vichyssoise-ligera: a bowl of smooth ivory-white cold leek and potato cream with chopped chives
+risotto-de-setas-con-arroz-integral: a plate of creamy brown rice risotto with sliced wild mushrooms and parmesan shavings
+arroz-meloso-de-pollo-y-verduras: a deep plate of creamy yellow rice with chicken pieces, red pepper and green beans
+fideua-ligera-de-gambas: a paella pan of short thin golden noodles with pink prawns and red pepper strips and tomato
+lasana-de-calabacin: a slice of lasagna made with layers of thin green zucchini slices instead of pasta, minced beef in tomato and golden melted mozzarella
+canelones-de-espinacas-y-requeson: three cannelloni rolls filled with spinach and ricotta, covered with tomato sauce and grated parmesan
+espaguetis-a-la-puttanesca-ligera: a plate of spaghetti with tomato sauce, black olives and flaked tuna
+pasta-con-pesto-de-rucula: a plate of short pasta coated in green arugula pesto with chopped almonds and parmesan shavings
+macarrones-integrales-con-verduras: a plate of brown whole wheat macaroni with zucchini, red pepper and tomato sauce
+pasta-al-limon-con-gambas: a plate of spaghetti with peeled pink prawns, lemon zest and parsley
+ensalada-de-arroz-con-atun-y-huevo: a bowl of cold white rice salad with flaked tuna, boiled egg, diced tomato and sweet corn
+arroz-con-verduras-al-horno: a clay dish of baked golden rice with eggplant, red pepper, tomato halves and chickpeas
+arroz-caldoso-de-verduras: a deep bowl of soupy yellow rice in broth with artichoke quarters, peas and red pepper
+fabada-ligera-con-pavo: a clay bowl of large white beans in light broth with pieces of turkey and carrot
+garbanzos-con-bacalao-y-espinacas: a bowl of chickpea and tomato stew with white cod flakes and spinach
+alubias-blancas-con-verduras: a bowl of white bean stew with zucchini, carrot and leek
+caldo-gallego-ligero: a bowl of light broth with green leafy cabbage, potato chunks, white beans and small ham pieces
+lentejas-con-arroz-y-verduras: a bowl of brown lentils with white rice, carrot and red pepper cubes
+potaje-de-verduras-y-garbanzos: a bowl of chickpeas in light tomato broth with pumpkin cubes, green beans and spinach
+tortitas-de-calabacin-y-huevo: four small golden savory zucchini fritters with visible green zucchini shreds, with a little fresh white cheese
+socca-de-garbanzo-tortita-de-harina-de-garbanzo: a thin round golden chickpea flatbread with crisp edges and spring onion rings, cut in wedges
+tortitas-de-avena-y-yogur-con-fruta: a stack of three oat pancakes with white yogurt and mixed berries on top
+tortitas-de-espinacas: four small bright green spinach pancakes with crumbled fresh white cheese
+tortitas-de-platano-y-avena: a stack of golden banana oat pancakes with banana slices and walnuts on top
+pancakes-de-requeson-y-fresas: a stack of thick ricotta pancakes with sliced strawberries on top
+pudin-de-chia-y-fresas: a glass of white milky chia pudding with visible black seeds, topped with sliced strawberries
+pudin-de-chia-y-mango: a glass of creamy chia pudding with visible black seeds, topped with bright mango cubes
+mousse-de-aguacate-y-cacao: a small glass of smooth dark brown cocoa mousse with a dusting of cocoa
+platano-helado-con-cacao: frozen banana slices half coated in dark cocoa with a spoonful of peanut butter
+peras-al-horno-con-canela: two baked pear halves, golden with cinnamon, with walnuts and a spoonful of white yogurt
+melocoton-a-la-plancha-con-yogur: grilled peach halves with dark grill marks, white Greek yogurt and sliced almonds
+macedonia-con-yogur-y-menta: a bowl of diced fruit salad with apple, orange, kiwi and grapes, white yogurt and mint leaves
+tosta-de-requeson-y-fresas: a slice of whole wheat toast with white ricotta, sliced strawberries and a thread of honey
+galletas-de-avena-y-platano: five rustic oat and banana cookies with dark chocolate pieces and walnuts
+brownie-de-alubias-y-cacao: two squares of moist dark brownie with walnuts on top
+barritas-de-avena-y-frutos-secos: three rectangular oat bars with visible almonds, dates and green pumpkin seeds
+granola-casera-con-yogur: a bowl of white yogurt with golden crunchy granola, hazelnuts, shredded coconut and berries
+higos-con-queso-fresco-y-nueces: fresh purple figs cut open, with cubes of fresh white cheese and walnuts
+paletas-de-yogur-y-frutas: three ice pops of white yogurt with visible strawberry and banana slices inside, on a tray
+sandia-con-feta-y-menta: cubes of red watermelon with white feta cubes, mint leaves and chopped pistachios
+batido-verde-de-espinacas-y-kiwi: a tall glass of bright green spinach smoothie with a kiwi slice on the rim
+batido-de-fresa-y-platano: a tall glass of pink smoothie with a strawberry on the rim
+batido-de-mango-y-yogur: a tall glass of thick golden-orange mango smoothie
+batido-de-avena-cacao-y-platano: a tall glass of light brown cocoa smoothie with a few oat flakes on top
+batido-de-frutos-rojos-y-kefir: a tall glass of purple-pink berry smoothie with three berries on top
+batido-de-pina-y-coco: a tall glass of pale yellow pineapple smoothie with shredded coconut and a pineapple wedge
+batido-de-melocoton-y-yogur: a tall glass of pale orange peach smoothie with a peach slice on the rim
+batido-de-aguacate-y-platano: a tall glass of thick pale green avocado and banana smoothie
+batido-de-cacao-y-cacahuete: a tall glass of brown cocoa smoothie with a swirl of peanut butter
+zumo-verde-de-manzana-zanahoria-y-naranja: a tall glass of fresh green juice, with a green apple, a carrot and an orange half beside it
+tosta-de-aguacate-y-tomate: a slice of whole wheat toast with avocado slices and tomato slices
+tosta-de-hummus-y-pepino: a slice of whole wheat toast with beige hummus and thin cucumber slices
+tosta-de-queso-fresco-y-fresas: a slice of whole wheat toast with fresh white cheese and sliced strawberries
+tosta-de-atun-y-tomate: a slice of whole wheat toast with tomato slices and flaked tuna
+tosta-de-salmon-ahumado-y-queso-fresco: a slice of whole wheat toast with fresh white cheese and folded slices of smoked salmon
+tosta-de-jamon-y-tomate: a slice of whole wheat toast with grated tomato and thin slices of cured ham
+tosta-de-tahini-y-platano: a slice of whole wheat toast with beige tahini cream and banana slices
+tosta-de-requeson-y-higos: a slice of whole wheat toast with white ricotta and fig slices
+tosta-de-crema-de-cacahuete-y-manzana: a slice of whole wheat toast with peanut butter and thin apple slices
+tosta-de-huevo-cocido-y-rucula: a slice of whole wheat toast with boiled egg slices and fresh arugula leaves
+yogur-helado-de-frutos-rojos: a cup with two scoops of pink-purple frozen yogurt topped with berries
+manzana-asada-con-canela-y-nueces: a whole baked apple filled with walnuts and cinnamon, with a spoonful of white yogurt
+brownie-de-avena-y-platano-en-taza: a ceramic mug with a dark brown cocoa cake risen inside, topped with walnuts
+trufas-de-datil-y-cacao: six small round truffles, some coated in cocoa and some in white shredded coconut
+crema-de-skyr-y-platano-con-canela: a bowl of thick white creamy skyr with banana slices and a dusting of cinnamon
+tarta-de-queso-ligera-en-vaso: a glass with layers of oat crumble, white cheese cream and red strawberries
+polos-de-mango-y-yogur: three ice pops with swirled orange mango and white yogurt, on a tray
+bizcocho-de-zanahoria-en-taza: a ceramic mug with a golden-orange carrot sponge cake risen inside, topped with walnuts
+fresas-con-chocolate-negro: whole strawberries with their tips dipped in dark chocolate
+compota-de-manzana-y-pera: a bowl of soft golden apple and pear compote with pieces of fruit and a spoonful of white yogurt
+galletas-de-avena-platano-y-chocolate: five rustic oat cookies with dark chocolate chunks
+helado-de-mango-y-coco: a cup with two scoops of smooth orange mango ice cream
+macedonia-con-zumo-de-naranja-y-pistachos: a bowl of cut strawberries, kiwi, orange and banana with chopped green pistachios
+crema-casera-de-cacao-y-avellanas-con-pan: a slice of whole wheat bread spread with dark cocoa hazelnut cream, with a small jar and hazelnuts beside it
+arroz-con-leche-ligero: a small clay bowl of creamy white rice pudding dusted with cinnamon
+yogur-con-higos-nueces-y-miel: a bowl of thick white Greek yogurt with fig quarters, walnuts and a thread of honey
+hamburguesa-casera-completa: a burger with a juicy beef patty, melted cheese, tomato, lettuce and onion in a toasted bun
+pizza-margarita-casera: a round pizza with red tomato sauce, melted white mozzarella and basil leaves
+pasta-a-la-carbonara: a plate of spaghetti coated in creamy yellow egg sauce with crisp bacon pieces and parmesan
+huevos-rotos-con-patatas-y-jamon: a plate of golden fried potatoes topped with two broken fried eggs with runny yolk and thin slices of cured ham
+lasana-de-carne: a square portion of lasagna showing layers of pasta, minced meat in tomato and white sauce, with golden cheese on top
+nachos-con-queso-alubias-y-guacamole: a plate of corn tortilla chips with melted cheese, beans, diced tomato and a scoop of green guacamole
+perrito-caliente-con-cebolla-y-patatas: a hot dog in a soft bun with fried onion and small crunchy potato sticks on top
+croquetas-de-jamon: six golden breaded oval croquettes, one open showing creamy white filling with small ham pieces
+pollo-empanado-crujiente-con-patatas: a golden crispy breaded chicken fillet with roasted potato wedges
+tortilla-de-patatas-jugosa: a thick round golden Spanish potato omelette, one wedge cut showing a juicy inside with potato
+sandwich-mixto-con-huevo: a toasted white bread sandwich with ham and melted cheese, with a fried egg on top
+arroz-frito-tres-delicias: a plate of fried white rice with peas, carrot cubes, strips of omelette and ham pieces
+macarrones-gratinados-con-chorizo: a baking dish of macaroni with tomato sauce, small chorizo pieces and golden melted cheese
+brownie-de-chocolate: a square of dark chocolate brownie with a cracked top and walnuts
+tarta-de-queso-al-horno-una-porcion: a slice of baked creamy cheesecake with a toasted brown top
+tiramisu-en-vaso: a glass with layers of coffee-soaked biscuits and white mascarpone cream, dusted with cocoa
+tortitas-americanas-con-miel-y-nata: a stack of fluffy American pancakes with honey dripping and a swirl of whipped cream
+flan-de-huevo-casero: a small round egg flan, smooth and yellow, with shiny caramel on top and around
+arroz-con-leche-tradicional: a clay bowl of creamy white rice pudding with a line of cinnamon and a lemon peel
+natillas-con-galleta: a small clay bowl of smooth yellow custard with a round biscuit on top and a little cinnamon
+crepes-con-chocolate: two folded thin crepes with melted chocolate sauce on top
+galletas-de-mantequilla-con-chocolate: five round golden butter cookies half dipped in dark chocolate
+copa-de-helado-con-chocolate-y-almendras: a glass cup with vanilla ice cream scoops, chocolate sauce, sliced almonds and a biscuit
+torrijas: two thick slices of golden fried soaked bread with sugar and cinnamon
+magdalenas-caseras-dos: two golden Spanish muffins in paper cases with sugar on top
+bizcocho-de-yogur-una-porcion: a slice of fluffy golden yogurt sponge cake
+chocolate-caliente-con-nata: a cup of thick hot chocolate with a swirl of whipped cream on top
+mousse-de-chocolate: a glass of airy dark chocolate mousse with chocolate shavings
+tarta-fina-de-manzana-y-hojaldre: a thin puff pastry tart with overlapping golden apple slices
+hamburguesa-doble-con-queso-y-beicon: a burger with two beef patties, melted orange cheddar and crisp bacon in a toasted bun
+cheeseburger-clasica: a burger with one beef patty, melted orange cheddar, tomato slice and lettuce in a bun
+hamburguesa-de-pollo-crujiente: a burger with a golden crispy fried chicken fillet, lettuce and mayonnaise in a bun
+hamburguesa-barbacoa-con-cebolla: a burger with a beef patty, melted cheddar, golden fried onion and dark barbecue sauce in a bun
+perrito-caliente-clasico: a hot dog with a sausage in a soft bun, a line of ketchup and chopped onion
+perrito-con-beicon-y-queso: a hot dog with a sausage wrapped in crisp bacon and melted orange cheddar in a soft bun
+sandwich-mixto-a-la-plancha: a toasted white bread sandwich cut in two triangles showing ham and melted cheese
+sandwich-club: a triple-decker toasted sandwich cut in triangles with chicken, bacon, boiled egg, tomato and lettuce
+san-jacobo-con-patatas: a golden breaded pork cutlet cut open showing ham and melted cheese, with potatoes
+pizza-de-pepperoni: a round pizza with red tomato sauce, melted mozzarella and round pepperoni slices
+pizza-cuatro-quesos: a round white pizza covered with four melted golden cheeses
+pizza-barbacoa-de-pollo: a round pizza with melted mozzarella, chicken pieces, onion and lines of dark barbecue sauce
+pizza-de-jamon-y-champinones: a round pizza with tomato sauce, melted mozzarella, ham pieces and sliced mushrooms
+pizza-de-beicon-y-huevo: a round pizza with tomato sauce, melted mozzarella, bacon strips and one baked egg in the middle
+calzone-de-jamon-y-queso: a folded half-moon baked calzone, golden, cut open showing ham and melted cheese
+macarrones-con-queso-gratinados: a baking dish of macaroni in creamy orange cheddar sauce with a golden crust
+pasta-a-la-bolonesa: a plate of spaghetti with red minced meat bolognese sauce and grated parmesan
+kebab-de-pollo-en-pan-de-pita: a pita bread pocket filled with sliced roasted chicken, lettuce, tomato, onion and white yogurt sauce
+durum-de-ternera: a rolled wheat flatbread wrap filled with sliced beef, tomato, onion and white yogurt sauce, cut in half
+burrito-de-carne-y-queso: a thick rolled flour tortilla burrito cut in half showing minced beef, rice, beans and melted cheddar
+quesadillas-de-queso-y-pollo: folded golden flour tortillas cut in triangles with melted cheddar, chicken and red pepper
+patatas-fritas-con-queso-y-beicon: a plate of golden french fries with melted orange cheddar and crisp bacon pieces
+patatas-fritas-caseras-con-ketchup: a plate of golden homemade french fries with a small bowl of ketchup
+nuggets-de-pollo-con-patatas: golden chicken nuggets with french fries and a small bowl of ketchup
+alitas-de-pollo-fritas: golden crispy fried chicken wings with a small bowl of red sauce
+pollo-frito-crujiente: golden crispy fried chicken thighs and drumsticks with craggy crust
+fish-and-chips: a golden battered white fish fillet with thick french fries and a lemon wedge
+empanadillas-de-atun: five golden baked half-moon pastries, one open showing tuna and tomato
+torrijas-de-pan: two thick slices of golden soaked bread with sugar and cinnamon
+tarta-de-queso-al-horno: a slice of baked cheesecake with a biscuit base and a golden top
+tiramisu: a square portion of tiramisu with layers of soaked biscuits and mascarpone cream, dusted with cocoa
+cookies-con-pepitas-de-chocolate: five round golden cookies with chocolate chips
+tortitas-con-sirope-y-nata: a stack of fluffy pancakes with dark chocolate syrup and a swirl of whipped cream
+gofre-con-helado: a square golden waffle with a scoop of vanilla ice cream on top
+donut-glaseado-casero: a ring donut with shiny chocolate glaze
+napolitana-de-chocolate: a rectangular golden puff pastry roll with chocolate filling showing at the ends
+crepes-con-crema-de-cacao: two folded thin crepes filled with chocolate hazelnut cream
+churros-con-chocolate: a plate of golden ridged churros with sugar and a cup of thick hot chocolate
+copa-de-helado-con-galleta-y-sirope: a glass cup with vanilla ice cream scoops, biscuit pieces and chocolate syrup
+banana-split: a long dish with a banana split lengthwise, three ice cream scoops, chocolate syrup and whipped cream
+tarta-de-chocolate: a slice of layered chocolate cake with shiny chocolate frosting
+magdalenas-clasicas: three golden Spanish muffins in paper cases with a domed top
+flan-de-huevo: a small round smooth yellow egg flan with shiny caramel sauce
+natillas-caseras: a small clay bowl of smooth yellow custard with one round biscuit and cinnamon
+pastel-de-manzana: a slice of apple pie with golden pastry and visible apple slices
+crema-catalana: a shallow clay dish of yellow custard with a crisp shiny caramelized sugar crust
+profiteroles-con-chocolate: a small pile of round cream puffs covered with dark chocolate sauce
+cheesecake-de-fresa-en-vaso: a glass with layers of biscuit crumbs, white cheese cream and red strawberry sauce with strawberries
+batido-de-chocolate-con-helado: a tall glass of chocolate milkshake with a scoop of ice cream on top
+pan-con-crema-de-cacao-y-avellanas: a slice of white bread spread with chocolate hazelnut cream
+tarta-de-zanahoria: a slice of carrot cake with white cream cheese frosting
+palmeras-de-hojaldre: three heart-shaped golden puff pastry palmiers with caramelized sugar
+arroz-con-leche-clasico: a small clay bowl of creamy white rice pudding dusted with cinnamon
+bizcocho-de-yogur: a round fluffy golden yogurt sponge cake with one slice cut
+pan-de-platano: a loaf of banana bread with two slices cut
+cupcake-de-vainilla: a vanilla cupcake with a swirl of white cream on top
+milhojas-de-crema: a rectangular pastry with crisp puff pastry layers and thick yellow custard cream between them, dusted with sugar
+sundae-de-chocolate-y-fresas: a glass cup with vanilla ice cream, chocolate syrup and fresh strawberries
+pad-thai-de-gambas: a plate of stir-fried flat rice noodles with pink prawns, egg pieces, spring onion, crushed peanuts and a lime wedge
+pollo-teriyaki-con-arroz: shiny brown glazed teriyaki chicken pieces with white rice and broccoli
+ramen-de-pollo-y-huevo: a bowl of noodles in broth with sliced chicken, a halved soft boiled egg, mushrooms, spinach and spring onion
+sushi-bowl-de-salmon: a bowl of white rice with raw pink salmon cubes, avocado, cucumber slices and green edamame in sections
+curry-verde-de-pollo-con-coco: a bowl of creamy pale green coconut curry with chicken pieces, zucchini and pepper, beside white rice
+dal-de-lentejas-rojas: a bowl of thick golden-orange lentil dal with a swirl of coconut milk, beside brown rice
+pollo-tikka-masala: a bowl of chicken pieces in creamy orange tomato sauce with white rice beside
+chana-masala-de-garbanzos: a bowl of chickpeas in thick red-brown tomato curry sauce with spinach, beside white rice
+bibimbap-de-ternera: a bowl of rice topped in neat sections with beef strips, spinach, carrot strips and mushrooms, and a fried egg in the center
+gyozas-de-verduras-al-vapor: six steamed half-moon vegetable dumplings with pleated edges, one open showing cabbage, carrot and mushrooms, and a small bowl of soy sauce
+pho-de-ternera: a bowl of clear broth with flat rice noodles, thin beef slices, onion, spring onion and green leaves
+tofu-mapo-suave: a bowl of white tofu cubes in reddish-brown sauce with minced meat and spring onion, beside white rice
+yakisoba-de-verduras-y-pollo: a plate of stir-fried brown noodles with chicken, cabbage, carrot and red pepper
+poke-de-atun-y-mango: a poke bowl with white rice, raw red tuna cubes, mango, avocado, edamame and cucumber in sections
+tempeh-salteado-con-anacardos: golden brown tempeh cubes stir-fried with red pepper, broccoli and cashews, beside brown rice
+sopa-miso-con-tofu: a bowl of cloudy miso broth with white tofu cubes, mushrooms, spinach and spring onion
+burrito-bowl-de-frijoles: a bowl with white rice, dark beans, sweet corn, diced tomato, red onion and avocado in sections
+ceviche-de-corvina: a plate of white raw fish cubes in lime juice with thin red onion, cooked sweet potato slices and corn kernels
+chili-con-carne: a bowl of red chili with minced beef, beans, tomato and red pepper
+chili-sin-carne: a bowl of red tomato vegetarian chili with beans, lentils, red pepper and sweet corn
+arepas-de-pollo-y-aguacate: two round golden corn arepas split open and filled with shredded chicken, avocado and tomato
+quesadillas-de-champinones: folded golden flour tortillas cut in triangles with melted cheese and sliced mushrooms
+causa-limena-de-atun: a round layered tower of yellow mashed potato, tuna with mayonnaise and avocado, with boiled egg on top
+feijoada-ligera: a bowl of dark bean stew with pork pieces and sausage slices, with white rice and orange slices beside
+huevos-rancheros: two fried eggs on corn tortillas covered with red tomato sauce, with beans and avocado slices
+ensalada-cesar-con-pollo: a salad of green lettuce with sliced grilled chicken, bread croutons, parmesan shavings and white dressing
+shakshuka: an iron pan of thick red tomato and pepper sauce with three poached eggs, with a slice of whole wheat bread
+falafel-con-salsa-de-yogur: five round brown crispy falafel balls with pita bread, tomato and a bowl of white yogurt sauce
+musaka-griega: a square portion of moussaka with layers of eggplant and minced meat in tomato and a thick golden white sauce top
+tabule-de-cuscus: a bowl of couscous salad with finely diced tomato, cucumber, onion and plenty of chopped parsley and mint
+ensalada-griega: a bowl of tomato wedges, cucumber chunks, red onion, black olives and a block of white feta cheese, with a slice of whole wheat bread
+tajin-de-pollo-con-ciruelas: a clay tagine dish with chicken thighs, dark prunes and toasted almonds in golden sauce, with couscous
+harira-marroqui: a bowl of thick orange-red soup with lentils, chickpeas, celery and tomato, with coriander and lemon
+kofta-de-cordero-o-ternera: three long grilled minced meat skewers with pita bread, tomato and white yogurt sauce
+hummus-de-remolacha-con-crudites: a bowl of bright pink beetroot hummus with raw carrot and cucumber sticks
+baba-ganoush-con-pan-de-pita: a bowl of smooth pale beige-gray smoky eggplant dip with a swirl of olive oil, with toasted pita bread triangles
+risotto-de-setas: a plate of creamy white risotto with brown wild mushrooms and parmesan shavings
+pasta-al-pesto-con-judias-y-patata: a plate of short pasta with green pesto, green beans, small potato cubes and parmesan
+pisto-manchego-con-huevo: a plate of stewed diced zucchini, red pepper and eggplant in tomato, with one fried egg on top
+paella-de-marisco: a paella pan of thin yellow rice with whole pink prawns, black mussels, squid rings and red pepper strips
+fabada-ligera: a clay bowl of large white beans in orange broth with a few slices of chorizo and pork
+pulpo-a-la-gallega-con-patata: round slices of cooked pink-white octopus tentacle on boiled potato slices with red paprika and olive oil, on a round wooden plate
+escalivada-con-anchoas: strips of roasted red pepper, eggplant and onion with small silver-brown anchovy fillets on top, with toasted bread
+lentejas-veganas-con-curry-y-boniato: a bowl of golden lentil curry with orange sweet potato cubes and spinach
+bowl-vegano-de-quinoa-y-tofu: a bowl with quinoa, golden tofu cubes, avocado, grated carrot and purple cabbage in sections, with tahini sauce
+albondigas-veganas-en-salsa-de-tomate: brown lentil balls in red tomato sauce over spaghetti
+hamburguesa-de-garbanzos-y-remolacha: a burger with a bright magenta beetroot and chickpea patty and lettuce in a bun
+curry-de-garbanzos-y-espinacas: a bowl of chickpeas in creamy orange coconut and tomato curry with spinach, beside white rice
+tacos-veganos-de-setas: three soft corn tacos filled with sautéed brown mushrooms, purple cabbage, onion and avocado
+seitan-encebollado: brown slices of seitan covered with soft golden caramelized onion, with potatoes
+pasta-cremosa-de-anacardos-y-brocoli: a plate of short pasta in creamy ivory sauce with broccoli florets and whole cashews
+ensalada-vegana-de-lentejas-y-mango: a bowl of brown lentils with mango cubes, red pepper, red onion and arugula
+tofu-revuelto-con-verduras: yellow scrambled crumbled tofu with spinach and tomato, with a slice of whole wheat toast
+guiso-de-alubias-con-calabaza: a bowl of white beans stewed with orange pumpkin cubes and red pepper
+buddha-bowl-de-boniato-y-garbanzos: a bowl with roasted sweet potato cubes, golden chickpeas, spinach and avocado in sections, with tahini sauce
+crema-de-calabaza-y-jengibre-vegana: a bowl of smooth bright orange pumpkin cream with a swirl of coconut milk and green pumpkin seeds
+tortilla-de-patatas-y-calabacin: a thick round golden Spanish omelette with one wedge cut showing potato and green zucchini
+arroz-con-pollo-y-verduras-sin-gluten: a deep plate of yellow rice with golden chicken thigh pieces, red pepper, tomato and green beans
+salmon-con-quinoa-y-esparragos: a grilled pink salmon fillet with quinoa and green asparagus spears
+crepes-de-trigo-sarraceno-con-espinacas: two folded brown buckwheat crepes filled with spinach and fresh white cheese
+pollo-al-limon-con-patatas: golden chicken thighs in light lemon sauce with lemon slices and roasted potatoes
+ensalada-de-arroz-y-atun: a bowl of cold white rice salad with flaked tuna, sweet corn, diced tomato and boiled egg
+pan-de-quinoa-y-semillas: a dense rustic loaf of quinoa bread covered with seeds, with two slices cut
+polenta-con-verduras-asadas: creamy yellow polenta topped with roasted eggplant, red pepper and zucchini, with parmesan
+tortitas-de-platano-sin-harina: three small thin golden banana pancakes with mixed berries
+tortilla-de-claras-con-pavo-y-champinones: a folded white egg-white omelette filled with turkey pieces and sliced mushrooms
+ternera-salteada-con-edamame: stir-fried beef strips with green edamame beans and red pepper, beside brown rice
+ensalada-de-lentejas-huevo-y-atun: a bowl of brown lentils with boiled egg quarters, flaked tuna, tomato and onion
+batido-de-proteina-casero-de-cacao: a tall glass of thick light brown cocoa shake
+merluza-con-garbanzos-y-espinacas: a white hake fillet on a bed of chickpeas and wilted spinach
+pavo-al-curry-con-arroz-basmati: turkey pieces in creamy yellow curry sauce beside long-grain white rice
+requeson-con-miel-y-nueces: a small bowl of white ricotta with golden honey, chopped walnuts and a little cinnamon
+tempeh-a-la-plancha-con-verduras: golden brown grilled tempeh slices with zucchini, red pepper and quinoa
+brochetas-de-pollo-y-pina: two grilled skewers with chicken cubes, pineapple chunks, red pepper and onion, beside white rice
+brochetas-de-gambas-y-calabacin: two grilled skewers with pink prawns, zucchini slices and cherry tomatoes
+brochetas-de-tofu-y-verduras: two grilled skewers with golden tofu cubes, whole mushrooms, red pepper and zucchini
+parrillada-de-verduras-con-romesco: a platter of grilled eggplant, zucchini, red pepper and asparagus with a bowl of orange romesco sauce
+sardinas-a-la-brasa-con-ensalada: four whole charcoal-grilled sardines with a lettuce and tomato salad and a slice of bread
+secreto-de-cerdo-con-pimientos: slices of juicy grilled pork with roasted red pepper strips and potatoes
+caballa-a-la-plancha-con-escalivada: two grilled mackerel fillets with strips of roasted eggplant and red pepper
+croquetas-de-pollo-al-horno: six golden baked breaded oval croquettes, one open showing creamy filling with chicken
+pure-de-verduras-con-pollo: a bowl of smooth light orange vegetable purée with small pieces of chicken on top
+mini-pizzas-de-pan-de-pita: three small round pita pizzas with tomato sauce, melted mozzarella, ham and mushrooms
+albondigas-de-pescado-en-salsa: pale fish meatballs in tomato sauce with a mound of white rice
+macarrones-con-tomate-y-atun: a plate of macaroni with tomato sauce, flaked tuna and grated cheese
+crema-suave-de-pescado-y-verduras: a bowl of smooth pale orange cream soup with small white fish flakes on top
+natillas-de-vainilla: a small clay bowl of smooth pale yellow vanilla custard with a cinnamon stick
+porridge-de-avena-con-manzana-y-canela: a bowl of creamy oatmeal with diced apple, walnuts and cinnamon
+overnight-oats-de-mango: a glass jar with layers of creamy oats with chia seeds and bright mango cubes
+tostada-de-requeson-higos-y-nueces: a slice of whole wheat toast with white ricotta, fig slices and walnuts
+smoothie-bowl-de-frutos-rojos: a bowl of thick purple-pink berry smoothie topped with banana slices, oats and shredded coconut
+tostada-de-salmon-ahumado-y-aguacate: a slice of whole wheat toast with avocado and folded slices of smoked salmon
+pudin-de-chia-con-kiwi: a glass of creamy chia pudding with visible black seeds, topped with green kiwi cubes
+muffins-de-avena-y-arandanos: three golden oat muffins with baked blueberries on top
+kefir-con-granola-casera: a bowl of white kefir with golden granola, almonds, pear pieces and a thread of honey
+ensalada-templada-de-setas-y-queso-de-cabra: a plate of small green salad leaves with warm sautéed mushrooms, round slices of goat cheese and walnuts
+ensalada-de-espinacas-fresas-y-nueces: a bowl of baby spinach with sliced strawberries, walnuts and cubes of fresh white cheese
+ensalada-de-garbanzos-con-bacalao: a bowl of chickpeas with white cod flakes, red pepper, onion and black olives
+ensalada-de-pollo-manzana-y-apio: a bowl of lettuce with chicken pieces, apple cubes, sliced celery, walnuts and creamy white dressing
+ensalada-de-melon-jamon-y-menta: pale orange melon cubes with thin slices of cured ham, arugula, fresh white cheese and mint
+ensalada-de-sandia-y-feta: a bowl of red watermelon cubes with white feta, cucumber slices and thin red onion
+crema-de-guisantes-y-menta: a bowl of smooth bright green pea cream with a swirl of white yogurt and mint leaves
+sopa-de-pollo-con-fideos: a bowl of clear golden broth with thin short noodles, shredded chicken, carrot, leek and celery
+crema-de-coliflor-al-curry: a bowl of smooth pale yellow cauliflower curry cream topped with sliced toasted almonds
+sopa-de-tomate-asado: a bowl of smooth thick red roasted tomato soup with toasted bread cubes
+crema-de-zanahoria-y-naranja: a bowl of smooth bright orange carrot cream with a thin orange slice on top
+sopa-de-ajo-castellana: a clay bowl of reddish garlic broth with soaked bread, a poached egg and ham pieces
+crema-de-esparragos: a bowl of smooth pale green asparagus cream topped with small green asparagus tips
+caldo-de-verduras-reconfortante: a bowl of clear golden broth with carrot, leek, celery and a few chickpeas
+manzana-asada-con-canela: a whole baked apple with golden wrinkled skin, cinnamon, walnuts and a thread of honey
+mousse-de-chocolate-y-aguacate: a small glass of smooth dark chocolate mousse with cocoa dusting
+helado-de-platano-y-cacahuete: a cup with two scoops of creamy beige banana ice cream with a swirl of peanut butter
+peras-al-vino-especiadas: two whole peeled pears poached deep red, in dark red syrup with a cinnamon stick, with a spoonful of white yogurt
+yogur-con-mango-y-coco: a bowl of thick white Greek yogurt with mango cubes and shredded coconut
+brochetas-de-fruta-con-chocolate: three wooden skewers with alternating strawberries, banana slices and kiwi pieces, drizzled with thin lines of dark chocolate
+bizcocho-de-zanahoria-y-nueces: a golden-orange carrot loaf cake with walnuts, two slices cut
+fresas-con-yogur-y-menta: a bowl of cut strawberries with white yogurt, sliced almonds and mint leaves
+pollo-al-ajillo-con-patatas-panaderas: golden chicken thighs with sliced garlic on a bed of soft baked potato slices and onion
+conejo-al-horno-con-hierbas: roasted golden pieces of rabbit with rosemary, potatoes, onion and tomato in a baking dish
+mejillones-a-la-marinera: a clay dish of open black mussels with orange flesh in reddish tomato and onion sauce, with bread
+calamares-en-su-tinta-con-arroz: squid pieces in glossy black ink sauce beside a mound of white rice
+alcachofas-con-jamon: golden sautéed artichoke hearts cut in halves with small strips of cured ham
+lubina-a-la-sal-con-ensalada: a white baked sea bass fillet beside a broken white salt crust, with a lettuce and tomato salad
+berenjenas-rellenas-de-carne: two eggplant halves filled with minced meat and tomato, with golden melted cheese on top
+arroz-con-leche-vegano-de-coco: a small bowl of creamy white coconut rice pudding dusted with cinnamon
+torrijas-al-horno: two thick slices of golden oven-baked soaked bread with honey and cinnamon
+sopa-de-lentejas-rojas-y-zanahoria: a bowl of thick orange red-lentil and carrot soup
+pollo-a-la-cerveza-con-champinones: chicken thighs in light brown sauce with sliced mushrooms and onion, beside white rice
+lentejas-con-espinacas-y-huevo: a bowl of brown lentil and tomato stew with spinach and boiled egg quarters on top
+lentejas-con-setas: a bowl of brown lentil and tomato stew with sautéed wild mushrooms
+lentejas-con-bacalao: a bowl of brown lentil and tomato stew with white cod flakes on top
+garbanzos-con-espinacas-y-huevo: a bowl of chickpeas stewed with tomato and spinach, with boiled egg quarters on top
+garbanzos-con-setas: a bowl of chickpea and tomato stew with sautéed wild mushrooms
+garbanzos-con-bacalao: a bowl of chickpea and tomato stew with white cod flakes on top
+alubias-con-espinacas-y-huevo: a bowl of white beans stewed with tomato and spinach, with boiled egg quarters on top
+alubias-con-setas: a bowl of white bean and tomato stew with sautéed wild mushrooms
+alubias-con-bacalao: a bowl of white bean and tomato stew with white cod flakes on top
+revuelto-pan: soft creamy yellow scrambled eggs with slices of whole wheat toast and tomato slices
+berenjena-rellena-de-carne-y-tomate: two roasted eggplant halves filled with minced beef and tomato, with golden melted cheese on top
+bol-verde-de-yogur-kiwi-y-espinacas: a bowl of thick pale green yogurt and spinach smoothie topped with green kiwi slices
+ensalada-de-pasta-mozzarella-y-tomate: a bowl of cold short pasta with white mozzarella balls, halved cherry tomatoes and green leaves
+revuelto-de-gambas-y-ajetes: soft creamy yellow scrambled eggs with pink prawns and chopped green garlic shoots
+fajitas-de-pollo-con-queso: flour tortillas filled with golden chicken strips, red pepper strips, onion and melted grated cheese
+bocadillo-de-calamares: a baguette sandwich filled with golden fried battered squid rings
+bocadillo-de-lomo-con-queso: a baguette sandwich filled with grilled pork loin fillets and melted cheese
+bocadillo-de-tortilla-de-patatas: a baguette sandwich filled with a thick wedge of golden Spanish potato omelette
+tacos-de-carne-picada: three corn tacos filled with minced beef, lettuce, diced tomato avocado and grated cheese
+tacos-de-pescado: three soft corn tacos filled with golden white fish pieces, shredded cabbage and avocado
+wrap-vegano-de-hummus-y-verduras: a rolled wheat tortilla wrap cut in half showing beige hummus, grated carrot, red pepper strips and spinach leaves
+pechuga-rellena-de-espinacas-y-queso: a golden chicken breast cut in thick slices showing a filling of spinach and melted white cheese, with roasted orange sweet potato cubes
+bol-de-skyr-con-avena-y-nueces: a bowl of thick white skyr topped with oat flakes, walnuts and sliced strawberries
+bocadillo-de-pavo-tomate-y-queso-fresco: a whole wheat baguette sandwich filled with sliced turkey, tomato slices and fresh white cheese
+ensalada-de-quinoa-aguacate-y-maiz: a bowl of quinoa salad with avocado cubes, yellow sweet corn, dark beans and tomato
+ensalada-de-pasta-mediterranea: a bowl of cold short pasta salad with tomato, cucumber, black olives and white feta cubes
