@@ -369,5 +369,487 @@
 "imagen": "2027-01-10-corto-6-e3c2"
 }
 ]
+},
+{
+"id": "2027-01-04-largo",
+"titulo": "Dejarlo para mañana no es pereza",
+"miniatura": "No es pereza",
+"portada": 1,
+"musica": "musica-claridad",
+"fuente": "Johansson y colaboradores, 2023 · Rozental y colaboradores, 2018 · Sirois, 2023",
+"texto": "Aplazar no va de organizarse mejor: va de lo que sientes justo antes de empezar. En este vídeo vemos qué se ha medido, cuatro disfraces de la procrastinación con su remedio, y un ejercicio para empezar una cosa antes de que acabe.\n\nEstudios:\n· Johansson y col. (2023), JAMA Network Open: https://doi.org/10.1001/jamanetworkopen.2022.49346\n· Rozental y col. (2018), Frontiers in Psychology: https://doi.org/10.3389/fpsyg.2018.01588\n· Sirois (2023), Int J Environ Res Public Health: https://doi.org/10.3390/ijerph20065031\n\nEste vídeo es divulgación y no sustituye a un profesional. Animación y voz creadas con IA; guion y fuentes revisados.",
+"etiquetas": [
+"procrastinacion",
+"psicologia",
+"habitos",
+"bienestar",
+"productividad"
+],
+"formato": "largo",
+"quien": "santi",
+"escenas": [
+{
+"voz": "16e6a4061bc8324f",
+"texto": "Hay alguien a quien le encargas todo lo que no te apetece. Las llamadas incómodas, los papeles, el correo difícil. Nunca se queja. Lo conoces bien: eres tú, mañana.",
+"imagen": "2027-01-04-largo-00-d1a8",
+"capitulo": "La persona a la que le dejas todo"
+},
+{
+"voz": "7fe891a96da0564f",
+"texto": "Mañana tendrá más ganas, más tiempo y más energía, o eso imaginas. Y cuando por fin llega, resulta que es la misma persona de hoy, con un día menos.",
+"imagen": "2027-01-04-largo-01-fbe4"
+},
+{
+"voz": "47ce552d5fb4ad67",
+"texto": "En los próximos minutos vamos a ver qué ocurre de verdad cuando aplazas, qué se ha medido, y vas a empezar una cosa concreta antes de que termine el vídeo. Elígela ya. Una sola.",
+"imagen": "2027-01-04-largo-02-1bbd"
+},
+{
+"voz": "1d56c87caeb3557d",
+"texto": "Casi todo el mundo cree que aplazar es un fallo de organización. Por eso compramos agendas. Pero fíjate en qué cosas aplazas y en cuáles no.",
+"imagen": "2027-01-04-largo-03-020d",
+"capitulo": "El problema no es el reloj"
+},
+{
+"voz": "89e8e9b9f6e5ea89",
+"texto": "No dejas para mañana lo que te gusta. Dejas lo que te hace sentir algo desagradable: inseguridad, aburrimiento, miedo a que salga mal, enfado porque te lo han impuesto.",
+"imagen": "2027-01-04-largo-04-1867",
+"clave": "Aplazamos emociones, no tareas"
+},
+{
+"voz": "d906b9dc36131016",
+"texto": "La psicóloga Fuschia Sirois, que lleva años estudiándolo, lo resume más o menos así: aplazar es una forma de arreglar cómo te sientes ahora, a costa de cómo estarás después.",
+"imagen": "2027-01-04-largo-05-83f5"
+},
+{
+"voz": "76b372b0ad99246e",
+"texto": "Mira la escena despacio. Abres el documento. Sientes un pellizco en el estómago. Lo cierras. El pellizco desaparece. En ese segundo, tu cerebro ha aprendido algo: cerrar funciona.",
+"imagen": "2027-01-04-largo-06-7d72"
+},
+{
+"voz": "cf8000717b70abe7",
+"texto": "Y lo que funciona, se repite. No hace falta ser vago. Basta con ser una persona normal que ha encontrado un botón que apaga la incomodidad.",
+"imagen": "2027-01-04-largo-07-8116"
+},
+{
+"voz": "a0696d3c6e5469e0",
+"texto": "¿Y qué más da, si al final lo entrego? A veces, nada. Pero en Suecia siguieron a tres mil quinientos veinticinco estudiantes universitarios durante nueve meses.",
+"imagen": "2027-01-04-largo-08-79f6",
+"capitulo": "Lo que cuesta, medido"
+},
+{
+"voz": "82e6a3e29a32433d",
+"texto": "Al principio midieron cuánto aplazaban. Nueve meses después, quienes más lo hacían tenían algo más de estrés, de ansiedad y de tristeza, dormían peor, se movían menos y se sentían más solos.",
+"imagen": "2027-01-04-largo-09-9690"
+},
+{
+"voz": "427ce97e4d77f7d4",
+"texto": "Las diferencias eran pequeñas, y esto es importante. Hablamos de una parte de la historia, no de una condena.",
+"imagen": "2027-01-04-largo-10-8182"
+},
+{
+"voz": "32fab0ae278705b1",
+"texto": "Tampoco demuestra que aplazar sea la causa. Los investigadores tuvieron en cuenta muchas otras cosas, pero en un estudio así siempre puede quedar algo sin mirar.",
+"imagen": "2027-01-04-largo-11-7eb2",
+"clave": "Pequeño, pero medible"
+},
+{
+"voz": "b501d020eda35cc0",
+"texto": "También puede ocurrir al revés. Cuando vienes agotado, con preocupaciones o sin dormir, te queda menos aguante para lo incómodo. Y entonces aplazas más. Es una rueda, y se puede parar por varios sitios.",
+"imagen": "2027-01-04-largo-12-0b11"
+},
+{
+"voz": "3d729a49a4daa1bd",
+"texto": "Aplazar se disfraza. Si reconoces el disfraz, sabrás qué hacer. Vamos con cuatro. A ver cuál es el tuyo.",
+"imagen": "2027-01-04-largo-13-3111",
+"capitulo": "Cuatro disfraces"
+},
+{
+"voz": "8ebe9632b0ca2a30",
+"texto": "Primero, el perfeccionista. Todavía no empiezas porque aún no está claro cómo hacerlo bien. Su remedio es un borrador malo a propósito. Tan malo que dé risa. Ya habrá tiempo de mejorarlo.",
+"imagen": "2027-01-04-largo-14-d793",
+"clave": "Perfeccionista: hazlo mal primero"
+},
+{
+"voz": "8963abe2f014c043",
+"texto": "Segundo, el perdido. La tarea es una niebla enorme: arreglar los papeles. ¿Qué papeles? ¿Con quién? Su remedio es una pregunta: ¿cuál es la primera acción que se podría grabar con una cámara?",
+"imagen": "2027-01-04-largo-15-3672",
+"clave": "Perdido: ¿cuál es el primer gesto?"
+},
+{
+"voz": "36177371107bbf73",
+"texto": "Arreglar los papeles no se puede grabar. Sacar la carpeta azul del armario, sí.",
+"imagen": "2027-01-04-largo-16-3aab"
+},
+{
+"voz": "24f725f3f0d846e6",
+"texto": "Tercero, el aburrido. No hay miedo ninguno, es que doblar facturas es un horror. Su remedio es la compañía: música, un temporizador, o una amiga al teléfono haciendo su propia tarea aburrida.",
+"imagen": "2027-01-04-largo-17-8fc7",
+"clave": "Aburrido: ponle compañía"
+},
+{
+"voz": "45f64afed24bb638",
+"texto": "Y cuarto, el rebelde. Lo aplazas porque, en el fondo, no quieres hacerlo. Alguien lo decidió por ti. Aquí el remedio no es empujar. Es decidir: lo hago por mis motivos, o digo que no.",
+"imagen": "2027-01-04-largo-18-9193",
+"clave": "Rebelde: decide sí o no"
+},
+{
+"voz": "510c88bc619cd96e",
+"texto": "Irene es un personaje inventado, pero seguro que la conoces. Quiere cambiar de trabajo. Lleva cinco meses diciendo que este fin de semana actualiza el currículum.",
+"imagen": "2027-01-04-largo-19-66cf",
+"capitulo": "El caso de Irene"
+},
+{
+"voz": "6ca46884b1e98d0b",
+"texto": "Cada domingo por la tarde lo mismo: abre el archivo, ve la última fecha, siente que no ha hecho nada en cuatro años y se pone a ordenar la despensa. La despensa está preciosa.",
+"imagen": "2027-01-04-largo-20-e49a"
+},
+{
+"voz": "5a35e0d390b41e89",
+"texto": "Un día deja de preguntarse por qué es tan vaga y se pregunta qué siente al ver esa fecha. La respuesta tarda, pero llega: vergüenza. No era pereza. Era vergüenza con una despensa muy limpia.",
+"imagen": "2027-01-04-largo-21-fc52",
+"clave": "Debajo había vergüenza"
+},
+{
+"voz": "66bd4a9abbd4e8b7",
+"texto": "Así que el primer gesto no fue escribir el currículum. Fue llamar a una antigua compañera y preguntarle: ¿tú qué dirías que se me da bien? Le dijo cuatro cosas. Irene las apuntó en el sobre de una factura.",
+"imagen": "2027-01-04-largo-22-39a0"
+},
+{
+"voz": "6e9d1771a08ee7c8",
+"texto": "El domingo siguiente abrió el archivo con ese sobre al lado. Tardó cuarenta minutos en escribir una versión bastante mala. La mejoró el martes. El currículum perfecto sigue sin existir, y tampoco le ha hecho falta.",
+"imagen": "2027-01-04-largo-23-9cf9"
+},
+{
+"voz": "d370255dec177b12",
+"texto": "Antes de practicar, una ayuda que no depende de tus ganas: prepara el sitio. La tarea, a un paso. La distracción, a cinco. Deja el archivo abierto por la noche y el móvil cargando en otra habitación.",
+"imagen": "2027-01-04-largo-24-3199",
+"capitulo": "La puerta ancha",
+"clave": "La tarea, a un paso"
+},
+{
+"voz": "4ade671c8d911523",
+"texto": "No es falta de carácter necesitarlo. El móvil da alivio en dos segundos, y una tarea incómoda tarda bastante más en darte algo. Así que ponle la carrera un poco más justa.",
+"imagen": "2027-01-04-largo-25-a4d2"
+},
+{
+"voz": "3b2bd55601fa8bb7",
+"texto": "Vamos a hacerlo. Coge esa cosa que elegiste al principio. Si no puedes ponerte ahora mismo, imagínalo con detalle: también sirve para preparar el terreno.",
+"imagen": "2027-01-04-largo-26-5906",
+"capitulo": "Ahora, de verdad"
+},
+{
+"voz": "dde654f3e5e70b55",
+"texto": "Uno. Di qué sientes al pensar en ella. Solo una palabra. Pereza no vale. Busca debajo: vergüenza, miedo, tedio, rabia.",
+"imagen": "2027-01-04-largo-27-1fde",
+"clave": "1. Ponle nombre"
+},
+{
+"voz": "154711c2fef91627",
+"texto": "Dos. Busca el gesto más pequeño, uno que dure menos de un minuto. Abrir. Buscar el número. Poner la fecha. Sacar la carpeta.",
+"imagen": "2027-01-04-largo-28-2e9e",
+"clave": "2. Un gesto de un minuto"
+},
+{
+"voz": "88899bb8150d706c",
+"texto": "Tres. Hazlo. Yo me callo unos segundos. Y si llega el impulso de irte, no lo pelees. Suelta el aire y quédate un poco más.",
+"imagen": "2027-01-04-largo-29-6a21",
+"clave": "3. Quédate un poco más"
+},
+{
+"voz": "81f40eb8b742fb94",
+"texto": "¿Qué ha pasado con el pellizco? A muchas personas les baja. A otras, no, y aun así ya han empezado. Las dos cosas están bien. El encargo del yo de mañana acaba de encoger.",
+"imagen": "2027-01-04-largo-30-af43"
+},
+{
+"voz": "2835995acd1a1035",
+"texto": "Hay mucha gente vendiendo el método definitivo. Mejor mirar los ensayos. En dos mil dieciocho, un equipo reunió doce estudios sobre tratamientos psicológicos para la procrastinación, con setecientas dieciocho personas.",
+"imagen": "2027-01-04-largo-31-7c5c",
+"capitulo": "Lo que no te van a contar"
+},
+{
+"voz": "d598b51fd47973b5",
+"texto": "La mejora media fue pequeña. Con terapia cognitivo conductual fue moderada, aunque solo había tres estudios. O sea: se puede mejorar, cuesta un poco, y falta investigación.",
+"imagen": "2027-01-04-largo-32-5396",
+"clave": "Se puede mejorar, sin magia"
+},
+{
+"voz": "6d0d44b424365769",
+"texto": "Yo me quedo con eso, porque quita presión. Si has probado cinco trucos y sigues aplazando a veces, no eres un caso perdido. Eres la media.",
+"imagen": "2027-01-04-largo-33-cea3"
+},
+{
+"voz": "adbb3d5b8c374b6d",
+"texto": "Te propongo un experimento de siete días. Cada mañana, antes de abrir el móvil, elige una cosa pequeña que estés evitando. Solo una.",
+"imagen": "2027-01-04-largo-34-66c3",
+"capitulo": "Una semana de prueba",
+"clave": "7 días, una cosa al día"
+},
+{
+"voz": "666d396046b8174b",
+"texto": "Haz su gesto de un minuto. Si después quieres seguir, sigues. Si no, lo dejas, sin deudas. Lo que entrenas es la entrada, no la maratón.",
+"imagen": "2027-01-04-largo-35-a2f6"
+},
+{
+"voz": "f5b2743c2a7acbd1",
+"texto": "Por la noche, una pregunta: ¿qué sentí justo antes de empezar? Al séptimo día tendrás algo mucho más útil que una agenda nueva: tu propio mapa de lo que te frena.",
+"imagen": "2027-01-04-largo-36-5b7c"
+},
+{
+"voz": "bd3d8f207802e148",
+"texto": "Y el día que falles, porque alguno fallarás, háblate como a un amigo. Venga, hoy no ha salido. Reñirte solo añade otra sensación de la que escapar.",
+"imagen": "2027-01-04-largo-37-8e8b"
+},
+{
+"voz": "7154b515200f858e",
+"texto": "Si aplazar te está costando el trabajo, los estudios o la salud, o viene con mucha tristeza o ansiedad, o con una dificultad para concentrarte que arrastras desde la infancia, coméntalo con un profesional.",
+"imagen": "2027-01-04-largo-38-08e8",
+"capitulo": "Antes de irte"
+},
+{
+"voz": "6e1c227a11d2f4cb",
+"texto": "A veces aplazar es solo la punta de algo que tiene buen tratamiento. Pedir hora también se puede empezar con un gesto de un minuto.",
+"imagen": "2027-01-04-largo-39-7e00"
+},
+{
+"voz": "a89a6f0ee30d6cea",
+"texto": "Dejarlo para mañana no es pereza: es una manera de cuidar cómo te sientes hoy. Ahora ya conoces otra. Cuéntame en los comentarios qué has empezado. Aunque sea una frase mala.",
+"imagen": "2027-01-04-largo-40-ba38"
+}
+]
+},
+{
+"id": "2027-01-07-largo",
+"titulo": "Por qué fallan los propósitos (y qué funciona en su lugar)",
+"miniatura": "Tu propósito fallará",
+"portada": 0,
+"musica": "musica-claridad",
+"fuente": "Oscarsson y colaboradores, 2020 · Toli y colaboradores, 2016 · Singh y colaboradores, 2024",
+"texto": "¿Ya se te ha torcido el propósito? Normal. En este vídeo vemos qué pasó cuando se siguió a 1.066 personas durante un año, cómo escribir un propósito que aguante y qué hacer el día que no te salga.\n\nEstudios:\n· Oscarsson y col. (2020), PLOS ONE: https://doi.org/10.1371/journal.pone.0234097\n· Toli y col. (2016), British Journal of Clinical Psychology: https://doi.org/10.1111/bjc.12086\n· Singh y col. (2024), Healthcare: https://doi.org/10.3390/healthcare12232488\n\nEste vídeo es divulgación y no sustituye a un profesional. Animación y voz creadas con IA; guion y fuentes revisados.",
+"etiquetas": [
+"propositos",
+"habitos",
+"psicologia",
+"anonuevo",
+"bienestar"
+],
+"formato": "largo",
+"quien": "santi",
+"escenas": [
+{
+"voz": "9d9f441731e00747",
+"texto": "Hoy es siete de enero. En algún lugar hay unas zapatillas nuevas que ya han vuelto a su caja. Si son las tuyas, tranquilo: este vídeo no viene a reñirte.",
+"imagen": "2027-01-07-largo-00-ec9f",
+"capitulo": "Siete de enero"
+},
+{
+"voz": "c4be4bc3dd8ffb3e",
+"texto": "Viene a contarte algo mejor. Hay investigadores que han seguido a miles de personas con sus propósitos, durante un año entero. Y lo que encontraron es bastante menos deprimente de lo que se suele decir.",
+"imagen": "2027-01-07-largo-01-7a3a"
+},
+{
+"voz": "a5420fbe672caf92",
+"texto": "Vamos a ver tres cosas: cómo se escribe un propósito que aguanta, qué hacer con el momento exacto en el que se tuerce, y cuánto tarda de verdad en salir solo.",
+"imagen": "2027-01-07-largo-02-3aae"
+},
+{
+"voz": "ec7ede2d86c50418",
+"texto": "Diciembre de dos mil dieciséis, Suecia. Mil sesenta y seis personas apuntan su propósito de Año Nuevo. Los investigadores las reparten en grupos con distinta cantidad de apoyo y les preguntan durante todo el año.",
+"imagen": "2027-01-07-largo-03-e3cf",
+"capitulo": "El experimento de mil personas"
+},
+{
+"voz": "5236af51dd21ed59",
+"texto": "Al cabo de doce meses, el cincuenta y cinco por ciento de quienes contestaron decía que lo estaba consiguiendo. Más de la mitad.",
+"imagen": "2027-01-07-largo-04-472b",
+"clave": "El 55 % decía cumplirlo un año después"
+},
+{
+"voz": "eb77bba21fd12660",
+"texto": "Con un matiz: lo decían ellos, nadie fue a comprobarlo a su casa. Y se habían apuntado a un estudio, así que ganas no les faltaban. Aun así, es una cifra muy distinta del famoso nadie lo cumple.",
+"imagen": "2027-01-07-largo-05-e22c"
+},
+{
+"voz": "a90ca58af600dade",
+"texto": "Y hubo una sorpresa. Al grupo que recibió más ejercicios y más instrucciones no le fue mejor que a los demás. Al que mejor le fue tuvo algo más sencillo: el nombre de una persona que le apoyara y una pregunta cada mes.",
+"imagen": "2027-01-07-largo-06-5909",
+"clave": "Lo que más ayudó: una persona"
+},
+{
+"voz": "e48b0adbff54e5d8",
+"texto": "Los investigadores sospechan que las metas muy detalladas también dan más ocasiones de sentir que has fallado. Guárdate esa idea, que luego vuelve.",
+"imagen": "2027-01-07-largo-07-8eb8"
+},
+{
+"voz": "139f911f2e92cac2",
+"texto": "Pero había otra pista igual de útil: cómo estaba escrito el propósito.",
+"imagen": "2027-01-07-largo-08-3069"
+},
+{
+"voz": "d85e62d2eb8ce135",
+"texto": "Hay dos maneras de decir lo mismo. Una: voy a dejar de comer tan mal. Otra: voy a cenar verdura tres noches por semana. La primera huye de algo. La segunda va hacia algo.",
+"imagen": "2027-01-07-largo-09-47ba",
+"capitulo": "Hacia algo o contra algo"
+},
+{
+"voz": "3ae38bf5efb89311",
+"texto": "En aquel estudio, quienes iban hacia algo lo consiguieron más: casi un cincuenta y nueve por ciento, frente a un cuarenta y siete de quienes intentaban evitar algo. No es un abismo, y sale gratis.",
+"imagen": "2027-01-07-largo-10-81a0",
+"clave": "Hacia algo: 59 %   Evitar algo: 47 %"
+},
+{
+"voz": "08283b1806ca6f1f",
+"texto": "Tiene lógica. No comer dulces es un plan que no se puede hacer: solo se puede no hacer, todo el rato. Cenar verdura el martes ocurre a una hora, en un plato.",
+"imagen": "2027-01-07-largo-11-980d"
+},
+{
+"voz": "9bc22eb59f05a9c9",
+"texto": "Haz la prueba con el tuyo. Si empieza por dejar de, menos o no, dale la vuelta. ¿Qué harías en ese hueco? No mirar el móvil en la cama se convierte en leer dos páginas en la cama.",
+"imagen": "2027-01-07-largo-12-cd81"
+},
+{
+"voz": "0bf4f23d905e2d60",
+"texto": "Los propósitos no suelen caer por falta de ganas. Caen un martes concreto. Llueve, sales tarde, tienes hambre. En ese momento no decides con tu mejor versión, decides con la que está cansada.",
+"imagen": "2027-01-07-largo-13-bff3",
+"capitulo": "El momento en que se tuerce"
+},
+{
+"voz": "79e85336b6288b79",
+"texto": "Así que el truco es decidir antes. Los psicólogos lo llaman planes si, entonces. Si ocurre esto, entonces haré esto otro. Escrito y con detalle.",
+"imagen": "2027-01-07-largo-14-add9",
+"clave": "Si pasa esto… entonces haré esto"
+},
+{
+"voz": "84891f34dcf55beb",
+"texto": "Si es martes y llueve, entonces hago diez minutos de estiramientos en el salón. Si me ofrecen vino en la cena, entonces pido agua con gas y limón.",
+"imagen": "2027-01-07-largo-15-733e"
+},
+{
+"voz": "e0711a01ef1bef68",
+"texto": "Un equipo reunió veintinueve experimentos con personas que tenían problemas de salud mental, para quienes cumplir un objetivo cuesta aún más. Estos planes tuvieron un efecto grande.",
+"imagen": "2027-01-07-largo-16-3f13"
+},
+{
+"voz": "291360d3b113b126",
+"texto": "Son experimentos, no la vida entera de nadie, y los propios autores piden más estudios. Pero cuesta dos minutos y un lápiz. Pocas cosas tienen tan buena relación entre precio y resultado.",
+"imagen": "2027-01-07-largo-17-c566"
+},
+{
+"voz": "f3d966d697076cd8",
+"texto": "Coge papel. De verdad, papel. Vamos a escribir dos frases. Si vas conduciendo o estás en la cama, hazlo de cabeza y luego lo pasas.",
+"imagen": "2027-01-07-largo-18-5ddf",
+"capitulo": "Escríbelo conmigo"
+},
+{
+"voz": "e389817bfe734c18",
+"texto": "Primera frase: quiero, y algo que se pueda ver, cuántas veces y dónde. Quiero caminar veinte minutos, tres días, por el parque de al lado. Tómate un momento.",
+"imagen": "2027-01-07-largo-19-63a9",
+"clave": "Quiero… cuántas veces… dónde"
+},
+{
+"voz": "bd12180759041f0b",
+"texto": "Mira si es demasiado grande. Pregúntate: ¿lo haría también un día malo? Si dudas, recórtalo a la mitad. Y si dudas otra vez, otra mitad.",
+"imagen": "2027-01-07-largo-20-c356"
+},
+{
+"voz": "19c057195927d62a",
+"texto": "Segunda frase. Piensa en qué te hizo fallar la última vez. No en tu carácter: en la situación. La hora, el sitio, con quién estabas. Y escribe: si vuelve a pasar, entonces haré…",
+"imagen": "2027-01-07-largo-21-f049",
+"clave": "Si vuelve a pasar… entonces haré…"
+},
+{
+"voz": "46925a565611bf04",
+"texto": "Y una tercera cosa, que no se escribe: elige a alguien y cuéntaselo hoy. No para que te vigile. Para que te pregunte de vez en cuando, con cariño, qué tal va.",
+"imagen": "2027-01-07-largo-22-f010",
+"clave": "Cuéntaselo a una persona"
+},
+{
+"voz": "68a7c8e5f4d4cf3f",
+"texto": "Lee las dos frases en voz alta. Si te da un poco de risa lo pequeño que ha quedado, es buena señal. Lo pequeño se hace.",
+"imagen": "2027-01-07-largo-23-6f7d"
+},
+{
+"voz": "8320967f48e52be5",
+"texto": "Imagina a dos vecinos, inventados los dos. Tomás se propone ponerse en forma. Compra un reloj, una app y un plan de doce semanas. Carmen se propone bajar al parque los lunes, miércoles y viernes, después del café.",
+"imagen": "2027-01-07-largo-24-0557",
+"capitulo": "Dos vecinos y un parque"
+},
+{
+"voz": "499a9040051da3a1",
+"texto": "El veinte de enero llueve a mares. Tomás se salta la sesión cuatro, luego la cinco, y la app le enseña una racha rota. Deja de abrirla, porque cada vez que la abre se siente peor.",
+"imagen": "2027-01-07-largo-25-36f0"
+},
+{
+"voz": "b060ecfc2faa52ad",
+"texto": "Carmen tampoco baja al parque ese día. Pero tenía escrito que, si llueve, entonces sube y baja la escalera de casa tres veces. Lo hace en zapatillas de andar por casa, riéndose un poco de sí misma.",
+"imagen": "2027-01-07-largo-26-63c1"
+},
+{
+"voz": "66c9c3401184072c",
+"texto": "En junio, Carmen no tiene un cuerpo de portada. Tiene un parque. Y una vecina que le pregunta los viernes qué tal. Ganó la que supo qué hacer un día de lluvia.",
+"imagen": "2027-01-07-largo-27-afa7",
+"clave": "Gana quien tiene plan de lluvia"
+},
+{
+"voz": "76550e832ed69638",
+"texto": "Habrás oído que veintiún días. Ese número viene de un libro de un cirujano plástico, no de un estudio sobre hábitos.",
+"imagen": "2027-01-07-largo-28-85da",
+"capitulo": "¿Cuánto falta para que salga solo?"
+},
+{
+"voz": "cef0c96d545aa1f2",
+"texto": "Una revisión de dos mil veinticuatro reunió veinte trabajos, con más de dos mil seiscientas personas. La mitad necesitaba unos dos meses, o más. Y la diferencia era enorme: de cuatro días a casi un año.",
+"imagen": "2027-01-07-largo-29-0ffb",
+"clave": "La mitad: unos 2 meses o más"
+},
+{
+"voz": "e5762214e5c3d75e",
+"texto": "Muchos de esos estudios tenían problemas de calidad, así que quédate con la idea y no con el decimal. La idea es que, el siete de enero, lo normal es que todavía cueste.",
+"imagen": "2027-01-07-largo-30-6935"
+},
+{
+"voz": "b41773df665efa14",
+"texto": "¿Qué ayudaba? Hacerlo por la mañana, haberlo elegido tú, y repetirlo mucho en el mismo contexto. Después del café. Al llegar a casa. Siempre pegado a algo que ya haces.",
+"imagen": "2027-01-07-largo-31-eb59"
+},
+{
+"voz": "5caf1106e687112c",
+"texto": "Y ahora, lo más importante. Habrá un día en que no lo harás. Está casi garantizado. La pregunta es qué te vas a decir esa noche.",
+"imagen": "2027-01-07-largo-32-999c",
+"capitulo": "El día que no"
+},
+{
+"voz": "148619be2fc52307",
+"texto": "Hay una trampa muy humana: ya que he fallado hoy, da igual, lo dejo. Como quien pincha una rueda y, enfadado, pincha las otras tres.",
+"imagen": "2027-01-07-largo-33-4331"
+},
+{
+"voz": "9408641c91c2dd44",
+"texto": "Prueba con otra regla. Fallar un día es una anécdota. Lo único que intentas es volver al siguiente, aunque sea en versión mini. No hay que compensar nada ni empezar de cero.",
+"imagen": "2027-01-07-largo-34-6905",
+"clave": "Mañana, la versión mini"
+},
+{
+"voz": "9d995e0291a5561b",
+"texto": "Y si dentro de un mes ves que ese propósito no era tuyo, que era de tu cuñado o de un anuncio, suéltalo. Abandonar lo que no te importa deja sitio.",
+"imagen": "2027-01-07-largo-35-1bbb"
+},
+{
+"voz": "6d92eeb13ef05249",
+"texto": "Recogemos. Escribe el propósito hacia algo. Decide de antemano qué harás cuando se tuerza. Hazlo tan pequeño que quepa en un día malo. Cuéntaselo a alguien. Y dale meses, no días.",
+"imagen": "2027-01-07-largo-36-8b02",
+"capitulo": "Para llevarte"
+},
+{
+"voz": "ac96f4536e04b916",
+"texto": "Si lo que quieres cambiar te hace sufrir mucho, como una adicción o la relación con la comida, no lo dejes en manos de un propósito. Hay profesionales y tratamientos para eso, y funcionan mejor acompañado.",
+"imagen": "2027-01-07-largo-37-d7a6"
+},
+{
+"voz": "592dbe180bd1fc11",
+"texto": "Ahora saca las zapatillas de la caja. No hace falta que corras. Ponlas al lado de la puerta. Por hoy, con eso basta. Cuéntame abajo tus dos frases: me encantará leerlas.",
+"imagen": "2027-01-07-largo-38-a8a7"
+}
+]
 }
 ]
