@@ -80,7 +80,7 @@ dominada-supina-negativa|dominada|doing a slow chin-up on a bar, front view|casa
 dominada-supina|dominada|doing a chin-up on a pull-up bar, front view|gym
 pullover-con-mochila|pullover|lying on the back on a mat, moving a small backpack overhead, side view|casa
 pullover-con-garrafa|pullover|lying on the back on a mat, moving a water jug overhead, side view|casa
-pullover-con-mancuerna|pullover|lying on a mat, dumbbell pullover, side view|gym
+pullover-con-mancuerna|pullover-banco|lying on a low bench, dumbbell pullover, side view|gym
 pullover-en-polea|pullover-polea|standing, straight arm cable pulldown on a cable machine, side view|gym
 face-pull-con-banda|face-pull|pulling an elastic band toward the face, elbows high, front view|casa
 face-pull-en-polea|face-pull|doing a cable face pull with a rope, elbows high, front view|gym
@@ -111,21 +111,21 @@ fondos-en-paralelas|fondos|doing dips on parallel bars, side view|gym
 fondos-con-lastre|fondos|doing weighted dips on parallel bars, plate on a belt, side view|gym
 fondos-en-maquina-asistida|fondos|doing assisted dips on a dip machine, side view|gym
 aperturas-con-botellas|aperturas|lying on the back on a mat, chest fly with water bottles, side view|casa
-aperturas-con-mancuernas|aperturas|lying on a mat, dumbbell chest fly, side view|gym
+aperturas-con-mancuernas|aperturas-banco|lying on a low bench, dumbbell chest fly, side view|gym
 aperturas-inclinadas|press-inclinado|lying back on an incline bench, dumbbell chest fly, side view|gym
-aperturas-en-polea-tumbado|aperturas|lying on a low bench between cables, chest fly, side view|gym
+aperturas-en-polea-tumbado|aperturas-banco|lying on a low bench between cables, chest fly, side view|gym
 press-con-mochila-en-el-suelo|press-banca|lying on the back on a mat, pressing a backpack up, side view|casa
-press-de-banca-con-barra|press-banca|lying on a low bench press, pressing a barbell up, side view|gym
-press-declinado|press-banca|lying on a decline bench, pressing a barbell up, side view|gym
+press-de-banca-con-barra|press-banca-banco|lying on a low bench press, pressing a barbell up, side view|gym
+press-declinado|press-banca-banco|lying on a decline bench, pressing a barbell up, side view|gym
 press-en-maquina|press-maquina|sitting on a chest press machine pushing the handles forward, side view|gym
-press-cerrado|press-banca|lying on a low bench, close grip barbell press, side view|gym
+press-cerrado|press-banca-banco|lying on a low bench, close grip barbell press, side view|gym
 press-cerrado-en-el-suelo-con-mochila|press-banca|lying on the back on a mat, close grip press with a backpack, side view|casa
-press-cerrado-con-barra|press-banca|lying on a bench, close grip barbell press, side view|gym
-jm-press|press-banca|lying on a bench, short barbell press toward the chin, side view|gym
+press-cerrado-con-barra|press-banca-banco|lying on a bench, close grip barbell press, side view|gym
+jm-press|press-banca-banco|lying on a bench, short barbell press toward the chin, side view|gym
 press-con-botellas-en-el-suelo|press-mancuernas|lying on the back on a mat, pressing two water bottles up, side view|casa
-press-de-banca-con-mancuernas|press-mancuernas|lying on a low bench, pressing dumbbells up, side view|gym
-press-con-agarre-neutro|press-mancuernas|lying on a low bench, neutral grip dumbbell press, side view|gym
-press-cerrado-con-mancuernas|press-mancuernas|lying on a low bench, close dumbbell press, side view|gym
+press-de-banca-con-mancuernas|press-mancuernas-banco|lying on a low bench, pressing dumbbells up, side view|gym
+press-con-agarre-neutro|press-mancuernas-banco|lying on a low bench, neutral grip dumbbell press, side view|gym
+press-cerrado-con-mancuernas|press-mancuernas-banco|lying on a low bench, close dumbbell press, side view|gym
 press-inclinado-con-barra|press-inclinado|lying back on an incline bench, pressing a barbell, side view|gym
 cruce-con-banda-de-pie|cruce-poleas|standing chest fly with an elastic band, front view|casa
 cruce-de-poleas|cruce-poleas|standing between two cable machines, cable crossover, front view|gym
@@ -204,8 +204,8 @@ fondos-en-banco-con-pies-elevados|fondos-pies-altos|triceps dips between two cha
 fondos-en-el-suelo|fondos-suelo|sitting on the floor, triceps floor dips, hands behind, knees bent, side view|casa
 press-frances-con-mochila|press-frances|lying on the back on a mat, skull crusher with a small backpack, side view|casa
 extension-tumbado-con-botellas|press-frances|lying on the back on a mat, triceps extension with water bottles, side view|casa
-press-frances-con-barra-z|press-frances|lying on a low bench, skull crusher with a curl bar, side view|gym
-extension-tumbado-en-polea|press-frances|lying on a low bench, cable triceps extension, side view|gym
+press-frances-con-barra-z|press-frances-banco|lying on a low bench, skull crusher with a curl bar, side view|gym
+extension-tumbado-en-polea|press-frances-banco|lying on a low bench, cable triceps extension, side view|gym
 extension-sobre-la-cabeza-con-mochila|ext-cabeza|standing, overhead triceps extension with a small backpack, side view|casa
 extension-a-una-mano-con-botella|ext-cabeza|standing, overhead triceps extension with a water bottle, side view|casa
 extension-sobre-la-cabeza-con-mancuerna|ext-cabeza|standing, overhead triceps extension with one dumbbell, side view|gym

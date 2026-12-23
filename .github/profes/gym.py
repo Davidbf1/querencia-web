@@ -44,11 +44,46 @@ G.update({
  'fondos-pies-altos': [p((84, 56), (84, 76), (96, 132), [[[72, 102], [74, 130]]], [[[134, 134], [170, 136]]]), p((82, 82), (84, 102), (98, 160), [[[58, 112], [74, 130]]], [[[136, 146], [170, 136]]])],
  'frontal': [p(*_d.values(), [[[122, 64], [106, 54]]], _pie), p((106, 62), (100, 80), (82, 130), [[[124, 88], [108, 78]]], [[[116, 142], [100, 185]]])],
 })
+def en_banco(o, sube=42):
+    b = lambda q: (q[0], q[1] - sube); cx, cy = b(o['cadera']); return p(b(o['cabeza']), b(o['cuello']), (cx, cy), [[b(x) for x in r] for r in o['brazos']], [[[cx + 38, cy + 2], [cx + 42, 185]]])
+for _n in ('press-banca', 'press-mancuernas', 'aperturas', 'pullover', 'press-frances'): G[_n + '-banco'] = [en_banco(o) for o in G[_n]]
 for _o in G['tijera']: _o['frente'] = True
 _O = {}
 for _l in open(f'{D}/gym.txt'):
     if '|' in _l and _l[0] != '#': _a = [x.strip() for x in _l.split('|')]; _O[_a[0]] = _a[1:]                # ejercicio: [postura, qué se ve, 'casa' o 'gym']
-EJ = _O
+EJ = _O; TX = {}
+for _l in open(f'{D}/posturas.txt'):
+    if '|' in _l and _l[0] != '#': _a = [x.strip() for x in _l.split('|')]; TX[_a[0]] = _a[1:]
+def texto(ej, t):
+    """Lo que hace el cuerpo en ese momento, sin el material de las manos (se añade después, en 3D, pegado a ellas)."""
+    n = EJ[ej][0]; b = n.endswith('-banco') and n != 'fondos-banco'; v, a, z = TX[n[:-6] if b else n]; x = f'{v}, {a if t < 50 else z}'
+    if b or ('banco' in ej and n == 'elev-piernas') or ej == 'dragon-flag-progresion': x = x.replace('lying on back on a mat, knees bent', 'lying on back on a flat gym bench, feet on the floor').replace('lying on back,', 'lying on back on a flat gym bench,')
+    if 'silla' in ej or 'sofa' in ej or (EJ[ej][2] == 'casa' and n in ('fondos-banco', 'curl-concentrado', 'curl-inclinado')): x = x.replace('a bench', 'a wooden chair')
+    if 'mesa' in ej: x = x.replace('a low bar', 'the edge of a sturdy wooden table').replace('the low bar', 'the table')
+    if ej == 'fondos-entre-dos-sillas': x = x.replace('parallel bars', 'two sturdy chairs')
+    return x
+def material(ej):
+    """Qué lleva en las manos (o qué tira de ellas): se dibuja aparte y nunca cambia de forma a mitad del ejercicio."""
+    n, _, l = EJ[ej]; f = bool(G[n][0].get('frente')); v = ' ' + ej.replace('-', ' ') + ' '
+    if ej in ('curl-con-agarre-cruzado', 'curl-inclinado-sentado-en-silla'): return 'botella'
+    if 'botella' in v: return 'botella' if 'una mano' not in v else 'botella-una'
+    if 'garrafa' in v: return 'garrafa'
+    if 'mochila' in v: return 'mochilas' if 'mochilas' in v else 'mochila'
+    if ' banda' in v: return 'banda'
+    if 'toalla' in v: return 'toalla'
+    if 'balon' in v: return 'balon'
+    if ej == 'rueda-abdominal': return 'rueda'
+    if ' disco ' in v: return 'disco'
+    if 'polea' in v or ej in ('pallof-press', 'jalon-al-pecho', 'jalon-con-agarre-cerrado', 'jalon-con-agarre-supino'): return 'jalon' if n == 'jalon' else 'polea'
+    if 'lastre' in v or 'lastrada' in v: return {'flexiones': 'disco-espalda', 'plancha': 'disco-espalda', 'dominada': 'disco-cintura', 'fondos': 'disco-cintura', 'fondos-banco': 'disco-regazo', 'bicicleta': 'disco'}.get(n, '')
+    if ' barra z ' in v or ej == 'curl-21': return 'barra-z'
+    if ej == 'hip-thrust-con-barra': return 'barra-cadera'
+    if n in ('sentadilla-barra', 'frontal'): return 'barra-hombros'
+    if ' barra ' in v or ej in ('press-en-smith', 'press-declinado', 'press-cerrado', 'jm-press', 'remo-pendlay', 'remo-en-t', 'peso-muerto', 'peso-muerto-convencional', 'curl-con-agarre-inverso'): return 'barra'
+    if 'sentadilla goblet' in v or ej in ('sentadilla-con-mancuerna', 'extension-sobre-la-cabeza-con-mancuerna', 'pullover-con-mancuerna'): return 'mancuerna-vertical'
+    if 'mancuerna' in v or ej in ('press-arnold', 'press-de-hombros', 'push-press', 'curl-zottman', 'curl-concentrado', 'curl-de-biceps', 'peso-muerto-rumano', 'press-con-agarre-neutro', 'aperturas-inclinadas', 'elevaciones-laterales-inclinado', 'y-raise-en-banco-inclinado', 'curl-arana', 'plancha-con-arrastre'): return 'mancuerna'
+    if ej == 'elevacion-de-talones-sentado': return 'disco-regazo'
+    return ''
 # Seis gimnasios y seis rincones para entrenar en casa: cada profesor, los suyos
 LUGARES = {
  'lia': ('bright boutique gym with big windows and plants', 'sunny living room with a big window and plants'),

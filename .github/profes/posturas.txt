@@ -1,0 +1,108 @@
+# postura | vista y cuerpo | brazos y gesto al empezar | al terminar
+sentadilla|side view|standing upright, both arms stretched forward|deep squat, thighs horizontal, both arms stretched forward
+pistol|side view|standing on one leg, arms stretched forward|deep one leg squat, other leg stretched forward, arms stretched forward
+sumo|front view, legs wide apart|standing, hands together at the belly|deep wide squat, hands together at the chest
+salto|side view|half squat, arms swung back|jumping in the air, body straight, arms raised overhead
+pared|side view, back against a wall|standing, arms at sides|wall sit, thighs horizontal, back flat on the wall
+goblet|side view|standing, both fists together at the chest|deep squat, both fists together at the chest
+sentadilla-barra|side view|standing, fists at the shoulders, elbows bent|deep squat, fists at the shoulders, elbows bent
+frontal|side view|standing, elbows pointing forward, fists at the shoulders|deep squat, elbows pointing forward, fists at the shoulders
+zancada|side view|standing upright, hands on hips|deep lunge, back knee near the floor, hands on hips
+bulgara|side view, back foot resting on a bench behind|standing on the front leg, arms down|deep split squat, front thigh horizontal, arms down
+zancada-lateral|front view|standing upright, arms at sides|side lunge, one knee bent, other leg straight, hands together
+step-up|side view, one foot on a wooden box|one foot up on the box, other foot on the floor|standing on top of the box
+puente|side view, lying on back on a mat, knees bent|hips on the floor, arms on the floor|hips lifted high, glute bridge, arms on the floor
+puente-una|side view, lying on back on a mat, one leg raised straight|hips on the floor|hips lifted high, one leg raised straight
+thrust|side view, shoulders resting on a bench, knees bent, feet on the floor|hips low, fists at the hips|hips lifted, body horizontal, fists at the hips
+patada-gluteo|side view, on hands and knees on a mat|knees on the floor|one leg stretched back horizontally
+patada-polea|side view, holding a support in front with both hands|standing upright|one straight leg kicked back
+talones|side view|standing upright, arms at sides|standing on tiptoes, heels high, arms at sides
+talones-sentado|side view, sitting on a bench|feet flat, fists on the knees|heels lifted, on tiptoes, fists on the knees
+abduccion|front view|standing upright, arms at sides|standing, one straight leg lifted to the side
+abductores|front view, sitting on a gym seat|knees together, hands on the seat|knees wide open, hands on the seat
+peso-muerto|side view|standing upright, arms down, closed fists in front of thighs|bent forward, flat back, arms hanging down, closed fists
+buenos-dias|side view|standing upright, fists at the shoulders|bent forward, flat back horizontal, fists at the shoulders
+prensa|side view, reclined on a leg press machine seat|knees bent, feet up on the platform|legs stretched, feet up on the platform
+ext-cuad|side view, sitting on a leg machine seat|knees bent, shins down, hands on the seat|legs stretched forward horizontally, hands on the seat
+curl-fem|side view, lying face down on a padded bench|legs straight|knees bent, feet up
+femoral-sentado|side view, sitting on a leg machine seat|legs stretched forward|knees bent, feet under the seat
+superman|side view, lying face down on a mat, arms stretched forward|resting on the floor|chest, arms and legs lifted off the floor
+hiperextension|side view, hips on an angled roman chair bench|torso hanging down, arms crossed at the chest|body in a straight diagonal line, arms crossed at the chest
+y-inclinado|side view, chest on an inclined bench, face down|arms hanging down, closed fists|arms raised forward in line with the body, closed fists
+bird-dog|side view, on hands and knees on a mat|hands and knees on the floor|one arm stretched forward and the opposite leg stretched back
+oso|side view, on hands and toes|knees hovering low|knees hovering higher
+gato-vaca|side view, on hands and knees on a mat|back arched, looking forward|back rounded, head down
+remo|side view, bent forward, flat back, knees soft|arms hanging down, closed fists|elbows pulled back, fists at the waist
+remo-barra|side view, bent forward, flat back, knees soft|arms hanging down, closed fists|elbows pulled back, fists at the waist
+remo-invertido|side view, body straight and diagonal, heels on the floor, face up|hanging with straight arms from a low bar|chest pulled up to the low bar, elbows bent
+remo-puerta|side view, body leaning back|arms stretched forward, closed fists|elbows pulled back, fists at the waist
+remo-sentado|side view, sitting with legs stretched forward|arms stretched forward, closed fists|elbows pulled back, fists at the waist
+jalon|front view, sitting on a gym seat|both arms raised high overhead in a V, closed fists|elbows down at the sides, fists at the shoulders
+dominada|front view, hanging in the air from a high horizontal bar|arms stretched up holding the bar, feet in the air|chin above the bar, elbows bent, feet in the air
+pullover|side view, lying on back on a mat, knees bent|arms stretched behind the head|arms stretched straight up
+pullover-polea|side view, standing, slightly leaning forward|straight arms raised in front of the face, closed fists|straight arms down at the thighs, closed fists
+face-pull|front view, standing|fists in front of the belly|elbows high and wide, fists beside the face
+pallof|side view, standing|both fists together at the chest|both arms stretched forward, fists together
+encogimientos|front view, standing, arms straight down, closed fists|shoulders relaxed|shoulders shrugged up to the ears
+flexiones|side view, on hands and toes, body straight|high plank, arms straight|chest close to the floor, elbows bent
+flexiones-rodillas|side view, on hands and knees, body straight|arms straight|chest close to the floor, elbows bent
+flexiones-inclinadas|side view, hands on a sturdy chair seat, body straight diagonal|arms straight|chest close to the chair, elbows bent
+flexion-pared|side view, standing, both hands flat on a wall in front|arms straight|elbows bent, face close to the wall
+flexiones-declinadas|side view, hands on the floor, feet on a chair, body straight|arms straight|chest close to the floor, elbows bent
+fondos|side view, body in the air between parallel bars, feet off the floor|elbows bent, body low|arms straight, body high
+aperturas|side view, lying on back on a mat, knees bent|arms open to the sides near the floor, closed fists|arms straight up together, closed fists
+press-inclinado|side view, lying back on an inclined bench|fists at the chest, elbows bent|arms stretched up, closed fists
+press-banca|side view, lying on back on a mat, knees bent|fists at the chest, elbows bent|arms stretched straight up, closed fists
+press-maquina|side view, sitting upright on a gym seat with backrest|elbows back, fists at the chest|arms stretched forward, closed fists
+press-mancuernas|side view, lying on back on a mat, knees bent|fists at the chest, elbows bent|arms stretched straight up, closed fists
+cruce-poleas|front view, standing|arms open wide to the sides, closed fists|fists together in front of the belly
+cruce-bajo|front view, standing|arms open low to the sides, closed fists|fists together in front of the chest
+cruce-alto|front view, standing|arms open high to the sides, closed fists|fists together in front of the hips
+pec-deck|front view, sitting on a gym seat with backrest|arms open to the sides, elbows at shoulder height|forearms together in front of the chest
+plancha|side view, forearm plank on a mat, body straight|resting on forearms and toes|resting on forearms and toes
+suspension|side view, high plank, feet hanging in straps off the floor|arms straight, body straight|arms straight, body straight
+plancha-lateral|front view, side plank resting on one forearm, body sideways|top hand on the waist, hips low|hips lifted, body straight, top arm raised
+crunch|side view, lying on back on a mat, knees bent, hands behind the head|head on the floor|head and shoulders lifted
+v-up|side view|lying flat on back, arms stretched behind the head, legs straight|sitting in a V shape, legs raised straight, hands reaching the feet
+crunch-maquina|side view, sitting on a gym seat|torso upright, fists beside the head|torso curled forward, fists beside the head
+crunch-declinado|side view, on a decline sit-up bench, knees bent|lying back, hands behind the head|torso sitting up, hands behind the head
+bicicleta|side view, lying on back on a mat, shoulders lifted|one knee to the chest, other leg stretched|the other knee to the chest, one leg stretched
+elev-piernas|side view, lying on back, arms on the floor|legs straight near the floor|both legs raised straight up vertically
+tijeras|side view, lying on back on a mat, arms on the floor|one leg raised, other leg low|the other leg raised, one leg low
+dead-bug|side view, lying on back on a mat|arms straight up, knees up at 90 degrees|one arm stretched back and one leg stretched forward
+crunch-inverso|side view, lying on back on a mat, arms on the floor|knees bent, feet near the floor|knees above the chest, hips lifted
+russian|side view, sitting leaning back on a mat, feet lifted, knees bent|hands together in front|hands together beside the hip
+giro-polea|front view, standing|both arms stretched to one side, fists together|both arms stretched to the other side, fists together
+escaladores|side view, high plank on hands, arms straight|one knee forward under the chest|the other knee forward under the chest
+escalador-suspension|side view, high plank on hands, feet hanging in straps|legs straight|both knees under the chest
+marcha|front view, standing, arms bent as in running|one knee lifted high|the other knee lifted high
+tijera|front view|standing, feet together, arms at sides|jumping jack, legs apart, both arms raised overhead
+rueda|side view, kneeling on a mat|torso upright, arms forward and down|torso stretched forward, arms stretched on the floor ahead
+colgado|side view, hanging in the air from a high bar, arms stretched up|legs hanging straight|both knees lifted to the chest
+woodchopper|front view, standing, both fists together|arms raised high to one side|arms down to the opposite hip
+pike|side view, hips high, body in an inverted V, hands and feet on the floor|arms straight|elbows bent, head near the floor
+pica-alta|side view, hips high, feet on a chair, hands on the floor|arms straight|elbows bent, head near the floor
+press-hombro|front view, standing|elbows bent, fists at the shoulders|both arms stretched straight up overhead, closed fists
+press-sentado|front view, sitting on a gym bench|elbows bent, fists at the shoulders|both arms stretched straight up overhead, closed fists
+arnold|front view, standing|elbows bent in front, fists before the chin|both arms stretched straight up overhead, closed fists
+push-press|front view, standing|knees slightly bent, fists at the shoulders|both arms stretched straight up overhead, closed fists
+press-barra|front view, standing|elbows bent, fists at the shoulders|both arms stretched straight up overhead, closed fists
+elev-lateral|front view, standing|arms down at the sides, closed fists|both arms stretched horizontally to the sides, T shape, closed fists
+circulos|front view, standing|both arms stretched to the sides, slightly low|both arms stretched to the sides, slightly high
+elev-frontal|side view, standing|arms down, closed fists|both arms stretched forward at shoulder height, closed fists
+pajaros|side view, bent forward, flat back|arms hanging down, closed fists|elbows raised wide at shoulder height
+remo-menton|front view, standing|arms down, fists together in front of the hips|elbows high and wide, fists under the chin
+rot-externa|front view, standing, elbows close to the waist|fists together in front of the belly|forearms open to the sides
+fondos-banco|side view, hands on the edge of a bench behind the hips, legs forward|arms straight, hips high|elbows bent back, hips low
+fondos-pies-altos|side view, hands on a chair behind, heels on another chair|arms straight, hips high|elbows bent back, hips low
+fondos-suelo|side view, hands on the floor behind, knees bent, hips off the floor|arms straight|elbows bent back, hips near the floor
+press-frances|side view, lying on back on a mat, knees bent|arms stretched straight up, closed fists|elbows pointing up, fists near the forehead
+triceps-inclinado|side view, lying back on an inclined bench|elbows pointing up, fists behind the head|arms stretched up, closed fists
+ext-cabeza|side view, standing|arms stretched straight up overhead, fists together|elbows pointing up, fists behind the neck
+patada-triceps|side view, bent forward, flat back|elbow at the waist, forearm hanging down, closed fist|arm stretched back along the body, closed fist
+ext-polea|front view, standing, elbows close to the waist|forearms up, fists at the chest|arms stretched down, fists at the thighs
+triceps-maquina|side view, sitting upright on a gym seat with backrest|elbows bent, fists at the waist|arms pushed down straight, fists beside the hips
+curl|front view, standing, elbows close to the waist|arms straight down, closed fists facing forward|elbows bent, fists up at the shoulders
+curl-concentrado|side view, sitting on a bench, leaning forward, elbow on the inner thigh|forearm hanging down, closed fist|elbow bent, fist up near the shoulder
+curl-inclinado|side view, sitting leaning back|arms hanging down, closed fists|elbows bent, fists up at the shoulders
+curl-predicador|side view, standing, upper arms resting on a high padded support in front|forearms stretched down, closed fists|elbows bent, fists near the face
