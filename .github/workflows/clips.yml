@@ -1,0 +1,31 @@
+name: Movimiento de los profesores
+# Pone en movimiento las posturas pintadas de la rama «profes» (respiración, pasos de una postura a otra, llamas, hojas y agua) y deja los vídeos en la rama «clips».
+on:
+  workflow_dispatch:
+    inputs:
+      filtro: { description: 'Solo los grupos que contengan este texto (m1_lia…)', required: false, default: '' }
+      que: { description: 'Secciones', required: false, default: 'meditacion,mindfulness,yoga' }
+permissions: { contents: write }
+concurrency: { group: clips, cancel-in-progress: false }
+jobs:
+  mueve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: { trozo: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q numpy opencv-python-headless onnxruntime huggingface_hub pillow; which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - run: |
+          git fetch -q --depth 1 origin profes; mkdir -p pintadas; git archive FETCH_HEAD | tar x -C pintadas; ls pintadas | wc -l
+          touch clips-hechos.txt; git fetch -q --depth 1 --filter=blob:none origin clips && git ls-tree -r --name-only FETCH_HEAD | sed 's/\.mp4$//' > clips-hechos.txt; wc -l clips-hechos.txt
+      - run: |
+          mkdir -p sal; (while sleep 1500; do bash .github/cine3d/sube.sh sal "$U" clips || true; done) &
+          python .github/profes/clips.py pintadas sal ${{ matrix.trozo }} ${{ strategy.job-total }} "$FILTRO"
+        env: { MINUTOS: '310', HF_HUB_DISABLE_XET: '1', FILTRO: '${{ inputs.filtro }}', U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
+      - if: always()
+        run: bash .github/cine3d/sube.sh sal 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' clips

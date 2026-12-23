@@ -21,7 +21,7 @@ jobs:
           P=$(git ls-remote origin refs/heads/cine3d | cut -f1); echo "punto=$P" >> "$GITHUB_OUTPUT"
           touch hechas.txt; [ -z "$P" ] || (git fetch -q --depth 1 --filter=blob:none origin $P && git ls-tree --name-only FETCH_HEAD | sed -E 's/\.(webp|json)$//' | sort -u > hechas.txt)
           N=$(python3 .github/cine3d/pinta.py -1 1 "$FILTRO")
-          echo "faltan $N"; python3 -c "print('trozos='+str(list(range(min(17,($N+12-1)//12)))))" >> "$GITHUB_OUTPUT"
+          echo "faltan $N"; python3 -c "print('trozos='+str(list(range(min(9,($N+12-1)//12)))))" >> "$GITHUB_OUTPUT"
   pintar:
     needs: reparte
     if: needs.reparte.outputs.trozos != '[]'

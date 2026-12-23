@@ -1,19 +1,25 @@
 # Pinta a los profesores de las clases en cine de animación 3D: cada postura sigue un esqueleto exacto y se comprueba al terminar.
-# Uso: python figuras.py meditacion,yoga,fondos <trozo> <trozos> [filtro]   → sal/*.webp (postura, escena tumbada o sitio) y sal/*.json (articulaciones)
-import ctypes, gc, io, json, os, subprocess, sys, time, cv2, numpy as np, torch, torch.nn.functional as F
+# Todas las posturas de una clase «miran» la misma imagen de referencia: misma cara, misma ropa y mismo sitio, sin recortar ni pegar nada.
+# Uso: python figuras.py meditacion,mindfulness,yoga <trozo> <trozos> [filtro] [solo-referencias]   → sal/<sitio>_<profesor>_<postura>.webp y .json (articulaciones)
+import ctypes, gc, json, os, sys, time, cv2, numpy as np, torch, torch.nn.functional as F
 from PIL import Image
-from lista import HECHAS, LUGARES, POSE, items
+from lista import LUGARES, POSE, grupos
 D = os.path.dirname(os.path.abspath(__file__)); T0 = time.time(); B = 'stabilityai/stable-diffusion-xl-base-1.0'; BF = torch.bfloat16
 torch.set_num_threads(int(os.environ.get('HILOS', os.cpu_count()))); _c = open('/proc/cpuinfo').read(); RAPIDO = ('amx_bf16' in _c or 'avx512_bf16' in _c) and not os.environ.get('LENTO')
 HOMBRES = ('kofi', 'hugo', 'wei')
-CARA = dict(lia='beautiful 30 year old woman, brown hair in a bun', awa='beautiful 30 year old black woman, curly afro', kofi='handsome 35 year old black man, buzz cut, trimmed beard, broad shoulders',
-  hugo='handsome 35 year old blond man, short hair, light stubble, broad shoulders', wei='handsome 35 year old asian man, short black hair, broad shoulders', freya='beautiful 30 year old redhead woman, ponytail')
+CARA = dict(lia='beautiful 30yo woman, brown hair in a bun', awa='beautiful 30yo black woman, curly afro', kofi='handsome 35yo black man, buzz cut, trimmed beard, broad shoulders',
+  hugo='handsome 35yo blond man, short hair, stubble, broad shoulders', wei='handsome 35yo asian man, short black hair, broad shoulders', freya='beautiful 30yo redhead woman, ponytail')
 # Ropa propia de cada uno y distinta en cada sección; dentro de una clase no cambia.
 ROPA = dict(
-  meditacion=dict(lia='matching sage green long sleeve crew neck sweater and pants', awa='matching marigold yellow long sleeve crew neck sweater and pants', kofi='matching indigo blue long sleeve crew neck sweater and pants', hugo='matching terracotta long sleeve crew neck sweater and pants', wei='matching burgundy long sleeve crew neck sweater and pants', freya='matching teal long sleeve crew neck sweater and pants'),
-  mindfulness=dict(lia='matching dusty rose long sleeve crew neck sweater and pants', awa='matching emerald green long sleeve crew neck sweater and pants', kofi='matching mustard yellow long sleeve crew neck sweater and pants', hugo='matching sky blue long sleeve crew neck sweater and pants', wei='matching forest green long sleeve crew neck sweater and pants', freya='matching lavender long sleeve crew neck sweater and pants'),
-  yoga=dict(lia='matching coral crew neck t-shirt and leggings', awa='matching turquoise crew neck t-shirt and leggings', kofi='matching olive green crew neck t-shirt and joggers', hugo='matching navy blue crew neck t-shirt and joggers', wei='matching white crew neck t-shirt and joggers', freya='matching plum crew neck t-shirt and leggings'))
+  meditacion=dict(lia='sage green crew neck sweater and pants', awa='marigold yellow crew neck sweater and pants', kofi='indigo blue crew neck sweater and pants', hugo='terracotta crew neck sweater and pants', wei='burgundy crew neck sweater and pants', freya='teal crew neck sweater and pants'),
+  mindfulness=dict(lia='dusty rose crew neck sweater and pants', awa='emerald green crew neck sweater and pants', kofi='mustard yellow crew neck sweater and pants', hugo='sky blue crew neck sweater and pants', wei='forest green crew neck sweater and pants', freya='lavender crew neck sweater and pants'),
+  yoga=dict(lia='coral crew neck t-shirt and leggings', awa='turquoise crew neck t-shirt and leggings', kofi='olive green crew neck t-shirt and joggers', hugo='navy blue crew neck t-shirt and joggers', wei='white crew neck t-shirt and joggers', freya='plum crew neck t-shirt and leggings'))
 K = {k[7:]: np.array(v, float) for k, v in json.load(open(f'{D}/esq.json')).items()}
+SEMILLA = json.load(open(f'{D}/semillas.json')) if os.path.exists(f'{D}/semillas.json') else {}      # la elegida a ojo para cada sitio
+def esq(n):
+    """Esqueleto de una postura; con «~», el mismo hacia el otro lado."""
+    if n in K or n[-1] != '~': return K[n]
+    k = K[n[:-1]].copy(); k[:, 0] = 480 - k[:, 0]; return k[[0, 2, 1, 4, 3, 6, 5, 8, 7, 10, 9, 12, 11, 14, 13, 16, 15]]
 # ---------- esqueletos
 def adulto(k, q):
     """Proporciones de adulto: el muñeco del que salen tiene los hombros estrechos y la cabeza grande."""
@@ -73,7 +79,7 @@ class Atento:
         if c is not h and m.fuerza != 1: ms = torch.zeros(1, 1, 1, c.shape[1], dtype=q.dtype); ms[..., h.shape[1]:] = float(np.log(m.fuerza))
         r = F.scaled_dot_product_attention(f(q), f(ke), f(v), attn_mask=ms).transpose(1, 2).reshape(b, -1, q.shape[-1]); return attn.to_out[0](r)
 def carga(textos):
-    from diffusers import AutoencoderKL, ControlNetModel, EulerDiscreteScheduler, StableDiffusionXLControlNetImg2ImgPipeline, StableDiffusionXLControlNetPipeline, StableDiffusionXLPipeline, UNet2DConditionModel
+    from diffusers import AutoencoderKL, ControlNetModel, EulerDiscreteScheduler, StableDiffusionXLControlNetPipeline, StableDiffusionXLPipeline, UNet2DConditionModel
     from huggingface_hub import hf_hub_download
     from safetensors.torch import load_file
     with torch.device('meta'): u = UNet2DConditionModel.from_config(UNet2DConditionModel.load_config(B, subfolder='unet'))
@@ -86,42 +92,44 @@ def carga(textos):
     u.load_state_dict({q: v.to(BF) for q, v in load_file(hf_hub_download('ByteDance/SDXL-Lightning', 'sdxl_lightning_4step_unet.safetensors')).items()}, assign=True); u.eval()
     ex = dict(vae=vae, unet=u, scheduler=s, text_encoder=None, text_encoder_2=None, tokenizer=None, tokenizer_2=None)
     cn = ControlNetModel.from_pretrained('xinsir/controlnet-openpose-sdxl-1.0', torch_dtype=BF); cn.eval(); p = StableDiffusionXLControlNetPipeline(controlnet=cn, **ex)
-    p.otro = StableDiffusionXLControlNetImg2ImgPipeline(controlnet=cn, **ex); p.fondo = StableDiffusionXLPipeline(**ex); [z.set_progress_bar_config(disable=True) for z in (p.otro, p.fondo)]
     if RAPIDO: vae.to(BF)
     else: ligera(u); ligera(vae); ligera(cn)
     gc.collect(); ctypes.CDLL('libc.so.6').malloc_trim(0); vae.enable_tiling(); vae.tile_sample_min_size, vae.tile_latent_min_size = 768, 96; p.set_progress_bar_config(disable=True); print('listo', RAPIDO, open('/proc/self/status').read().split('VmRSS:')[1].split('kB')[0].strip(), 'kB', round(time.time() - T0), 's', flush=True); return p, E
-def pide(q, n, sec): return f'3d animated feature film still, {CARA[q]}, fully clothed, wearing {ROPA[sec][q]}, barefoot, {POSE[n]}, on a yoga mat, serene face, cinematic soft light, highly detailed render, plants, window'
+def pide(q, n, sec, sitio): return f'3d animated feature film still, {CARA[q]}, wearing {ROPA[sec][q]}, barefoot, {POSE[n.rstrip("~")]}, yoga mat, {sitio}, cinematic light, detailed render'
 def pide_tumbado(q, n, sec, suelo): return f'3d animated feature film still, overhead view of a sleeping {CARA[q]}, closed eyelids, asleep, wearing {ROPA[sec][q]}, barefoot, lying on a yoga mat, {CENITAL[n][1]}, {suelo}'
 def tiempo(): return time.time() - T0 < float(os.environ.get('MINUTOS', 300)) * 60
-BG = '3d animated feature film background, cinematic lighting, highly detailed render, {}, nobody, empty scene, wide empty floor with a round rug in the foreground, clear center'
-def texto(x):
-    _, tipo, sec, q, n, d = x
-    if tipo == 'fondo': return BG.format(LUGARES[q][n][0])
-    if tipo == 'tum': return pide_tumbado(q, n, sec, LUGARES[q][d][1])
-    return pide(q, n if tipo == 'fig' or d > 50 else 'sentado', sec)
-def ya(nombre):
-    """Una postura ya pintada."""
-    f = f'sal/{nombre}.webp'; return Image.open(f if os.path.exists(f) else io.BytesIO(subprocess.run(['git', 'show', f'FETCH_HEAD:{nombre}.webp'], capture_output=True, check=True).stdout)).convert('RGB')
+def texto(sec, q, l, x):
+    _, tipo, n, m, t = x
+    return pide_tumbado(q, n, sec, LUGARES[q][l][1]) if tipo == 'tum' else pide(q, m if t > 50 else n, sec, LUGARES[q][l][0])
 if __name__ == '__main__':
-    os.makedirs('sal', exist_ok=True); filtro = sys.argv[4] if len(sys.argv) > 4 else ''; L = [x for x in items(sys.argv[1]) if filtro in x[0]][int(sys.argv[2])::int(sys.argv[3])]; print(len(L), 'imágenes', flush=True)
-    if not L: sys.exit()
+    os.makedirs('sal', exist_ok=True); filtro = sys.argv[4] if len(sys.argv) > 4 else ''; solo = len(sys.argv) > 5
+    G = [g for g in grupos(sys.argv[1]) if filtro in f'{g[2]}_{g[1]}'][int(sys.argv[2])::int(sys.argv[3])]; print(len(G), 'grupos,', sum(len(g[3]) for g in G), 'imágenes', flush=True)
+    if not G: sys.exit()
     import pose
-    p, E = carga([texto(x) for x in L])
-    def pinta(x, k, sem, base=None, guia=.85):
-        sk = Image.fromarray(pose.dibuja(pose.op(k), 1024, 1024 / 480, um=.02)); c = dict(**E[texto(x)], num_inference_steps=4, guidance_scale=0., controlnet_conditioning_scale=guia, generator=torch.Generator().manual_seed(sem))
-        r = np.array((p.otro(image=base, control_image=sk, strength=.75, **c) if base else p(image=sk, width=1024, height=1024, **c)).images[0]); return r, *mide(r, k)
-    for x in L:
-        if not tiempo(): print('sin tiempo'); break
-        nom, tipo, sec, q, n, d = x; t = time.time(); s = f'sal/{nom}'; mejor = (1e9,)
-        if tipo == 'fondo':
-            p.fondo(**E[texto(x)], num_inference_steps=4, guidance_scale=0., width=1024, height=1024, generator=torch.Generator().manual_seed(sum(map(ord, q + n)) * 7 + ord(d))).images[0].save(s + '.webp', quality=92); print(nom, round(time.time() - t), 's', flush=True); continue
-        if tipo == 'fig': k = adulto(K[n], q); sems, tope, kw = (5, 11, 23, 42), 10, {}
-        elif tipo == 'tum': k = cenital(q, n); sems, tope, kw = (5, 11, 23), 9, dict(guia=.8)
-        else: k = medio(adulto(K['sentado'], q), adulto(K[n], q), d / 100); sems, tope, kw = (5,), 99, dict(base=ya(f'{sec}_{q}_' + (n if d > 50 else 'sentado')), guia=.9)
-        for sem in sems:
-            r, e, kk = pinta(x, k, sem, **kw)
-            if e < mejor[0]: mejor = (e, sem, r, kk)
-            if e < tope: break
-        e, sem, r, kk = mejor
-        Image.fromarray(r).save(s + '.webp', quality=94)                              # el recorte fino va después (recorte.py): los dos a la vez no caben en memoria
-        json.dump(dict(err=round(e, 1), sem=sem, k=[[round(float(v), 1) for v in j] for j in kk], p=[[round(float(v), 1) for v in j] for j in k]), open(s + '.json', 'w'), separators=(',', ':')); print(nom, round(e, 1), sem, round(time.time() - t), 's', flush=True)
+    REF = lambda l, q: (f'{l}_{q}_sentado', 'ref', 'sentado', '', 0); TUM = lambda l, q: (f'{l}_{q}_tumbado', 'tum', 'tumbado', '', 0)
+    p, E = carga([texto(s, q, l, x) for s, q, l, X in G for x in [REF(l, q), TUM(l, q), *([] if solo else X)]]); M = Memoria(p.unet)
+    def pinta(e, k, sem, guia, modo):
+        M.pon(modo); sk = Image.fromarray(pose.dibuja(pose.op(k), 1024, 1024 / 480, um=.02))
+        r = np.array(p(**e, image=sk, width=1024, height=1024, num_inference_steps=4, guidance_scale=0., controlnet_conditioning_scale=guia, generator=torch.Generator().manual_seed(sem)).images[0]); return r, *mide(r, k)
+    def guarda(nom, r, e, k, kk, sem, t):
+        Image.fromarray(r).save(f'sal/{nom}.webp', quality=94)
+        json.dump(dict(err=round(e, 1), sem=sem, k=[[round(float(v), 1) for v in j] for j in kk], p=[[round(float(v), 1) for v in j] for j in k]), open(f'sal/{nom}.json', 'w'), separators=(',', ':')); print(nom, round(e, 1), sem, round(time.time() - t), 's', flush=True)
+    for sec, q, l, X in G:
+        faltan = {x[0] for x in X}; sem = SEMILLA.get(f'{l}_{q}', 5)
+        for tanda, r0 in ((['ref', 'fig', 'paso'], REF(l, q)), (['tum'], TUM(l, q))):         # dos vistas, dos referencias: de frente y desde arriba
+            Y = [x for x in X if x[1] in tanda and x[0] != r0[0]]
+            if solo and tanda == ['tum'] or not (Y or r0[0] in faltan) or not tiempo(): continue
+            t = time.time(); M.m.clear(); alto = r0[1] == 'tum'; k = cenital(q, 'tumbado') if alto else adulto(esq('sentado'), q); mejor = (99,)
+            for s in ((sem, 11, 23, 42) if alto else (sem,)):                                                         # la de frente se eligió a ojo; la de arriba, la primera que clave la postura
+                r, e, kk = pinta(E[texto(sec, q, l, r0)], k, s, .8 if alto else .85, 'guarda')
+                if e < 9 or not alto: break
+            if r0[0] in faltan: guarda(r0[0], r, e, k, kk, s, t)
+            for x in ([] if solo else Y):
+                if not tiempo(): print('sin tiempo'); break
+                t = time.time(); nom, tipo, n, m, tanto = x; mejor = (1e9,)
+                k = cenital(q, n) if tipo == 'tum' else adulto(esq(n), q) if tipo == 'fig' else medio(adulto(esq(n), q), adulto(esq(m), q), tanto / 100)
+                for s2, guia in ((s, .85), (s, 1.), (11, .95), (23, 1.)):
+                    r, e, kk = pinta(E[texto(sec, q, l, x)], k, s2, guia, 'mira')
+                    if e < mejor[0]: mejor = (e, s2, r, kk)
+                    if e < (99 if tipo == 'paso' else 9): break
+                e, s2, r, kk = mejor; guarda(nom, r, e, k, kk, s2, t)

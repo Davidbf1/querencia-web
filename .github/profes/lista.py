@@ -1,12 +1,13 @@
-# Qué hay que pintar: posturas, pasos intermedios de las manos, tumbados vistos desde arriba y sitios. Sin librerías: lo usa también el reparto.
-# python lista.py meditacion,yoga,fondos   → cuántas faltan (de las que ya se pueden pintar) según hechas.txt
+# Qué hay que pintar, por grupos: un profesor en uno de sus sitios. Primero la imagen de referencia (sentado) y después todo lo demás «mirándola»:
+# así la cara, la ropa y el escenario son los mismos en toda la clase. Sin librerías: lo usa también el reparto.
+# python lista.py meditacion,mindfulness,yoga   → cuántas imágenes faltan según hechas.txt
 import os, sys
 from lugares import LUGARES
-POSE = {'sentado': 'sitting cross-legged, meditating, eyes closed, hands resting in lap', 'sentado-rodillas': 'sitting cross-legged, meditating, eyes closed, hands on knees',
+POSE = {'sentado': 'sitting cross-legged, eyes closed, hands resting in lap', 'sentado-rodillas': 'sitting cross-legged, eyes closed, hands on knees',
   'sentado-rezo': 'sitting cross-legged, eyes closed, palms pressed together in prayer at chest', 'sentado-pecho': 'sitting cross-legged, eyes closed, both hands resting over the heart',
   'sentado-vientre': 'sitting cross-legged, eyes closed, both hands resting on belly', 'montana': 'standing upright, mountain pose, arms at sides, eyes closed',
-  'sentado-arriba': 'sitting cross-legged, eyes closed, arms raised overhead', 'sentado-cuello-izq': 'sitting cross-legged, eyes closed, head tilted to one side, hands in lap', 'sentado-cuello-der': 'sitting cross-legged, eyes closed, head tilted to one side, hands in lap',
-  'cuello-izq': 'standing upright, eyes closed, head tilted to one side, arms at sides', 'cuello-der': 'standing upright, eyes closed, head tilted to one side, arms at sides',
+  'sentado-arriba': 'sitting cross-legged, eyes closed, arms raised overhead', 'sentado-cuello-izq': 'sitting cross-legged, eyes closed, head tilted sideways, hands in lap', 'sentado-cuello-der': 'sitting cross-legged, eyes closed, head tilted sideways, hands in lap',
+  'cuello-izq': 'standing upright, eyes closed, head tilted sideways, arms at sides', 'cuello-der': 'standing upright, eyes closed, head tilted sideways, arms at sides',
   'arbol': 'standing in tree yoga pose, one foot on inner thigh, palms together', 'arbol-arriba': 'standing in tree yoga pose, one foot on inner thigh, arms raised overhead',
   'bebe-feliz': 'lying on back, side view, happy baby yoga pose, holding feet', 'brazos-arriba': 'standing, arms raised overhead, urdhva hastasana', 'cobra': 'cobra yoga pose, side view, chest lifted, legs flat on mat', 'cuadrupedia': 'on hands and knees, tabletop pose, side view',
   'diosa': 'goddess yoga pose, wide squat, arms bent up like cactus, front view', 'esfinge': 'sphinx yoga pose, lying on belly on forearms, side view', 'flexion-adelante': 'standing forward fold, uttanasana, side view, hands to floor, head down',
@@ -17,17 +18,21 @@ POSE = {'sentado': 'sitting cross-legged, meditating, eyes closed, hands resting
   'silla': 'chair yoga pose, knees bent, arms raised, side view', 'torsion-sentada': 'sitting cross-legged, gentle spinal twist, front view', 'torsion-tumbado': 'lying on back, supine spinal twist, both knees to one side, top view', 'triangulo': 'triangle yoga pose, one hand to ankle, other arm up',
   'vaca': 'cow yoga pose, on hands and knees, arched back, looking up, side view', 'zancada-arriba': 'crescent lunge yoga pose, arms raised overhead, side view', 'zancada-baja': 'low lunge yoga pose, back knee on mat, hands on front knee, side view'}
 MANOS = ['sentado-rezo', 'sentado-rodillas', 'sentado-vientre', 'sentado-pecho', 'sentado-arriba', 'sentado-cuello-izq', 'sentado-cuello-der']
-CLAVES = dict(meditacion=['sentado', *MANOS, 'montana'], mindfulness=['sentado', *MANOS, 'montana'], yoga=list(POSE))
-LETRA = dict(meditacion='m', mindfulness='n', yoga='y'); TUMBADO = ('tumbado', 'tumbado-vientre')
-HECHAS = set(open('hechas.txt').read().split()) if os.path.exists('hechas.txt') else set()
-def items(que):
-    """[(nombre, tipo, sección, profesor, postura, dato)] de lo que falta y ya se puede pintar (un paso necesita antes sus dos posturas)."""
+ESPEJO = ['guerrero1~', 'guerrero2~', 'guerrero3~', 'torsion-tumbado~', 'torsion-sentada~', 'triangulo~', 'arbol~', 'arbol-arriba~', 'zancada-baja~', 'zancada-arriba~', 'lateral~']
+CLAVES = dict(meditacion=[*MANOS, 'montana'], mindfulness=[*MANOS, 'montana'], yoga=[n for n in POSE if n != 'sentado'] + ESPEJO)
+# Cambios de postura con pasos intermedios pintados (los más frecuentes); los demás se funden sobre el mismo escenario.
+PASOS = dict(meditacion=[('sentado', n) for n in MANOS], mindfulness=[('sentado', n) for n in MANOS],
+  yoga=[('vaca', 'gato'), ('montana', 'brazos-arriba'), ('flexion-adelante', 'media-flexion'), ('plancha-alta', 'cobra'), ('cobra', 'perro'), ('gato', 'nino'), ('sentado', 'sentado-rezo'), ('sentado', 'sentado-arriba')])
+LETRA = dict(meditacion='m', mindfulness='n', yoga='y'); HECHAS = set(open('hechas.txt').read().split()) if os.path.exists('hechas.txt') else set()
+def grupos(que):
+    """[(sección, profesor, sitio, [(nombre, tipo, postura, postura2, tanto)])] con lo que falta de cada grupo."""
     out = []
     for sec in que.split(','):
         for q in LUGARES:
-            if sec == 'fondos': out += [(f'fondo_{q}_{l}_{v}', 'fondo', sec, q, l, v) for l in LUGARES[q] for v in 'ab']; continue
-            out += [(f'{sec}_{q}_{n}', 'fig', sec, q, n, 0) for n in CLAVES[sec]]
-            out += [(f'{sec}_{q}_{n}_{l}', 'tum', sec, q, n, l) for l in LUGARES[q] if l[0] == LETRA[sec] for n in TUMBADO]
-            out += [(f'{sec}_{q}_sentado__{n}_{t}', 'paso', sec, q, n, t) for n in MANOS for t in (25, 50, 75) if (sec != 'yoga' or n in ('sentado-rezo', 'sentado-arriba')) and {f'{sec}_{q}_sentado', f'{sec}_{q}_{n}'} <= HECHAS]
-    return [x for x in out if x[0] not in HECHAS]
-if __name__ == '__main__': print(len(items(sys.argv[1])))
+            for l in LUGARES[q]:
+                if l[0] != LETRA[sec]: continue
+                b = f'{l}_{q}_'; x = [(b + 'sentado', 'ref', 'sentado', '', 0)] + [(b + n, 'fig', n, '', 0) for n in CLAVES[sec]] + [(b + f'{a}__{c}_{t}', 'paso', a, c, t) for a, c in PASOS[sec] for t in (25, 50, 75)] + [(b + n, 'tum', n, '', 0) for n in ('tumbado', 'tumbado-vientre')]
+                x = [y for y in x if y[0] not in HECHAS]
+                if x: out.append((sec, q, l, x))
+    return out
+if __name__ == '__main__': print(sum(len(g[3]) for g in grupos(sys.argv[1])))

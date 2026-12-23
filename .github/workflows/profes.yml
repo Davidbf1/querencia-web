@@ -1,10 +1,10 @@
 name: Profesores en cine de animación
-# Pinta a los profesores de las clases (.github/profes) en cada postura y sus escenarios, y los deja en la rama «profes».
+# Pinta a los profesores de las clases (.github/profes) dentro de su sitio y en cada postura, y los deja en la rama «profes». Al acabar, clips.yml los pone en movimiento.
 # Las máquinas sin instrucciones bf16 tardan diez veces más: se apartan solas y, al acabar, se lanza otra vuelta con lo que falte.
 on:
   workflow_dispatch:
     inputs:
-      que: { description: 'meditacion, mindfulness, yoga, fondos (separadas por comas)', required: false, default: 'meditacion,mindfulness,yoga,fondos' }
+      que: { description: 'meditacion, mindfulness, yoga (separadas por comas)', required: false, default: 'meditacion,mindfulness,yoga' }
       vuelta: { description: 'Número de vuelta (automático)', required: false, default: '1' }
 permissions: { contents: write, actions: write }
 concurrency: { group: profes, cancel-in-progress: false }
@@ -21,7 +21,7 @@ jobs:
           P=$(git ls-remote origin refs/heads/profes | cut -f1); echo "punto=$P" >> "$GITHUB_OUTPUT"
           touch hechas.txt; [ -z "$P" ] || (git fetch -q --depth 1 --filter=blob:none origin $P && git ls-tree --name-only FETCH_HEAD | sed -E 's/\.(webp|json)$//' | sort -u > hechas.txt)
           N=$(python3 .github/profes/lista.py "$QUE")
-          echo "faltan $N"; python3 -c "print('trozos='+str(list(range(min(19,($N+8-1)//8)))))" >> "$GITHUB_OUTPUT"
+          echo "faltan $N"; python3 -c "print('trozos='+str(list(range(min(10,($N+40-1)//40)))))" >> "$GITHUB_OUTPUT"
   pintar:
     needs: reparte
     if: needs.reparte.outputs.trozos != '[]'
@@ -61,4 +61,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/profes.yml/dispatches" -f ref=main -f "inputs[vuelta]=$(( ${{ inputs.vuelta }} + 1 ))" -f "inputs[que]=$QUE"
+        env: { GH_TOKEN: '${{ github.token }}' }
+  anima:
+    needs: [reparte, pintar]
+    if: ${{ always() && !cancelled() && needs.reparte.outputs.trozos == '[]' }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/clips.yml/dispatches" -f ref=main -f "inputs[que]=$QUE"
         env: { GH_TOKEN: '${{ github.token }}' }
