@@ -23,14 +23,14 @@ if __name__ == '__main__':
     from safetensors.torch import load_file
     torch.set_num_threads(int(os.environ.get('HILOS', os.cpu_count()))); B = 'stabilityai/stable-diffusion-xl-base-1.0'
     fl = open('/proc/cpuinfo').read(); T = torch.bfloat16 if 'amx_bf16' in fl or 'avx512_bf16' in fl else torch.float32; print(T, flush=True)
-    # Primero los textos y se sueltan: así cabe todo en 16 GB.
-    p = StableDiffusionXLPipeline.from_pretrained(B, unet=None, vae=None, torch_dtype=torch.float32, variant='fp16'); E = []
+    # Primero los textos y se sueltan: así cabe todo en 16 GB. La librería exige UNet y VAE al arrancar: va la UNet vacía («meta») y el VAE, que pesa poco.
+    with torch.device('meta'): u = UNet2DConditionModel.from_config(UNet2DConditionModel.load_config(B, subfolder='unet'))
+    vae = AutoencoderKL.from_pretrained('madebyollin/sdxl-vae-fp16-fix', torch_dtype=T); s = EulerDiscreteScheduler.from_pretrained(B, subfolder='scheduler', timestep_spacing='trailing')
+    p = StableDiffusionXLPipeline.from_pretrained(B, unet=u, vae=vae, scheduler=s, torch_dtype=torch.float32, variant='fp16'); vae.to(T); E = []
     with torch.no_grad():
         for x in L: a, _, b, _ = p.encode_prompt(ESTILO.format(x[2]), do_classifier_free_guidance=False, device='cpu'); E.append((a.to(T), b.to(T)))
     del p; import gc; gc.collect()
-    with torch.device('meta'): u = UNet2DConditionModel.from_config(B, subfolder='unet')
     u.load_state_dict({q: v.to(T) for q, v in load_file(hf_hub_download('ByteDance/SDXL-Lightning', 'sdxl_lightning_4step_unet.safetensors')).items()}, assign=True); u.eval()
-    vae = AutoencoderKL.from_pretrained('madebyollin/sdxl-vae-fp16-fix', torch_dtype=T); s = EulerDiscreteScheduler.from_pretrained(B, subfolder='scheduler', timestep_spacing='trailing')
     p = StableDiffusionXLPipeline(vae=vae, unet=u, scheduler=s, text_encoder=None, text_encoder_2=None, tokenizer=None, tokenizer_2=None); p.vae.enable_tiling(); p.set_progress_bar_config(disable=True); p.unet.to(memory_format=torch.channels_last)
     for x, (a, b) in zip(L, E):
         if time.time() - T0 > float(os.environ.get('MINUTOS', 300)) * 60: print('sin tiempo'); break
