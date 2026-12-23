@@ -1,0 +1,68 @@
+name: Movimiento real entre posturas
+# Calcula fotograma a fotograma el paso de una postura a otra (.github/movimiento/mueve.py) y lo deja en la rama que se diga: <n>.mp4 y <n>.jpg (tira para revisar).
+# Solo en máquinas con bf16 (las demás tardan diez veces más y se apartan). Cada trabajo lo coge una sola máquina con una referencia refs/mueve/<ejecución>/<trabajo>.
+on:
+  workflow_dispatch:
+    inputs:
+      lista: { description: 'Lista (.github/movimiento/<lista>.json)', required: true, default: 'pruebas' }
+      rama: { description: 'Rama de salida', required: true, default: 'mueve-pruebas' }
+      maquinas: { description: 'Máquinas a la vez', required: false, default: '12' }
+permissions: { contents: write }
+env: { LISTA: '${{ inputs.lista }}', RAMA: '${{ inputs.rama }}' }
+jobs:
+  reparte:
+    runs-on: ubuntu-latest
+    outputs: { n: '${{ steps.p.outputs.n }}', puestos: '${{ steps.p.outputs.puestos }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
+      - id: p
+        run: |
+          touch hechas.txt; git fetch -q --depth 1 --filter=blob:none origin "$RAMA" 2>/dev/null && git ls-tree --name-only FETCH_HEAD | grep mp4 | sed 's/\.mp4//' > hechas.txt || true
+          N=$(python3 -c "import json;h=set(open('hechas.txt').read().split());print(sum(t['n'] not in h for t in json.load(open('.github/movimiento/$LISTA.json'))))"); echo "n=$N" >> "$GITHUB_OUTPUT"
+          python3 -c "print('puestos='+str(list(range(min(250,$N*8)))))" >> "$GITHUB_OUTPUT"
+  mover:
+    needs: reparte
+    if: needs.reparte.outputs.n != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy: { fail-fast: false, max-parallel: '${{ fromJSON(inputs.maquinas) }}', matrix: { puesto: '${{ fromJSON(needs.reparte.outputs.puestos) }}' } }
+    steps:
+      - id: m
+        run: grep -m1 'model name' /proc/cpuinfo; grep -qE 'avx512_bf16|amx_bf16' /proc/cpuinfo && echo "rapida=si" >> "$GITHUB_OUTPUT" || echo "máquina lenta, se aparta"
+      - if: steps.m.outputs.rapida
+        uses: actions/checkout@v4
+        with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
+      - if: steps.m.outputs.rapida
+        id: q
+        run: H=$(git ls-remote origin "refs/mueve/$GITHUB_RUN_ID/*" | wc -l); echo "cogidos $H de $N"; [ "$H" -ge "$N" ] || echo "hay=si" >> "$GITHUB_OUTPUT"
+        env: { N: '${{ needs.reparte.outputs.n }}' }
+      - if: steps.q.outputs.hay
+        uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - if: steps.q.outputs.hay
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers==0.43.0 transformers==5.27.1 accelerate==1.16.0 safetensors pillow numpy ftfy
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg) > /dev/null
+      - if: steps.q.outputs.hay
+        run: |
+          git config user.name querencia-bot; git config user.email bot@users.noreply.github.com; SECONDS=0; touch hechas.txt
+          git fetch -q --depth 1 --filter=blob:none origin "$RAMA" 2>/dev/null && git ls-tree --name-only FETCH_HEAD | grep mp4 | sed 's/\.mp4//' > hechas.txt || true
+          coge() { git push -q --force-with-lease="refs/mueve/$GITHUB_RUN_ID/$1:" origin "$(git commit-tree $(git hash-object -w -t tree /dev/null) -m "puesto $PUESTO trabajo $1"):refs/mueve/$GITHUB_RUN_ID/$1" 2>/dev/null; }
+          cp hechas.txt inicio.txt
+          while [ $SECONDS -lt 10800 ]; do
+            K=; git ls-remote origin "refs/mueve/$GITHUB_RUN_ID/*" | sed 's#.*/##' | sort > cogidos.txt
+            for k in $(seq 0 $((N - 1))); do grep -qx "$k" cogidos.txt || { coge "$k" && K=$k && break; }; done
+            [ -n "$K" ] || break
+            echo "== trabajo $K"; cp inicio.txt hechas.txt; python .github/movimiento/mueve.py ".github/movimiento/$LISTA.json" "$K" "$N" sal || true
+            bash .github/cine3d/sube.sh sal "$U" "$RAMA" || true
+          done
+        env: { N: '${{ needs.reparte.outputs.n }}', PUESTO: '${{ matrix.puesto }}', U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
+  limpia:
+    needs: [reparte, mover]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - run: git init -q; git ls-remote "$U" "refs/mueve/$GITHUB_RUN_ID/*" | cut -f2 | sed 's/^/:/' | xargs -r git push -q "$U" || true
+        env: { U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
