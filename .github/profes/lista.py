@@ -11,15 +11,15 @@ POSE = {'sentado': 'sitting cross-legged, eyes closed, hands resting in lap', 's
   'arbol': 'standing in tree yoga pose, one foot on inner thigh, palms together', 'arbol-arriba': 'standing in tree yoga pose, one foot on inner thigh, arms raised overhead',
   'bebe-feliz': 'lying on back, side view, happy baby yoga pose, holding feet', 'brazos-arriba': 'standing, arms raised overhead, urdhva hastasana', 'cobra': 'cobra yoga pose, side view, chest lifted, legs flat on mat', 'cuadrupedia': 'on hands and knees, tabletop pose, side view',
   'diosa': 'goddess yoga pose, wide squat, arms bent up like cactus, front view', 'esfinge': 'sphinx yoga pose, lying on belly on forearms, side view', 'flexion-adelante': 'standing forward fold, uttanasana, side view, hands to floor, head down',
-  'gato': 'cat yoga pose, on hands and knees, rounded back, head down, side view', 'guerrero1': 'warrior one yoga pose, lunge, arms raised overhead', 'guerrero2': 'warrior two yoga pose, arms extended sideways', 'guerrero3': 'warrior three yoga pose, balancing on one leg, side view, body horizontal, arms forward',
-  'lateral': 'standing side bend, one arm overhead', 'mariposa': 'sitting butterfly pose, soles of feet together, hands on ankles, front view', 'media-flexion': 'standing half forward bend, flat back horizontal, side view, hands on shins', 'nino': 'child pose, kneeling folded forward, forehead on mat, arms forward, side view',
+  'gato': 'cat yoga pose, on hands and knees, rounded back, head down, side view', 'guerrero1': 'warrior one yoga pose, side view, front knee bent, back leg straight, arms raised overhead', 'guerrero2': 'warrior two yoga pose, arms extended sideways', 'guerrero3': 'warrior three yoga pose, balancing on one leg, side view, body horizontal, arms forward',
+  'lateral': 'standing side bend, one arm overhead', 'mariposa': 'sitting butterfly pose, soles of feet together, hands holding feet, front view', 'media-flexion': 'standing half forward bend, flat back horizontal, side view, fingertips touching the floor', 'nino': 'child pose, kneeling folded forward, forehead on mat, arms forward, side view',
   'perro': 'downward facing dog yoga pose, side view', 'plancha': 'forearm plank, side view', 'plancha-alta': 'high plank pose, straight arms, side view', 'pliegue-ancho': 'wide legged standing forward fold, front view, head down, hands on floor',
   'puente': 'bridge yoga pose, lying on back, hips lifted, feet on floor, side view', 'rodillas-pecho': 'lying on back, hugging knees to chest, side view', 'sentado-pliegue': 'seated forward bend, legs straight, side view, hands on legs',
-  'silla': 'chair yoga pose, knees bent, arms raised, side view', 'torsion-sentada': 'sitting cross-legged, gentle spinal twist, front view', 'torsion-tumbado': 'lying on back, supine spinal twist, both knees to one side, top view', 'triangulo': 'triangle yoga pose, one hand to ankle, other arm up',
+  'silla': 'chair yoga pose, knees bent, arms raised, side view', 'torsion-sentada': 'sitting cross-legged, gentle spinal twist, one hand on opposite knee, other hand on the floor behind, front view', 'torsion-tumbado': 'lying on back, supine spinal twist, both knees to one side, top view', 'triangulo': 'triangle yoga pose, one hand to ankle, other arm up',
   'vaca': 'cow yoga pose, on hands and knees, arched back, looking up, side view', 'zancada-arriba': 'crescent lunge yoga pose, arms raised overhead, side view', 'zancada-baja': 'low lunge yoga pose, back knee on mat, hands on front knee, side view'}
 MANOS = ['sentado-rezo', 'sentado-rodillas', 'sentado-vientre', 'sentado-pecho', 'sentado-arriba', 'sentado-cuello-izq', 'sentado-cuello-der']
-ESPEJO = ['guerrero1~', 'guerrero2~', 'guerrero3~', 'torsion-tumbado~', 'torsion-sentada~', 'triangulo~', 'arbol~', 'arbol-arriba~', 'zancada-baja~', 'zancada-arriba~', 'lateral~']
-CLAVES = dict(meditacion=[*MANOS, 'montana'], mindfulness=[*MANOS, 'montana'], yoga=[n for n in POSE if n != 'sentado'] + ESPEJO)
+ESPEJO = ['guerrero1~', 'guerrero2~', 'guerrero3~', 'torsion-sentada~', 'triangulo~', 'arbol~', 'arbol-arriba~', 'zancada-baja~', 'zancada-arriba~', 'lateral~']
+CLAVES = dict(meditacion=[*MANOS, 'montana'], mindfulness=[*MANOS, 'montana'], yoga=[n for n in POSE if n not in ('sentado', 'torsion-tumbado')] + ESPEJO)
 # Cambios de postura con pasos intermedios pintados (los más frecuentes); los demás se funden sobre el mismo escenario.
 PASOS = dict(meditacion=[('sentado', n) for n in MANOS], mindfulness=[('sentado', n) for n in MANOS],
   yoga=[('vaca', 'gato'), ('montana', 'brazos-arriba'), ('flexion-adelante', 'media-flexion'), ('plancha-alta', 'cobra'), ('cobra', 'perro'), ('gato', 'nino'), ('sentado', 'sentado-rezo'), ('sentado', 'sentado-arriba')])
@@ -32,7 +32,7 @@ def grupos(que):
         for q in LUGARES:
             for l in LUGARES[q]:
                 if l[0] != LETRA[sec] or (APROBADOS is not None and f'{l}_{q}' not in APROBADOS): continue
-                b = f'{l}_{q}_'; x = [(b + 'sentado', 'ref', 'sentado', '', 0)] + [(b + n, 'fig', n, '', 0) for n in CLAVES[sec]] + [(b + f'{a}__{c}_{t}', 'paso', a, c, t) for a, c in PASOS[sec] for t in (25, 50, 75)] + [(b + n, 'tum', n, '', 0) for n in ('tumbado', 'tumbado-vientre')]
+                b = f'{l}_{q}_'; x = [(b + 'sentado', 'ref', 'sentado', '', 0)] + [(b + n, 'fig', n, '', 0) for n in CLAVES[sec]] + [(b + f'{a}__{c}_{t}', 'paso', a, c, t) for a, c in PASOS[sec] for t in (25, 50, 75)] + [(b + n, 'tum', n, '', 0) for n in ('tumbado', 'tumbado-vientre', *(['torsion-tumbado', 'torsion-tumbado~'] if sec == 'yoga' else []))]
                 x = [y for y in x if y[0] not in HECHAS]
                 if x: out.append((sec, q, l, x))
     return out

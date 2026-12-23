@@ -3,6 +3,7 @@
 # Uso: python figuras.py meditacion,mindfulness,yoga <trozo> <trozos> [filtro] [solo-referencias]   → sal/<sitio>_<profesor>_<postura>.webp y .json (articulaciones)
 import ctypes, gc, json, os, sys, time, cv2, numpy as np, torch, torch.nn.functional as F
 from PIL import Image
+import brazos
 from lista import LUGARES, POSE, grupos
 D = os.path.dirname(os.path.abspath(__file__)); T0 = time.time(); B = 'stabilityai/stable-diffusion-xl-base-1.0'; BF = torch.bfloat16
 torch.set_num_threads(int(os.environ.get('HILOS', os.cpu_count()))); _c = open('/proc/cpuinfo').read(); RAPIDO = ('amx_bf16' in _c or 'avx512_bf16' in _c) and not os.environ.get('LENTO')
@@ -20,6 +21,7 @@ def esq(n):
     """Esqueleto de una postura; con «~», el mismo hacia el otro lado."""
     if n in K or n[-1] != '~': return K[n]
     k = K[n[:-1]].copy(); k[:, 0] = 480 - k[:, 0]; return k[[0, 2, 1, 4, 3, 6, 5, 8, 7, 10, 9, 12, 11, 14, 13, 16, 15]]
+VISTE = json.load(open(f'{D}/vestidos.json')) if os.path.exists(f'{D}/vestidos.json') else {}         # la ropa que salió en la imagen elegida, dicha con palabras: así se repite también de pie y tumbado
 # ---------- esqueletos
 def adulto(k, q):
     """Proporciones de adulto: el muñeco del que salen tiene los hombros estrechos y la cabeza grande."""
@@ -30,11 +32,14 @@ def adulto(k, q):
     ok = k[:5, 2] > 0; b = (k[5, :2] + k[6, :2]) / 2
     if ok.any(): k[:5, :2] = b + (k[:5, :2] - b) * (.93 if h else .96); n = k[:5, :2][ok].mean(0); k[:5, :2] = n + (k[:5, :2] - n) * (.80 if h else .86)
     return k
-CENITAL = {'tumbado': (((66, 200), (84, 258)), 'arms on the floor beside the body, palms up'), 'tumbado-vientre': (((68, 200), (14, 238)), 'both hands on belly')}
+CENITAL = {'tumbado': (((66, 200), (84, 258)), 'arms on the floor beside the body, palms up'), 'tumbado-vientre': (((68, 200), (14, 238)), 'both hands on belly'),
+  'torsion-tumbado': (((67, 146), (126, 150)), 'supine spinal twist, both knees bent and dropped to one side, arms stretched out in a T')}
 def cenital(q, n):
     """Tumbado visto desde arriba: en el lienzo es una figura «de pie», que el pintor sabe hacer sin deformar."""
-    h = q in HOMBRES; e, c = (44, 19) if h else (36, 21); (cx, cy), (mx, my) = CENITAL[n][0]
-    return np.array([(x, y, 1.) for x, y in [(240, 96), (248, 89), (232, 89), (256, 94), (224, 94), (240 + e, 142), (240 - e, 142), (240 + cx, cy), (240 - cx, cy), (240 + mx, my), (240 - mx, my), (240 + c, 262), (240 - c, 262), (262, 345), (218, 345), (272, 418), (208, 418)]])
+    if n[-1] == '~': k = cenital(q, n[:-1]); k[:, 0] = 480 - k[:, 0]; return k[[0, 2, 1, 4, 3, 6, 5, 8, 7, 10, 9, 12, 11, 14, 13, 16, 15]]
+    h = q in HOMBRES; e, c = (44, 19) if h else (36, 21); (cx, cy), (mx, my) = CENITAL[n][0]; k = np.array([(x, y, 1.) for x, y in [(240, 96), (248, 89), (232, 89), (256, 94), (224, 94), (240 + e, 142), (240 - e, 142), (240 + cx, cy), (240 - cx, cy), (240 + mx, my), (240 - mx, my), (240 + c, 262), (240 - c, 262), (262, 345), (218, 345), (272, 418), (208, 418)]])
+    if n == 'torsion-tumbado': k[:, :2][[7, 8, 9, 10]] = [(240 + e + cx, cy), (240 - e - cx, cy), (240 + e + mx, my), (240 - e - mx, my)]; k[11:, :2] = [(250, 256), (232, 266), (338, 290), (326, 304), (312, 380), (298, 392)]; k[:5, 0] -= (9, 5, 7, 0, 3)     # mira al lado contrario
+    return k
 def medio(a, b, t):
     """Postura a medio camino: hombros y caderas en línea recta; brazos y piernas giran, así no encogen."""
     k = a * (1 - t) + b * t; k[:, 2] = np.minimum(a[:, 2], b[:, 2])
@@ -43,15 +48,15 @@ def medio(a, b, t):
             u, v = a[h, :2] - a[p, :2], b[h, :2] - b[p, :2]; l = np.hypot(*u) * (1 - t) + np.hypot(*v) * t; x, y = np.arctan2(u[1], u[0]), np.arctan2(v[1], v[0]); d = (y - x + np.pi) % (2 * np.pi) - np.pi
             k[h, :2] = k[p, :2] + l * np.array([np.cos(x + d * t), np.sin(x + d * t)])
     return k
-def mide(im, k):
-    """Error medio (en píxeles de 480) entre la postura pintada y la pedida."""
+def mide(im, k, frente=False):
+    """Error medio (en píxeles de 480) entre la postura pintada y la pedida. frente: si sale de espaldas (derecha e izquierda cambiadas), no vale."""
     import pose
     z = cv2.resize(im, (480, 480), interpolation=cv2.INTER_AREA); ok = k[:, 2] > 0; x0, y0 = k[ok, :2].min(0) - 25; x1, y1 = k[ok, :2].max(0) + 25; c = ((x0 + x1) / 2, (y0 + y1) / 2); mejor = (1e9, None)
     for a in (0, 90, -90, 180):
         M = cv2.getRotationMatrix2D(c, a, 1); M[:, 2] += 240 - np.array(c); g = cv2.warpAffine(z, M, (480, 480), borderMode=cv2.BORDER_REPLICATE); w, h = (x1 - x0, y1 - y0) if a in (0, 180) else (y1 - y0, x1 - x0)
         r = pose.pose(g, (240 - w / 2, 240 - h / 2, 240 + w / 2, 240 + h / 2)); I = cv2.invertAffineTransform(M); r[:, :2] = r[:, :2] @ I[:, :2].T + I[:, 2]; J = np.arange(5, 17)
         for jj in (J, np.array([6, 5, 8, 7, 10, 9, 12, 11, 14, 13, 16, 15])):
-            e = np.minimum(np.linalg.norm(r[jj, :2] - k[J, :2], axis=1), 60).mean()
+            e = np.minimum(np.linalg.norm(r[jj, :2] - k[J, :2], axis=1), 60).mean() + (40 if frente and jj[0] == 6 else 0)
             if e < mejor[0]: mejor = (float(e), r.tolist())
     return mejor
 # ---------- pintor
@@ -65,7 +70,7 @@ class Memoria:
     """Cada postura «mira» la imagen de referencia del profesor (la primera, sentado): misma cara, mismo pelo y misma ropa en toda la clase.
     Con zonas (gimnasio), la persona solo mira a la persona y el fondo solo al fondo: así la referencia no tira de los brazos ni aparece dos veces."""
     def __init__(self, unet, fuerza=1.):
-        self.modo, self.m, self.dos, self.paso, self.fuerza, self.zq, self.zm, self.zd, self.v = None, {}, {}, 0, fuerza, None, None, None, {}
+        self.modo, self.m, self.dos, self.paso, self.fuerza, self.zq, self.zm, self.zd, self.v, self.solo = None, {}, {}, 0, fuerza, None, None, None, {}, False; self.desde = 1    # desde: a partir de qué paso mira (los primeros deciden la postura); solo: la persona mira a la persona y el fondo, a nadie
         for n, a in unet.named_modules():
             if n.endswith('attn1'): a.set_processor(Atento(self, n))
         unet.register_forward_pre_hook(lambda *_: setattr(self, 'paso', self.paso + 1))
@@ -75,7 +80,7 @@ class Memoria:
         if (n, dos) not in self.v:
             l = int(round(n ** .5)); f = lambda z: torch.from_numpy(cv2.resize(z.astype(np.float32), (l, l), interpolation=cv2.INTER_AREA).ravel() > .5); q = f(self.zq); K = [f(self.zm)] + ([f(self.zd)] if dos else [])
             v = torch.zeros(n, n * (1 + len(K)), dtype=dt)
-            for i, r in enumerate(K): v[:, n * (i + 1):n * (i + 2)].masked_fill_(q[:, None] != r[None], -1e4)
+            for i, r in enumerate(K): v[:, n * (i + 1):n * (i + 2)].masked_fill_((q[:, None] != r[None]) | (~q[:, None] if self.solo else False), -1e4)
             self.v[n, dos] = v[None, None]
         return self.v[n, dos]
 def zona(k, lado=128):
@@ -91,7 +96,7 @@ class Atento:
         m = self.mem; c = h; dos = m.modo == 'mira2'
         if m.modo == 'guarda': m.m[m.paso, self.n] = h.clone()
         if m.modo == 'mira+guarda': m.dos[m.paso, self.n] = h.clone()
-        if m.modo.startswith('mira') and (m.paso, self.n) in m.m: c = torch.cat([h, m.m[m.paso, self.n], *([m.dos[m.paso, self.n]] if dos else [])], 1)
+        if m.modo.startswith('mira') and m.paso >= m.desde and (m.paso, self.n) in m.m: c = torch.cat([h, m.m[m.paso, self.n], *([m.dos[m.paso, self.n]] if dos else [])], 1)
         q, ke, v = attn.to_q(h), attn.to_k(c), attn.to_v(c); b, n = h.shape[0], attn.heads; f = lambda t: t.view(b, -1, n, t.shape[-1] // n).transpose(1, 2); ms = None
         if c is not h and m.zq is not None: ms = m.velo(h.shape[1], dos, q.dtype)
         elif c is not h and m.fuerza != 1: ms = torch.zeros(1, 1, 1, c.shape[1], dtype=q.dtype); ms[..., h.shape[1]:] = float(np.log(m.fuerza))
@@ -113,12 +118,29 @@ def carga(textos):
     if RAPIDO: vae.to(BF)
     else: ligera(u); ligera(vae); ligera(cn)
     gc.collect(); ctypes.CDLL('libc.so.6').malloc_trim(0); vae.enable_tiling(); vae.tile_sample_min_size, vae.tile_latent_min_size = 768, 96; p.set_progress_bar_config(disable=True); print('listo', RAPIDO, open('/proc/self/status').read().split('VmRSS:')[1].split('kB')[0].strip(), 'kB', round(time.time() - T0), 's', flush=True); return p, E
-def pide(q, n, sec, sitio): return f'3d animated feature film still, {CARA[q]}, wearing {ROPA[sec][q]}, barefoot, {POSE[n.rstrip("~")]}, yoga mat, {sitio}, cinematic light, detailed render'
-def pide_tumbado(q, n, sec, suelo): return f'3d animated feature film still, overhead view of a sleeping {CARA[q]}, closed eyelids, asleep, wearing {ROPA[sec][q]}, barefoot, lying on a yoga mat, {CENITAL[n][1]}, {suelo}'
+ABRE = {25: 'both arms opening low to the sides', 50: 'both arms stretched out horizontally to the sides', 75: 'both arms raised in a wide V'}
+def pide(q, n, sec, sitio, r=''): return f'3d animated feature film still, {CARA[q]}, wearing {r or ROPA[sec][q]}, barefoot, {POSE.get(n.rstrip("~"), n)}, yoga mat, {sitio}, cinematic light, detailed render'
+def pide_tumbado(q, n, sec, suelo, r=''): return f'3d animated feature film still, overhead view of a sleeping {CARA[q]}, closed eyelids, asleep, wearing {r or ROPA[sec][q]}, barefoot, lying on a yoga mat, {CENITAL[n.rstrip("~")][1]}, {suelo}'
+def ropa(im, k):
+    """Color de la camiseta y del pantalón (Lab): el pecho entero y los muslos."""
+    L = cv2.cvtColor(im.astype(np.float32) / 255, cv2.COLOR_RGB2LAB); e = 1024 / 480; k = np.asarray(k, float)[:, :2] * e; out = []
+    for z in ([k[5] * .8 + k[6] * .2, k[6] * .8 + k[5] * .2, k[12] * .75 + k[6] * .25, k[11] * .75 + k[5] * .25], None):
+        m = np.zeros(L.shape[:2], np.uint8)
+        if z is not None: cv2.fillConvexPoly(m, np.int32(z), 1)
+        else: [cv2.line(m, tuple(np.int32(k[a] * .75 + k[b] * .25)), tuple(np.int32(k[a] * .35 + k[b] * .65)), 1, 22) for a, b in ((11, 13), (12, 14))]
+        out.append(np.median(L[m > 0], 0))
+    return np.array(out)
+def distinta(a, b): d = (a - b) * (.35, 1, 1); return float(np.linalg.norm(d, axis=1).max())                                                  # cuánto cambia la ropa entre dos imágenes (la luz cuenta poco)
+def barriga(im, k):
+    """Cuánta piel asoma entre la camiseta y el pantalón (0-1): si el jersey ha salido corto, esa imagen no vale."""
+    l = cv2.cvtColor(im.astype(np.float32) / 255, cv2.COLOR_RGB2LAB); k = np.asarray(k, float)[:, :2] * 1024 / 480; S, H = k[5:7].mean(0), k[11:13].mean(0); e = H - S; L = np.hypot(*e); e = e / L; C = l[..., 1:] / (l[..., :1] + 10); y, x = np.mgrid[:1024, :1024].astype(np.float32); t = ((x - S[0]) * e[0] + (y - S[1]) * e[1]) / L; q = np.abs((x - S[0]) * e[1] - (y - S[1]) * e[0]) / L
+    m = lambda w: np.r_[np.median(l[w][:, 0]), np.median(C[w], 0)]; to = m((t > .2) & (t < .5) & (q < .2)); th = m(cv2.line(cv2.line(np.zeros((1024, 1024), np.uint8), tuple(np.int32(k[11] * .7 + k[13] * .3)), tuple(np.int32(k[11] * .3 + k[13] * .7)), 1, 24), tuple(np.int32(k[12] * .7 + k[14] * .3)), tuple(np.int32(k[12] * .3 + k[14] * .7)), 1, 24) > 0); ca = m(np.hypot(x - k[0][0], y - k[0][1]) < .09 * L)
+    d = lambda c: np.linalg.norm(C - c[1:], axis=2) + .004 * np.abs(l[..., 0] - c[0]); z = (t > .6) & (t < 1.08) & (q < .17) & (np.hypot(x - k[9][0], y - k[9][1]) > .42 * L) & (np.hypot(x - k[10][0], y - k[10][1]) > .42 * L)
+    return float(((d(ca) + .02 < np.minimum(d(to), d(th))) & z).sum() / max(z.sum(), 1))
 def tiempo(): return time.time() - T0 < float(os.environ.get('MINUTOS', 300)) * 60
 def texto(sec, q, l, x):
-    _, tipo, n, m, t = x
-    return pide_tumbado(q, n, sec, LUGARES[q][l][1]) if tipo == 'tum' else pide(q, m if t > 50 else n, sec, LUGARES[q][l][0])
+    _, tipo, n, m, t = x; r = '' if tipo == 'ref' else VISTE.get(f'{l}_{q}', '')
+    return pide_tumbado(q, n, sec, LUGARES[q][l][1], r) if tipo == 'tum' else pide(q, f'{"sitting cross-legged" if n == "sentado" else "standing upright"}, eyes closed, {ABRE[t]}' if tipo == 'paso' and m.endswith('arriba') else m if t > 50 else n, sec, LUGARES[q][l][0], r)
 def guarda(nom, r, e, k, kk, sem, t):
     Image.fromarray(r).save(f'sal/{nom}.webp', quality=94)
     json.dump(dict(err=round(e, 1), sem=sem, k=[[round(float(v), 1) for v in j] for j in kk], p=[[round(float(v), 1) for v in j] for j in k]), open(f'sal/{nom}.json', 'w'), separators=(',', ':')); print(nom, round(e, 1), sem, round(time.time() - t), 's', flush=True)
@@ -129,28 +151,24 @@ if __name__ == '__main__':
     import pose
     REF = lambda l, q: (f'{l}_{q}_sentado', 'ref', 'sentado', '', 0); TUM = lambda l, q: (f'{l}_{q}_tumbado', 'tum', 'tumbado', '', 0)
     p, E = carga([texto(s, q, l, x) for s, q, l, X in G for x in [REF(l, q), TUM(l, q), *([] if solo else X)]]); M = Memoria(p.unet)
-    def pinta(e, k, sem, guia, modo):
+    def pinta(e, k, sem, guia, modo, frente=False):
         M.pon(modo); sk = Image.fromarray(pose.dibuja(pose.op(k), 1024, 1024 / 480, um=.02))
-        r = np.array(p(**e, image=sk, width=1024, height=1024, num_inference_steps=4, guidance_scale=0., controlnet_conditioning_scale=guia, generator=torch.Generator().manual_seed(sem)).images[0]); return r, *mide(r, k)
+        r = np.array(p(**e, image=sk, width=1024, height=1024, num_inference_steps=4, guidance_scale=0., controlnet_conditioning_scale=guia, generator=torch.Generator().manual_seed(sem)).images[0]); return r, *mide(r, k, frente)
     for sec, q, l, X in G:
-        faltan = {x[0] for x in X}; sem = SEMILLA.get(f'{l}_{q}', 5)
-        for tanda, r0 in ((['ref', 'fig', 'paso'], REF(l, q)), (['tum'], TUM(l, q))):         # dos vistas, dos referencias: de frente y desde arriba
-            Y = [x for x in X if x[1] in tanda and x[0] != r0[0]]
-            if solo and tanda == ['tum'] or not (Y or r0[0] in faltan) or not tiempo(): continue
-            t = time.time(); M.m.clear(); alto = r0[1] == 'tum'; k = cenital(q, 'tumbado') if alto else adulto(esq('sentado'), q); mejor = (99,)
-            if solo:                                                                                                  # solo la primera imagen, con varias semillas para elegir a ojo
-                for s in map(int, os.environ.get('SEMILLAS', str(sem)).split(',')): t = time.time(); r, e, kk = pinta(E[texto(sec, q, l, r0)], k, s, .85, 'guarda'); guarda(f'{r0[0]}-{s}', r, e, k, kk, s, t)
-                continue
-            for s in ((sem, 11, 23, 42) if alto else (sem,)):                                                         # la de frente se eligió a ojo; la de arriba, la primera que clave la postura
-                r, e, kk = pinta(E[texto(sec, q, l, r0)], k, s, .8 if alto else .85, 'guarda')
-                if e < 9 or not alto: break
-            if r0[0] in faltan: guarda(r0[0], r, e, k, kk, s, t)
-            for x in ([] if solo else Y):
-                if not tiempo(): print('sin tiempo'); break
-                t = time.time(); nom, tipo, n, m, tanto = x; mejor = (1e9,)
-                k = cenital(q, n) if tipo == 'tum' else adulto(esq(n), q) if tipo == 'fig' else medio(adulto(esq(n), q), adulto(esq(m), q), tanto / 100)
-                for s2, guia in ((s, .85), (s, 1.), (11, .95), (23, 1.)):
-                    r, e, kk = pinta(E[texto(sec, q, l, x)], k, s2, guia, 'mira')
-                    if e < mejor[0]: mejor = (e, s2, r, kk)
-                    if e < (99 if tipo == 'paso' else 9): break
-                e, s2, r, kk = mejor; guarda(nom, r, e, k, kk, s2, t)
+        faltan = {x[0] for x in X}; sem = SEMILLA.get(f'{l}_{q}', 5); t = time.time(); r0 = REF(l, q); k0 = adulto(esq('sentado'), q)
+        if solo:                                                                                                      # solo la primera imagen, con varias semillas para elegir a ojo
+            for s in map(int, os.environ.get('SEMILLAS', str(sem)).split(',')): t = time.time(); r, e, kk = pinta(E[texto(sec, q, l, r0)], k0, s, .85, 'guarda'); guarda(f'{r0[0]}-{s}', r, e, k0, kk, s, t)
+            continue
+        if not X or not tiempo(): continue
+        M.m.clear(); M.dos.clear(); M.zq = None; r, e, kk = pinta(E[texto(sec, q, l, r0)], k0, sem, .85, 'guarda'); viste = ropa(r, kk)                    # la elegida a ojo: todas las demás la miran
+        if r0[0] in faltan: guarda(r0[0], r, e, k0, kk, sem, t)
+        for x in sorted((x for x in X if x[1] != 'ref'), key=lambda x: x[1] == 'tum'):
+            if not tiempo(): print('sin tiempo'); break
+            t = time.time(); nom, tipo, n, m, tanto = x; mejor = (1e9,); alto = tipo == 'tum'; frente = alto or n.startswith('sentado') or n == 'montana'
+            k = cenital(q, n) if alto else brazos.coloca(adulto(esq(n), q) if tipo == 'fig' else medio(adulto(esq(n), q), adulto(esq(m), q), tanto / 100), nom)
+            M.solo = alto; M.desde = int(os.environ.get('DESDE', 3)) if alto else 1; M.v = {}; M.zq, M.zm = (zona(k), zona(k0)) if alto else (None, None)                           # desde arriba el sitio es otro: solo se copia a la persona
+            for s2, guia in ((sem, .85), (11, .95), (23, 1.), (42, .9), (7, .95)):
+                r, e, kk = pinta(E[texto(sec, q, l, x)], k, s2, guia, 'mira', frente); ve = alto or n in ('montana', 'brazos-arriba'); d = distinta(viste, ropa(r, kk)) if ve else 0.; ba = barriga(r, kk) if ve and not (q == 'wei' and sec == 'meditacion') else 0.; nota = e + max(0, d - 15) * .15 + max(0, ba - .05) * 40; print('  ', nom, s2, round(e, 1), 'ropa', round(d, 1), 'barriga', round(ba, 2), flush=True)
+                if nota < mejor[0]: mejor = (nota, e, s2, r, kk)
+                if e < 9 and d < 30 and ba < .1: break                                                               # el color exacto lo iguala después viste.py
+            _, e, s2, r, kk = mejor; guarda(nom, r, e, k, kk, s2, t)

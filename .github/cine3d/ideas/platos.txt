@@ -32,7 +32,7 @@ fresh mixed salad, generous portion, with potatoes, beef, tomato, served on a wh
 ## plato-batido-yogur
 smoothie in a glass, with greek yogurt, milk, banana, in a tall clear glass, on a wooden table by a window
 ## plato-hummus-crudites
-carrot with hummus, with carrot, hummus, whole wheat bread, served on a white ceramic plate, on a wooden table by a window
+a bowl of creamy beige hummus with olive oil surrounded by carrot sticks and toasted bread, on a wooden table by a window
 ## plato-alubias-espinacas
 spanish white bean stew, many cooked white beans in a reddish broth, with white beans, spinach, tomato, served on a white ceramic plate, on a wooden table by a window
 ## plato-arroz-verduras
@@ -620,7 +620,7 @@ canarian papas arrugadas: many small whole wrinkled potatoes with salt crust, a 
 ## plato-calamares-encebollados-con-arroz
 with caramelized onion squid with onion, with squid, onion, white rice, served on a white ceramic plate, on a wooden table by a window
 ## plato-conejo-al-ajillo-con-ensalada
-with garlic fresh mixed salad, generous portion, with rabbit, tomato, lettuce, served on a white ceramic plate, on a wooden table by a window
+browned garlic meat stew pieces next to a fresh mixed salad with tomato and lettuce, served on a white ceramic plate, on a wooden table by a window
 ## plato-potaje-de-garbanzos-con-bacalao-y-espinacas
 spanish chickpea stew, many chickpeas in broth, with chickpeas, spinach, cod fillet, served in a full ceramic bowl, on a wooden table by a window
 ## plato-coliflor-gratinada-con-jamon
@@ -986,7 +986,7 @@ quesadilla cut in triangles with melted cheese and mushrooms, with prawns, wheat
 ## plato-quesadilla-de-atun
 quesadilla cut in triangles with melted cheese and mushrooms, with tuna, wheat tortilla wrap, tomato, on a wooden board, on a wooden table by a window
 ## plato-berenjena-rellena-de-atun-y-tomate
-stuffed eggplant with tuna, with eggplant, tuna, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+two halved roasted eggplants filled with tuna and tomato, golden on top, served on a white ceramic plate, on a wooden table by a window
 ## plato-berenjena-rellena-de-ternera-y-cebolla
 stuffed eggplant with beef, with eggplant, beef, tomato, onion, served on a white ceramic plate, on a wooden table by a window
 ## plato-berenjena-rellena-de-arroz-y-queso
@@ -1040,7 +1040,7 @@ stuffed pumpkin with tuna, with pumpkin, tuna, tomato, onion, served on a white 
 ## plato-calabaza-rellena-de-ternera-y-cebolla
 stuffed pumpkin with beef, with pumpkin, beef, tomato, onion, served on a white ceramic plate, on a wooden table by a window
 ## plato-calabaza-rellena-de-arroz-y-queso
-stuffed pumpkin with white rice, with pumpkin, white rice, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+a halved roasted pumpkin filled with rice, tomato and melted cheese, served on a white ceramic plate, on a wooden table by a window
 ## plato-calabaza-rellena-de-quinoa-y-garbanzos
 stuffed pumpkin with quinoa, with pumpkin, quinoa, chickpeas, tomato, served on a white ceramic plate, on a wooden table by a window
 ## plato-calabaza-rellena-de-tofu-y-espinacas
@@ -1120,17 +1120,17 @@ oven roasted fresh tuna steak with sweet potato, with fresh tuna steak, sweet po
 ## plato-shakshuka-ligera
 shakshuka: eggs poached in red tomato and pepper sauce in a pan, bread beside, with tomato, egg, bell pepper, served on a white ceramic plate, on a wooden table by a window
 ## plato-huevos-al-plato-con-espinacas
-egg with spinach, with egg, spinach, fresh cheese, served on a white ceramic plate, on a wooden table by a window
+two baked eggs over cooked spinach with melted cheese in a clay dish, on a wooden table by a window
 ## plato-huevos-poche-con-aguacate
 egg with avocado, with egg, avocado, whole wheat bread, tomato, served on a white ceramic plate, on a wooden table by a window
 ## plato-frittata-de-verduras
-egg with zucchini, with egg, zucchini, mushrooms, onion, served on a white ceramic plate, on a wooden table by a window
+a round thick egg frittata with zucchini and mushrooms, one slice cut, served on a white ceramic plate, on a wooden table by a window
 ## plato-omelette-de-champinones-y-queso
 egg with mushrooms, with egg, mushrooms, mozzarella, served on a white ceramic plate, on a wooden table by a window
 ## plato-huevos-cocidos-rellenos-de-atun
 stuffed spanish chickpea stew, many chickpeas in broth, with egg, tuna, tomato, served in a full ceramic bowl, on a wooden table by a window
 ## plato-huevos-a-la-mexicana
-egg with tomato, with egg, tomato, bell pepper, spring onion, served on a white ceramic plate, on a wooden table by a window
+scrambled eggs with diced tomato, green pepper and spring onion, served on a white ceramic plate, on a wooden table by a window
 ## plato-tortilla-de-patatas-ligera-al-horno
 oven roasted spanish potato omelette, thick round golden tortilla, one slice cut, with egg, potatoes, onion, served on a white ceramic plate, on a wooden table by a window
 ## plato-revuelto-de-gambas-y-ajetes
@@ -1450,7 +1450,7 @@ puff pastry with milk chocolate, with puff pastry, milk chocolate, egg, served o
 ## plato-crepes-con-crema-de-cacao
 smooth creamy vegetable puree soup, filling the bowl, with milk, egg, chocolate hazelnut spread, on a small dessert plate, on a wooden table by a window
 ## plato-churros-con-chocolate
-milk with milk chocolate, with milk, milk chocolate, on a small dessert plate, on a wooden table by a window
+a plate of golden churros with sugar next to a cup of thick hot chocolate, on a wooden table by a window
 ## plato-copa-de-helado-con-galleta-y-sirope
 ice cream scoops, with vanilla ice cream, biscuits, chocolate syrup, in a cup, on a wooden table by a window
 ## plato-banana-split
@@ -1466,7 +1466,7 @@ spanish natillas vanilla custard in a cup with cinnamon and a biscuit, with milk
 ## plato-pastel-de-manzana
 apple with puff pastry, with apple, puff pastry, butter, on a small dessert plate, on a wooden table by a window
 ## plato-crema-catalana
-milk with egg, with milk, egg, served in a full ceramic bowl, on a wooden table by a window
+a shallow clay dish of yellow custard with a shiny caramelized sugar crust and a small spoon, on a wooden table by a window
 ## plato-profiteroles-con-chocolate
 whipped cream with egg, with whipped cream, egg, butter, chocolate syrup, served on a white ceramic plate, on a wooden table by a window
 ## plato-cheesecake-de-fresa-en-vaso
@@ -1484,7 +1484,7 @@ spanish rice pudding, bowl full of creamy rice pudding with visible rice grains,
 ## plato-bizcocho-de-yogur
 sponge cake, with yogurt, egg, on a small dessert plate, on a wooden table by a window
 ## plato-pan-de-platano
-banana with egg, with banana, egg, butter, served on a white ceramic plate, on a wooden table by a window
+a sliced loaf of banana bread on a wooden board with a banana beside it, on a wooden table by a window
 ## plato-cupcake-de-vainilla
 egg with butter, with egg, butter, whipped cream, served on a white ceramic plate, on a wooden table by a window
 ## plato-milhojas-de-crema
@@ -1742,7 +1742,7 @@ yogurt, with strawberries, yogurt, served in a full ceramic bowl, on a wooden ta
 ## plato-pollo-al-ajillo-con-patatas-panaderas
 with garlic potatoes with chicken thigh, with potatoes, chicken thigh, onion, garlic, served on a white ceramic plate, on a wooden table by a window
 ## plato-conejo-al-horno-con-hierbas
-oven roasted rabbit with potatoes, with rabbit, potatoes, tomato, onion, served on a white ceramic plate, on a wooden table by a window
+roasted meat pieces with golden potatoes, tomato, onion and rosemary, served on a white ceramic plate, on a wooden table by a window
 ## plato-mejillones-a-la-marinera
 mussels with tomato, with mussels, tomato, onion, white bread, served on a white ceramic plate, on a wooden table by a window
 ## plato-calamares-en-su-tinta-con-arroz

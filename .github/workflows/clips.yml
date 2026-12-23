@@ -1,5 +1,5 @@
 name: Movimiento de los profesores
-# Pone en movimiento las posturas pintadas de la rama «profes» (respiración, pasos de una postura a otra, llamas, hojas y agua) y deja los vídeos en la rama «clips».
+# Pone en movimiento las posturas pintadas ya revisadas de la rama «profes-final» (respiración, pasos de una postura a otra, llamas, hojas y agua) y deja los vídeos en la rama «clips».
 on:
   workflow_dispatch:
     inputs:
@@ -21,7 +21,7 @@ jobs:
         with: { python-version: '3.12' }
       - run: pip install -q numpy opencv-python-headless onnxruntime huggingface_hub pillow; which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
       - run: |
-          git fetch -q --depth 1 origin profes; mkdir -p pintadas; git archive FETCH_HEAD | tar x -C pintadas; ls pintadas | wc -l
+          git fetch -q --depth 1 origin profes-final; mkdir -p pintadas; git archive FETCH_HEAD | tar x -C pintadas; ls pintadas | wc -l
           touch clips-hechos.txt; git fetch -q --depth 1 --filter=blob:none origin clips && git ls-tree -r --name-only FETCH_HEAD | sed 's/\.mp4$//' > clips-hechos.txt; wc -l clips-hechos.txt
       - run: |
           mkdir -p sal; (while sleep 1500; do bash .github/cine3d/sube.sh sal "$U" clips || true; done) &

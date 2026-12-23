@@ -1,7 +1,7 @@
 ## cuestionarios
 a little weather station planted in a garden with sun, wind and rain dials
 an arrow of wood pointing to a valley, and a hand moving it a little each season
-a hand passing a folded paper to a listening doctor over a wooden table
+a folded paper resting on a warm wooden desk next to two cups of tea and two empty armchairs by a window
 a cabinet of precision instruments from all over the world, each with a tiny flag
 a mountain hut guest book and a guide pointing at the clouds
 ## cuestionario-phq9
@@ -16,7 +16,7 @@ a boat asking for a pilot at the mouth of a port even with calm water
 ## cuestionario-gad7
 seven sparrows restless on a wire before the storm
 a wristwatch with the numbers replaced by butterflies, two minutes in gold
-a guitar string vibrating next to a cup of water with rings
+a glass of water with trembling rings on a wooden table by a rainy window
 a fishing net with the right mesh catching a silver fish
 a stethoscope laid next to a very incomplete puzzle
 a jacket label with nothing on it and a finger removing the pin
@@ -166,7 +166,7 @@ a paper bed drawn by a child, soft but not to sleep on
 a climber collapsed on a giant loaf of soft bread
 a brain in slippers on a park bench for two minutes
 a candle that has lit many others and is being protected by a hand
-an artist without color drinking from a field of poppies
+a paint palette and brushes lying in a colorful field of poppies at sunrise
 a noisy city being covered with a big glass cake dome
 a backpack full of unsaid things opened by a river
 twelve pillows stacked as in the tale of the princess
@@ -193,7 +193,7 @@ a tree giving away all its shade and its fruit until bare, a hand watering it
 a carpet with a big lump under it and a tea table on top
 a cheese cut exactly in half by two serious mice
 ten chess pieces resting outside the board
-a tailor's mannequin trying to wear two hats
+a wooden hat stand full of many different colorful hats in a sunny hallway
 a paper boat of peace set on a puddle between two boots
 ## test-fortalezas
 six medallions buried in a vegetable garden, soil on them
@@ -210,7 +210,7 @@ one single pearl held against the light
 ## test-voz-interior
 a theatre prompter box inside a chest with a small light
 a parrot with a professor's gown reading from a comic book
-a megaphone being covered with a wool hat
+a megaphone wrapped in a soft red wool scarf on a wooden shelf
 a man in a suit getting off a giant hamster wheel with a relieved smile, garden behind
 a grandmother's voice as a warm scarf around the neck
 a tiny cheerleading squad on a shoulder

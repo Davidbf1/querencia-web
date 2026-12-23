@@ -1,7 +1,7 @@
 # Pone manos humanas de verdad (mano3d.py) en las imágenes de los profesores: borra la que inventó el pintor, continúa la ropa o el fondo por debajo
 # y coloca la nueva en la muñeca, con el gesto medido en vídeos reales y el tono y la luz de la piel de esa misma persona.
 # Uso: python coloca.py <entrada> <salida> [imagen|grupo,…]   (LAMA=<lama.onnx>)
-import re, sys, os, json, glob, numpy as np, cv2, mano3d as M
+import re, sys, os, json, glob, numpy as np, cv2, mano3d as M, brazos
 u = M.u; SS = 5
 # Dedo → (cuánto se arrima al corazón 0-1, nudillo, media, punta); pulgar → (opone, junta, nudillo, punta). En grados.
 GESTO = {
@@ -27,8 +27,10 @@ def postura(n):
     n = n.split('_', 2)[2] if n.count('_') >= 2 else n
     if '__' in n: a, r = n.split('__'); b, t = r.rsplit('_', 1); w = [(cual(a), 1 - int(t) / 100), (cual(b), int(t) / 100)]
     else: w = [(cual(n), 1.)]
-    if re.search('(pecho|rezo)_50$', n): w = [('vientre', 1.)]                  # a media subida, una mano sobre la otra
-    if re.search('(pecho|rezo)_75$', n): w = [(cual(b), 1.)]                     # al llegar arriba las palmas ya están juntas: nunca en «V»
+    if brazos.cual(n):                                                              # al subir las manos: el brazo articulado dice hacia dónde van el antebrazo y los dedos
+        a, d, o, _ = brazos.mano(n); p, t = brazos.cual(n); j = p == 'rezo' and t >= 75
+        if p == 'arriba': return dict(d=d, o=np.array(o, float), rel=0., c=0., s=0., f=0., g=dict(GESTO['abierta']), a=a)
+        return dict(d=d, o=o, rel=0., c=float(j), s=.35 if j else .5, f=0. if j else 1., g=dict(GESTO['juntas' if j else 'cruzada']), a=a)
     q = {c: sum(np.asarray({**P0, **POSE[p]}[c], float) * x for p, x in w) for c in ('d', 'o', 'rel', 'c', 's', 'f')}; q['g'] = {f: tuple(sum(np.asarray(GESTO[POSE[p]['g']][f], float) * x for p, x in w)) for f in ('2', '3', '4', '5', 'pulgar')}
     q['f'] = 1. if any(POSE[p].get('f') for p, x in w if x > .2) else 0.; return q
 suave = lambda x, a, b: (lambda t: t * t * (3 - 2 * t))(np.clip((x - a) / (b - a), 0, 1))
@@ -93,14 +95,14 @@ class Colocador:
             eje.append(a); cen = mu[i] + a * .5 * L; zona = np.maximum(zona, (np.hypot(xx - cen[0], yy - cen[1]) < .85 * L) * 1.)
         c = (mu[0] + mu[1]) / 2
         if q['c'] > .3:
-            w = pi * (np.abs(xx - c[0]) < .3 * L) * (yy < c[1]) * (yy > c[1] - .7 * L); c = np.array([(w * xx).sum() / max(w.sum(), 1), c[1]]) if w.sum() > 80 else c; zc = (np.abs(xx - c[0]) < (.17 + .52 * np.clip((yy - c[1]) / L + 1.4, 0, 1.4) / 1.4) * L + (yy > c[1] - .3 * L) * .4 * L) & (yy < c[1] + (.36 + .5 * (np.abs(xx - c[0]) < .45 * L) * (q['c'] > .5)) * L) & (yy > c[1] - 1.42 * L); zona = zona * (1 - (q['c'] > .5)) if q['c'] > .5 else zona; zona = np.maximum(zona, zc * 1.)
+            w = pi * (np.abs(xx - c[0]) < .3 * L) * (yy < c[1]) * (yy > c[1] - .7 * L); c = np.array([(w * xx).sum() / max(w.sum(), 1), c[1]]) if w.sum() > 80 else c; zc = (np.abs(xx - c[0]) < (.17 + .52 * np.clip((yy - c[1]) / L + 1.4, 0, 1.4) / 1.4) * L + (yy > c[1] - .3 * L) * .4 * L) & (yy < c[1] + (.36 + .5 * (np.abs(xx - c[0]) < .45 * L) * (q['c'] > .5)) * L) & (yy > c[1] - 1.42 * L); zona = zona * (1 - (q['c'] > .5)) if q['c'] > .5 else zona; zona = np.maximum(zona, zc * 1.); zona = zona * (1 - (yy < k[0][1] + .50 * ((k[5][1] + k[6][1]) / 2 - k[0][1])))      # de la barbilla para arriba no se toca nada
             if q['c'] > .5:                                              # el antebrazo sale del centro del puño de la manga
                 for i in (0, 1):
                     e = (1, -1)[i]; w = pi * zona * (yy > c[1] - .3 * L) * ((c[0] - xx) * e > .2 * L); w = w * (w > .5)
                     if w.sum() > 40: le = (c[0] - xx) * e; m2 = w * (le > np.percentile(le[w > .5], 75)); pu = np.array([(m2 * xx).sum(), (m2 * yy).sum()]) / m2.sum(); mu[i] = np.array([c[0] - e * .13 * L, c[1]]); co[i] = mu[i] + u(pu - mu[i]) * L; eje[i] = u(mu[i] - co[i])
         V = []
         for i in (0, 1):
-            e = (1, -1)[i]; b2 = u(mu[i] - co[i]) * (e, -1); b = np.array([*b2, .25 + .2 * q['c']]); d = q['d'] * (1 - q['rel']) + np.array([*b2, q['d'][2]]) * q['rel']; g = {f: ((v[0] * s.ab[f], *v[1:]) if f in s.ab else v) for f, v in q['g'].items()}
+            e = (1, -1)[i]; b2 = u(mu[i] - co[i]) * (e, -1); b = np.array([*b2, .25 + .2 * q['c']]) if 'a' not in q else np.array([*b2 * np.hypot(*q['a'][:2]), q['a'][2]]); d = q['d'] * (1 - q['rel']) + np.array([*b2, q['d'][2]]) * q['rel']; g = {f: ((v[0] * s.ab[f], *v[1:]) if f in s.ab else v) for f, v in q['g'].items()}
             v = s.m.pon(g, d, q['o'], b); ax = np.where(v @ u(b) < 0, v @ u(b), 0) + np.where(s.m.pesos[:, s.m.i['wrist'] + 0:].sum(1) > .5, .0, 0); h = (s.m.pesos[:, s.m.i['lowerarm01']] + s.m.pesos[:, s.m.i['lowerarm02']]); V.append((v * (e, 1, 1), np.where(h > .5, v @ u(b), np.maximum(v @ u(b), 0)), e))
         if q['c'] > 0:                                                       # palmas juntas: se tocan, no se atraviesan
             for i in (0, 1): v, _, e = V[i]; tope = np.percentile((v[:, 0] * e)[s.pulgar < .2], 99.7) * L; mu[i] = mu[i] * (1 - q['c']) + np.array([c[0] - e * tope, c[1] - .03 * L]) * q['c']
@@ -178,7 +180,7 @@ class Colocador:
         a = a * (1 - tela * (1 - du))
         axr = red(np.where(on, ax, 0) * 1.) / np.maximum(red(on * 1.), 1e-3); djr = red(np.where(on, dj, 0) * 1.) / np.maximum(red(on * 1.), 1e-3); lc = cv2.cvtColor(np.clip(c3 / 255, 0, 1).astype(np.float32), cv2.COLOR_RGB2LAB)
         for i in (0, 1):                                                         # en la muñeca, el tono nuevo nace del que ya tenía el antebrazo
-            m1 = (np.hypot(X - mu[i][0], Y - mu[i][1]) < .75 * L) & (np.hypot(X - mu[i][0], Y - mu[i][1]) < np.hypot(X - mu[1 - i][0], Y - mu[1 - i][1])); w1 = m1 & (red(on * 1.) > .9) & (axr < -.2) & (axr > -.42) & ((pi[s2] > .4) | desnudo[i])
+            m1 = (np.hypot(X - mu[i][0], Y - mu[i][1]) < (.95 if np.linalg.norm(mu[0] - mu[1]) < 1.7 * L else .75) * L) & (red((I == i) * 1.) >= red((I == 1 - i) * 1.)); w1 = m1 & (red(on * 1.) > .9) & (axr < -.2) & (axr > -.42) & ((pi[s2] > .4) | desnudo[i])
             if D[i]:
                 S = (X - mu[i][0]) * eje[i][0] + (Y - mu[i][1]) * eje[i][1]; w1 = m1 & (red(on * 1.) > .9) & (djr > -.09) & (djr < .05) & (S > D[i]['j0'] + .01 * L) & ((pi[s2] > .3) | (S > D[i]['j0'] + .05 * L))
                 if w1.sum() > 12: dt = np.clip(np.median(lab[s2][w1], 0) - np.median(lc[w1], 0), (-16, -8, -9), (16, 8, 9)); lc = lc + (dt * (1 - suave(djr, .0, .7))[..., None] * m1[..., None]).astype(np.float32)
@@ -186,9 +188,10 @@ class Colocador:
                 if ho > .06 * L:                                                 # la luz que recorre el antebrazo de lado a lado sigue por la muñeca y se apaga hacia los nudillos
                     p2 = np.array([-eje[i][1], eje[i][0]]); Q = (X - mu[i][0]) * p2[0] + (Y - mu[i][1]) * p2[1]; qn = np.clip(Q / (D[i]['w'] / 2 + np.clip(S - sj, 0, None) * .45), -.9, .9) * D[i]['w'] / 2; lb = cv2.cvtColor((base / 255).astype(np.float32), cv2.COLOR_RGB2LAB)
                     fi_ = np.mean([cv2.remap(lb, (mu[i][0] - x0 + eje[i][0] * t + p2[0] * qn).astype(np.float32), (mu[i][1] - y0 + eje[i][1] * t + p2[1] * qn).astype(np.float32), cv2.INTER_LINEAR) for t in np.linspace(sj - min(.14 * L, ho - .02 * L), sj - .01 * L, 6)], 0); ma = (red(on * 1.) > .5).astype(np.float32) * m1; bl = cv2.GaussianBlur(lc * ma[..., None], (0, 0), .07 * L) / np.maximum(cv2.GaussianBlur(ma, (0, 0), .07 * L), .05)[..., None]
-                    lc = lc + (np.clip(fi_ - bl, (-22, -9, -10), (22, 9, 10)) * ((1 - suave(djr, .02, .62)) * ma)[..., None]).astype(np.float32)
+                    lc = lc + (np.clip(fi_ - bl, (-22, -9, -10), (22, 9, 10)) * ((1 - suave(djr, .02, .62)) * ma * (suave(cv2.GaussianBlur(ma, (0, 0), .06 * L), .45, .8) if q['f'] and i else 1.))[..., None]).astype(np.float32)      # de la mano de detrás solo asoma un poco: ahí no hay luz que seguir
                 continue
             if q['c'] < .5 and w1.sum() > .01 * L * L: dt = np.clip(np.median(lab[s2][w1], 0) - np.median(lc[w1], 0), (-24, -12, -12), (24, 12, 12)); lc = lc + (dt * (1 - suave(axr, -.3, .28))[..., None] * m1[..., None]).astype(np.float32)
+        if q['f']: de = red((I == 1) * 1.); lc[..., 0] = np.maximum(lc[..., 0] - 26 * de * suave(cv2.GaussianBlur(red((I == 0) * 1.), (0, 0), .05 * L), .08, .7), 2)      # la mano de delante le da sombra a la de detrás
         c3 = np.clip(cv2.cvtColor(lc.astype(np.float32), cv2.COLOR_LAB2RGB), 0, 1) * 255
         so = cv2.GaussianBlur(np.roll(a, int(.05 * L), 0), (0, 0), .07 * L) * q['s'] + cv2.GaussianBlur(a, (0, 0), .025 * L) * q['s'] * .6; so = np.clip(so, 0, .75) * (1 - queda) * (1 - (np.maximum(ant, 0) > .5) * (pz > .3)) * suave(cv2.GaussianBlur((borra > 0).astype(np.float32), (0, 0), .2 * L), .02, .3); r = base * (1 - so[..., None]) * (1 - a[..., None]) + c3 * a[..., None]; out = im.astype(np.float32).copy(); out[s2] = r; out = np.clip(out, 0, 255).astype(np.uint8)
         return (out, dict(x0=x0, y0=y0, R=R, borra=borra, base=base)) if mira else out

@@ -44,6 +44,7 @@ jobs:
           pip install -q numpy scipy numba scikit-image opencv-python-headless onnxruntime pillow huggingface_hub
           mkdir -p entra manos final; git fetch -q --depth 1 origin profes; git archive FETCH_HEAD | tar x -C entra --wildcards "${G}_*"; ls entra | wc -l
           echo "LAMA=$(python -c 'from huggingface_hub import hf_hub_download as d; d("onnx-community/BiRefNet_lite-ONNX","onnx/model.onnx"); print(d("Carve/LaMa-ONNX","lama_fp32.onnx"))' | tail -1)" >> "$GITHUB_ENV"
+          HILOS=4 python .github/profes/viste.py entra entra "$G"                   # de pie y tumbado, con la misma ropa que sentado
           (cd .github/profes && python -c 'import calzado; calzado.Calzado()')        # deja hecho el pie antes de repartir
       - run: |
           ls entra/*.webp | xargs -n1 basename | sed 's/\.webp$//' | shuf --random-source=<(yes) | HILOS=1 OMP_NUM_THREADS=1 SIGUE=1 xargs -P 4 -n 8 sh -c 'python .github/profes/coloca.py entra manos "$(echo "$@" | tr " " ,)"' _
