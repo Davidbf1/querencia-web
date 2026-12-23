@@ -1,0 +1,80 @@
+[
+{
+"n": "kofi-m1-cfg5",
+"ini": "m1_kofi_sentado.webp",
+"fin": "m1_kofi_medio.webp",
+"orden": "vientre",
+"recorte": "254,392,512",
+"tam": 480,
+"cuadros": 33,
+"pasos": 20,
+"guia": 5,
+"semilla": 1,
+"shift": 3
+},
+{
+"n": "kofi-m2-cfg5",
+"ini": "m1_kofi_medio.webp",
+"fin": "m1_kofi_rezo.webp",
+"orden": "rezo",
+"recorte": "254,392,512",
+"tam": 480,
+"cuadros": 33,
+"pasos": 20,
+"guia": 5,
+"semilla": 1,
+"shift": 3
+},
+{
+"n": "kofi-m1-cfg3",
+"ini": "m1_kofi_sentado.webp",
+"fin": "m1_kofi_medio.webp",
+"orden": "vientre",
+"recorte": "254,392,512",
+"tam": 480,
+"cuadros": 33,
+"pasos": 20,
+"guia": 3,
+"semilla": 1,
+"shift": 3
+},
+{
+"n": "kofi-m2-cfg3",
+"ini": "m1_kofi_medio.webp",
+"fin": "m1_kofi_rezo.webp",
+"orden": "rezo",
+"recorte": "254,392,512",
+"tam": 480,
+"cuadros": 33,
+"pasos": 20,
+"guia": 3,
+"semilla": 1,
+"shift": 3
+},
+{
+"n": "kofi-m1-g1",
+"ini": "m1_kofi_sentado.webp",
+"fin": "m1_kofi_medio.webp",
+"orden": "vientre",
+"recorte": "254,392,512",
+"tam": 480,
+"cuadros": 33,
+"pasos": 12,
+"guia": 1,
+"semilla": 1,
+"shift": 3
+},
+{
+"n": "kofi-m2-g1",
+"ini": "m1_kofi_medio.webp",
+"fin": "m1_kofi_rezo.webp",
+"orden": "rezo",
+"recorte": "254,392,512",
+"tam": 480,
+"cuadros": 33,
+"pasos": 12,
+"guia": 1,
+"semilla": 1,
+"shift": 3
+}
+]
