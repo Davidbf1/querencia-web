@@ -19,7 +19,7 @@ if __name__ == '__main__':
     L = [(q, l, [e for e in v if not solo or e in solo]) for q, l, v in trozos(300 if solo else 10)]; L = [x for x in L if x[2]][int(sys.argv[1])::int(sys.argv[2])]; print(len(L), 'tandas,', sum(len(x[2]) for x in L), 'ejercicios', flush=True)
     if not L: sys.exit()
     h = set(open('hechas.txt').read().split()) if os.path.exists('hechas.txt') else set(); REF = 'standing upright, arms at sides, looking at the viewer'
-    p, E = F.carga([x for q, l, v in L for x in [vacio(q, l), *(pide(q, l, y) for y in [REF, *(gym.texto(e, t) for e in v for t in (0, 100))])]]); M = F.Memoria(p.unet); DT = next(p.vae.parameters()).dtype
+    p, E = F.carga([x for q, l, v in L for x in [vacio(q, l), *(pide(q, l, y) for y in ([] if os.environ.get('VACIOS') else [REF, *(gym.texto(e, t) for e in v for t in (0, 100))]))]]); M = F.Memoria(p.unet); DT = next(p.vae.parameters()).dtype
     def lat(im):
         with torch.no_grad(): return (p.vae.encode(torch.from_numpy(im.astype(np.float32) / 127.5 - 1).permute(2, 0, 1)[None].to(DT)).latent_dist.mode() * p.vae.config.scaling_factor).float()
     def pinta(e, k, sem, guia, modo, base=None, z=None):

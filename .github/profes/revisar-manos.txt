@@ -1,0 +1,29 @@
+# Manos (y pies) marcados en rojo por David el 23-dic: no se publican hasta repintarlos y revisarlos ampliados. imagen: qué (izq/der = lado de la imagen)
+m1_awa_sentado-cuello-der: izq der
+m1_awa_sentado-cuello-izq: izq der
+m1_awa_sentado-rodillas: izq der
+m1_awa_sentado-vientre: juntas
+m1_awa_sentado: juntas
+m1_freya_sentado-cuello-der: izq
+m1_freya_sentado: pies
+m1_wei_sentado-arriba: izq der
+m1_wei_sentado-cuello-der: izq der
+m1_lia_sentado-cuello-der: izq
+m1_lia_sentado-cuello-izq: der
+m1_lia_sentado-rodillas: izq der
+m1_lia_sentado-vientre: juntas
+m1_lia_sentado: juntas
+m1_lia_tumbado: izq der
+m2_awa_montana: izq der
+m2_awa_sentado-cuello-der: izq der
+m2_awa_sentado-cuello-izq: izq der
+m2_awa_sentado-rodillas: izq
+m2_awa_sentado-vientre: juntas
+m2_awa_tumbado: izq
+m2_kofi_montana: der
+m2_kofi_sentado-arriba: izq der
+m2_kofi_sentado-cuello-der: izq
+m2_kofi_sentado-cuello-izq: izq der
+m2_kofi_sentado-rodillas: der
+m2_kofi_sentado-vientre: juntas
+m2_kofi_tumbado-vientre: juntas

@@ -53,6 +53,12 @@ def en_banco(o, sube=42):
 for _n in ('press-banca', 'press-mancuernas', 'aperturas', 'pullover', 'press-frances'): G[_n + '-banco'] = [en_banco(o) for o in G[_n]]
 def sube(o, a, piernas=True): f = lambda q: (q[0], q[1] - a); return {**o, 'cabeza': f(o['cabeza']), 'cuello': f(o['cuello']), 'cadera': f(o['cadera']), 'brazos': [[f(x) for x in r] for r in o['brazos']], 'piernas': [[f(x) for x in r] for r in o['piernas']] if piernas else [[[o['cadera'][0] + 37, o['cadera'][1] - a + 1], [o['cadera'][0] + 41, 185]]]}
 G['elev-piernas-banco'] = [sube(o, 42) for o in G['elev-piernas']]; G['curl-fem'] = [sube(o, 40) for o in G['curl-fem']]; G['press-inclinado'] = [sube(o, 32, False) for o in G['press-inclinado']]
+# el cajón mide 40 cm: el pie que sube va encima desde el principio y al final los dos
+G['step-up'] = [p((99, 38), (95, 57), (90, 109), [[[96, 83], [101, 107]]], [[[126, 113], [122, 148]], [[92, 147], [86, 185]]]), p((120, 1), (118, 20), (118, 72), [[[117, 46], [122, 70]]], [[[121, 110], [121, 148]], [[125, 110], [125, 148]]])]
+# remo con toalla: las manos no se mueven (la toalla va atada a la puerta); es el cuerpo el que va hacia ella
+G['remo-puerta'] = [p((76, 53), (82, 70), (99, 116), [[[108, 78], [134, 84]]], [[[111, 150], [120, 185]]]), p((116, 42), (113, 60), (114, 111), [[[100, 86], [134, 84]]], [[[118, 148], [120, 185]]])]
+def _remo(y, py): return [p((70 + a, y - 80), (71 + a, y - 60), (72, y), [m], [[[108, y - 10], [142, py]]]) for a, m in ((6, [[96, y - 36], [126, y - 26]]), (-3, [[56, y - 30], [90, y - 24]]))]
+G['remo-sentado'] = _remo(143, 152); G['remo-sentado-en-casa'] = _remo(178, 182)                       # en la polea, sobre su asiento; en casa, sentado en el suelo
 for _o in G['tijera']: _o['frente'] = True
 for _n in G: G[_n] = [{**_o, 'n': _n} for _o in G[_n]]
 _O = {}
@@ -103,6 +109,9 @@ LUGARES = {
  'freya': ('glass greenhouse gym among ferns, soft daylight', 'garden lawn with flowers, spring morning')}
 ROPA = dict(lia='coral t-shirt and long black leggings', awa='yellow t-shirt and long purple leggings', kofi='red t-shirt and long black joggers', hugo='grey t-shirt and long navy joggers', wei='black t-shirt and long teal joggers', freya='mint green t-shirt and long plum leggings')
 PROFES = list(LUGARES)
+def postura(ej):
+    """La pareja de posturas del ejercicio; en casa puede tener su propia versión (sin máquina)."""
+    n = EJ[ej][0]; return G[n + '-en-casa'] if EJ[ej][2] == 'casa' and n + '-en-casa' in G else G[n]
 def reparte():
     """{ejercicio: profesor}. Dentro de cada grupo de movimiento van rotando: dos ejercicios parecidos nunca los hace la misma persona."""
     out, n = {}, 0
@@ -116,7 +125,7 @@ def grupos():
     return [(q, l, v) for (q, l), v in out.items()]
 # ---------- anatomía: huesos con medidas humanas (altura 160 en el dibujo); de frente un hueso puede verse más corto, nunca más largo
 BRAZO, ANTE, MUSLO, PIERNA = 27.5, 25., 39., 38.
-APOYA = {'flexiones', 'flexiones-rodillas', 'flexiones-inclinadas', 'flexiones-declinadas', 'flexion-pared', 'pike', 'pica-alta', 'escaladores', 'escalador-suspension', 'suspension', 'oso', 'bird-dog', 'gato-vaca', 'patada-gluteo', 'fondos-suelo', 'fondos-banco', 'fondos-pies-altos', 'remo-invertido'}      # manos quietas en el suelo, la silla o la barra
+APOYA = {'flexiones', 'flexiones-rodillas', 'flexiones-inclinadas', 'flexiones-declinadas', 'flexion-pared', 'pike', 'pica-alta', 'escaladores', 'escalador-suspension', 'suspension', 'oso', 'bird-dog', 'gato-vaca', 'patada-gluteo', 'fondos-suelo', 'fondos-banco', 'fondos-pies-altos', 'remo-invertido', 'remo-puerta'}      # manos quietas en el suelo, la silla o la barra
 CUELGA = {'dominada', 'colgado', 'fondos'}; CODO = {'plancha', 'plancha-lateral'}
 FONDO = {'aperturas', 'aperturas-banco', 'pajaros', 'crunch', 'bicicleta', 'crunch-declinado', 'crunch-maquina', 'sentadilla-barra', 'frontal', 'buenos-dias', 'plancha', 'plancha-lateral', 'superman'}      # de perfil, pero con los codos hacia quien mira
 ESTIRA = {'elev-frontal', 'elev-lateral', 'circulos', 'sentadilla', 'pistol', 'peso-muerto', 'pullover-polea'}; RODILLA = {'flexiones-rodillas', 'rueda'}                     # brazos siempre rectos · rodillas en el suelo
@@ -188,7 +197,7 @@ def _gira(a, b, t):
     return k
 def esqueleto(ej, t, hombre, lado=480):
     """Las articulaciones del ejercicio en el momento t (0 a 100), centradas en el lienzo con el mismo encuadre para todo el movimiento."""
-    A, B = (puntos(o, hombre) for o in G[EJ[ej][0]]); T = [q for k in (A, B) for q in k if q[2]]; x0, x1, y0, y1 = min(q[0] for q in T), max(q[0] for q in T), min(q[1] for q in T), max(q[1] for q in T)
+    A, B = (puntos(o, hombre) for o in postura(ej)); T = [q for k in (A, B) for q in k if q[2]]; x0, x1, y0, y1 = min(q[0] for q in T), max(q[0] for q in T), min(q[1] for q in T), max(q[1] for q in T)
     z = min(2.25, 340 / max(1, y1 - y0), 400 / max(1, x1 - x0)); cx = (x0 + x1) / 2; s = lado * .86; k = A if t == 0 else B if t == 100 else _gira(A, B, t / 100)
     if 0 < t < 100:                                                                                                  # nada atraviesa el suelo a medio camino
         for (a, b, m), l1, l2 in [(c, BRAZO, ANTE) for c in E17[0]] + [(c, MUSLO, PIERNA) for c in E17[1]]:
