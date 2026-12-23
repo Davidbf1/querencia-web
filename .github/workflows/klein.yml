@@ -1,6 +1,7 @@
 name: Pintor nuevo
 # Pinta con FLUX.2 klein (.github/klein/pinta.py): una lista de trabajos (listas/<que>.json) o «laminas» (las ideas de cine3d). Lo deja en la rama que se diga.
-# Las máquinas sin instrucciones bf16 tardan diez veces más: se apartan solas y, al acabar, se lanza otra vuelta con lo que falte.
+# Las máquinas sin instrucciones bf16 tardan diez veces más: se apartan solas en segundos y entra otra. Las rápidas se quedan y van cogiendo trozos (cada trozo se
+# reserva con una referencia refs/klein/<ejecución>/<trozo>, que solo una máquina puede crear). Al acabar se lanza otra vuelta con lo que falte.
 on:
   workflow_dispatch:
     inputs:
@@ -16,7 +17,7 @@ env: { QUE: '${{ inputs.que }}', RAMA: '${{ inputs.rama }}', FILTRO: '${{ inputs
 jobs:
   reparte:
     runs-on: ubuntu-latest
-    outputs: { punto: '${{ steps.p.outputs.punto }}', trozos: '${{ steps.p.outputs.trozos }}' }
+    outputs: { punto: '${{ steps.p.outputs.punto }}', trozos: '${{ steps.p.outputs.trozos }}', n: '${{ steps.p.outputs.n }}' }
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
@@ -25,7 +26,8 @@ jobs:
           P=$(git ls-remote origin "refs/heads/$RAMA" | cut -f1); echo "punto=$P" >> "$GITHUB_OUTPUT"
           touch hechas.txt; [ -z "$P" ] || (git fetch -q --depth 1 --filter=blob:none origin $P && git ls-tree --name-only FETCH_HEAD | sed -E 's/\.(webp|json)$//' | sort -u > hechas.txt)
           N=$(python3 .github/klein/pinta.py "$QUE" -1 1 sal "$FILTRO"); echo "faltan $N"
-          python3 -c "print('trozos='+str(list(range(min(250,-(-$N//int('$TROZO')))))))" >> "$GITHUB_OUTPUT"
+T=$(( (N + TROZO - 1) / TROZO )); echo "n=$T" >> "$GITHUB_OUTPUT"
+          python3 -c "t=$T; print('trozos='+str(list(range(min(250, min(t, int('$TOPE')) * 10)))))" >> "$GITHUB_OUTPUT"
   pintar:
     needs: reparte
     if: needs.reparte.outputs.trozos != '[]'
@@ -33,8 +35,8 @@ jobs:
     timeout-minutes: 340
     strategy:
       fail-fast: false
-      max-parallel: ${{ fromJSON(inputs.maquinas) }}     # muchos trozos pequeños: si una máquina se aparta, entra otra en su lugar
-      matrix: { trozo: '${{ fromJSON(needs.reparte.outputs.trozos) }}' }
+      max-parallel: ${{ fromJSON(inputs.maquinas) }}     # diez puestos por máquina: si una se aparta, entra otra en su lugar
+      matrix: { puesto: '${{ fromJSON(needs.reparte.outputs.trozos) }}' }
     steps:
       - id: m
         run: grep -m1 'model name' /proc/cpuinfo; grep -qE 'avx512_bf16|amx_bf16' /proc/cpuinfo && echo "rapida=si" >> "$GITHUB_OUTPUT" || echo "máquina lenta, se aparta"
@@ -49,20 +51,34 @@ jobs:
         uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - if: steps.m.outputs.rapida
+        id: q
+        run: |                                   # ¿queda algún trozo sin coger?
+          H=$(git ls-remote origin "refs/klein/$GITHUB_RUN_ID/*" | wc -l); echo "cogidos $H de $N"; [ "$H" -ge "$N" ] || echo "hay=si" >> "$GITHUB_OUTPUT"
+        env: { N: '${{ needs.reparte.outputs.n }}' }
+      - if: steps.q.outputs.hay
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q diffusers==0.43.0 transformers==5.27.1 accelerate==1.16.0 kernels==0.19.1 safetensors pillow numpy
-      - if: steps.m.outputs.rapida
-        run: |                                   # cada cuarto de hora sube lo pintado
-          mkdir -p sal; (while sleep 900; do bash .github/cine3d/sube.sh sal "$U" "$RAMA" || true; done) &
-          python .github/klein/pinta.py "$QUE" ${{ matrix.trozo }} ${{ strategy.job-total }} sal "$FILTRO"
-        env: { MINUTOS: '300', SUELTA: '1', U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
-      - if: always() && steps.m.outputs.rapida
+      - if: steps.q.outputs.hay
+        run: |                                   # cada diez minutos sube lo pintado
+          git config user.name querencia-bot; git config user.email bot@users.noreply.github.com; SECONDS=0
+          mkdir -p sal; (while sleep 600; do bash .github/cine3d/sube.sh sal "$U" "$RAMA" || true; done) &
+          coge() { git push -q --force-with-lease="refs/klein/$GITHUB_RUN_ID/$1:" origin "$(git commit-tree 'HEAD^{tree}' -m "puesto $PUESTO trozo $1"):refs/klein/$GITHUB_RUN_ID/$1" 2>/dev/null; }
+          while [ $SECONDS -lt 15600 ]; do
+            K=; git ls-remote origin "refs/klein/$GITHUB_RUN_ID/*" | sed 's#.*/##' | sort > cogidos.txt
+            for k in $(seq 0 $((N - 1))); do grep -qx "$k" cogidos.txt || { coge "$k" && K=$k && break; }; done
+            [ -n "$K" ] || break
+            echo "== trozo $K"; MINUTOS=$(( (18300 - SECONDS) / 60 )) python .github/klein/pinta.py "$QUE" "$K" "$N" sal "$FILTRO" || true
+            bash .github/cine3d/sube.sh sal "$U" "$RAMA" || true
+          done
+        env: { N: '${{ needs.reparte.outputs.n }}', PUESTO: '${{ matrix.puesto }}', U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
+      - if: always() && steps.q.outputs.hay
         run: bash .github/cine3d/sube.sh sal 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' "$RAMA"
   sigue:
     needs: [reparte, pintar]
     if: ${{ always() && !cancelled() && needs.reparte.outputs.trozos != '[]' && fromJSON(inputs.vuelta) < 15 }}
     runs-on: ubuntu-latest
     steps:
+      - run: git init -q; U='https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}'; git ls-remote "$U" "refs/klein/$GITHUB_RUN_ID/*" | cut -f2 | sed 's/^/:/' | xargs -r git push -q "$U" || true
       - run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/klein.yml/dispatches" -f ref=main -f "inputs[vuelta]=$(( ${{ inputs.vuelta }} + 1 ))" -f "inputs[que]=$QUE" -f "inputs[rama]=$RAMA" -f "inputs[filtro]=$FILTRO" -f "inputs[maquinas]=$TOPE" -f "inputs[tam]=$TROZO"
         env: { GH_TOKEN: '${{ github.token }}' }

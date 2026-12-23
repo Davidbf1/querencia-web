@@ -32,9 +32,9 @@ def abre(r, cache={}):
     return cache[r]
 if __name__ == '__main__':
     que, k, n = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]); sal = sys.argv[4] if len(sys.argv) > 4 else 'sal'; fil = sys.argv[5] if len(sys.argv) > 5 else ''; os.makedirs(sal, exist_ok=True)
-    hechas = set(open('hechas.txt').read().split()) if os.path.exists('hechas.txt') else set(); J = [j for j in trabajos(que, fil) if j['n'] not in hechas and not os.path.exists(f'{sal}/{j["n"]}.webp')]
+    hechas = set(open('hechas.txt').read().split()) if os.path.exists('hechas.txt') else set(); J = [j for j in trabajos(que, fil) if j['n'] not in hechas]
     if k < 0: print(len(J)); sys.exit()
-    T = int(os.environ.get('TROZO') or 0); J = J[k * T:(k + 1) * T] if T else J[k::n]; J = [j for j in J if all(abre(r) for r in j.get('ref', []))]; print(len(J), 'imágenes', flush=True)
+    T = int(os.environ.get('TROZO') or 0); J = J[k * T:(k + 1) * T] if T else J[k::n]; J = [j for j in J if not os.path.exists(f'{sal}/{j["n"]}.webp')]; J = [j for j in J if all(abre(r) for r in j.get('ref', []))]; print(len(J), 'imágenes', flush=True)
     if not J: sys.exit()
     import torch
     from diffusers import AutoencoderKLFlux2, FlowMatchEulerDiscreteScheduler, Flux2KleinPipeline, Flux2Transformer2DModel
