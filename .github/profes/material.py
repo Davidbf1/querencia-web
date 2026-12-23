@@ -13,6 +13,29 @@ def silueta(k, mas=0, solo=None):
         for a, b in ((5, 11), (6, 12), (11, 12)): cv2.line(z, P[a], P[b], 1, g + 6)
         c = np.mean([P[i] for i in range(5) if len(k[i]) < 3 or k[i][2] > 0], 0); cv2.circle(z, tuple(c.astype(int)), int((56 + mas / 2) * e), 1, -1); cv2.line(z, tuple(c.astype(int)), tuple(((np.array(P[5]) + P[6]) / 2).astype(int)), 1, g)
     return z
+def maniqui(k,ej,f=None):
+    """Silueta con el grosor de una persona de verdad (tronco, piernas, manos y pies)."""
+    e=ppm(ej);f=bool(gym.postura(ej)[0].get('frente')) if f is None else f;k=np.array(k,float);P=k[:,:2]*E;a=np.zeros((1024,1024),np.float32);I=lambda p:tuple(int(round(v)) for v in p)
+    def tramo(p,q,g0,g1):
+        for t in np.linspace(0,1,40): cv2.circle(a,I(p*(1-t)+q*t),max(1,int((g0*(1-t)+g1*t)*e/2)),1,-1,cv2.LINE_AA)
+    c=P[:5][k[:5,2]>0].mean(0);ho=(P[5]+P[6])/2;ca=(P[11]+P[12])/2
+    if f: cv2.fillConvexPoly(a,np.array([I(P[i]) for i in(5,6,12,11)]),1,cv2.LINE_AA);tramo(P[5],P[6],.12,.12);tramo(P[11],P[12],.16,.16)
+    tramo(ho,ca,.2,.2);tramo(c,ho,.11,.12);cv2.circle(a,I(c),int(.115*e),1,-1,cv2.LINE_AA)
+    for A,B,C in((5,7,9),(6,8,10)): tramo(P[A],P[B],.1,.08);tramo(P[B],P[C],.08,.06);u=P[C]-P[B];u/=max(1,np.hypot(*u));tramo(P[C],P[C]+(np.array([.13,.03]) if gym.EJ[ej][0] in gym.APOYA-{'flexion-pared','remo-invertido','remo-puerta','fondos-banco','fondos-pies-altos','fondos-suelo'} else u*.12)*e,.065,.045)
+    mira=P[0]-P[3] if k[3,2]>0 else np.array([1.,0]);tr=ho-ca;n=gym.EJ[ej][0]
+    for A,B,C in((11,13,15),(12,14,16)):
+        tramo(P[A],P[B],.17,.12);tramo(P[B],P[C],.12,.075);u=P[C]-P[B];u/=max(1,np.hypot(*u));v=np.array([-u[1],u[0]])
+        # la punta del pie va hacia donde mira la rodilla: el lado contrario al que se dobla; con la pierna recta, hacia donde se pliega la cadera
+        rod=P[B]-(P[A]+P[C])/2;mu=(P[B]-P[A])/max(1,np.hypot(*(P[B]-P[A])));ref=rod if np.hypot(*rod)>.045*e else tr if abs(mu@tr)/np.hypot(*tr)<.93 else mira
+        v=v if v@ref>0 else -v
+        if f: tramo(P[C],P[C]+u*.05*e,.08,.08)
+        elif n=='bulgara' and P[C][1]<P[B][1]: tramo(P[C],P[C]+np.array([-.17,.02])*e,.075,.05)          # empeine apoyado
+        else: tramo(P[C]+u*.035*e,P[C]+u*.045*e+v*.15*e,.08,.05)
+    return a
+def hueco(k, ej):
+    """Dónde se puede pintar a la persona (128×128): el muñeco con el sitio justo para la ropa y el pelo. Así pies y manos solo caben donde deben."""
+    e = ppm(ej); a = maniqui(k, ej); k = np.array(k, float); c = k[:5][k[:5, 2] > 0].mean(0)[:2] * E; cv2.circle(a, (int(c[0]), int(c[1] - .02 * e)), int(.17 * e), 1, -1)
+    r = int(.045 * e); a = cv2.dilate(a, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))); return (cv2.resize(a, (128, 128), interpolation=cv2.INTER_AREA) > .4).astype(np.uint8)
 def sprite(n):
     if n not in _c: s = cv2.imread(f'{D}/{n}.webp', -1).astype(np.float32); s[..., :3] = s[..., 2::-1]; s[..., 3] /= 255; s[..., :3] *= s[..., 3:]; _c[n] = s
     return _c[n], M[n]
@@ -86,7 +109,7 @@ def coloca(ej, k, solo_fijo=False):
     ti = (k[15] + k[16]) / 2; ro = (k[13] + k[14]) / 2; ca = (k[11] + k[12]) / 2
     if n == 'ext-cuad': de.linea(ro + [0, .02 * e], ti + [.09 * e, 0], .035 * e, (60, 62, 72)); de.pon('rodillo', ti + (np.array([.09, -.07]) if ti[1] > ro[1] + .2 * e else np.array([-.06, -.1])) * e, e)
     if n == 'femoral-sentado': de.linea(ro, ti + [0, .1 * e], .035 * e, (60, 62, 72)); de.pon('rodillo', ti + [-.02 * e, .1 * e], e)
-    if n == 'curl-fem': u = (ti - ro) / max(1, np.hypot(*(ti - ro))); v = np.array([-u[1], u[0]]); de.linea(ro + [0, .1 * e], ti + v * .1 * e, .035 * e, (60, 62, 72)); de.pon('rodillo', ti + v * .11 * e, e)
+    if n == 'curl-fem': u = (ti - ro) / max(1, np.hypot(*(ti - ro))); v = np.array([-u[1], u[0]]); eje = np.mean(np.array(gym.esqueleto(ej, 0, True))[13:15, :2], 0) * E + [-.02 * e, .13 * e]; v = v if v @ (ca - ro + [0, -1]) * (1 if ti[1] < ro[1] - .1 * e else -1) > 0 or ti[1] >= ro[1] - .1 * e else -v; de.linea(eje, ti + v * .1 * e, .04 * e, (60, 62, 72)); de.linea(eje, eje + [.01, 0], .11 * e, (74, 77, 88)); de.pon('rodillo', ti + v * .11 * e, e)
     if n == 'prensa': u = (ti - ca) / max(1, np.hypot(*(ti - ca))); de.pon('plataforma', ti + u * .15 * e, e, math.degrees(math.atan2(u[1], u[0])))
     if n in ('suspension', 'escalador-suspension'):
         for q in (k[15], k[16]): de.linea(q + [-.02 * e, -.02 * e], [(gym.esqueleto(ej, 0, True)[15][0]) * E, suelo - 2.2 * e], .022 * e, (40, 42, 50)); de.pon('asa', q + [0, .05 * e], e * 1.1, 180)
@@ -105,6 +128,7 @@ def fijo(ej, k):
     def asiento(x, y): poste(x, y, Y); s.linea([x - .22 * e, Y], [x + .22 * e, Y], .05 * e, pie); s.pon('asiento', [x, y], e)
     if n.endswith('-banco') and n != 'fondos-banco' or n == 'curl-fem':
         iz = ho[0] < ca[0]; y = max(ho[1], ca[1]) + .1 * e; banco((ho[0] + ro[0]) / 2 + .1 * e if n == 'curl-fem' else ca[0] + (-.6 if iz else .6) * e, y, espejo=not iz, sx=1.04)
+        if n == 'curl-fem': q = ro + [-.02 * e, .13 * e]; s.linea(q, [q[0] + .3 * e, q[1] + .04 * e], .05 * e, pie)
     elif n in ('press-inclinado', 'triceps-inclinado', 'curl-inclinado'):
         if casa: silla(ca[0] + .02 * e, ca[1] + .12 * e, True)
         else: b = ca + (ho - ca) * 1.3; poste(ca[0] - .05 * e, ca[1] + .12 * e, Y); s.linea(b + [0, .2 * e], [b[0] + .05 * e, Y], .05 * e, pie); s.linea([b[0] - .1 * e, Y], [ca[0] + .25 * e, Y], .05 * e, pie); cojin(ca + (ho - ca) * .1, b, .17); s.pon('asiento', [ca[0] + .12 * e, ca[1] + .14 * e], e, -6)
@@ -122,7 +146,9 @@ def fijo(ej, k):
         silla(ca[0] - .03 * e, ca[1] + .1 * e, True) if casa else banco(ca[0] - .3 * e, ca[1] + .1 * e)
         if n == 'talones-sentado': s.pon('cajon', [ti[0] + .13 * e, Y], e, sx=.42, sy=.13)
     elif n == 'hiperextension': c = ca + [-.02 * e, .16 * e]; poste(c[0] - .02 * e, c[1], Y); s.linea([ti[0] - .1 * e, Y], [c[0] + .3 * e, Y], .05 * e, pie); s.linea([ti[0] - .02 * e, ti[1] + .05 * e], [c[0], c[1] + .1 * e], .045 * e, pie); s.pon('asiento', c, e, -40); s.pon('rodillo', ti + [-.02 * e, -.13 * e], e)
-    elif n == 'crunch-declinado': b = ca + (ho - ca) * 1.55; s.linea([b[0], b[1]], [b[0], Y], .05 * e, pie); poste(ca[0] + .25 * e, ca[1], Y); s.linea([b[0] - .1 * e, Y], [ti[0] + .1 * e, Y], .05 * e, pie); cojin(b, ca + (ca - ho) * .15, .14); s.linea([ca[0] + .25 * e, ca[1] + .1 * e], ti, .045 * e, pie); s.pon('rodillo', ro + [.03 * e, .1 * e], e); s.pon('rodillo', ti + [.02 * e, -.1 * e], e)
+    elif n == 'crunch-declinado':
+        u = (ca - ho) / np.hypot(*(ca - ho)); v = np.array([-u[1], u[0]]); b, c = ho - u * .32 * e, ca + u * .1 * e; w = ro + [-.01 * e, .13 * e]; pata = c[0] + .06 * e
+        s.linea(c + v * .16 * e, w, .05 * e, pie); poste(pata, (c + v * .16 * e)[1], Y); s.linea(b + v * .16 * e, [(b + v * .16 * e)[0], Y], .05 * e, pie); s.linea([b[0] - .1 * e, Y], [ti[0] + .1 * e, Y], .05 * e, pie); s.linea(w, ti + [.1 * e, -.09 * e], .04 * e, pie); cojin(b, c, .15); s.pon('rodillo', w, e); s.pon('rodillo', ti + [.1 * e, -.09 * e], e)
     elif n == 'curl-predicador': c = (k[7] + k[5]) / 2 + [.02 * e, .13 * e]; poste(c[0] + .02 * e, c[1], Y); s.linea([c[0] - .3 * e, Y], [c[0] + .3 * e, Y], .05 * e, pie); s.pon('cojin', c + [.04 * e, .03 * e], e, 40, sx=.6)
     elif n in ('dominada', 'colgado'): h = Y - (min(k[9][1], k[10][1]) - .03 * e); s.pon('dominadas-frente' if f else 'dominadas-perfil', [L / 2 if f else ma[0], Y], e, sy=h / (2.2 * e), sx=1.05)
     elif n == 'fondos':
@@ -133,7 +159,7 @@ def fijo(ej, k):
     elif n in ('flexiones-inclinadas', 'fondos-banco', 'fondos-pies-altos', 'flexiones-declinadas', 'pica-alta'):
         if n in ('flexiones-inclinadas', 'fondos-banco', 'fondos-pies-altos'):
             y = ma[1] + .04 * e; d = n == 'flexiones-inclinadas'
-            if casa or d: silla(ma[0] + (.2 if d else -.12) * e, y, not d)
+            if casa or d: silla(ma[0] + (.27 if d else -.12) * e, y, not d)
             else: banco(ma[0] - .56 * e, y)
         if n != 'flexiones-inclinadas' and n != 'fondos-banco': d = ti[0] > L / 2; silla(ti[0] + (.05 if d else -.02) * e, ti[1] + .075 * e, not d)
     elif n == 'bulgara': q = min((k[15], k[16]), key=lambda v: v[1]); silla(q[0] - .05 * e, q[1] + .055 * e, True) if casa else banco(q[0] - .42 * e, q[1] + .055 * e)

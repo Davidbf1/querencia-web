@@ -6,7 +6,7 @@
 import json, os, sys, time, cv2, numpy as np, torch
 from PIL import Image
 import gym, material, pose, figuras as F
-from material import HUESOS, silueta
+from material import HUESOS, silueta, hueco
 def pide(q, l, que): return f'3d animated feature film still, {F.CARA[q]}, wearing {gym.ROPA[q]}, sneakers, {que}, {gym.LUGARES[q][l == "casa"]}, cinematic light, detailed render'
 def vacio(q, l): return f'3d animated feature film still, empty {gym.LUGARES[q][l == "casa"]}, nobody, wide empty clear floor in the foreground, eye level view, cinematic light, detailed render'
 def trozos(n):
@@ -38,11 +38,11 @@ if __name__ == '__main__':
         sys.exit()
     for q, l, v in L:
         M.m.clear(); M.zq = None; hombre = q in F.HOMBRES; pie = DE_PIE if hombre else DE_PIE_M; t0 = time.time(); plano = pinta(E[vacio(q, l)], None, VACIO.get(f'{l}_{q}', 5), 0., 'nada')[0]                    # el sitio vacío, elegido a ojo
-        r, e, _ = pinta(E[pide(q, l, REF)], pie, 5, .9, 'guarda', plano, silueta(pie)); print('ref', q, l, round(e, 1), round(time.time() - t0), 's', flush=True); M.zm = F.zona(pie)
+        r, e, _ = pinta(E[pide(q, l, REF)], pie, 5, .9, 'guarda', plano, hueco(pie, 'encogimientos-con-mancuernas')); print('ref', q, l, round(e, 1), round(time.time() - t0), 's', flush=True); M.zm = F.zona(pie)
         if os.environ.get('REFS'): Image.fromarray(r).save(f'sal/ref-{l}_{q}.webp', quality=94); Image.fromarray(plano).save(f'sal/ref-{l}_{q}_vacio.webp', quality=94)
         for ej in v:
             if not F.tiempo(): print('sin tiempo'); break
-            en = E[pide(q, l, gym.texto(ej, 0))]; mejor = (1e9,); lim = 9; t0 = time.time(); k0 = np.array(gym.esqueleto(ej, 0, hombre)); base = np.clip(material.escena(plano, ej, k0), 0, 255).astype(np.uint8); z0 = silueta(k0); Image.fromarray(base).save(f'sal/gym-{ej}_plano.webp', quality=95)
+            en = E[pide(q, l, gym.texto(ej, 0))]; mejor = (1e9,); lim = 9; t0 = time.time(); k0 = np.array(gym.esqueleto(ej, 0, hombre)); base = np.clip(material.escena(plano, ej, k0), 0, 255).astype(np.uint8); z0 = hueco(k0, ej); Image.fromarray(base).save(f'sal/gym-{ej}_plano.webp', quality=95)
             for s, g in ((5, .95), (11, 1.05), (23, .95), (42, 1.05)):                               # el primer momento manda: se queda la semilla que mejor clava la postura
                 M.dos = {}; M.zq = F.zona(k0); r, e, kk = pinta(en, k0, s, g, 'mira+guarda', base, z0)
                 if e < mejor[0]: mejor = (e, s, r, kk, M.dos)
@@ -50,7 +50,7 @@ if __name__ == '__main__':
             e, s, r0, kk, dos = mejor; M.dos, M.zd = dos, F.zona(k0); F.guarda(f'gym-{ej}_0', r0, e, k0, kk, s, t0)
             for t in (100, 50, 25, 75):
                 if f'gym-{ej}_{t}' in h or str(t) not in os.environ.get('MOMENTOS', '100 50 25 75').split(): continue
-                t0 = time.time(); mejor = (1e9,); k = np.array(gym.esqueleto(ej, t, hombre)); M.zq = F.zona(k); en = E[pide(q, l, gym.texto(ej, t))]; z = silueta(k); b = base; Q = quieto(k0, k)
+                t0 = time.time(); mejor = (1e9,); k = np.array(gym.esqueleto(ej, t, hombre)); M.zq = F.zona(k); en = E[pide(q, l, gym.texto(ej, t))]; z = hueco(k, ej); b = base; Q = quieto(k0, k)
                 if Q:                                                                                 # brazos o piernas que no se mueven: los mismos del primer momento
                     m = silueta(k0, -16, Q) * (1 - silueta(k, 0, [x for x in HUESOS if x not in Q] or None)); z = z * (1 - m); a = cv2.GaussianBlur(cv2.resize(silueta(k0, 0, Q).astype(np.float32), (1024, 1024)), (0, 0), 6)[..., None]; b = np.clip(r0 * a + base * (1 - a), 0, 255).astype(np.uint8)
                 for s2, g in ((s, .95), (s, 1.1), (11, 1.)):

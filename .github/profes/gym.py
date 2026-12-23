@@ -59,6 +59,12 @@ G['step-up'] = [p((99, 38), (95, 57), (90, 109), [[[96, 83], [101, 107]]], [[[12
 G['remo-puerta'] = [p((76, 53), (82, 70), (99, 116), [[[108, 78], [134, 84]]], [[[111, 150], [120, 185]]]), p((116, 42), (113, 60), (114, 111), [[[100, 86], [134, 84]]], [[[118, 148], [120, 185]]])]
 def _remo(y, py): return [p((70 + a, y - 80), (71 + a, y - 60), (72, y), [m], [[[108, y - 10], [142, py]]]) for a, m in ((6, [[96, y - 36], [126, y - 26]]), (-3, [[56, y - 30], [90, y - 24]]))]
 G['remo-sentado'] = _remo(143, 152); G['remo-sentado-en-casa'] = _remo(178, 182)                       # en la polea, sobre su asiento; en casa, sentado en el suelo
+# pica: al bajar, la cabeza va por delante de las manos y los codos hacia atrás
+G['pike'] = [p((143, 165), (138, 150), (101, 109), [[[150, 166], [160, 185]]], [[[77, 146], [52, 185]]]), p((168, 173), (152, 164), (113, 124), [[[134, 176], [158, 185]]], [[[85, 150], [52, 185]]])]
+G['pica-alta'] = [p((142, 152), (138, 136), (104, 92), [[[146, 160], [150, 185]]], [[[76, 114], [46, 136]]]), p((166, 173), (151, 160), (114, 118), [[[132, 172], [150, 185]]], [[[80, 128], [46, 136]]])]
+G['bulgara'][1]['piernas'][1][1] = [56, 140]
+# banco declinado: piernas dobladas sobre un rodillo y empeines debajo del otro
+for _o in G['crunch-declinado']: _o['piernas'] = [[[134, 118], [156, 149]]]
 for _o in G['tijera']: _o['frente'] = True
 for _n in G: G[_n] = [{**_o, 'n': _n} for _o in G[_n]]
 _O = {}

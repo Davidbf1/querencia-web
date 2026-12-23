@@ -1,0 +1,65 @@
+name: Manos de los profesores
+# Repinta en grande las manos y los pies de lo que haya en la rama «profes» (.github/profes/manos.py) y deja el resultado en «profes-manos».
+on:
+  workflow_dispatch:
+    inputs:
+      vuelta: { description: 'Número de vuelta (automático)', required: false, default: '1' }
+permissions: { contents: write, actions: write }
+concurrency: { group: manos, cancel-in-progress: false }
+jobs:
+  reparte:
+    runs-on: ubuntu-latest
+    outputs: { grupos: '${{ steps.p.outputs.grupos }}' }
+    steps:
+      - id: p
+        run: |
+          git init -q .; git remote add origin 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}'
+          lista() { git fetch -q --depth 1 --filter=blob:none origin $1 2>/dev/null && git ls-tree --name-only FETCH_HEAD | grep '\.webp$' | sort -u || true; }
+          lista profes > a; lista profes-manos > b; comm -23 a b > c; wc -l a b c
+          echo "grupos=$(sed -E 's/^([a-z0-9]+_[a-z]+)_.*/\1/' c | sort | uniq -c | sort -rn | awk '{print $2}' | head -10 | python3 -c 'import json,sys; print(json.dumps(sys.stdin.read().split()))')" >> "$GITHUB_OUTPUT"
+  pintar:
+    needs: reparte
+    if: needs.reparte.outputs.grupos != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix: { grupo: '${{ fromJSON(needs.reparte.outputs.grupos) }}' }
+    env: { U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
+    steps:
+      - id: m
+        run: grep -m1 'model name' /proc/cpuinfo; grep -qE 'avx512_bf16|amx_bf16' /proc/cpuinfo && echo "rapida=si" >> "$GITHUB_OUTPUT" || echo "máquina lenta, se aparta"
+      - if: steps.m.outputs.rapida
+        uses: actions/checkout@v4
+        with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
+      - if: steps.m.outputs.rapida
+        run: |
+          mkdir -p entra sal ~/manos; git fetch -q --depth 1 origin profes; git archive FETCH_HEAD | tar x -C entra
+          (git fetch -q --depth 1 --filter=blob:none origin profes-manos && git ls-tree --name-only FETCH_HEAD | sed -nE 's/\.webp$//p') > manos-hechas.txt || true; wc -l manos-hechas.txt
+          curl -sSfo ~/manos/hand_landmarker.task https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+          sudo apt-get update -qq; sudo apt-get install -y -qq libgles2 libegl1 > /dev/null
+      - if: steps.m.outputs.rapida
+        uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - if: steps.m.outputs.rapida
+        uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: hf-profes-1 }
+      - if: steps.m.outputs.rapida
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers==0.29.0 transformers==4.46.3 huggingface_hub==0.36.2 tokenizers==0.20.3 accelerate safetensors pillow numpy opencv-python-headless onnxruntime absl-py flatbuffers
+          pip install -q --no-deps mediapipe
+      - if: steps.m.outputs.rapida
+        run: |                                   # cada media hora sube lo hecho
+          (while sleep 1800; do bash .github/cine3d/sube.sh sal "$U" profes-manos || true; done) &
+          MANOS=~/manos/hand_landmarker.task python .github/profes/manos.py entra sal ${{ matrix.grupo }}
+        env: { MINUTOS: '300', HF_HUB_DISABLE_XET: '1' }
+      - if: always() && steps.m.outputs.rapida
+        run: bash .github/cine3d/sube.sh sal "$U" profes-manos
+  sigue:
+    needs: [reparte, pintar]
+    if: ${{ always() && !cancelled() && needs.reparte.outputs.grupos != '[]' && fromJSON(inputs.vuelta) < 12 }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/manos.yml/dispatches" -f ref=main -f "inputs[vuelta]=$(( ${{ inputs.vuelta }} + 1 ))"
+        env: { GH_TOKEN: '${{ github.token }}' }
