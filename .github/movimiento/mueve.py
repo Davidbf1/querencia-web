@@ -1,5 +1,5 @@
 """El movimiento real entre dos posturas, fotograma a fotograma (Wan2.1-Fun 1.3B, Apache 2.0): se le da la primera y la última imagen y calcula lo de en medio,
-solo en el recuadro de la persona.   python mueve.py <trabajos.json> <trozo> <de> <salida>
+solo en el recuadro de la persona.   python mueve.py <trabajos.json> <nombre[,nombre…]> <salida>
 Trabajo: {n, ini, fin, orden, recorte: "x0,y0,lado", tam, cuadros, pasos, guia, semilla, shift}. Sale <n>.mp4 (casi sin pérdida, para montar) y <n>.jpg (tira para revisar)."""
 import json, os, subprocess, sys, time, numpy as np, torch
 from accelerate import init_empty_weights
@@ -8,11 +8,8 @@ from transformers import CLIPImageProcessor, CLIPVisionConfig, CLIPVisionModel
 from PIL import Image
 from remoto import Remoto
 AQUI = os.path.dirname(os.path.abspath(__file__)); D = 'engineerA314/Wan2.1-Fun-V1.1-1.3B-InP-Diffusers'
-lista, k, de, sal = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]; os.makedirs(sal, exist_ok=True)
-hechas = set(open('hechas.txt').read().split()) if os.path.exists('hechas.txt') else set()
-T = [t for t in json.load(open(lista)) if t['n'] not in hechas]
-if k < 0: print(len(T)); sys.exit()
-T = [t for i, t in enumerate(T) if i % de == k and not os.path.exists(f"{sal}/{t['n']}.mp4")]
+lista, cuales, sal = sys.argv[1], sys.argv[2].split(','), sys.argv[3]; os.makedirs(sal, exist_ok=True)
+T = [t for t in json.load(open(lista)) if t['n'] in cuales and not os.path.exists(f"{sal}/{t['n']}.mp4")]
 if not T: sys.exit()
 torch.set_num_threads(int(os.environ.get('HILOS', os.cpu_count()))); t0 = time.time(); di = lambda *q: print(round(time.time() - t0), 's', *q, flush=True)
 def carga(cls, sub, f, tipo, cfg=None):
@@ -20,7 +17,7 @@ def carga(cls, sub, f, tipo, cfg=None):
     R = Remoto(D, f'{sub}/{f}'); q = set(m.state_dict()); p = {(c if c in q else c.removeprefix('vision_model.')): v.to(tipo) for c, v in R.varios(list(R.h)).items()}
     r = m.load_state_dict(p, strict=False, assign=True); assert not r.missing_keys, r.missing_keys[:3]; di(sub, 'listo'); return m.eval()
 foto = lambda f: Image.open(os.path.join(AQUI, 'fotos', f)).convert('RGB')
-pr = CLIPImageProcessor.from_pretrained(D, subfolder='image_processor'); ojos = carga(CLIPVisionModel, 'image_encoder', 'model.safetensors', torch.float32, CLIPVisionConfig.from_pretrained(D, subfolder='image_encoder')); V = {}
+pr = CLIPImageProcessor.from_pretrained(D, subfolder='image_processor'); ojos = carga(CLIPVisionModel, 'image_encoder', 'model.safetensors', torch.float32, CLIPVisionConfig.from_pretrained(D, subfolder='image_encoder'))
 for t in T:
     x, y, L = map(int, t['recorte'].split(',')); t['im'] = [foto(t[c]).crop((x, y, x + L, y + L)).resize((t['tam'],) * 2, 3) for c in ('ini', 'fin')]
     with torch.no_grad(): t['ve'] = ojos(**pr(images=t['im'][:1], return_tensors='pt'), output_hidden_states=True).hidden_states[-2]

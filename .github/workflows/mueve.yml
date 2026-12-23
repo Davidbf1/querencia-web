@@ -12,14 +12,14 @@ env: { LISTA: '${{ inputs.lista }}', RAMA: '${{ inputs.rama }}' }
 jobs:
   reparte:
     runs-on: ubuntu-latest
-    outputs: { n: '${{ steps.p.outputs.n }}', puestos: '${{ steps.p.outputs.puestos }}' }
+    outputs: { n: '${{ steps.p.outputs.n }}', nombres: '${{ steps.p.outputs.nombres }}', puestos: '${{ steps.p.outputs.puestos }}' }
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
       - id: p
         run: |
           touch hechas.txt; git fetch -q --depth 1 --filter=blob:none origin "$RAMA" 2>/dev/null && git ls-tree --name-only FETCH_HEAD | grep mp4 | sed 's/\.mp4//' > hechas.txt || true
-          N=$(python3 -c "import json;h=set(open('hechas.txt').read().split());print(sum(t['n'] not in h for t in json.load(open('.github/movimiento/$LISTA.json'))))"); echo "n=$N" >> "$GITHUB_OUTPUT"
+          Q=$(python3 -c "import json;h=set(open('hechas.txt').read().split());print(*[t['n'] for t in json.load(open('.github/movimiento/$LISTA.json')) if t['n'] not in h])"); N=$(wc -w <<< "$Q"); echo "n=$N" >> "$GITHUB_OUTPUT"; echo "nombres=$Q" >> "$GITHUB_OUTPUT"
           python3 -c "print('puestos='+str(list(range(min(250,$N*8)))))" >> "$GITHUB_OUTPUT"
   mover:
     needs: reparte
@@ -47,18 +47,16 @@ jobs:
           which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg) > /dev/null
       - if: steps.q.outputs.hay
         run: |
-          git config user.name querencia-bot; git config user.email bot@users.noreply.github.com; SECONDS=0; touch hechas.txt
-          git fetch -q --depth 1 --filter=blob:none origin "$RAMA" 2>/dev/null && git ls-tree --name-only FETCH_HEAD | grep mp4 | sed 's/\.mp4//' > hechas.txt || true
+          git config user.name querencia-bot; git config user.email bot@users.noreply.github.com; SECONDS=0
           coge() { git push -q --force-with-lease="refs/mueve/$GITHUB_RUN_ID/$1:" origin "$(git commit-tree $(git hash-object -w -t tree /dev/null) -m "puesto $PUESTO trabajo $1"):refs/mueve/$GITHUB_RUN_ID/$1" 2>/dev/null; }
-          cp hechas.txt inicio.txt
           while [ $SECONDS -lt 10800 ]; do
             K=; git ls-remote origin "refs/mueve/$GITHUB_RUN_ID/*" | sed 's#.*/##' | sort > cogidos.txt
-            for k in $(seq 0 $((N - 1))); do grep -qx "$k" cogidos.txt || { coge "$k" && K=$k && break; }; done
+            for k in $NOMBRES; do grep -qx "$k" cogidos.txt || { coge "$k" && K=$k && break; }; done
             [ -n "$K" ] || break
-            echo "== trabajo $K"; cp inicio.txt hechas.txt; python .github/movimiento/mueve.py ".github/movimiento/$LISTA.json" "$K" "$N" sal || true
+            echo "== trabajo $K"; python .github/movimiento/mueve.py ".github/movimiento/$LISTA.json" "$K" sal || true
             bash .github/cine3d/sube.sh sal "$U" "$RAMA" || true
           done
-        env: { N: '${{ needs.reparte.outputs.n }}', PUESTO: '${{ matrix.puesto }}', U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
+        env: { NOMBRES: '${{ needs.reparte.outputs.nombres }}', PUESTO: '${{ matrix.puesto }}', U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
   limpia:
     needs: [reparte, mover]
     if: always()
