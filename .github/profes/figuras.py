@@ -138,6 +138,9 @@ if __name__ == '__main__':
             Y = [x for x in X if x[1] in tanda and x[0] != r0[0]]
             if solo and tanda == ['tum'] or not (Y or r0[0] in faltan) or not tiempo(): continue
             t = time.time(); M.m.clear(); alto = r0[1] == 'tum'; k = cenital(q, 'tumbado') if alto else adulto(esq('sentado'), q); mejor = (99,)
+            if solo:                                                                                                  # solo la primera imagen, con varias semillas para elegir a ojo
+                for s in map(int, os.environ.get('SEMILLAS', str(sem)).split(',')): t = time.time(); r, e, kk = pinta(E[texto(sec, q, l, r0)], k, s, .85, 'guarda'); guarda(f'{r0[0]}-{s}', r, e, k, kk, s, t)
+                continue
             for s in ((sem, 11, 23, 42) if alto else (sem,)):                                                         # la de frente se eligió a ojo; la de arriba, la primera que clave la postura
                 r, e, kk = pinta(E[texto(sec, q, l, r0)], k, s, .8 if alto else .85, 'guarda')
                 if e < 9 or not alto: break
