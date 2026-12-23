@@ -38,6 +38,7 @@ fon = lambda s: ''.join(norm(s)).replace('qu', 'k').replace('c', 'k').replace('v
 cer = lambda a, b: 1 - difflib.SequenceMatcher(None, fon(a), fon(b), autojunk=False).ratio()   # parecido de sonido: los nombres en inglés nunca salen escritos igual
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dicho import dicho
+from limpia import fin_real, cierra     # quita la sílaba fantasma del final
 def hueco(a, b):     # el mayor trozo que sobra o falta de golpe: así se cazan las coletillas inventadas
     return max([max(i2 - i1, j2 - j1) for o, i1, i2, j1, j2 in difflib.SequenceMatcher(None, fon(a), fon(b), autojunk=False).get_opcodes() if o != 'equal'] + [0])
 def una(t):
@@ -46,7 +47,7 @@ def una(t):
     for i in range(12 if REP else 5):
         torch.manual_seed((98765 if REP else 1234) + i * 7919)
         w = m.generate(t, language_id='es', exaggeration=EX, cfg_weight=CFG).squeeze(0).cpu().numpy()
-        w, _ = librosa.effects.trim(w, top_db=40); dur, c = len(w) / SR, len(t)
+        w, _ = librosa.effects.trim(w, top_db=40); w = cierra(w, fin_real(w, t)); dur, c = len(w) / SR, len(t)
         txt = ' '.join(s.text for s in wm.transcribe(librosa.resample(w, orig_sr=SR, target_sr=16000), language='es', beam_size=1)[0])
         e = min(wer(t, dicho(txt)), 2 * cer(t, dicho(txt))) if REP else wer(t, dicho(txt)); e += .3 * (REP and hueco(t, dicho(txt)) >= 5); mal = not (c / 32 <= dur <= c / 7 + 1.0)
         if best is None or e + mal < best[0]: best = (e + mal, w, txt)

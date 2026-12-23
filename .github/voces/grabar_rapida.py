@@ -6,7 +6,7 @@ from dicho import dicho
 voz, k, n = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]); D = os.path.dirname(os.path.abspath(__file__))
 sha = lambda t: hashlib.sha1(t.encode()).hexdigest()[:16]
 hechos = set(open('hechos.txt').read().split()) if os.path.exists('hechos.txt') else set()
-textos = [t for t in json.load(open(f'{D}/textos.json'))[k::n] if sha(t) not in hechos]
+textos = [t for t in json.load(open(f'{D}/{os.environ.get("TEXTOS") or "textos"}.json'))[k::n] if sha(t) not in hechos]
 KOK = {'brisa': 0.88, 'alex': 0.85, 'santi': 0.85}
 PIP = {'sara': ('es_ES-sharvard-medium', 1), 'pablo': ('es_ES-sharvard-medium', 0), 'david': ('es_ES-davefx-medium', None), 'daniela': ('es_AR-daniela-high', None), 'mateo': ('es_MX-claude-high', None)}
 if voz in KOK:

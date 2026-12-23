@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       voces: { description: 'Lista JSON de voces', required: true, default: '["brisa","alex","santi","sara","pablo","david","daniela","mateo"]' }
+      textos: { description: 'Lista de frases: textos (guías) o videos (el cine)', required: false, default: 'textos' }
 permissions: { contents: write }
 jobs:
   grabar:
@@ -32,6 +33,7 @@ jobs:
           esac
           if [ -n "$V" ]; then pip install -q piper-tts; curl -sfLO $H/$V.onnx; curl -sfLO $H/$V.onnx.json; fi; ls -la *.onnx
       - name: Grabar
+        env: { TEXTOS: '${{ inputs.textos }}' }
         run: |
           for k in 0 1; do OMP_NUM_THREADS=2 python .github/voces/grabar_rapida.py ${{ matrix.voz }} $k 2 & P="$P $!"; done; for p in $P; do wait $p; done; ls res/${{ matrix.voz }} | wc -l
       - name: Guardar en su rama
