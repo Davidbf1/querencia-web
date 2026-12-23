@@ -64,7 +64,7 @@ def ligera(m):
 class Memoria:
     """Cada postura «mira» la imagen de referencia del profesor (la primera, sentado): misma cara, mismo pelo y misma ropa en toda la clase."""
     def __init__(self, unet, fuerza=1.):
-        self.modo, self.m, self.paso, self.fuerza = None, {}, 0, fuerza
+        self.modo, self.m, self.dos, self.paso, self.fuerza = None, {}, {}, 0, fuerza
         for n, a in unet.named_modules():
             if n.endswith('attn1'): a.set_processor(Atento(self, n))
         unet.register_forward_pre_hook(lambda *_: setattr(self, 'paso', self.paso + 1))
@@ -74,7 +74,8 @@ class Atento:
     def __call__(self, attn, h, encoder_hidden_states=None, attention_mask=None, temb=None, *a, **k):
         m = self.mem; c = h
         if m.modo == 'guarda': m.m[m.paso, self.n] = h.clone()
-        elif m.modo == 'mira' and (m.paso, self.n) in m.m: c = torch.cat([h, m.m[m.paso, self.n]], 1)
+        if m.modo == 'mira+guarda': m.dos[m.paso, self.n] = h.clone()
+        if m.modo.startswith('mira') and (m.paso, self.n) in m.m: c = torch.cat([h, m.m[m.paso, self.n]], 1)
         q, ke, v = attn.to_q(h), attn.to_k(c), attn.to_v(c); b, n = h.shape[0], attn.heads; f = lambda t: t.view(b, -1, n, t.shape[-1] // n).transpose(1, 2); ms = None
         if c is not h and m.fuerza != 1: ms = torch.zeros(1, 1, 1, c.shape[1], dtype=q.dtype); ms[..., h.shape[1]:] = float(np.log(m.fuerza))
         r = F.scaled_dot_product_attention(f(q), f(ke), f(v), attn_mask=ms).transpose(1, 2).reshape(b, -1, q.shape[-1]); return attn.to_out[0](r)
@@ -101,6 +102,9 @@ def tiempo(): return time.time() - T0 < float(os.environ.get('MINUTOS', 300)) * 
 def texto(sec, q, l, x):
     _, tipo, n, m, t = x
     return pide_tumbado(q, n, sec, LUGARES[q][l][1]) if tipo == 'tum' else pide(q, m if t > 50 else n, sec, LUGARES[q][l][0])
+def guarda(nom, r, e, k, kk, sem, t):
+    Image.fromarray(r).save(f'sal/{nom}.webp', quality=94)
+    json.dump(dict(err=round(e, 1), sem=sem, k=[[round(float(v), 1) for v in j] for j in kk], p=[[round(float(v), 1) for v in j] for j in k]), open(f'sal/{nom}.json', 'w'), separators=(',', ':')); print(nom, round(e, 1), sem, round(time.time() - t), 's', flush=True)
 if __name__ == '__main__':
     os.makedirs('sal', exist_ok=True); filtro = sys.argv[4] if len(sys.argv) > 4 else ''; solo = len(sys.argv) > 5
     G = [g for g in grupos(sys.argv[1]) if filtro in f'{g[2]}_{g[1]}'][int(sys.argv[2])::int(sys.argv[3])]; print(len(G), 'grupos,', sum(len(g[3]) for g in G), 'imágenes', flush=True)
@@ -111,9 +115,6 @@ if __name__ == '__main__':
     def pinta(e, k, sem, guia, modo):
         M.pon(modo); sk = Image.fromarray(pose.dibuja(pose.op(k), 1024, 1024 / 480, um=.02))
         r = np.array(p(**e, image=sk, width=1024, height=1024, num_inference_steps=4, guidance_scale=0., controlnet_conditioning_scale=guia, generator=torch.Generator().manual_seed(sem)).images[0]); return r, *mide(r, k)
-    def guarda(nom, r, e, k, kk, sem, t):
-        Image.fromarray(r).save(f'sal/{nom}.webp', quality=94)
-        json.dump(dict(err=round(e, 1), sem=sem, k=[[round(float(v), 1) for v in j] for j in kk], p=[[round(float(v), 1) for v in j] for j in k]), open(f'sal/{nom}.json', 'w'), separators=(',', ':')); print(nom, round(e, 1), sem, round(time.time() - t), 's', flush=True)
     for sec, q, l, X in G:
         faltan = {x[0] for x in X}; sem = SEMILLA.get(f'{l}_{q}', 5)
         for tanda, r0 in ((['ref', 'fig', 'paso'], REF(l, q)), (['tum'], TUM(l, q))):         # dos vistas, dos referencias: de frente y desde arriba

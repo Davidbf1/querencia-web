@@ -1,0 +1,117 @@
+# El gimnasio en cine de animación: qué se ve en cada ejercicio y el esqueleto exacto de cada momento (inicio, final y tres pasos intermedios).
+# Sin librerías pesadas en la lista (la usa también el reparto). python gym.py hoja <salida.png>  → todos los esqueletos, para revisarlos a ojo
+import json, math, os, sys
+D = os.path.dirname(os.path.abspath(__file__)); G = json.load(open(f'{D}/gym.json'))
+def p(cab, cue, cad, br, pi, f=False): return dict(cabeza=cab, cuello=cue, cadera=cad, brazos=br, piernas=pi, frente=f)
+def cambia(b, **k): return {**b, **k}
+_pie = [[[98, 146], [98, 185]], [[102, 146], [102, 185]]]; _sen = [[[118, 140], [118, 185]]]; _fs = [[[82, 146], [78, 185]], [[118, 146], [122, 185]]]; _fp = [[[94, 148], [92, 185]], [[106, 148], [108, 185]]]
+_f = dict(cab=(100, 38), cue=(100, 56), cad=(100, 108)); _s = dict(cab=(100, 60), cue=(100, 78), cad=(100, 132)); _m = dict(cab=(76, 60), cue=(76, 80), cad=(78, 140)); _d = dict(cab=(100, 38), cue=(100, 56), cad=(100, 108))
+def esp(l): return [[[200 - x, y] for x, y in b] for b in l]
+def dos(b): return [b, [[200 - x, y] for x, y in b]]
+# Las que no son la postura general de su grupo (en 200×200, suelo en y=185, de perfil mirando a la derecha o de frente)
+G.update({
+ 'bulgara': [p((100, 42), (100, 60), (98, 112), [[[98, 86], [100, 110]]], [[[112, 146], [112, 185]], [[86, 148], [56, 140]]]), p((106, 66), (102, 84), (94, 136), [[[102, 110], [106, 134]]], [[[128, 148], [112, 185]], [[84, 172], [54, 142]]])],
+ 'pistol': [p((100, 38), (100, 56), (98, 108), [[[116, 78], [138, 84]]], [[[98, 146], [98, 185]], [[116, 142], [136, 172]]]), p((104, 72), (96, 88), (78, 136), [[[118, 96], [140, 94]]], [[[112, 142], [98, 185]], [[114, 136], [150, 146]]])],
+ 'thrust': [p((36, 124), (54, 132), (100, 166), [[[76, 150], [98, 152]]], [[[136, 142], [140, 185]]]), p((36, 132), (54, 134), (104, 136), [[[78, 130], [102, 122]]], [[[142, 140], [142, 185]]])],
+ 'puente-una': [p((40, 175), (58, 174), (110, 174), [[[80, 180], [100, 182]]], [[[140, 140], [150, 182]], [[146, 150], [180, 134]]]), p((40, 175), (58, 174), (106, 146), [[[80, 180], [100, 182]]], [[[142, 134], [150, 182]], [[142, 128], [178, 112]]])],
+ 'patada-polea': [p((106, 40), (104, 58), (98, 108), [[[116, 80], [136, 82]]], [[[98, 146], [98, 185]], [[102, 146], [98, 183]]]), p((114, 44), (108, 60), (98, 108), [[[118, 82], [138, 84]]], [[[98, 146], [98, 185]], [[76, 138], [48, 162]]])],
+ 'talones-sentado': [p((84, 60), (84, 80), (84, 138), [[[96, 110], [116, 130]]], [[[122, 140], [122, 182]]]), p((84, 60), (84, 80), (84, 138), [[[96, 108], [116, 122]]], [[[122, 130], [120, 176]]])],
+ 'abductores': [p(*_s.values(), dos([[80, 104], [82, 128]]), dos([[90, 146], [88, 185]]), True), p(*_s.values(), dos([[80, 104], [80, 128]]), dos([[66, 142], [62, 183]]), True)],
+ 'buenos-dias': [p(*_d.values(), [[[90, 76], [102, 62]]], _pie), p((146, 92), (130, 95), (80, 110), [[[122, 114], [136, 102]]], [[[96, 146], [96, 185]], [[98, 146], [98, 185]]])],
+ 'femoral-sentado': [p(*_m.values(), [[[84, 112], [96, 132]]], [[[118, 142], [156, 150]]]), p(*_m.values(), [[[84, 112], [96, 132]]], [[[118, 142], [104, 178]]])],
+ 'hiperextension': [p((146, 152), (136, 136), (100, 112), [[[122, 146], [140, 146]]], [[[78, 144], [56, 176]]]), p((142, 56), (130, 72), (100, 112), [[[124, 94], [138, 80]]], [[[78, 144], [56, 176]]])],
+ 'y-inclinado': [p((142, 74), (128, 88), (88, 130), [[[132, 114], [134, 140]]], [[[66, 158], [42, 183]]]), p((142, 74), (128, 88), (88, 130), [[[150, 74], [172, 58]]], [[[66, 158], [42, 183]]])],
+ 'oso': [p((152, 110), (138, 120), (72, 124), [[[137, 152], [136, 182]]], [[[88, 160], [54, 178]]]), p((152, 108), (138, 117), (70, 114), [[[137, 150], [136, 182]]], [[[86, 152], [54, 178]]])],
+ 'pullover-polea': [p((112, 42), (106, 60), (94, 110), [[[128, 56], [150, 42]]], _pie), p((112, 42), (106, 60), (94, 110), [[[114, 88], [116, 114]]], _pie)],
+ 'flexion-pared': [p((114, 42), (106, 59), (94, 108), [[[128, 66], [150, 68]]], [[[86, 146], [76, 185]]]), p((136, 48), (124, 64), (102, 109), [[[124, 88], [150, 70]]], [[[90, 147], [76, 185]]])],
+ 'pica-alta': [p((142, 152), (138, 136), (104, 92), [[[146, 160], [150, 185]]], [[[76, 114], [46, 136]]]), p((148, 172), (142, 157), (106, 104), [[[164, 164], [152, 185]]], [[[76, 122], [46, 138]]])],
+ 'remo-puerta': [p((82, 50), (86, 67), (98, 114), [[[110, 76], [136, 84]]], [[[110, 148], [116, 185]]]), p((98, 42), (98, 60), (100, 111), [[[80, 82], [106, 86]]], [[[108, 148], [116, 185]]])],
+ 'press-maquina': [p(*_m.values(), [[[66, 106], [92, 98]]], _sen), p(*_m.values(), [[[102, 90], [130, 92]]], _sen)],
+ 'triceps-maquina': [p(*_m.values(), [[[64, 104], [90, 104]]], _sen), p(*_m.values(), [[[72, 112], [88, 136]]], _sen)],
+ 'crunch-maquina': [p((78, 58), (78, 78), (78, 140), [[[96, 86], [92, 62]]], _sen), p((114, 84), (100, 96), (78, 140), [[[120, 106], [122, 82]]], _sen)],
+ 'crunch-declinado': [p((38, 166), (54, 160), (102, 140), [[[62, 142], [46, 152]]], [[[132, 116], [158, 146]]]), p((86, 80), (88, 98), (102, 140), [[[106, 92], [94, 76]]], [[[132, 116], [158, 146]]])],
+ 'suspension': [p((158, 134), (142, 138), (98, 150), [[[142, 162], [142, 184]]], [[[68, 150], [38, 148]]]), p((158, 132), (142, 136), (98, 143), [[[142, 160], [142, 184]]], [[[68, 147], [38, 148]]])],
+ 'escalador-suspension': [p((158, 132), (142, 136), (98, 146), [[[142, 160], [142, 184]]], [[[68, 148], [38, 148]]]), p((158, 132), (142, 136), (98, 138), [[[142, 160], [142, 184]]], [[[126, 160], [92, 158]]])],
+ 'curl-inclinado': [p((72, 62), (76, 82), (92, 140), [[[72, 112], [74, 142]]], [[[132, 142], [132, 185]]]), p((72, 62), (76, 82), (92, 140), [[[74, 112], [98, 92]]], [[[132, 142], [132, 185]]])],
+ 'press-sentado': [p(*_s.values(), dos([[76, 102], [80, 80]]), _fs, True), p(*_s.values(), dos([[84, 52], [92, 26]]), _fs, True)],
+ 'triceps-inclinado': [p((54, 100), (66, 114), (100, 150), [[[70, 82], [46, 84]]], [[[134, 144], [138, 185]]]), p((54, 100), (66, 114), (100, 150), [[[70, 82], [76, 52]]], [[[134, 144], [138, 185]]])],
+ 'pallof': [p(*_d.values(), [[[94, 82], [114, 78]]], _pie), p(*_d.values(), [[[124, 72], [150, 74]]], _pie)],
+ 'circulos': [p(*_f.values(), dos([[72, 72], [48, 78]]), _fp, True), p(*_f.values(), dos([[74, 52], [52, 40]]), _fp, True)],
+ 'cruce-bajo': [p(*_f.values(), dos([[78, 82], [62, 104]]), _fp, True), p(*_f.values(), dos([[86, 78], [96, 60]]), _fp, True)],
+ 'cruce-alto': [p(*_f.values(), dos([[74, 50], [52, 36]]), _fp, True), p(*_f.values(), dos([[84, 82], [97, 102]]), _fp, True)],
+ 'giro-polea': [p(*_f.values(), [[[80, 76], [56, 78]], [[96, 80], [62, 84]]], _fp, True), p(*_f.values(), esp([[[80, 76], [56, 78]], [[96, 80], [62, 84]]]), _fp, True)],
+ 'fondos-suelo': [p((82, 86), (84, 104), (106, 150), [[[74, 134], [70, 182]]], [[[138, 146], [148, 185]]]), p((80, 106), (84, 124), (108, 172), [[[60, 146], [70, 182]]], [[[140, 150], [148, 185]]])],
+ 'fondos-pies-altos': [p((84, 56), (84, 76), (96, 132), [[[72, 102], [74, 130]]], [[[134, 134], [170, 136]]]), p((82, 82), (84, 102), (98, 160), [[[58, 112], [74, 130]]], [[[136, 146], [170, 136]]])],
+ 'frontal': [p(*_d.values(), [[[122, 64], [106, 54]]], _pie), p((106, 62), (100, 80), (82, 130), [[[124, 88], [108, 78]]], [[[116, 142], [100, 185]]])],
+})
+for _o in G['tijera']: _o['frente'] = True
+_O = {}
+for _l in open(f'{D}/gym.txt'):
+    if '|' in _l and _l[0] != '#': _a = [x.strip() for x in _l.split('|')]; _O[_a[0]] = _a[1:]                # ejercicio: [postura, qué se ve, 'casa' o 'gym']
+EJ = _O
+# Seis gimnasios y seis rincones para entrenar en casa: cada profesor, los suyos
+LUGARES = {
+ 'lia': ('bright boutique gym with big windows and plants', 'sunny living room with a big window and plants'),
+ 'awa': ('rooftop open air gym, city skyline, golden hour', 'colorful patio with clay walls and cactus'),
+ 'kofi': ('industrial loft gym, brick walls, warm lamps', 'wooden terrace facing the sea, morning sun'),
+ 'hugo': ('alpine gym, wood beams, snowy mountains outside', 'cozy cabin living room, wood walls'),
+ 'wei': ('modern dark gym, neon teal lights, mirrors', 'minimal apartment, city at dusk outside'),
+ 'freya': ('glass greenhouse gym among ferns, soft daylight', 'garden lawn with flowers, spring morning')}
+ROPA = dict(lia='coral t-shirt and black leggings', awa='yellow t-shirt and purple leggings', kofi='red t-shirt and black joggers', hugo='grey t-shirt and navy joggers', wei='black t-shirt and teal joggers', freya='mint green t-shirt and plum leggings')
+PROFES = list(LUGARES)
+def reparte():
+    """{ejercicio: profesor}. Dentro de cada grupo de movimiento van rotando: dos ejercicios parecidos nunca los hace la misma persona."""
+    out, n = {}, 0
+    for k in EJ: out[k] = PROFES[n % 6]; n += 1
+    return out
+def grupos():
+    """[(profesor, lugar, [ejercicio…])] con lo que falta según hechas.txt."""
+    h = set(open('hechas.txt').read().split()) if os.path.exists('hechas.txt') else set(); R = reparte(); out = {}
+    for k, (_, _, l) in EJ.items():
+        if any(f'gym-{k}_{t}' not in h for t in (0, 25, 50, 75, 100)): out.setdefault((R[k], l), []).append(k)
+    return [(q, l, v) for (q, l), v in out.items()]
+# ---------- esqueleto de 17 puntos en un lienzo de 480
+E17 = [(5, 7, 9), (6, 8, 10)], [(11, 13, 15), (12, 14, 16)]
+def puntos(o, hombre):
+    """De la postura en palitos a las 17 articulaciones, con hombros y caderas de adulto."""
+    f = o.get('frente'); c, n, h = o['cabeza'], o['cuello'], o['cadera']; k = [[0., 0., 0.] for _ in range(17)]
+    lu = math.hypot(c[0] - n[0], c[1] - n[1]) or 1; u = ((c[0] - n[0]) / lu, (c[1] - n[1]) / lu); w = (-u[1], u[0])      # hacia arriba y hacia donde mira
+    pt = lambda a, b: [c[0] + u[0] * b + w[0] * a, c[1] + u[1] * b + w[1] * a, 1.]
+    t = (n[0] - h[0], n[1] - h[1]); lt = math.hypot(*t) or 1; t = (t[0] / lt, t[1] / lt); d = (-t[1], t[0]) if f else (0, 0)
+    if f: k[0], k[1], k[2], k[3], k[4] = pt(0, -1), pt(3.6, 2.5), pt(-3.6, 2.5), pt(7, 1), pt(-7, 1)
+    else: k[0], k[1], k[3] = pt(8.5, -1), pt(6.5, 2.5), pt(-1, 1)
+    sh, ca = ((19 if hombre else 15), (8.5 if hombre else 9)) if f else (0, 0)
+    br, pi = list(o['brazos']), list(o['piernas'])
+    if f: br.sort(key=lambda b: -b[0][0] - b[1][0]); pi.sort(key=lambda b: -b[0][0] - b[1][0])                       # su izquierda queda a la derecha de la imagen
+    base = [n[0] - t[0] * 3, n[1] - t[1] * 3]
+    for i in (0, 1):
+        s = 1 if i == 0 else -1; e = 0 if f or len(br) > 1 else (1.5 if i else -1.5); g = 0 if f or len(pi) > 1 else (1.5 if i else -1.5)
+        a, b, m = E17[0][i]; r = br[min(i, len(br) - 1)]; k[a] = [base[0] + d[0] * sh * s + e, base[1] + d[1] * sh * s, 1.]; ab = sh * .35 * s if f else 0
+        k[b] = [r[0][0] + d[0] * ab * 1. + e, r[0][1], 1.]; k[m] = [r[1][0] + d[0] * ab * .6 + e, r[1][1], 1.]
+        a, b, m = E17[1][i]; r = pi[min(i, len(pi) - 1)]; k[a] = [h[0] + d[0] * ca * s + g, h[1] + d[1] * ca * s, 1.]; k[b] = [r[0][0] + g, r[0][1], 1.]; k[m] = [r[1][0] + g, r[1][1] - (3 if r[1][1] > 176 else 0), 1.]
+    return k
+def _gira(a, b, t):
+    """A medio camino: el tronco en línea recta; brazos y piernas giran, así no encogen."""
+    k = [[a[i][0] * (1 - t) + b[i][0] * t, a[i][1] * (1 - t) + b[i][1] * t, min(a[i][2], b[i][2])] for i in range(17)]
+    for c in (*E17[0], *E17[1]):
+        for q, h in zip(c, c[1:]):
+            u, v = [a[h][j] - a[q][j] for j in (0, 1)], [b[h][j] - b[q][j] for j in (0, 1)]; l = math.hypot(*u) * (1 - t) + math.hypot(*v) * t; x, y = math.atan2(u[1], u[0]), math.atan2(v[1], v[0]); r = (y - x + math.pi) % (2 * math.pi) - math.pi
+            k[h][0], k[h][1] = k[q][0] + l * math.cos(x + r * t), k[q][1] + l * math.sin(x + r * t)
+    fijos = [i for i in (15, 16, 9, 10) if math.hypot(a[i][0] - b[i][0], a[i][1] - b[i][1]) < 8]                       # lo que se apoya no se desliza: el cuerpo se mueve alrededor
+    if fijos:
+        dx, dy = (sum((a[i][j] * (1 - t) + b[i][j] * t) - k[i][j] for i in fijos) / len(fijos) for j in (0, 1)); k = [[x + dx, y + dy, z] for x, y, z in k]
+    return k
+def esqueleto(ej, t, hombre, lado=480):
+    """Las articulaciones del ejercicio en el momento t (0 a 100), centradas en el lienzo con el mismo encuadre para todo el movimiento."""
+    A, B = (puntos(o, hombre) for o in G[EJ[ej][0]]); T = [q for k in (A, B) for q in k if q[2]]; x0, x1, y0, y1 = min(q[0] for q in T), max(q[0] for q in T), min(q[1] for q in T), max(q[1] for q in T)
+    z = min(2.25, 340 / max(1, y1 - y0), 400 / max(1, x1 - x0)); cx = (x0 + x1) / 2; s = lado * .86; k = A if t == 0 else B if t == 100 else _gira(A, B, t / 100)
+    return [[(q[0] - cx) * z + lado / 2, s - (185 - q[1]) * z, q[2]] for q in k]
+if __name__ == '__main__':
+    if sys.argv[1] == 'hoja':
+        import cv2, numpy as np; os.environ.setdefault('HILOS', '1'); import pose
+        F = []
+        for e in dict.fromkeys(v[0] for v in EJ.values()):
+            ej = next(k for k, v in EJ.items() if v[0] == e)
+            for t in (0, 50, 100): c = pose.dibuja(pose.op(np.array(esqueleto(ej, t, True))), 170, 170 / 480, um=.02); cv2.putText(c, e if t == 0 else str(t), (3, 12), 0, .36, (255, 255, 255), 1); F.append(c)
+        n = 15; F += [np.zeros((170, 170, 3), np.uint8)] * (-len(F) % n); cv2.imwrite(sys.argv[2], np.vstack([np.hstack(F[i:i + n]) for i in range(0, len(F), n)])[..., ::-1])
+    else: print(sum(len(v) for _, _, v in grupos()) * 5)
