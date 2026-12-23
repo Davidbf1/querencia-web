@@ -51,14 +51,14 @@ a small seedling pushing up a pebble, some petals fallen beside it, morning dew
 a woman in a green dress with a glowing bird behind her lips that wants to fly out
 two men on a park bench, one drawing a pair of scissors in the air with light
 a calm lake at evening, two friends in a rowing boat with time to talk
-a choir teacher and an elderly man singing, the melody carrying letters like leaves on a river
+a choir teacher and an elderly man singing together at a piano, warm light
 wooden toy blocks numbered as a train rolling smoothly along rails
 short stitches in a colorful embroidery, a needle resting, a small clock
 two people sitting face to face near a window, the television covered with a blanket
 a wooden board with small drawings of a cup, a house and a sun, a hand pointing at the sun
 a waiter showing two plates, a pear and an apple, while a smiling customer chooses
 an hourglass between two cups of tea, a woman in a headscarf waiting kindly
-a fishing net catching floating puzzle letters, two friends pulling it together
+two friends pulling a fishing net full of colorful puzzle pieces out of the water
 a notebook with a drawing of a telephone and a sister portrait, afternoon light
 a retired teacher with grey curls behind a foggy window while her friends wave outside
 the same teacher with grey curls singing in a choir in a purple robe, notes becoming golden steps
@@ -76,10 +76,10 @@ a tangled telephone cable being patiently untangled by a girl and her grandmothe
 a long train of wagons reduced to one single small bright wagon
 two fingers walking on a table toward a small paper park, a man in a hat smiling
 a photo wall with family portraits, a beach and a plate of paella, soft lamp light
-a big handwritten sign on a wooden table and a warm smiling old woman pointing to it
+a warm smiling old woman pointing to a big red heart painted on a wooden board
 a little boy in a raincoat pointing at a medicine shelf like a treasure hunt
-a heart shaped compass pointing right although the letters around it are scrambled
-a father handing over a loaf of bread with a wink, crossed out words falling like confetti
+a heart shaped compass on a map without names, its needle glowing
+a father handing over a loaf of bread with a wink at a kitchen table
 an empty classroom at sunset with a chalkboard and a red pencil resting
 a vintage tape recorder playing sound waves that a man in glasses compares with his own drawing
 wooden toys of a fish, a tree and a key in a row on a table, each on its own blank card
@@ -91,7 +91,7 @@ a constellation of many stars linked by lines over a sleeping city
 a mother and son practicing with a real cup and a milk carton on a sunny balcony
 two dancers learning a slow step, counting on the floor marks
 an ambulance light far away in the night and a hand holding a phone, reassuring tone
-a tangled ball of letters on the floor and above it two hands holding each other
+a tangled ball of colored wool on the floor and two people sitting beside it holding hands
 ## neuro-hipocampo
 an old woman in a lilac robe at an empty lunch table asking, plates already washed behind her
 one single red notebook on a hall table glowing among many faded loose notes
@@ -112,14 +112,14 @@ a grand piano in a white room, hundreds of blank diary pages flying around it
 a conductor's hands and a red haired woman in a doorway, warm light crossing the room
 a cinema seat with a tear shaped lamp still glowing although the screen is empty
 an empty visitor's chair by a window, the warm glow of a hug still floating above it
-a small wooden house with labels, an agenda, a clock and a calendar all softly shining
+a small wooden house with a clock, a lamp and an open drawer, all softly shining
 a leather notebook with a tiny door, and a lit room inside its pages
 ## neuro-amigdala
 a drinking glass falling from a kitchen table, water drops frozen in the air, afternoon light
 a kettle beginning to steam, a hand noticing it before it whistles
 a weather map of a living room showing noise, hunger and tiredness as little clouds
 a traffic light in a quiet street at dusk with the yellow light glowing the most
-a man walking out to a balcony to breathe, a raised open hand sign between him and his family
+a man breathing slowly on a balcony at sunset, plants around him
 a theatre stage with a sun and a rain cloud hanging from ropes, both moving at the same time
 a woman counting blue objects in a room, small glowing numbers over a vase, a book and a cup
 a cup overflowing under too many taps, people, music and lights pouring in
@@ -127,7 +127,7 @@ blue headphones resting on a folded wool blanket on a sunny library table
 a father with a calm face lowering the volume of a storm with a wooden knob, opening a garden door
 a detective board made with autumn leaves, clocks and coffee cups joined with string
 a construction worker in his forties in an orange vest sitting on steps, regret as a heavy backpack
-a quiet bedroom door with a small sign and a fifteen minute hourglass, light under the door
+a closed bedroom door with warm light under it and an hourglass on the floor
 a woman seen from behind walking through a dark jungle unafraid, silhouettes of harmless creatures
 a hiker without fear too near a cliff edge and a glowing guard rail appearing
 a small guardian dog made of light barking at a real danger, protecting a child
@@ -138,8 +138,8 @@ a surfer sitting on her board holding on as a big wave passes below, golden ligh
 ## neuro-parietal
 a dinner plate with the right half empty and the left half full of food, the left side of the table fading to white
 a red ribbon along the left edge of an open book and of a table, shining
-an anchor of light dropped on the left side of a page, a boat of words tied to it
-a lighthouse beam sweeping from left to right over a field of letters
+a small boat tied to an anchor of golden light on the left side of a calm lake
+a lighthouse beam sweeping over a dark field of flowers
 a grandfather in a green vest turning his head to discover his cat on the left shelf
 a pair of thick prism glasses bending the light of a room into a rainbow
 a hand learning to hit a target through curved glass, then the target moving to the left
@@ -149,7 +149,7 @@ a city crossing where the left half of the street is made of fog, a car light in
 a daughter helping her father put on the left sleeve first, bright bedroom
 a seventy two year old woman with pearl earrings frowning at a half eaten hospital tray
 a hand rotating a plate like a steering wheel, a red tape on the tray edge
-the same old woman with pearl earrings reading a whole newspaper on a park bench
+an old woman with pearl earrings reading a book on a park bench, smiling
 a clock drawn on paper with all its numbers crowded in the right half
 a half finished clock completing itself number by number with golden light
 the Milan cathedral square imagined as a cloud model, only one half of the buildings visible

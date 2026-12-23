@@ -22,8 +22,8 @@ a lone violin glowing on a chair among a huge orchestra of glowing instruments l
 ## zona-broca
 @z
 a nineteenth century Paris hospital ward, a doctor in a frock coat listening with attention to a seated patient in a white shirt
-a man in a sweater holding a big golden key in front of a door with letters locked behind glass
-a luminous suspension bridge between two glowing islands, letters traveling across it
+a man in a sweater holding a big golden key in front of a closed door
+a luminous bridge between two glowing islands with little lights travelling across it
 a woman in a yellow raincoat reaching for a floating glowing word cloud just out of reach above her
 @z
 a quiet Paris museum of anatomy at night, wooden cabinets, one glass jar softly lit by a lamp
@@ -32,7 +32,7 @@ a deep night view of a sleeping village with one glowing window, stars above sha
 ## zona-parietal
 @z
 a hand touching a warm cup, a feather and an ice cube on a wooden table, glowing sensations traveling up the arm
-a hand reaching for a mug of tea without looking while the person reads a newspaper, a glowing map of the room in the air
+a person reaching for a mug of tea without looking, a glowing outline of the room in the air
 three glowing rivers meeting in a crystal lake shaped like a brain
 a hand feeling along a dark bedroom wall toward a light switch, thin moonlight
 @z
@@ -52,8 +52,8 @@ a woman taking off big headphones on a quiet lakeshore, an audiologist's small h
 a choir of people in colorful clothes singing together under a glowing dome
 ## zona-wernicke
 @z
-a 1874 european university library, a young man with a beard and round glasses writing by an oil lamp
-a cheerful man talking while his words come out as tangled colorful yarn, a puzzled friend listening
+a young man with a beard and round glasses studying by an oil lamp in an old library
+a cheerful man talking while tangled colorful yarn comes out of his mouth, a puzzled friend listening
 a paper boat carrying a tiny lantern along a stream from one wooden house to another at night
 a teapot whose shadow on the wall is an elephant, playful warm light
 @z
@@ -177,7 +177,7 @@ two rowers in one boat rowing in perfect rhythm at sunrise
 @z
 a tiny pea shaped orchestra conductor on a hanging balcony directing a hall of glowing glands like lanterns
 a row of dominoes of light falling from a mountain top to a valley, storm clouds
-a wide red river of light at sunset carrying tiny letters in glass bottles
+a wide red river at sunset carrying little glass bottles with tiny lights inside
 a girl next to her own pencil height marks on a door frame, moon phases above
 an ancient physician in a robe looking at a scroll with a wrong drawing, a tiny glowing pearl unnoticed on the table
 a boy sleeping in a treehouse while tiny builders with lamps stretch his shadow taller
@@ -188,7 +188,7 @@ a tiny pine cone lantern lighting up as the sun sets behind hills
 a phone screen throwing blue light on a pine cone lantern that dims, an old mystic eye symbol fading on the wall
 a clock tower and an eye shaped window exchanging a sunbeam
 a family dinner at dusk, a little boy yawning, orange sky
-a seventeenth century philosopher in black with a white collar writing by candle, a single small stone between two identical halves of a sculpture
+a seventeenth century philosopher in black with a white collar thinking by candlelight
 warm low lamps in a living room, curtains, herbal tea, a phone left in another room
 night blooming flowers opening under the moon
 ## zona-sustancia

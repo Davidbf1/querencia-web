@@ -6,7 +6,7 @@ a tuning fork vibrating next to a small glass heart
 warm light climbing from two wool socks up a sofa like sunrise on a mountain
 a lighthouse beam slowly crossing a landscape made of shoulders, hills and hands
 a storm cloud inside a stomach shaped cave and a fire inside a clenched fist, map pins on both
-a girl with braids writing a name tag and placing it gently on a small grey cloud
+a girl with braids tying a ribbon gently around a small grey cloud
 one brown horse grazing calmly in a green meadow, full side view, soft morning mist
 an explorer drawing his own waves in a notebook from the beach, no fear
 a kitchen with an empty glass, an apple and a small bell ringing softly for a distracted old man
@@ -32,7 +32,7 @@ a gym floor with a defibrillator box shining, a trainer kneeling, people making 
 a woman of forty five in a pink shirt with an agenda, yesterday's calendar page blank and fogged
 an hourglass with golden seconds and an ambulance crossing a night bridge
 a bicycle helmet and a seat belt transformed into two guardian angels made of light
-two 1970s Scottish surgeons in suits writing on a chalkboard, rainy Glasgow window
+two surgeons in 1970s suits talking in an old office, rainy window
 an emergency nurse holding a small light in front of a patient's opening eyes
 three smiling persons in a park with transparent cracks of light on their foreheads that nobody notices
 a woman handing a small note to a friend at a cafe, relief on both faces
@@ -45,7 +45,7 @@ a grandmother with a cane walking on a floor without rugs and a boy on a scooter
 a mosaic brain with one tile being placed by many different hands
 two neighbours talking at a doorway with a pot of soup
 ## neuro-base-1
-a clumsy left hand writing a wobbly glowing line on paper, ink sparkling
+a hand drawing a wobbly glowing line on paper with a pencil
 a scientist's cabinet with juggling balls, a piano and a map under glass domes
 a black London taxi floating above a huge glowing street map
 a seahorse shaped city growing new streets in golden light
@@ -60,7 +60,7 @@ a river blocked by a rockslide that has opened a dozen new little channels
 a dusty arm shaped puppet left on a shelf
 a big oven mitt on one hand and the other hand trying to pick up a spoon
 a coach and a patient at a table full of clothespins, stopwatch, encouragement
-a name written many times on a long paper, from crooked to beautiful
+a long strip of paper with a drawn line that goes from crooked to a perfect wave
 threads becoming ropes and ropes becoming bridges between glowing islands
 hundreds of small stones placed in a row by a patient hand
 a sleeping woman while tiny librarians put the day's papers in golden folders
@@ -69,7 +69,7 @@ a lonely grey room with a clock without hands and a wilted plant
 an old man in a workshop finishing his first ship in a bottle years later
 a grandmother with a tablet learning a language with her great grandson
 a path worn in the grass by daily footsteps leading to a sunny hill
-a hand writing its name with a smoother line, morning sun
+a hand drawing a smooth curved line on paper, morning sun
 ## neuro-base-2
 a kitchen with a hundred invisible steps floating as tiny stairs around a cooking pot
 three tools side by side, a dumbbell, a crutch with flowers and a paintbrush painting a wall
@@ -81,7 +81,7 @@ a radio, a ringing phone and a dog trying to cross the woman's bubble of concent
 a staircase with a target, a map, a hand and a magnifying glass on each step
 recipe cards hanging with clothespins from a string in a sunny kitchen
 vegetables lined up like a parade in the exact order on the counter
-a family turning off a television, a child making a silence sign with a smile
+a family sitting together in a quiet living room, a child with a finger on the lips smiling
 kitchen cabinets with drawn icons of what is inside, noon light
 a small kitchen model inside a clinic that becomes a real kitchen through a door
 two women looking at a week calendar with little sauce stains
@@ -89,10 +89,10 @@ a ladder leaning on a breakfast tray, the next step holding a soup
 a long table full of family and steaming dishes, the woman with a brown ponytail serving
 glasses, a crutch and a recipe list on the same velvet cushion like royal jewels
 a mirror where a tired woman sees a captain
-a crossroads with three wooden signs, one with a dumbbell, one with a tool and one with a house
+three paths leaving from the same meadow: one to a gym, one to a workshop and one to a little house
 a phone sleeping in a drawer and clothes folded for tomorrow on a chair
 three braided cords, blue, orange and green, lifting a heavy stone
-a smartwatch glowing softly on a bedside table next to a pill organizer and a glass of water, no letters
+a pill organizer and a glass of water on a bedside table, soft light
 a messy drawer full of forgotten gadgets and one single whistle well used on the neck
 an architect's drawing of a house with a heart in the center
 a steaming pot on the table with a door opening and people coming in from the cold
@@ -105,7 +105,7 @@ twenty minute tea cups lined on a table with small garden breaks between them
 a hand picking clothespins in the late afternoon light, cat watching
 an archery target with eight arrows in and two out, happy archer
 a notebook with a growing vine made of small check marks
-a bowl mixing colorful letters, coins, buttons and keys like a salad
+a bowl mixing coins, buttons, keys and colored marbles like a salad
 a path that zigzags uphill and leaves deeper footprints
 the man with a mustache and suspenders asking for bread at a bakery counter, smiling baker with a white hat
 the man with a mustache and suspenders reading a bedtime story to his granddaughter, paper dragon rising
@@ -150,8 +150,8 @@ a Sunday breakfast table with steaming coffee and a word breaking like a cup in 
 a family portrait around a table made of puzzle pieces, one missing
 a sixty four year old woman with white curls and a flowered robe, husband in striped pajamas dialing a phone
 a clot shaped stone melting in a river inside a glowing brain scan
-a family lost in a forest of huge strange medical words shaped as trees
-a family around a kitchen table writing questions in a notebook, a warm lamp above
+a family with a lantern walking together into a huge tangled forest
+a family talking around a kitchen table, a warm lamp above
 a rehabilitation gym with parallel bars, a woman with white curls buttoning a shirt with effort
 a therapist sitting next to the crying woman with white curls, rain turning to light
 a bathroom with a shower chair, grab bars and rolled up rugs, a house drawing being corrected
@@ -167,5 +167,5 @@ runners passing a glowing torch, phone, ambulance and hospital
 a phone with three big lights in a dark house, a hand pressing without doubt
 a choir singing with one place in the front row being filled again
 a workshop with paint, dominoes and adapted bicycles in a sunny patio
-a long road with stage signs, a team in different uniforms walking beside a family
+a nurse, a doctor and a therapist walking beside a family along a country road
 a hand placing a blanket on the shoulders of the one who cares for others

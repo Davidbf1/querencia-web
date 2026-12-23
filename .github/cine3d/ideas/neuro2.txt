@@ -5,13 +5,13 @@ two binoculars showing the same missing half of a seaside town
 an open hand discovering the edge of a missing puzzle piece with curiosity
 a gaze drawn as a firefly making big jumps toward the dark side of a garden
 a treasure hunt on paper, small stars appearing on the left border one after another
-a line of printed letters dissolving into sand at the end, an old man in a cap holding a book
-a red wooden ruler guiding a line of letters like a railway
+an old man in a cap holding a book, the edge of the page turning into sand
+a red wooden ruler lying across an open book beside a pair of glasses
 a man in a beige trench coat walking by a brick wall on his blind side, bright tidy sidewalk
 car keys resting on a doctor's desk beside an eye chart made of simple shapes
 a party where faces are blurred but one person has a big yellow hat, a cane and a familiar laugh wave
 two coworkers at an office kitchen, one opening his arms and introducing himself
-a sixty six year old man with round glasses and a grey mustache, newspaper falling into pieces at the right side
+an elderly man with round glasses and a grey mustache, half of the room behind him fading into mist
 the same man with grey mustache in a hammock with headphones, a book opening into a sailing ship
 a hand pointing precisely at a hidden lantern behind a black curtain
 a secret river running under a city whose surface is dark, small lights following it
@@ -29,7 +29,7 @@ a wooden cane transforming into a tree with leaves along a sunny walkway
 a path changing from grass to sand to stone, a physiotherapist walking next to a young man
 a tower of colored tokens, a finger touching a red nose and a small bell
 a spoon with a thick cork handle and a cup with a lid and straw on a checkered tablecloth
-a metronome with letters jumping off it one by one like dancers
+an old wooden metronome swinging on a piano
 a finger tapping on a drum, soup of syllables getting ordered on the wind
 a slippery rug rolled up and tied, a night lamp and a grab bar shining in a clean bathroom
 sensible shoes with grippy soles beside a bed, a man in pajamas sitting for a moment first
@@ -103,7 +103,7 @@ a transparent letter board held between two people looking at each other's eyes
 a family listening to an old radio song beside a bed, a tiny green shoot appearing on the pillow
 a wife holding her husband's hand and telling him a story, city lights outside
 a man of forty nine lying in bed with bright alert eyes, a colorful board in front of him
-a board with big wooden letters on a hospital table, a small bird of light flying out of it
+a small bird of light flying up from a hospital bedside table
 a writer's room in a seaside hospital in France, curtains moving, a butterfly near a diving helmet
 an old brass diving helmet on a hospital bedside table with one yellow butterfly resting on it, window light
 an eye tracking screen speaking with a small sound wave, a boy in a wheelchair laughing
@@ -116,7 +116,7 @@ a hidden iceberg in the shape of a brain, a friendly sailor pointing below the w
 a highway network seen from above with orange cones, cars of light moving slowly
 a juggler with too many balls in a noisy fair, sounds as colored smoke
 a hand turning a big clock slightly slower, a smile, a letter on the table
-an office with a longer hourglass on the desk and a written note, coffee break
+a tidy desk with a large hourglass and a cup of coffee by a window
 a phone battery icon as a glass heart draining suddenly at noon
 a notebook where each activity is a small battery drawn with different levels
 a hiker resting on a rock before the summit, still with energy, wide valley
@@ -133,7 +133,7 @@ a middle aged couple in windbreakers walking fast on a riverside, white tree roo
 a unicycle rider cooking and reading at the same time, comic chaos
 one single candle on a table, a radio switched off, a book open
 a thermometer of energy going from ten to zero at dusk, a cat on the window sill
-a postman walking an extra long road calmly, letters arriving one by one
+a postman walking calmly along an extra long country road
 an empty park bench at a finish line with a ribbon on the ground, golden sunset path
 ## neuro-cingulado
 a man dressed with coat and hat sitting on a sofa for hours, shadows of the day moving across the wall

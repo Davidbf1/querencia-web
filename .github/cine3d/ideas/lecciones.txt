@@ -52,7 +52,7 @@ a lighthouse keeper choosing where to point the light among many ships
 a giant gorilla shaped balloon crossing a stage while everybody counts juggling balls
 a waiter balancing a tall tower of cups on a tray in a busy cafe, worried face
 a lighthouse beam at night lighting one single dark rock in a calm sea
-a friend's words falling to the ground while the other looks at a glowing rectangle
+a woman talking to her friend at a cafe table while he looks down at a glowing phone
 a kitchen stove with six pans boiling over at the same time, steam and splashes, funny mess
 a calm cook stirring one single pot of soup with care, quiet kitchen
 a goldfish that leaves its bowl again and again and is brought back smiling
@@ -131,7 +131,7 @@ a gardener about to pull out a thistle where a goldfinch eats
 a color chart next to a chest with its exact shade glowing
 sailors reading signal flags from a tower
 a spring compressed in a box jumping higher
-a mysterious bottle with three labels in the hand of an alchemist
+a mysterious colored bottle in the hand of an old alchemist
 the bottle opened and a tiny map inside
 five messengers having hot chocolate together in the evening
 ## leccion-regular-emociones
@@ -139,7 +139,7 @@ a rider holding soft reins on a big blue horse
 a photographer climbing a chair to see the same mess as a constellation
 an empty hamster wheel spinning under a lamp next to a door open to a sunny field
 a wave passing under a pier while someone eats an apple
-a small wooden sign with a painted sun hanging on a garden gate after the rain
+a painted wooden sun hanging on a garden gate after the rain
 a kettle whistling with lots of steam on a stove and an open window letting in fresh air
 a pause drawn as a small bridge between a match and a candle
 three jars on a shelf, one of them leaking black ink
@@ -214,7 +214,7 @@ a tailor with only four sizes of suit in front of a very varied queue
 someone tuning the radio of five sliders in front of a mirror
 five rivers of different flow meeting in a lake
 a photo of the same tree in four decades
-a poker table with three cards, a star sign, a brain and a well tied shoe
+five different colored masks hanging on a wooden wall
 the well tied shoe under the spotlight
 a color gradient sunset instead of boxes
 ## leccion-autocompasion
@@ -260,7 +260,7 @@ eight umbrellas in a square, one of them soaked
 a broken heart shaped cookie and weeks later a cold oven
 a man in a sweater trying to push a big soft fog with his hands on a mountain road
 a hand on a doorknob with morning light around the frame
-a mirror with a question sign and a phone beside
+a person looking at themselves in a round mirror with kind eyes
 a red thread of family, brain and street in the same braid
 an early sprout protected by a glass bell
 three oracles, a screen, a gossip and a white coat
@@ -306,7 +306,7 @@ a four leaf clover watered every day
 ## leccion-resiliencia-duelo
 a kintsugi mountain with golden veins at dawn
 a bamboo grove after a typhoon standing up slowly
-five signs on a road spinning with the wind, no arrows
+a weather vane spinning in the wind on a roof under a changing sky
 a frozen lake that needs an ice breaker boat with a lamp
 a single yellow umbrella on a wet path with sun and rain at the same time
 a stamped itinerary being folded into a paper bird
@@ -323,7 +323,7 @@ a superhero pose with a cape falling as a curtain, a battery that was not empty
 four sieves of different hole on a gold miner's table
 a shiny golden jar on a street stall next to a big magnifying glass, colorful market lights
 a single brick pretending to be a house
-a newspaper page with a detective hat
+a detective hat and a magnifying glass on a wooden desk
 a mountain made of many small mountains
 two identical cakes with a different ingredient and a question between
 three witnesses, a comet, a mustached man and a choir

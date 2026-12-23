@@ -19,7 +19,7 @@ a wristwatch with the numbers replaced by butterflies, two minutes in gold
 a glass of water with trembling rings on a wooden table by a rainy window
 a fishing net with the right mesh catching a silver fish
 a stethoscope laid next to a very incomplete puzzle
-a jacket label with nothing on it and a finger removing the pin
+hands taking a small pin off a wool jacket
 a seismograph with week after week softer mountains
 a red bird landing on the hand of a woman doctor, both quiet
 ## cuestionario-pcl5
@@ -31,7 +31,7 @@ an echo of footsteps drawn on wet pavement, evening
 an old atlas open on a desk showing a painted storm, a brass lamp
 a glass thermometer outside a window with frost flowers
 a framed photograph of a snowy garden standing on a window sill in front of the same garden in spring
-two scholars, one from Washington and one from Madrid, comparing words like seashells
+two scholars comparing seashells at a table
 a warm hand over a cold hand, no numbers on the wall
 ## cuestionario-phq2
 two pebbles on a pillow in dim light
@@ -113,7 +113,7 @@ ten mirrors of different frames in a gallery without judges
 two minutes as two poppies in a wheat field
 a cat seeing itself as a cat in the mirror, very satisfied
 a man and a woman of the same height on a staircase, no podium
-a label blown away from a statue by the wind
+a stone statue in a garden, a gust of wind carrying dry leaves away from it
 a portrait being repainted with kinder light season after season
 a bent little tree with a stake and a caring gardener
 ## test-cinco-grandes
@@ -130,7 +130,7 @@ a hand picking only one kite out of five
 ## test-inteligencias
 eight musicians' stands without scores in a clearing of the forest
 a cardboard castle very pretty and supported by a stick
-a grandmother telling a story whose words take form of ships
+a grandmother telling a story to a child while small ships of light sail out of her hands
 a boy building a bridge of dominoes and gears
 a woman folding a city out of a sheet of paper
 a drummer making the raindrops dance over pots
@@ -218,7 +218,7 @@ eight whispering shells on a shelf by the sea
 a finger turning the dial of an old wooden radio, golden waves in the air
 two friends imitating their inner voices with puppets
 ## test-decisiones
-a fork on the road with a brain, a heart, a nose and a phone as sign figures
+a path that forks in a forest, a person with a backpack looking at both sides
 a coin with four sides, a magician smiling
 a woman with a scale of fruit and an egg timer
 a letter kept under a pillow for a night, moon on it
@@ -235,7 +235,7 @@ a long chat between friends making a string of bulbs light up
 hands full of clay and a forgotten clock
 a night train of ideas with windows lit, a boy waving
 a woman dancing while hanging out the laundry
-a closed door with a do not disturb sign made of ivy
+a closed wooden door covered with ivy, a small bench outside
 twelve lemons in a wooden box
 a puzzle piece with a shape of its own put in a frame
 a phone charging cable that ends in a daisy
