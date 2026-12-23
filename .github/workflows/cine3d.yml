@@ -12,7 +12,7 @@ jobs:
     timeout-minutes: 340
     strategy:
       fail-fast: false
-      matrix: { trozo: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] }
+      matrix: { trozo: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] }       # 17 de las 20 máquinas: las otras 3 quedan libres para publicar
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
@@ -27,7 +27,7 @@ jobs:
           pip install -q diffusers==0.29.0 transformers==4.46.3 huggingface_hub==0.36.2 tokenizers==0.20.3 accelerate safetensors pillow numpy
       - run: |                                   # cada media hora sube lo pintado
           mkdir -p sal; (while sleep 1800; do bash .github/cine3d/sube.sh sal "$U" || true; done) & 
-          python .github/cine3d/pinta.py ${{ matrix.trozo }} 20 "$FILTRO"
+          python .github/cine3d/pinta.py ${{ matrix.trozo }} 17 "$FILTRO"
         env: { FILTRO: '${{ inputs.filtro }}', MINUTOS: '300', HF_HUB_DISABLE_XET: '1', U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
       - if: always()
         run: bash .github/cine3d/sube.sh sal 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}'
