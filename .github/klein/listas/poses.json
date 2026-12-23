@@ -66,6 +66,17 @@
 "sem": 1
 },
 {
+"n": "m2_awa_rezo-1",
+"texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Only the arms change: both hands are joined palm to palm in front of the chest, fingers together pointing up, elbows relaxed at the sides. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
+"ref": [
+".github/klein/ref/ok/m2_awa.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
 "n": "m2_hugo_rezo-1",
 "texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Only the arms change: both hands are joined palm to palm in front of the chest, fingers together pointing up, elbows relaxed at the sides. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
 "ref": [
@@ -180,6 +191,17 @@
 "texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Both arms have left the knees: the knees are empty, with nothing resting on them. Only the arms change: one hand rests flat on the upper chest and the other hand rests flat on the belly, far apart, one above and one below, so each hand is seen whole and separate against the clothes, elbows relaxed at the sides. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
 "ref": [
 ".github/klein/ref/ok/m1_wei.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "m2_awa_pecho-3",
+"texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Both arms have left the knees: the knees are empty, with nothing resting on them. Only the arms change: one hand rests flat on the upper chest and the other hand rests flat on the belly, far apart, one above and one below, so each hand is seen whole and separate against the clothes, elbows relaxed at the sides. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
+"ref": [
+".github/klein/ref/ok/m2_awa.webp"
 ],
 "w": 1024,
 "h": 1024,
@@ -308,6 +330,17 @@
 "sem": 1
 },
 {
+"n": "m2_awa_vientre-3",
+"texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Both arms have left the knees: the knees are empty, with nothing resting on them. Only the arms change: both hands rest flat on the belly, side by side, elbows relaxed at the sides. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
+"ref": [
+".github/klein/ref/ok/m2_awa.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
 "n": "m2_hugo_vientre-3",
 "texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Both arms have left the knees: the knees are empty, with nothing resting on them. Only the arms change: both hands rest flat on the belly, side by side, elbows relaxed at the sides. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
 "ref": [
@@ -422,6 +455,17 @@
 "texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Both arms have left the knees: the knees are empty, with nothing resting on them. Only the arms change: both arms are stretched straight up above the head, palms facing each other, fingers together, shoulders relaxed. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
 "ref": [
 ".github/klein/ref/ok/m1_wei.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "m2_awa_arriba-3",
+"texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Both arms have left the knees: the knees are empty, with nothing resting on them. Only the arms change: both arms are stretched straight up above the head, palms facing each other, fingers together, shoulders relaxed. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
+"ref": [
+".github/klein/ref/ok/m2_awa.webp"
 ],
 "w": 1024,
 "h": 1024,
@@ -550,6 +594,17 @@
 "sem": 1
 },
 {
+"n": "m2_awa_cuello-izq-1",
+"texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Only the head changes: it leans sideways, the ear toward the shoulder on the left of the picture, eyes closed, face still to the camera. Both arms and both hands stay exactly where they are, resting on the knees. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
+"ref": [
+".github/klein/ref/ok/m2_awa.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
 "n": "m2_hugo_cuello-izq-1",
 "texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Only the head changes: it leans sideways, the ear toward the shoulder on the left of the picture, eyes closed, face still to the camera. Both arms and both hands stay exactly where they are, resting on the knees. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
 "ref": [
@@ -664,6 +719,17 @@
 "texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Only the head changes: it leans sideways, the ear toward the shoulder on the right of the picture, eyes closed, face still to the camera. Both arms and both hands stay exactly where they are, resting on the knees. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
 "ref": [
 ".github/klein/ref/ok/m1_wei.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "m2_awa_cuello-der-1",
+"texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Only the head changes: it leans sideways, the ear toward the shoulder on the right of the picture, eyes closed, face still to the camera. Both arms and both hands stay exactly where they are, resting on the knees. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
+"ref": [
+".github/klein/ref/ok/m2_awa.webp"
 ],
 "w": 1024,
 "h": 1024,
@@ -792,6 +858,17 @@
 "sem": 2
 },
 {
+"n": "m2_awa_rezo-2",
+"texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Only the arms change: both hands are joined palm to palm in front of the chest, fingers together pointing up, elbows relaxed at the sides. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
+"ref": [
+".github/klein/ref/ok/m2_awa.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
 "n": "m2_hugo_rezo-2",
 "texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Only the arms change: both hands are joined palm to palm in front of the chest, fingers together pointing up, elbows relaxed at the sides. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
 "ref": [
@@ -906,6 +983,17 @@
 "texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Both arms have left the knees: the knees are empty, with nothing resting on them. Only the arms change: one hand rests flat on the upper chest and the other hand rests flat on the belly, far apart, one above and one below, so each hand is seen whole and separate against the clothes, elbows relaxed at the sides. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
 "ref": [
 ".github/klein/ref/ok/m1_wei.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "m2_awa_pecho-4",
+"texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Both arms have left the knees: the knees are empty, with nothing resting on them. Only the arms change: one hand rests flat on the upper chest and the other hand rests flat on the belly, far apart, one above and one below, so each hand is seen whole and separate against the clothes, elbows relaxed at the sides. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
+"ref": [
+".github/klein/ref/ok/m2_awa.webp"
 ],
 "w": 1024,
 "h": 1024,
@@ -1034,6 +1122,17 @@
 "sem": 2
 },
 {
+"n": "m2_awa_vientre-4",
+"texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Both arms have left the knees: the knees are empty, with nothing resting on them. Only the arms change: both hands rest flat on the belly, side by side, elbows relaxed at the sides. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
+"ref": [
+".github/klein/ref/ok/m2_awa.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
 "n": "m2_hugo_vientre-4",
 "texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Both arms have left the knees: the knees are empty, with nothing resting on them. Only the arms change: both hands rest flat on the belly, side by side, elbows relaxed at the sides. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
 "ref": [
@@ -1148,6 +1247,17 @@
 "texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Both arms have left the knees: the knees are empty, with nothing resting on them. Only the arms change: both arms are stretched straight up above the head, palms facing each other, fingers together, shoulders relaxed. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
 "ref": [
 ".github/klein/ref/ok/m1_wei.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "m2_awa_arriba-4",
+"texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Both arms have left the knees: the knees are empty, with nothing resting on them. Only the arms change: both arms are stretched straight up above the head, palms facing each other, fingers together, shoulders relaxed. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
+"ref": [
+".github/klein/ref/ok/m2_awa.webp"
 ],
 "w": 1024,
 "h": 1024,
@@ -1276,6 +1386,17 @@
 "sem": 2
 },
 {
+"n": "m2_awa_cuello-izq-2",
+"texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Only the head changes: it leans sideways, the ear toward the shoulder on the left of the picture, eyes closed, face still to the camera. Both arms and both hands stay exactly where they are, resting on the knees. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
+"ref": [
+".github/klein/ref/ok/m2_awa.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
 "n": "m2_hugo_cuello-izq-2",
 "texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Only the head changes: it leans sideways, the ear toward the shoulder on the left of the picture, eyes closed, face still to the camera. Both arms and both hands stay exactly where they are, resting on the knees. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
 "ref": [
@@ -1390,6 +1511,17 @@
 "texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Only the head changes: it leans sideways, the ear toward the shoulder on the right of the picture, eyes closed, face still to the camera. Both arms and both hands stay exactly where they are, resting on the knees. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
 "ref": [
 ".github/klein/ref/ok/m1_wei.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "m2_awa_cuello-der-2",
+"texto": "Same picture, same person, same face, same clothes, same place, same camera and same light. The crossed legs, the trousers and the two shoes stay exactly the same. Only the head changes: it leans sideways, the ear toward the shoulder on the right of the picture, eyes closed, face still to the camera. Both arms and both hands stay exactly where they are, resting on the knees. The person has exactly two arms and two hands, with five natural fingers on each hand. 3D animated feature film still, highly detailed.",
+"ref": [
+".github/klein/ref/ok/m2_awa.webp"
 ],
 "w": 1024,
 "h": 1024,

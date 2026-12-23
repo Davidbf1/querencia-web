@@ -5,12 +5,12 @@ T=1024
 def olas(r,n,lo,hi):
     k=r.integers(lo,hi,n);f=r.random(n)*2*np.pi;w=1/np.sqrt(np.arange(1,n+1));return lambda t:float((w*np.sin(2*np.pi*k*t+f)).sum()/w.sum())
 class Vida:
-    def __init__(s,esc,seg,semilla=1,motas=22,tapa=None):
+    def __init__(s,esc,seg,semilla=1,motas=22,tapa=None,llamas=True):
         r=np.random.default_rng(semilla);s.esc=esc;s.l=[];R,G,B=esc[...,0],esc[...,1],esc[...,2]
         # la llama es lo más claro (casi blanco amarillo) y más alta que ancha; la cera, aunque brille, no se toca
         m=((R>246)&(G>212)&(R-B>18)&(R>=G)&(G>=B)).astype(np.uint8);n,_,st,ce=cv2.connectedComponentsWithStats(m,connectivity=4)
         hv=cv2.cvtColor(esc.clip(0,255).astype(np.uint8),cv2.COLOR_RGB2HSV);hojas=cv2.blur((((hv[...,0]>24)&(hv[...,0]<88)&(hv[...,1]>70)).astype(np.float32)),(61,61))   # entre hojas no hay llamas: es sol en las ramas
-        for i in range(1,n):
+        for i in range(1,n if llamas else 1):   # sin velas ni fuego en el sitio, lo claro es sol
             x,y,w,h,ar=st[i]
             if hojas[int(ce[i][1]),int(ce[i][0])]>.3:continue
             if not(12<ar<500) or w>18 or w>h*1.25 or h>w*6:continue
