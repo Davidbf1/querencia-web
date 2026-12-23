@@ -1,0 +1,20 @@
+name: Movimiento entre posturas
+# gasto: solo consulta lo gastado este mes en Modal (para no pasarse nunca del saldo gratuito).
+on:
+  workflow_dispatch:
+    inputs:
+      modo: { description: 'gasto', required: true, default: 'gasto' }
+permissions: { contents: read }
+jobs:
+  mover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: '.github/movimiento', sparse-checkout-cone-mode: true }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q modal
+      - if: inputs.modo == 'gasto'
+        env: { MODAL_TOKEN_ID: '${{ secrets.MODAL_TOKEN_ID }}', MODAL_TOKEN_SECRET: '${{ secrets.MODAL_TOKEN_SECRET }}' }
+        run: python .github/movimiento/gasto.py
