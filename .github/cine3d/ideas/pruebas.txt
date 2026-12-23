@@ -28,9 +28,9 @@ a big red cushion with the shape of a stop button on a path
 twenty small steps descending to a cellar with a rope handrail
 a moon passing through its phases over a cellar window
 an echo of footsteps drawn on wet pavement, evening
-a manual like an old atlas of storms opened on a desk
+an old atlas open on a desk showing a painted storm, a brass lamp
 a glass thermometer outside a window with frost flowers
-a drawer with two photographs of the same garden, winter and spring
+a framed photograph of a snowy garden standing on a window sill in front of the same garden in spring
 two scholars, one from Washington and one from Madrid, comparing words like seashells
 a warm hand over a cold hand, no numbers on the wall
 ## cuestionario-phq2
@@ -68,7 +68,7 @@ a model ship perfect except the last sail left on the table
 an old world globe with six glowing pins and a doctor looking
 a pillow with dark circles and a hummingbird sharing the same bed
 a thermometer inside a beehive
-two photos of the same desk, one stormy and one half stormy
+a tidy desk by a window after the storm, a rainbow outside
 a woman with roller skates and a folder talking to a doctor on a bench
 ## cuestionario-who5
 five suns of different sizes hanging from a clothes line
@@ -102,8 +102,8 @@ an armchair and a warm hot water bottle with a soft cover, someone listening
 a round bottom toy that always gets up after a push, in a children's room
 a dandelion growing between two train tracks
 six springs of different softness on a workbench
-a surfer climbing back on the board, laughing with salt on the face
-a gymnast bandaging hands with a coach at the edge of the mat
+a wooden roly poly toy rising upright again on a table, warm morning light
+a small green plant growing back through a crack in a rock after the rain, golden light
 a barometer in a mountain refuge after the storm
 a forest one, two and three years after the fire
 a trampoline held by many friends
@@ -178,7 +178,7 @@ a hand drawn compass on a napkin with coffee
 a house on stilts with solid roots over changing water
 a kite cutting its own path over cliffs
 a girl putting the last stone on a small tower and looking at the view
-two hands giving soup and also receiving it
+an old woman and a young man sharing one bowl of soup at a table, warm light
 a man eating a peach with eyes closed under a tree
 a telescope on a bicycle with books in the basket
 twelve tiny keys on a ring under a lamp
@@ -201,7 +201,7 @@ an artisan's blueprint drawn with a stick on the beach
 a cat opening a box inside a box inside a box
 a snail with a small flag close to the top of a wall
 a man lending his umbrella to a wet dog
-a clown mending his own shoe with a serious and tender face
+a cheerful grandfather with a red foam nose making a baby laugh in a sunny kitchen
 a girl counting fireflies in a jar and letting them go
 a tiny knight whose knees shake in front of a large library door
 twelve rough gems on a miner's cloth
@@ -211,11 +211,11 @@ one single pearl held against the light
 a theatre prompter box inside a chest with a small light
 a parrot with a professor's gown reading from a comic book
 a megaphone being covered with a wool hat
-a treadmill with a carrot and someone getting off with a smile
+a man in a suit getting off a giant hamster wheel with a relieved smile, garden behind
 a grandmother's voice as a warm scarf around the neck
 a tiny cheerleading squad on a shoulder
 eight whispering shells on a shelf by the sea
-a radio with the wrong station, a finger moving the dial
+a finger turning the dial of an old wooden radio, golden waves in the air
 two friends imitating their inner voices with puppets
 ## test-decisiones
 a fork on the road with a brain, a heart, a nose and a phone as sign figures
