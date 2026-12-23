@@ -37,8 +37,8 @@ alubias-con-pollo: a bowl of white bean stew with pieces of tender chicken and r
 gazpacho-andaluz: a bowl of smooth cold red gazpacho soup topped with tiny cubes of cucumber, green pepper and tomato
 salmorejo-con-huevo-y-jamon: a bowl of thick smooth orange-pink salmorejo cream topped with chopped boiled egg and small strips of cured ham
 pisto-con-huevo: a plate of pisto, stewed diced zucchini, eggplant and red pepper in tomato, with one fried egg on top
-paella-de-verduras: a paella pan of thin yellow rice with green beans, red pepper strips, artichoke quarters peas and tomato
-paella-mixta: a paella pan of thin yellow rice with chicken pieces, whole pink prawns, squid rings, red pepper strips and peas
+paella-de-verduras: a wide paella pan with a flat layer of saffron rice, short plump separate yellow rice grains, with green beans, red pepper strips, artichoke quarters peas and tomato
+paella-mixta: a wide paella pan with a flat layer of saffron rice, short plump separate yellow rice grains, with chicken pieces, whole pink prawns, squid rings, red pepper strips and peas
 cocido-ligero: a bowl of chickpeas in clear broth with a piece of chicken thigh, carrot, potato, cabbage and leek
 lentejas-estofadas-con-un-toque-de-chorizo: a clay bowl of brown lentil stew with carrot, potato, red pepper and a few slices of red chorizo
 porrusalda-con-bacalao: a bowl of light broth with leek rounds, potato chunks, carrot and white flakes of cod
@@ -80,7 +80,7 @@ frittata-de-verduras: a thick round golden frittata with visible zucchini slices
 omelette-de-champinones-y-queso: a folded golden omelette filled with sliced mushrooms and melted cheese
 huevos-cocidos-rellenos-de-atun: six halves of boiled egg filled with creamy tuna and yolk, with a little tomato
 huevos-a-la-mexicana: soft scrambled eggs with diced red tomato, green pepper and spring onion
-tortilla-de-patatas-ligera-al-horno: a thick round golden Spanish potato omelette with one wedge cut showing potato slices
+tortilla-de-patatas-ligera-al-horno: a whole Spanish tortilla on a plate, a low flat disc of set egg packed with soft sliced potatoes, its top smooth and browned like a pancake, one wedge pulled out so the cut face shows pale yellow egg and potato slices
 huevos-en-cocotte-con-tomate: a small white ramekin with tomato sauce and one baked egg on top
 sopa-de-pollo-y-fideos: a bowl of clear golden broth with thin short noodles, shredded chicken, carrot and celery
 minestrone: a bowl of Italian vegetable soup with zucchini, carrot, green beans, white beans, tomato and small pasta
@@ -93,7 +93,7 @@ salmorejo-de-remolacha: a bowl of thick smooth bright magenta beetroot cream wit
 crema-de-calabacin-y-queso: a bowl of smooth pale green zucchini cream with a spoonful of fresh white cheese and a slice of toast
 vichyssoise-ligera: a bowl of smooth ivory-white cold leek and potato cream with chopped chives
 risotto-de-setas-con-arroz-integral: a plate of creamy brown rice risotto with sliced wild mushrooms and parmesan shavings
-arroz-meloso-de-pollo-y-verduras: a deep plate of creamy yellow rice with chicken pieces, red pepper and green beans
+arroz-meloso-de-pollo-y-verduras: a deep plate of creamy yellow short-grain rice with chicken pieces, red pepper and green beans
 fideua-ligera-de-gambas: a paella pan of short thin golden noodles with pink prawns and red pepper strips and tomato
 lasana-de-calabacin: a slice of lasagna made with layers of thin green zucchini slices instead of pasta, minced beef in tomato and golden melted mozzarella
 canelones-de-espinacas-y-requeson: three cannelloni rolls filled with spinach and ricotta, covered with tomato sauce and grated parmesan
@@ -102,8 +102,8 @@ pasta-con-pesto-de-rucula: a plate of short pasta coated in green arugula pesto 
 macarrones-integrales-con-verduras: a plate of brown whole wheat macaroni with zucchini, red pepper and tomato sauce
 pasta-al-limon-con-gambas: a plate of spaghetti with peeled pink prawns, lemon zest and parsley
 ensalada-de-arroz-con-atun-y-huevo: a bowl of cold white rice salad with flaked tuna, boiled egg, diced tomato and sweet corn
-arroz-con-verduras-al-horno: a clay dish of baked golden rice with eggplant, red pepper, tomato halves and chickpeas
-arroz-caldoso-de-verduras: a deep bowl of soupy yellow rice in broth with artichoke quarters, peas and red pepper
+arroz-con-verduras-al-horno: a clay dish of baked golden short-grain rice with eggplant, red pepper, tomato halves and chickpeas
+arroz-caldoso-de-verduras: a deep bowl of soupy yellow short-grain rice in broth with artichoke quarters, peas and red pepper
 fabada-ligera-con-pavo: a clay bowl of large white beans in light broth with pieces of turkey and carrot
 garbanzos-con-bacalao-y-espinacas: a bowl of chickpea and tomato stew with white cod flakes and spinach
 alubias-blancas-con-verduras: a bowl of white bean stew with zucchini, carrot and leek
@@ -176,7 +176,7 @@ nachos-con-queso-alubias-y-guacamole: a plate of corn tortilla chips with melted
 perrito-caliente-con-cebolla-y-patatas: a hot dog in a soft bun with fried onion and small crunchy potato sticks on top
 croquetas-de-jamon: six golden breaded oval croquettes, one open showing creamy white filling with small ham pieces
 pollo-empanado-crujiente-con-patatas: a golden crispy breaded chicken fillet with roasted potato wedges
-tortilla-de-patatas-jugosa: a thick round golden Spanish potato omelette, one wedge cut showing a juicy inside with potato
+tortilla-de-patatas-jugosa: a whole Spanish tortilla on a plate, a low flat disc of set egg packed with soft sliced potatoes, its top smooth and browned like a pancake, one wedge pulled out so the cut face shows pale yellow egg and potato slices, the center a little runny
 sandwich-mixto-con-huevo: a toasted white bread sandwich with ham and melted cheese, with a fried egg on top
 arroz-frito-tres-delicias: a plate of fried white rice with peas, carrot cubes, strips of omelette and ham pieces
 macarrones-gratinados-con-chorizo: a baking dish of macaroni with tomato sauce, small chorizo pieces and golden melted cheese
@@ -293,7 +293,7 @@ baba-ganoush-con-pan-de-pita: a bowl of smooth pale beige-gray smoky eggplant di
 risotto-de-setas: a plate of creamy white risotto with brown wild mushrooms and parmesan shavings
 pasta-al-pesto-con-judias-y-patata: a plate of short pasta with green pesto, green beans, small potato cubes and parmesan
 pisto-manchego-con-huevo: a plate of stewed diced zucchini, red pepper and eggplant in tomato, with one fried egg on top
-paella-de-marisco: a paella pan of thin yellow rice with whole pink prawns, black mussels, squid rings and red pepper strips
+paella-de-marisco: a wide paella pan with a flat layer of saffron rice, short plump separate yellow rice grains, with whole pink prawns, black mussels, squid rings and red pepper strips
 fabada-ligera: a clay bowl of large white beans in orange broth with a few slices of chorizo and pork
 pulpo-a-la-gallega-con-patata: round slices of cooked pink-white octopus tentacle on boiled potato slices with red paprika and olive oil, on a round wooden plate
 escalivada-con-anchoas: strips of roasted red pepper, eggplant and onion with small silver-brown anchovy fillets on top, with toasted bread
@@ -310,8 +310,8 @@ tofu-revuelto-con-verduras: yellow scrambled crumbled tofu with spinach and toma
 guiso-de-alubias-con-calabaza: a bowl of white beans stewed with orange pumpkin cubes and red pepper
 buddha-bowl-de-boniato-y-garbanzos: a bowl with roasted sweet potato cubes, golden chickpeas, spinach and avocado in sections, with tahini sauce
 crema-de-calabaza-y-jengibre-vegana: a bowl of smooth bright orange pumpkin cream with a swirl of coconut milk and green pumpkin seeds
-tortilla-de-patatas-y-calabacin: a thick round golden Spanish omelette with one wedge cut showing potato and green zucchini
-arroz-con-pollo-y-verduras-sin-gluten: a deep plate of yellow rice with golden chicken thigh pieces, red pepper, tomato and green beans
+tortilla-de-patatas-y-calabacin: a whole Spanish tortilla on a plate, a low flat disc of set egg packed with soft sliced potatoes and green zucchini slices, its top smooth and browned like a pancake, one wedge pulled out so the cut face shows pale yellow egg and potato slices with green zucchini
+arroz-con-pollo-y-verduras-sin-gluten: a deep plate of yellow short-grain rice with golden chicken thigh pieces, red pepper, tomato and green beans
 salmon-con-quinoa-y-esparragos: a grilled pink salmon fillet with quinoa and green asparagus spears
 crepes-de-trigo-sarraceno-con-espinacas: two folded brown buckwheat crepes filled with spinach and fresh white cheese
 pollo-al-limon-con-patatas: golden chicken thighs in light lemon sauce with lemon slices and roasted potatoes
@@ -399,7 +399,7 @@ revuelto-de-gambas-y-ajetes: soft creamy yellow scrambled eggs with pink prawns 
 fajitas-de-pollo-con-queso: flour tortillas filled with golden chicken strips, red pepper strips, onion and melted grated cheese
 bocadillo-de-calamares: a baguette sandwich filled with golden fried battered squid rings
 bocadillo-de-lomo-con-queso: a baguette sandwich filled with grilled pork loin fillets and melted cheese
-bocadillo-de-tortilla-de-patatas: a baguette sandwich filled with a thick wedge of golden Spanish potato omelette
+bocadillo-de-tortilla-de-patatas: a baguette sandwich cut open, filled with a thick slab of Spanish tortilla, set yellow egg packed with sliced potatoes
 tacos-de-carne-picada: three corn tacos filled with minced beef, lettuce, diced tomato avocado and grated cheese
 tacos-de-pescado: three soft corn tacos filled with golden white fish pieces, shredded cabbage and avocado
 wrap-vegano-de-hummus-y-verduras: a rolled wheat tortilla wrap cut in half showing beige hummus, grated carrot, red pepper strips and spinach leaves
