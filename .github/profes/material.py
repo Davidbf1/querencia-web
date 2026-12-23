@@ -1,0 +1,160 @@
+# El material del gimnasio, hecho en 3D aparte y pegado a las manos en cada fotograma: nunca flota, no se duplica ni cambia de forma.
+# Orden: lo de detrás (torres, barras fijas) queda tapado por la persona; lo de las manos queda delante, con los dedos por encima del mango.
+import cv2, json, math, os, numpy as np
+import gym
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'equipo'); M = json.load(open(f'{D}/equipo.json')); _c = {}; L = 1024; E = L / 480
+HUESOS = ((5, 7), (7, 9), (6, 8), (8, 10), (11, 13), (13, 15), (12, 14), (14, 16))
+def silueta(k, mas=0, solo=None):
+    """Dónde puede pintar (128×128, la rejilla del pintor): el cuerpo con holgura, más manos, pies y pelo. solo: únicamente esos huesos."""
+    z = np.zeros((128, 128), np.uint8); e = 128 / 480; P = [tuple(int(round(v * e)) for v in q[:2]) for q in k]; g = int((56 + mas) * e)
+    for a, b in HUESOS if solo is None else solo: cv2.line(z, P[a], P[b], 1, g); cv2.circle(z, P[b], int((36 + mas / 2) * e) if b in (9, 10, 15, 16) else g // 2, 1, -1)
+    if solo is None:
+        cv2.line(z, P[5], P[6], 1, g + 4); cv2.fillConvexPoly(z, cv2.convexHull(np.array([P[i] for i in (5, 6, 12, 11)])), 1)
+        for a, b in ((5, 11), (6, 12), (11, 12)): cv2.line(z, P[a], P[b], 1, g + 6)
+        c = np.mean([P[i] for i in range(5) if len(k[i]) < 3 or k[i][2] > 0], 0); cv2.circle(z, tuple(c.astype(int)), int((56 + mas / 2) * e), 1, -1); cv2.line(z, tuple(c.astype(int)), tuple(((np.array(P[5]) + P[6]) / 2).astype(int)), 1, g)
+    return z
+def sprite(n):
+    if n not in _c: s = cv2.imread(f'{D}/{n}.webp', -1).astype(np.float32); s[..., :3] = s[..., 2::-1]; s[..., 3] /= 255; s[..., :3] *= s[..., 3:]; _c[n] = s
+    return _c[n], M[n]
+def ppm(ej):
+    """Cuántos píxeles (de 1024) mide un metro en este ejercicio."""
+    A, B = (gym.puntos(o, True) for o in gym.G[gym.EJ[ej][0]]); T = [q for k in (A, B) for q in k if q[2]]; x = [q[0] for q in T]; y = [q[1] for q in T]
+    return min(2.25, 340 / max(1, max(y) - min(y)), 400 / max(1, max(x) - min(x))) * 100 / 1.04 * E
+class Lienzo:
+    """Capa transparente donde se va colocando el material de un fotograma."""
+    def __init__(s): s.c = np.zeros((L, L, 4), np.float32)
+    def pon(s, n, p, e, ang=0., espejo=False, sx=1., sy=1.):
+        im, m = sprite(n); f = e / m['ppm']; c, q = math.cos(math.radians(ang)) * f, math.sin(math.radians(ang)) * f; g = (-1 if espejo else 1) * sx
+        A = np.array([[c * g, -q * sy, p[0] - c * g * m['ax'] + q * sy * m['ay']], [q * g, c * sy, p[1] - q * g * m['ax'] - c * sy * m['ay']]], np.float32)
+        if f < .7: b = max(.01, .45 / f - .3); im = cv2.GaussianBlur(im, (0, 0), b)
+        w = cv2.warpAffine(im, A, (L, L), flags=cv2.INTER_LINEAR); s.c = w + s.c * (1 - w[..., 3:])
+    def linea(s, a, b, g, color, cuelga=0.):
+        t = np.linspace(0, 1, 40)[:, None]; P = np.array(a) * (1 - t) + np.array(b) * t; P[:, 1] += (4 * t * (1 - t))[:, 0] * cuelga; z = np.zeros((L, L), np.uint8); P = (P * 16).astype(np.int32)
+        cv2.polylines(z, [P], False, 255, max(1, int(round(g))), cv2.LINE_AA, 4); al = z.astype(np.float32)[..., None] / 255; z2 = np.zeros((L, L), np.uint8); cv2.polylines(z2, [P - [int(g * 4), int(g * 4)]], False, 255, max(1, int(g * .3)), cv2.LINE_AA, 4)
+        col = np.array(color, np.float32) * (1 + .5 * z2[..., None].astype(np.float32) / 255); w = np.concatenate([np.clip(col, 0, 255) * al, al], 2); s.c = w + s.c * (1 - al)
+def coloca(ej, k, solo_fijo=False):
+    """(capa de detrás, capa de las manos, puntos donde los dedos tapan el mango) para unas articulaciones en 480."""
+    k = np.array(k, float)[:, :2] * E; e = ppm(ej); n = gym.EJ[ej][0]; mat = gym.material(ej); f = bool(gym.G[n][0].get('frente')); tr, de = Lienzo(), Lienzo(); H, F = [], []
+    for c, m in ((7, 9), (8, 10)): u = k[m] - k[c]; u = u / max(1, np.hypot(*u)); F.append(u); H.append(k[m] + u * .085 * e)
+    H = np.array(H); mid = H.mean(0); suelo = (.86 * 480 + 3) * E; dedos = [tuple(h) for h in H]; ac, banda = (150, 156, 168), (214, 92, 70)
+    if mat in ('mancuerna', 'botella', 'botella-una', 'mochilas'):
+        for i, h in enumerate(H):
+            if i and (not f and np.hypot(*(H[0] - H[1])) < .1 * e or mat == 'botella-una'): dedos = dedos[:1]; break
+            u = F[i]; lat = abs(u[0]); ang = math.degrees(math.atan2(u[1], u[0])) - 90; ang = (ang + 90) % 180 - 90
+            if mat == 'mancuerna': j = min(5, max(0, int(round((.2 + lat * 1.1) / 1.3 * 5)))) if f else 3; de.pon(f'mancuerna-{j}', h, e, ang if lat < .75 else 0, espejo=bool(i) and f)
+            elif mat == 'botella': de.pon('botella', h, e, ang if lat < .75 else 0)
+            elif mat == 'botella-una': de.pon('botella', h, e, 0)
+            else: de.pon('mochila', h + [0, .23 * e], e * .85, espejo=bool(i))
+    elif mat == 'mancuerna-vertical': de.pon('mancuerna-vertical', mid + [0, .02 * e], e)
+    elif mat in ('barra', 'barra-z'):
+        if f: d = H[0] - H[1]; de.pon('barra-frente' if mat == 'barra' else 'barra-z', mid, e, math.degrees(math.atan2(d[1], d[0])))
+        else: de.pon('barra-perfil', mid, e * (1 if mat == 'barra' else .62))
+    elif mat == 'barra-hombros': de.pon('barra-perfil', (k[5] + k[6]) / 2 + [(.09 if n == 'frontal' else -.1) * e, -.03 * e], e); dedos = []
+    elif mat == 'barra-cadera': de.pon('barra-perfil', (k[11] + k[12]) / 2 + [0, -.16 * e], e); dedos = []
+    elif mat == 'mochila': de.pon('mochila', mid + ([0, .2 * e] if F[0][1] > .5 else [0, -.06 * e]), e * .95) if n != 'buenos-dias' else de.pon('mochila', (k[5] + k[6]) / 2 + [-.05 * e, -.17 * e], e * .8, 60)
+    elif mat == 'garrafa': de.pon('garrafa', mid + [0, .15 * e], e)
+    elif mat == 'balon': de.pon('balon', mid, e * .9)
+    elif mat == 'rueda': de.pon('rueda', mid, e)
+    elif mat == 'disco': de.pon('disco', mid, e)
+    elif mat == 'disco-espalda': de.pon('disco', (k[5] + k[6] + k[11] + k[12]) / 4 + [0, -.16 * e], e * .9, 90); dedos = []
+    elif mat == 'disco-cintura': de.pon('disco', (k[11] + k[12]) / 2 + [0, .3 * e], e * .85); de.linea((k[11] + k[12]) / 2, (k[11] + k[12]) / 2 + [0, .16 * e], 4, ac); dedos = []
+    elif mat == 'disco-regazo': de.pon('disco', (k[11] + k[12] + k[13] + k[14]) / 4 + [0, -.1 * e], e * .8, 90); dedos = []
+    elif mat == 'toalla': de.linea(H[0], H[1] if n == 'curl' else H[0] + [.42 * e, .02 * e], .05 * e, (232, 214, 190), .06 * e)
+    elif mat == 'banda':
+        g = .022 * e; pies = (k[15] + k[16]) / 2 + [0, .06 * e]
+        if n in ('face-pull', 'cruce-poleas', 'rot-externa'): de.linea(H[0], H[1], g, banda)
+        elif n in ('jalon', 'ext-polea'): [de.linea(h, [L / 2, -20], g, banda) for h in H]
+        elif n == 'dominada': [de.linea([L / 2 + s * .05 * e, min(H[:, 1])], pies, g, banda) for s in (-1, 1)]; dedos = []
+        elif n == 'remo-sentado': de.linea(mid, pies + [0, -.1 * e], g, banda)
+        else: [de.linea(h, k[15 + i] + [0, .05 * e], g, banda) for i, h in enumerate(H[:2 if f else 1])]
+    elif mat == 'jalon':
+        tr.pon('jalon-frente', [(k[11] + k[12])[0] / 2, suelo], e); un = 'un-brazo' in ej
+        if un: [(de.linea(h, [L / 2 + (h[0] - L / 2) * .3, -20], 5, ac), de.pon('asa', h, e)) for h in H]
+        else: de.linea([mid[0], mid[1] - .02 * e], [mid[0], -20], 5, ac); de.pon('barra-jalon', mid, e * (1 if 'cerrado' not in ej else .5), math.degrees(math.atan2(*(H[0] - H[1])[::-1])))
+    elif mat == 'polea':
+        if n in ('cruce-poleas', 'cruce-bajo', 'cruce-alto', 'rot-externa'):
+            y = suelo - e * dict(zip(('cruce-poleas', 'cruce-bajo', 'cruce-alto', 'rot-externa'), (1.5, .3, 2.02, 1.05)))[n]
+            for i, h in enumerate(H): x = L * .9 if i == 0 else L * .1; tr.pon('torre-perfil', [x, suelo], e, espejo=bool(i)); de.linea(h, [x, y], 5, ac); de.pon('asa', h, e, math.degrees(math.atan2(y - h[1], x - h[0])) + 90)
+        elif f:
+            if n in ('giro-polea', 'woodchopper'): x = L * .9; tr.pon('torre-perfil', [x, suelo], e); de.linea(mid, [x, suelo - e * (1.1 if n == 'giro-polea' else 2.02)], 5, ac); de.pon('asa', mid, e)
+            else: tr.pon('torre-perfil', [L / 2, suelo - .1 * e], e); p = [mid[0], mid[1] - .28 * e]; de.linea(p, [L / 2, min(suelo - 2.02 * e, p[1] - 10)], 5, ac); [de.linea(p, h + (h - p) * .1, .026 * e, (214, 198, 164)) for h in H]
+        else:
+            alto = dict([('remo-sentado', .45), ('pullover-polea', 2.02), ('pallof', 1.15), ('patada-polea', .15), ('patada-triceps', .35), ('press-frances-banco', .25), ('aperturas-banco', .25)]).get(n, 1.); x = L * (.93 if n not in ('press-frances-banco', 'aperturas-banco') else .07); tr.pon('torre-perfil', [x, suelo], e, espejo=x < 500)
+            if n == 'patada-polea': de.linea((k[15] if k[15][0] < k[16][0] else k[16]), [x, suelo - alto * e], 5, ac); dedos = []
+            else: de.linea(mid, [x, suelo - alto * e], 5, ac); de.pon('asa', mid, e, math.degrees(math.atan2(suelo - alto * e - mid[1], x - mid[0])) + 90)
+    ti = (k[15] + k[16]) / 2; ro = (k[13] + k[14]) / 2; ca = (k[11] + k[12]) / 2
+    if n == 'ext-cuad': de.linea(ro + [0, .02 * e], ti + [.09 * e, 0], .035 * e, (60, 62, 72)); de.pon('rodillo', ti + (np.array([.09, -.07]) if ti[1] > ro[1] + .2 * e else np.array([-.06, -.1])) * e, e)
+    if n == 'femoral-sentado': de.linea(ro, ti + [0, .1 * e], .035 * e, (60, 62, 72)); de.pon('rodillo', ti + [-.02 * e, .1 * e], e)
+    if n == 'curl-fem': u = (ti - ro) / max(1, np.hypot(*(ti - ro))); v = np.array([-u[1], u[0]]); de.linea(ro + [0, .1 * e], ti + v * .1 * e, .035 * e, (60, 62, 72)); de.pon('rodillo', ti + v * .11 * e, e)
+    if n == 'prensa': u = (ti - ca) / max(1, np.hypot(*(ti - ca))); de.pon('plataforma', ti + u * .15 * e, e, math.degrees(math.atan2(u[1], u[0])))
+    if n in ('suspension', 'escalador-suspension'):
+        for q in (k[15], k[16]): de.linea(q + [-.02 * e, -.02 * e], [(gym.esqueleto(ej, 0, True)[15][0]) * E, SUELO - 2.2 * e], .022 * e, (40, 42, 50)); de.pon('asa', q + [0, .05 * e], e * 1.1, 180)
+    if n == 'pec-deck': [de.pon('rodillo', h + [0, .02 * e], e * 1.1, 90) for h in H]
+    if n in ('ext-cuad', 'femoral-sentado', 'curl-fem', 'prensa', 'suspension', 'escalador-suspension'): dedos = [tuple(q) for q in (k[15], k[16])] if n != 'prensa' else []
+    return tr.c, de.c, dedos, e
+SUELO = (.86 * 480 + 3) * E
+def fijo(ej, k):
+    """Lo que no se mueve en todo el ejercicio (bancos, barras, máquinas): entra en el gimnasio antes de pintar a la persona. Se coloca con la primera postura."""
+    k = np.array(k, float)[:, :2] * E; e = ppm(ej); n = gym.EJ[ej][0]; casa = gym.EJ[ej][2] == 'casa'; s = Lienzo(); Y = SUELO; f = bool(gym.G[n][0].get('frente')); pie = (34, 35, 41)
+    ho, ca, ma, ti, ro = ((k[a] + k[a + 1]) / 2 for a in (5, 11, 9, 15, 13)); tr, de, _, _ = coloca(ej, k / E, True); poste = lambda x, y0, y1: s.linea([x, y0], [x, y1], .05 * e, pie)
+    def cojin(a, b, sep, pieza='cojin', largo=.8, extra=0.):
+        """Una colchoneta por debajo (o por detrás) del tramo a→b, separada lo que abulta el cuerpo."""
+        u = (b - a); l = np.hypot(*u); u = u / l; v = np.array([-u[1], u[0]]); v = v if v[1] > 0 or abs(v[1]) < .25 and v[0] < 0 else -v; c = (a + b) / 2 + v * sep * e; g = math.degrees(math.atan2(u[1], u[0])); g = (g + 90) % 180 - 90; s.pon(pieza, c, e, g, sx=(l + extra * e) / (largo * e)); return c
+    def silla(x, y, espejo=False): s.pon('silla', [x, Y + .03 * e], e, espejo=espejo, sy=(Y - y) / (.47 * e))
+    def asiento(x, y): poste(x, y, Y); s.linea([x - .22 * e, Y], [x + .22 * e, Y], .05 * e, pie); s.pon('asiento', [x, y], e)
+    if n.endswith('-banco') and n != 'fondos-banco' or n == 'curl-fem':
+        iz = ho[0] < ca[0]; y = max(ho[1], ca[1]) + .13 * e; s.pon('banco', [ca[0] + (-.6 if iz else .6) * e, Y + .02 * e], e, espejo=not iz, sy=(Y - y) / (.47 * e), sx=1.04)
+    elif n in ('press-inclinado', 'triceps-inclinado', 'curl-inclinado'):
+        if casa: silla(ca[0] + .02 * e, ca[1] + .12 * e, True)
+        else: b = ca + (ho - ca) * 1.3; poste(ca[0] - .05 * e, ca[1] + .12 * e, Y); s.linea(b + [0, .2 * e], [b[0] + .05 * e, Y], .05 * e, pie); s.linea([b[0] - .1 * e, Y], [ca[0] + .25 * e, Y], .05 * e, pie); cojin(ca + (ho - ca) * .1, b, .17); s.pon('asiento', [ca[0] + .12 * e, ca[1] + .14 * e], e, -6)
+    elif n == 'y-inclinado': m = (ho + ca) / 2; poste(m[0] + .1 * e, m[1] + .2 * e, Y); s.linea([m[0] - .3 * e, Y], [m[0] + .45 * e, Y], .05 * e, pie); cojin(ca, ho + (ho - ca) * .02, .17)
+    elif n in ('press-maquina', 'triceps-maquina', 'crunch-maquina', 'ext-cuad', 'femoral-sentado'):
+        s.pon('pila', [ca[0] - .62 * e, Y], e); b = ca - [.17 * e, 0]; s.linea([b[0] - .06 * e, ho[1] - .05 * e], [b[0] - .06 * e, Y], .06 * e, pie); s.linea([b[0] - .3 * e, Y], [ca[0] + .35 * e, Y], .06 * e, pie); poste(ca[0] + .05 * e, ca[1] + .1 * e, Y); c = [(b[0]), (ho[1] + ca[1]) / 2 - .02 * e]; s.pon('cojin', c, e, 88, sx=.78); s.pon('asiento', [ca[0] + .1 * e, ca[1] + .14 * e], e, sx=1.15)
+    elif n == 'prensa': s.linea([ti[0] - .1 * e, Y - .05 * e], ti + (ti - ca) * 1.3, .06 * e, pie); s.linea([ho[0] - .3 * e, Y], [ti[0] + .5 * e, Y], .06 * e, pie); cojin(ca, k[:5].mean(0) + [0, -.05 * e], .17); s.pon('asiento', ca + [.05 * e, .15 * e], e, -14)
+    elif n in ('abductores', 'pec-deck', 'jalon', 'press-sentado'):
+        if n == 'pec-deck': s.pon('jalon-frente', [ca[0], Y - .02 * e], e); s.pon('cojin', [ca[0], (ho[1] + ca[1]) / 2 - .1 * e], e, 90, sx=1.05, sy=3.4)
+        elif n == 'jalon' and not casa: return tr
+        elif n == 'press-sentado': s.pon('cojin', [ca[0], (ho[1] + ca[1]) / 2 + .02 * e], e, 90, sx=.9, sy=3.2)
+        if casa: silla(ca[0], ca[1] + .1 * e, True)
+        else: asiento(ca[0], ca[1] + .13 * e)
+    elif n in ('talones-sentado', 'curl-concentrado'): silla(ca[0] - .03 * e, ca[1] + .12 * e, True) if casa else s.pon('banco', [ca[0] - .3 * e, Y + .02 * e], e, sy=(Y - ca[1] - .13 * e) / (.47 * e))
+    elif n == 'hiperextension': c = ca + [-.02 * e, .16 * e]; poste(c[0] - .02 * e, c[1], Y); s.linea([ti[0] - .1 * e, Y], [c[0] + .3 * e, Y], .05 * e, pie); s.linea([ti[0] - .02 * e, ti[1] + .05 * e], [c[0], c[1] + .1 * e], .045 * e, pie); s.pon('asiento', c, e, -40); s.pon('rodillo', ti + [-.02 * e, -.13 * e], e)
+    elif n == 'crunch-declinado': b = ca + (ho - ca) * 1.55; s.linea([b[0], b[1]], [b[0], Y], .05 * e, pie); poste(ca[0] + .25 * e, ca[1], Y); s.linea([b[0] - .1 * e, Y], [ti[0] + .1 * e, Y], .05 * e, pie); cojin(b, ca + (ca - ho) * .15, .14); s.linea([ca[0] + .25 * e, ca[1] + .1 * e], ti, .045 * e, pie); s.pon('rodillo', ro + [.03 * e, .1 * e], e); s.pon('rodillo', ti + [.02 * e, -.1 * e], e)
+    elif n == 'curl-predicador': c = (k[7] + k[5]) / 2 + [.02 * e, .13 * e]; poste(c[0] + .02 * e, c[1], Y); s.linea([c[0] - .3 * e, Y], [c[0] + .3 * e, Y], .05 * e, pie); s.pon('cojin', c + [.04 * e, .03 * e], e, 40, sx=.6)
+    elif n in ('dominada', 'colgado'): h = Y - (min(k[9][1], k[10][1]) - .03 * e); s.pon('dominadas-frente' if f else 'dominadas-perfil', [L / 2 if f else ma[0], Y], e, sy=h / (2.2 * e), sx=1.05)
+    elif n == 'fondos':
+        h = Y - ma[1] - .05 * e
+        if casa: [s.pon('silla', [ma[0] + d * .3 * e, Y + .02 * e], e, espejo=d < 0, sy=h / (.95 * e)) for d in (-1, 1)]
+        else: s.pon('paralelas', [ma[0], Y], e, sy=h / (1.1 * e))
+    elif n == 'remo-invertido': s.pon('mesa' if casa else 'barra-baja', [ma[0] - (.35 * e if casa else 0), Y], e, sy=(Y - ma[1] + .05 * e) / ((.97 if casa else 1.) * e))
+    elif n in ('flexiones-inclinadas', 'fondos-banco', 'fondos-pies-altos', 'flexiones-declinadas', 'pica-alta'):
+        if n in ('flexiones-inclinadas', 'fondos-banco', 'fondos-pies-altos'):
+            y = ma[1] + .07 * e; d = n == 'flexiones-inclinadas'
+            if casa or d: silla(ma[0] + (.1 if d else -.12) * e, y, not d)
+            else: s.pon('banco', [ma[0] - .42 * e, Y + .02 * e], e, sy=(Y - y) / (.47 * e))
+        if n != 'flexiones-inclinadas' and n != 'fondos-banco': d = ti[0] > L / 2; silla(ti[0] + (.05 if d else -.02) * e, ti[1] + .11 * e, not d)
+    elif n == 'bulgara': q = min((k[15], k[16]), key=lambda v: v[1]); silla(q[0] - .05 * e, q[1] + .09 * e, True) if casa else s.pon('banco', [q[0] - .3 * e, Y + .02 * e], e, sy=(Y - q[1] - .09 * e) / (.47 * e))
+    elif n == 'step-up': q = min((k[15], k[16]), key=lambda v: v[1]); s.pon('cajon', [q[0] + .12 * e, Y + .02 * e], e, sy=(Y - q[1] - .06 * e) / (.5 * e))
+    elif n == 'thrust': s.pon('banco', [ho[0] - .32 * e, Y + .02 * e], e, sx=.62, sy=(Y - ho[1] - .12 * e) / (.47 * e))
+    elif n == 'pared': z = gym.esqueleto(ej, 100, True); s.pon('muro', [(z[5][0] + z[11][0]) / 2 * E - .33 * e, Y + .02 * e], e)
+    elif n == 'flexion-pared': s.pon('muro', [ma[0] + .26 * e, Y + .02 * e], e, espejo=True)
+    elif n == 'remo-puerta': s.pon('puerta', [L * .9, Y + .02 * e], e)
+    elif n in ('suspension', 'escalador-suspension'): x = ti[0] - .05 * e; poste(x - .5 * e, Y - 2.2 * e, Y); s.linea([x - .75 * e, Y], [x - .1 * e, Y], .05 * e, pie); s.linea([x - .52 * e, Y - 2.2 * e], [x + .05 * e, Y - 2.2 * e], .05 * e, pie)
+    if np.any(tr[..., 3]): s.c = s.c + tr * (1 - s.c[..., 3:])
+    return s.c
+def lleva(ej): return bool(gym.material(ej)) or gym.EJ[ej][0] in ('ext-cuad', 'femoral-sentado', 'curl-fem', 'prensa', 'suspension', 'escalador-suspension', 'pec-deck')
+def tinte(im): luz = im.reshape(-1, 3).astype(np.float32).mean(0); return np.clip(luz / max(1, luz.mean()), .75, 1.3) ** .6 * np.clip(luz.mean() / 95, .72, 1.12)
+def escena(plano, ej, k0):
+    """El gimnasio vacío con sus aparatos ya colocados y su sombra en el suelo."""
+    c = fijo(ej, k0); im = plano.astype(np.float32); a = c[..., 3]
+    if not a.any(): return im
+    e = ppm(ej); som = np.zeros((L, L), np.float32); xs = np.where(a[int(SUELO - .3 * e):int(SUELO + .04 * e)].max(0) > .5)[0]
+    if len(xs): cv2.ellipse(som, (int(xs.mean()), int(SUELO + .015 * e)), (int(np.ptp(xs) / 2 + .1 * e), int(.075 * e)), 0, 0, 360, 1, -1, cv2.LINE_AA); som = cv2.GaussianBlur(som, (0, 0), .035 * e)
+    im = im * (1 - .5 * som[..., None]); return im * (1 - c[..., 3:]) + c[..., :3] * tinte(plano)
+def viste(im, k, a, ej, t=None):
+    """El fotograma con lo que se mueve (pesas, cables, rodillos). im: 1024×1024×3; k: articulaciones en 480; a: silueta de la persona (0 a 1)."""
+    if not lleva(ej): return im
+    _, de, dedos, e = coloca(ej, k); im = im.astype(np.float32); t = tinte(im) if t is None else t; m = np.zeros((L, L), np.float32); yy, xx = np.mgrid[0:L, 0:L].astype(np.float32)
+    for x, y in dedos: m = np.maximum(m, np.clip((.052 * e - np.hypot(xx - x, yy - y)) / 5 + .5, 0, 1))
+    v = 1 - (m * a)[..., None]; som = cv2.GaussianBlur(de[..., 3], (0, 0), .018 * e); som = np.roll(som, int(.02 * e), 0) * a; im = im * (1 - .28 * som[..., None] * (1 - de[..., 3:]))      # sombra suave del material sobre el cuerpo
+    return im * (1 - de[..., 3:] * v) + de[..., :3] * t * v
