@@ -1,0 +1,87 @@
+// «En acción»: qué partes trabajan, paso a paso, en momentos de la vida diaria. Es una simplificación: el cerebro entero participa siempre.
+// a = áreas de Brodmann · p = piezas de dentro · v = desde dónde se mira mejor · t = lo que ocurre
+export const ACCIONES = [
+  { id: 'susto', n: 'Un susto', pasos: [
+    { p: ['Tálamo'], v: 'dentro', t: 'Oyes un golpe. El tálamo reparte el aviso por dos caminos a la vez.' },
+    { p: ['Amígdala'], v: 'dentro', t: 'La amígdala salta en milésimas de segundo, antes de que sepas qué ha pasado.' },
+    { p: ['Hipotálamo', 'Hipófisis'], v: 'dentro', t: 'El hipotálamo pide energía al cuerpo: adrenalina y, minutos después, cortisol.' },
+    { p: ['Bulbo raquídeo', 'Protuberancia (puente)'], v: 'dentro', t: 'El tronco acelera el corazón y la respiración. No es peligroso: es tu cuerpo preparándose.' },
+    { a: [9, 46, 32, 11], v: 'frente', t: 'La corteza prefrontal mira con calma: «era una puerta». Y frena la alarma.' },
+  ] },
+  { id: 'respirar', n: 'Respirar despacio', pasos: [
+    { a: [6, 4], v: 'lado', t: 'Decides soltar el aire más despacio de lo normal: lo ordena la corteza motora.' },
+    { p: ['Bulbo raquídeo'], v: 'dentro', t: 'El bulbo ajusta el ritmo y, al exhalar, el nervio vago frena el corazón.' },
+    { a: [13], p: ['Ínsula'], v: 'dentro', t: 'La ínsula nota el aire, el pecho y el latido: sientes tu cuerpo desde dentro.' },
+    { a: [24, 32], v: 'medial', t: 'El cíngulo mantiene la atención en la respiración y la trae de vuelta cuando se va.' },
+    { p: ['Amígdala'], v: 'dentro', calma: 1, t: 'Con los minutos, la alarma pierde fuerza. Por eso funciona mejor si lo practicas a diario.' },
+  ] },
+  { id: 'hablar', n: 'Hablar', pasos: [
+    { a: [41, 42], v: 'lado', t: 'Alguien te pregunta algo. El sonido llega a la corteza auditiva.' },
+    { a: [22, 39], v: 'lado', t: 'La zona de Wernicke y sus vecinas entienden qué significan las palabras.' },
+    { f: 'arqueado', a: [22, 40, 44], v: 'lado', t: 'La idea viaja por un haz de fibras con forma de arco: el fascículo arqueado.' },
+    { a: [44, 45], v: 'lado', t: 'El área de Broca ordena la frase y prepara cómo se dice.' },
+    { a: [4, 6], p: ['Cerebelo'], v: 'lado', t: 'La corteza motora y el cerebelo mueven labios, lengua y voz con precisión.' },
+  ] },
+  { id: 'recordar', n: 'Recordar un día feliz', pasos: [
+    { p: ['Hipocampo'], v: 'dentro', t: 'Un olor o una canción despierta el hipocampo, que busca aquel día.' },
+    { a: [17, 18, 19], v: 'medial', t: 'La corteza visual vuelve a pintar las imágenes, aunque tengas los ojos cerrados.' },
+    { p: ['Amígdala', 'Hipocampo'], v: 'dentro', t: 'La amígdala le pone la emoción: por eso los recuerdos con sentimiento duran más.' },
+    { a: [23, 31, 7], v: 'medial', t: 'El precúneo y el cíngulo posterior te colocan dentro de la escena.' },
+    { a: [10, 32], v: 'frente', t: 'La parte delantera le da sentido: «esto habla de mí». Al recordarlo, lo vuelves a guardar un poco distinto.' },
+  ] },
+  { id: 'vaso', n: 'Coger un vaso', pasos: [
+    { a: [17, 18], v: 'detras', t: 'La luz del vaso llega a la corteza visual.' },
+    { a: [19, 7], v: 'lado', t: 'El lóbulo parietal calcula a qué distancia está y cómo abrir la mano.' },
+    { a: [6], p: ['Núcleo caudado', 'Putamen', 'Globo pálido'], v: 'dentro', t: 'Los ganglios basales eligen ese movimiento y frenan los demás.' },
+    { a: [4], f: 'motor', v: 'lado', t: 'La orden baja por la vía motora y cruza al otro lado: el cerebro izquierdo mueve la mano derecha.' },
+    { p: ['Cerebelo'], v: 'detras', t: 'El cerebelo corrige sobre la marcha para que no se derrame.' },
+    { a: [1, 2, 3], v: 'lado', t: 'Notas el frío y el peso: el tacto confirma que lo tienes.' },
+  ] },
+  { id: 'musica', n: 'Escuchar música', pasos: [
+    { a: [41, 42], v: 'lado', t: 'Las notas llegan a la corteza auditiva, que separa tonos graves y agudos.' },
+    { a: [22, 21], v: 'lado', t: 'El lóbulo temporal reconoce la melodía y se adelanta a la nota siguiente.' },
+    { a: [6], p: ['Cerebelo', 'Putamen'], v: 'lado', t: 'El ritmo despierta zonas de movimiento: por eso se te va el pie.' },
+    { p: ['Mesencéfalo', 'Núcleo accumbens'], v: 'dentro', t: 'En el momento que más te gusta se libera dopamina: el escalofrío.' },
+    { p: ['Hipocampo', 'Amígdala'], v: 'dentro', t: 'Y la canción se une a personas, sitios y épocas de tu vida.' },
+  ] },
+  { id: 'atencion', n: 'Concentrarte', pasos: [
+    { a: [46, 9], v: 'lado', t: 'La corteza prefrontal sostiene la meta: «voy a leer esta página».' },
+    { a: [7, 40], v: 'lado', t: 'El lóbulo parietal apunta el foco hacia lo que importa.' },
+    { p: ['Tálamo'], v: 'dentro', t: 'El tálamo baja el volumen de lo demás: ruidos, picores, luces.' },
+    { p: ['Protuberancia (puente)'], v: 'dentro', t: 'Un núcleo diminuto del tronco ajusta la alerta. Con mucho estrés se pasa de vueltas y cuesta centrarse.' },
+    { a: [24, 32], v: 'medial', t: 'Si te distraes, el cíngulo se da cuenta y te avisa. Volver es el ejercicio, no el fallo.' },
+  ] },
+  { id: 'dormir', n: 'Dormir y soñar', pasos: [
+    { p: ['Hipotálamo', 'Glándula pineal'], v: 'dentro', t: 'Oscurece. El reloj del hipotálamo da permiso y la pineal fabrica melatonina.' },
+    { p: ['Tálamo'], v: 'dentro', t: 'El tálamo cierra la puerta: los ruidos suaves ya no llegan a la corteza.' },
+    { p: ['Hipocampo'], v: 'dentro', t: 'En el sueño profundo, el hipocampo repasa el día y lo pasa a la corteza.' },
+    { p: ['Protuberancia (puente)'], v: 'dentro', t: 'El puente enciende el sueño REM y desconecta los músculos.' },
+    { a: [18, 19, 24], p: ['Amígdala'], v: 'medial', t: 'Se encienden imágenes y emociones mientras la zona que razona descansa: por eso los sueños son tan raros.' },
+  ] },
+  { id: 'dolor', n: 'Notar dolor y calmarlo', pasos: [
+    { p: ['Tálamo'], v: 'dentro', t: 'El aviso sube por la médula hasta el tálamo.' },
+    { a: [1, 2, 3], v: 'lado', t: 'La corteza somatosensorial dice dónde y cuánto.' },
+    { a: [13, 24], p: ['Ínsula'], v: 'medial', t: 'La ínsula y el cíngulo dicen cuánto molesta. Esa parte cambia con el miedo, el cansancio y la compañía.' },
+    { a: [46, 32], v: 'frente', t: 'Entender lo que pasa y sentirse a salvo activa la zona prefrontal.' },
+    { p: ['Mesencéfalo'], v: 'dentro', calma: 1, t: 'Desde allí, el mesencéfalo libera calmantes propios, parecidos a la morfina: las endorfinas.' },
+  ] },
+  { id: 'habito', n: 'Crear un hábito', pasos: [
+    { a: [46, 9], v: 'lado', t: 'Al principio cuesta: la corteza prefrontal tiene que pensar cada paso.' },
+    { p: ['Mesencéfalo', 'Núcleo accumbens'], v: 'dentro', t: 'Si acaba bien, llega dopamina: «esto merece la pena, repítelo».' },
+    { p: ['Núcleo caudado'], v: 'dentro', t: 'El caudado une la señal con la acción: después del café, caminar.' },
+    { p: ['Putamen'], v: 'dentro', t: 'Con las semanas pasa al putamen y sale casi solo. De media, unos dos meses, y varía mucho de una persona a otra.' },
+  ] },
+  { id: 'cara', n: 'Reconocer una cara', pasos: [
+    { a: [17, 18], v: 'medial', t: 'La corteza visual reúne luces, bordes y sombras.' },
+    { a: [37, 19], v: 'abajo', t: 'El giro fusiforme, por debajo, ve algo especial: es una cara.' },
+    { p: ['Amígdala'], v: 'dentro', t: 'La amígdala lee el gesto: ¿amable, triste, enfadado?' },
+    { a: [38], v: 'lado', t: 'La punta del lóbulo temporal reúne lo que sabes de esa persona, y aparece el nombre.' },
+  ] },
+  { id: 'abrazo', n: 'Un abrazo', pasos: [
+    { a: [1, 2, 3], v: 'lado', t: 'La piel avisa de la presión y el calor.' },
+    { a: [13], p: ['Ínsula'], v: 'dentro', t: 'Unas fibras de la piel, lentas, responden a las caricias y llegan a la ínsula: se siente bien.' },
+    { p: ['Hipotálamo', 'Hipófisis'], v: 'dentro', t: 'El hipotálamo libera oxitocina, la hormona del vínculo.' },
+    { p: ['Núcleo accumbens'], v: 'dentro', t: 'El circuito de recompensa lo apunta como algo valioso.' },
+    { p: ['Amígdala'], v: 'dentro', calma: 1, t: 'Y la alarma baja: con alguien de confianza el peligro parece menor.' },
+  ] },
+];

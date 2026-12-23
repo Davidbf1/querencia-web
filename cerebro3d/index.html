@@ -2,461 +2,101 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>Cerebro 3D · Querencia</title>
 <style>
-  :root { --fondo: #19132a; --texto: #efeaf8; --suave: #b8afcf; --acento: #f5b5a2; --lila: #b9a3e6; }
-  html, body { margin: 0; height: 100%; background: radial-gradient(ellipse at 50% 30%, #4a3478 0%, #2e2150 38%, #19132a 78%); color: var(--texto); font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; overflow: hidden; touch-action: none; }
-  canvas { display: block; }
-  #ui { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 14px calc(14px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, rgba(25,19,42,.94) 30%); }
-  #capas { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 8px; scrollbar-width: none; }
-  #capas::-webkit-scrollbar { display: none; }
-  .chip { flex: none; border: 1px solid rgba(185,163,230,.45); background: rgba(185,163,230,.12); color: var(--texto); border-radius: 999px; padding: 7px 12px; font-size: 14px; }
-  .chip.off { opacity: .4; text-decoration: line-through; }
-  .chip i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
+  @font-face { font-family: Inter; font-weight: 100 900; font-display: swap; src: url(lib/inter.woff2) format('woff2'); }
+  :root { --tinta: #150f24; --texto: #f3effa; --suave: #bdb3d4; --acento: #f7b9a6; --lila: #b9a3e6; --cristal: rgba(28,20,46,.72); --linea: rgba(185,163,230,.28); }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; height: 100%; background: radial-gradient(120% 75% at 50% 38%, #54407f 0%, #35265a 34%, #1d1433 68%, #120c20 100%); color: var(--texto); font-family: Inter, system-ui, "Segoe UI", Roboto, sans-serif; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
+  canvas { display: block; position: fixed; inset: 0; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  button:focus-visible, input:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+  #arriba { position: fixed; left: 0; right: 0; top: 0; padding: calc(10px + env(safe-area-inset-top)) 12px 0; z-index: 4; pointer-events: none; }
+  #arriba > * { pointer-events: auto; }
+  #titulo { height: 40px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 17px; pointer-events: none; letter-spacing: -.01em; }
+  #modos { margin-top: 8px; display: flex; gap: 2px; padding: 4px; border-radius: 16px; background: var(--cristal); border: 1px solid var(--linea); }
+  #modos button { white-space: nowrap; flex: 1 1 auto; min-height: 40px; border: 0; background: transparent; border-radius: 12px; font-size: 13.5px; font-weight: 600; padding: 0 4px; color: var(--suave); transition: background .3s, color .3s; }
+  #modos button[aria-selected=true] { background: var(--lila); color: var(--tinta); }
+  #vistas { margin-top: 8px; display: flex; gap: 6px; justify-content: center; }
+  #vistas button { width: 40px; height: 40px; border-radius: 12px; border: 1px solid var(--linea); background: var(--cristal); display: grid; place-items: center; color: var(--suave); }
+  #vistas button.on { color: var(--tinta); background: var(--acento); }
+  #vistas svg { width: 23px; height: 23px; }
+  #abajo { position: fixed; left: 0; right: 0; bottom: 0; z-index: 4; padding: 26px 12px calc(20px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, rgba(18,12,32,.88) 38%); pointer-events: none; }
+  #abajo > * { pointer-events: auto; }
+  #relato { min-height: 62px; margin: 0 4px 10px; text-align: center; pointer-events: none; }
+  #relato b { display: block; font-size: 18px; font-weight: 700; letter-spacing: -.01em; margin-bottom: 3px; }
+  #relato span { display: block; font-size: 14.5px; line-height: 1.4; color: #ddd5ee; max-width: 46ch; margin: 0 auto; text-wrap: balance; }
+  #chips { display: flex; gap: 7px; overflow-x: auto; padding: 2px 2px 10px; scrollbar-width: none; touch-action: pan-x; }
+  #chips::-webkit-scrollbar { display: none; }
+  .chip { flex: none; min-height: 42px; border: 1px solid var(--linea); background: var(--cristal); border-radius: 13px; padding: 0 13px; font-size: 14px; font-weight: 550; display: flex; align-items: center; gap: 8px; white-space: nowrap; transition: background .25s, color .25s, opacity .25s; }
+  .chip i { width: 11px; height: 11px; border-radius: 4px; flex: none; }
+  .chip[aria-pressed=true] { background: var(--texto); color: var(--tinta); }
+  .chip.quita[aria-pressed=false] { opacity: .5; }
+  .chip.num { min-width: 46px; justify-content: center; padding: 0 8px; font-weight: 700; color: var(--tinta); border: 0; }
+  .chip.num[aria-pressed=true] { box-shadow: 0 0 0 3px var(--texto) inset; }
   #fila { display: flex; align-items: center; gap: 10px; }
-  #fila label { font-size: 14px; color: var(--suave); white-space: nowrap; }
-  input[type=range] { flex: 1; accent-color: var(--acento); }
-  button.b { white-space: nowrap; border: 0; background: var(--acento); color: #19132a; font-weight: 800; border-radius: 999px; padding: 9px 14px; font-size: 14px; }
-  #ficha { position: fixed; left: 10px; right: 10px; bottom: calc(112px + env(safe-area-inset-bottom)); background: rgba(36,28,56,.94); border: 1px solid rgba(185,163,230,.35); border-radius: 16px; padding: 12px 14px; display: none; backdrop-filter: blur(8px); }
-  #ficha h2 { margin: 0 0 4px; font-size: 18px; color: var(--acento); }
-  #ficha p { margin: 0; font-size: 14px; line-height: 1.45; color: #d9dde2; }
-  #ficha { max-height: 42vh; overflow-y: auto; z-index: 2; }
-  #ficha h3 { margin: 10px 0 3px; font-size: 12px; letter-spacing: .6px; text-transform: uppercase; color: var(--lila); }
-  #ficha .det p { color: #e6e0f2; }
-  #ficha .con { display: flex; flex-wrap: wrap; gap: 6px; }
-  #ficha .con button { border: 1px solid rgba(245,181,162,.5); background: rgba(245,181,162,.12); color: var(--texto); border-radius: 999px; padding: 5px 10px; font-size: 13px; }
-  #ficha .acc { display: flex; gap: 8px; margin-top: 10px; }
-  #ficha .acc button { flex: 1; }
-  button.b2 { border: 1px solid rgba(185,163,230,.6); background: transparent; color: var(--texto); font-weight: 700; border-radius: 999px; padding: 9px 12px; font-size: 14px; }
-  #ficha .x { position: absolute; right: 10px; top: 6px; background: none; border: 0; color: var(--suave); font-size: 22px; }
-  #cargando { position: fixed; inset: 0; display: grid; place-items: center; font-size: 16px; color: var(--suave); }
-  #creditos { position: fixed; right: 12px; top: calc(44px + env(safe-area-inset-top)); font-size: 10px; color: rgba(239,234,248,.4); }
-  #marca { position: fixed; left: 0; right: 0; top: calc(14px + env(safe-area-inset-top)); display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 800; letter-spacing: .3px; pointer-events: none; }
-  #marca svg { width: 26px; height: 26px; border-radius: 7px; }
-  #marca span { font-size: 16px; } #marca small { font-weight: 600; color: var(--suave); font-size: 14px; }
-  #modos { position: fixed; left: 10px; right: 10px; top: calc(56px + env(safe-area-inset-top)); display: flex; gap: 6px; z-index: 3; }
-  #modos button { flex: 1; border: 1.5px solid rgba(185,163,230,.6); background: rgba(25,19,42,.6); color: var(--texto); font-weight: 800; border-radius: 12px; padding: 8px 2px; font-size: 13px; backdrop-filter: blur(6px); }
-  #modos button.on { background: var(--lila); color: #19132a; border-color: var(--lila); }
-  #vistas { position: fixed; left: 10px; right: 10px; top: calc(98px + env(safe-area-inset-top)); display: flex; gap: 5px; justify-content: center; z-index: 3; flex-wrap: wrap; }
-  #vistas button { border: 0; background: rgba(25,19,42,.7); color: var(--suave); border-radius: 999px; padding: 5px 10px; font-size: 12px; font-weight: 700; }
-  #vistas button.on { background: rgba(245,181,162,.3); color: var(--texto); }
-  #guia { position: fixed; left: 14px; right: 14px; top: calc(130px + env(safe-area-inset-top)); text-align: center; font-size: 13px; color: var(--texto); background: rgba(25,19,42,.82); border-radius: 12px; padding: 8px 10px; pointer-events: none; z-index: 2; transition: opacity .6s; }
-  #etiquetas { position: fixed; inset: 0; pointer-events: none; z-index: 1; }
-  .et { position: absolute; transform: translate(-50%, -50%); pointer-events: auto; white-space: nowrap; font-size: 12px; font-weight: 800; color: #19132a; border-radius: 999px; padding: 3px 9px; box-shadow: 0 2px 8px rgba(0,0,0,.35); border: 1.5px solid rgba(255,255,255,.7); transition: opacity .25s; }
-  .et.lejos { opacity: .35; }
-  .foto #ui, .foto #modos, .foto #vistas, .foto #guia, .foto #marca, .foto #creditos { display: none !important; }
-  #creditos { top: auto !important; bottom: calc(4px + env(safe-area-inset-bottom)); }
+  #fila button { flex: none; width: 48px; height: 48px; border-radius: 16px; border: 0; background: var(--acento); color: var(--tinta); display: grid; place-items: center; }
+  #fila button.sec { background: var(--cristal); color: var(--texto); border: 1px solid var(--linea); }
+  #fila svg { width: 22px; height: 22px; }
+  #barra { flex: 1; min-width: 0; }
+  #barra label { display: flex; justify-content: space-between; font-size: 13px; color: var(--suave); padding: 0 2px; }
+  input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 30px; background: transparent; margin: 0; display: block; }
+  input[type=range]::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: linear-gradient(90deg, var(--acento) var(--v, 0%), rgba(185,163,230,.3) var(--v, 0%)); }
+  input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 26px; height: 26px; margin-top: -9px; border-radius: 50%; background: #fff; border: 0; box-shadow: 0 2px 10px rgba(0,0,0,.5); }
+  input[type=range]::-moz-range-track { height: 8px; border-radius: 4px; background: rgba(185,163,230,.3); }
+  input[type=range]::-moz-range-progress { height: 8px; border-radius: 4px; background: var(--acento); }
+  #etiquetas { position: fixed; inset: 0; pointer-events: none; z-index: 1; overflow: hidden; }
+  .et { position: absolute; left: 0; top: 0; pointer-events: auto; white-space: nowrap; font-size: 13px; font-weight: 700; color: var(--tinta); border: 0; border-radius: 9px; padding: 5px 9px; box-shadow: 0 3px 12px rgba(10,5,20,.45); opacity: 0; transition: opacity .3s; will-change: transform; }
+  .et::after { content: ''; position: absolute; left: 50%; bottom: -5px; width: 8px; height: 8px; margin-left: -4px; background: inherit; transform: rotate(45deg); border-radius: 1px; }
+  #ficha { position: fixed; left: 8px; right: 8px; bottom: calc(8px + env(safe-area-inset-bottom)); max-height: 46vh; z-index: 6; background: #241a3a; border-radius: 24px; border: 1px solid var(--linea); transform: translateY(110%); visibility: hidden; transition: transform .45s cubic-bezier(.2,.9,.25,1), visibility 0s .45s; display: flex; flex-direction: column; box-shadow: 0 -12px 50px rgba(8,4,18,.6); touch-action: pan-y; }
+  #ficha.on { transform: none; visibility: visible; transition: transform .45s cubic-bezier(.2,.9,.25,1); }
+  #ficha header { display: flex; gap: 12px; align-items: center; padding: 16px 12px 10px 18px; }
+  #ficha header i { flex: none; min-width: 16px; height: 40px; border-radius: 8px; font-style: normal; color: var(--tinta); font-weight: 800; font-size: 19px; display: grid; place-items: center; }
+  #ficha header i:not(:empty) { min-width: 46px; height: 46px; border-radius: 14px; }
+  #ficha h2 { margin: 0; font-size: 20px; line-height: 1.2; letter-spacing: -.015em; flex: 1; text-wrap: balance; }
+  #ficha h2 small { display: block; font-size: 13px; font-weight: 500; color: var(--suave); letter-spacing: 0; margin-top: 2px; }
+  #ficha .x { width: 44px; height: 44px; border: 0; background: rgba(185,163,230,.16); border-radius: 14px; display: grid; place-items: center; }
+  #ficha .x svg { width: 20px; height: 20px; }
+  #cuerpo { overflow-y: auto; padding: 0 18px 18px; overscroll-behavior: contain; }
+  #cuerpo p { margin: 0 0 12px; font-size: 15.5px; line-height: 1.5; color: #e9e3f5; }
+  #cuerpo h3 { margin: 4px 0 4px; font-size: 14px; font-weight: 700; color: var(--acento); }
+  #cuerpo .con { display: flex; flex-wrap: wrap; gap: 7px; margin: 4px 0 14px; }
+  #cuerpo .con button { border: 1px solid var(--linea); background: rgba(185,163,230,.12); border-radius: 11px; padding: 9px 12px; font-size: 14px; }
+  #cuerpo .acc { display: flex; gap: 8px; margin: 0 0 14px; }
+  #cuerpo .acc button { flex: 1; min-height: 44px; border-radius: 14px; border: 0; background: var(--acento); color: var(--tinta); font-weight: 700; font-size: 15px; }
+  #cuerpo .acc button + button { background: rgba(185,163,230,.2); color: var(--texto); }
+  #carga { position: fixed; inset: 0; z-index: 9; display: grid; place-content: center; justify-items: center; gap: 16px; font-size: 16px; color: var(--suave); transition: opacity .8s; text-align: center; padding: 24px; }
+  #carga div { width: 190px; height: 6px; border-radius: 3px; background: rgba(185,163,230,.22); overflow: hidden; }
+  #carga div i { display: block; height: 100%; width: 4%; border-radius: 3px; background: var(--acento); transition: width .25s; }
+  #creditos { position: fixed; left: 0; right: 0; bottom: calc(4px + env(safe-area-inset-bottom)); text-align: center; white-space: nowrap; font-size: 8.500px; color: rgba(243,239,250,.4); z-index: 4; pointer-events: none; }
+  #abajo { transition: opacity .3s; } .leyendo #abajo, .leyendo #creditos { opacity: 0; pointer-events: none; } #vistas { transition: opacity .3s; } .leyendo #vistas { opacity: 0; } .leyendo #vistas button, .leyendo #abajo > * { pointer-events: none; }
+  .foto #arriba, .foto #abajo, .foto #creditos, .foto #etiquetas { display: none !important; }
+  @media (max-width: 359px) { #modos button { font-size: 12px; padding: 0 1px; } }
+  @media (max-height: 520px) { #titulo, #relato, #creditos { display: none !important; } #arriba { padding-left: 60px; display: flex; gap: 8px; align-items: center; } #modos { margin-top: 0; flex: 1; } #vistas { margin-top: 0; } #ficha { left: auto !important; right: 12px !important; width: 46%; max-height: 74vh !important; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
 <body>
-<div id="marca"><svg viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6cc4"/><stop offset="1" stop-color="#5a3f8f"/></linearGradient><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6d8"/><stop offset="1" stop-color="#f2a493"/></linearGradient></defs><rect width="1024" height="1024" fill="url(#g)"/><path d="M382 560 H 642 A130 130 0 0 1 382 560 Z" fill="url(#s)"/><path d="M312 740 V480 A200 200 0 0 1 712 480 V740" fill="none" stroke="#fff" stroke-width="60" stroke-linecap="round"/></svg><span>Querencia</span><small>· Tu cerebro</small></div>
-<div id="modos" role="tablist"><button data-m="capas">Por capas</button><button data-m="zonas">Zonas</button><button data-m="dentro">Por dentro</button><button data-m="avanzado">Avanzado</button></div>
-<div id="vistas"><button data-v="lado">De lado</button><button data-v="frente">De frente</button><button data-v="arriba">Arriba</button><button data-v="abajo">Abajo</button><button data-v="detras">Detrás</button><button data-v="medial">Por la mitad</button></div>
-<div id="guia"></div>
-<div id="etiquetas"></div>
-<div id="cargando">Cargando el cerebro…</div>
-<div id="creditos">Modelo: BodyParts3D © DBCLS (CC BY-SA 2.1 JP)</div>
-<div id="ficha"><button class="x" aria-label="Cerrar">×</button><h2></h2><p></p><div class="det"></div><div class="acc"><button class="b" id="aislar">🔍 Aislar</button><button class="b2" id="vertodo">Ver todo</button></div></div>
-<div id="ui">
-  <div id="capas"></div>
+<div id="etiquetas" aria-hidden="true"></div>
+<div id="arriba">
+  <div id="titulo">Tu cerebro</div>
+  <div id="modos" role="tablist" aria-label="Formas de ver el cerebro"></div>
+  <div id="vistas" role="group" aria-label="Desde dónde mirar"></div>
+</div>
+<div id="abajo">
+  <div id="relato" aria-live="polite"><b></b><span></span></div>
+  <div id="chips"></div>
   <div id="fila">
-    <label for="sep" id="lsep">Separar</label>
-    <input id="sep" type="range" min="0" max="1" step="0.001" value="0">
-    <button class="b" id="auto">▶ Animar</button>
-    <button class="b" id="giro" aria-label="Girar">⟳</button>
+    <button id="play" aria-label="Animar"></button>
+    <div id="barra"><label for="sl"><span id="lsl"></span><span id="vsl"></span></label><input id="sl" type="range" min="0" max="1" step="0.001" value="0"></div>
+    <button id="giro" class="sec" aria-label="Girar solo"></button>
   </div>
 </div>
-<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }</script>
-<script type="module">
-import { DETALLE } from './detalle.js';
-import * as THREE from 'three';
-import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-
-const CAPAS = {
-  corteza:     { nombre: 'Corteza',        color: '#f5b5a2', y: 0.95 },
-  blanca:      { nombre: 'Sustancia blanca', color: '#efeaf8', y: 0.45 },
-  limbico:     { nombre: 'Sistema límbico', color: '#7fd6d0', y: 0.02 },
-  nucleos:     { nombre: 'Núcleos profundos', color: '#8a6cc0', y: 0.0 },
-  ventriculos: { nombre: 'Ventrículos',     color: '#9cc3f0', y: 0.12 },
-  arterias:    { nombre: 'Arterias',        color: '#b3261e', y: -0.30 },
-  tronco:      { nombre: 'Tronco del encéfalo', color: '#f2a7c8', y: -0.62 },
-  cerebelo:    { nombre: 'Cerebelo',        color: '#8fd6b0', y: -0.55 },
-};
-const LATERAL = { corteza: 0.12, blanca: 0.08, limbico: 0.30, nucleos: 0.14, ventriculos: 0.06, arterias: 0, tronco: 0, cerebelo: 0 };
-// Colores de la marca Querencia (violetas, lila y melocotón del icono) para cada pieza.
-const PALETA = {
-  // Corteza: un color de la paleta de Querencia por lóbulo
-  frontal: '#f5b5a2' /* melocotón */, parietal: '#b9a3e6' /* lila */, temporal: '#8fd6b0' /* verde */,
-  occipital: '#9cc3f0' /* azul */, insula: '#f5b98a' /* naranja */, limbico: '#f2a7c8' /* rosa */, corteza: '#f5b5a2',
-  // Sustancia blanca: el blanco del arco del icono
-  blanca: '#efeaf8', capsula: '#e2d8f1', cuerpo_calloso: '#ffffff', comisura_ant: '#ffffff', fornix: '#fde6da',
-  // Sistema límbico
-  hipocampo: '#7fd6d0' /* turquesa */, amigdala: '#e8907a' /* melocotón intenso */,
-  // Núcleos profundos: violetas de la marca y tonos fuertes
-  talamo: '#8a6cc0', hipotalamo: '#b9a3e6', cuerpos_mamilares: '#e2d8f1', pineal: '#f5b98a', hipofisis: '#b4561f',
-  caudado: '#2f6db5', putamen: '#1d7f80', palido: '#2f7d55',
-  // Ventrículos: azul en cristal
-  ventriculo_lat: '#9cc3f0', ventriculo_3: '#9cc3f0', ventriculo_4: '#9cc3f0', acueducto: '#9cc3f0',
-  // Tronco: rosas
-  mesencefalo: '#b0436f', protuberancia: '#f2a7c8', bulbo: '#e8907a',
-  cerebelo: '#8fd6b0', willis: '#b3261e',
-};
-const colorDe = (id) => PALETA[id.replace(/_[id]$/, '')] ?? PALETA[id] ?? '#f1c0b4';
-const QUE_ES = {
-  'Lóbulo frontal': 'Planifica, decide y frena impulsos. Aquí vive buena parte del control de las emociones y de la atención.',
-  'Lóbulo parietal': 'Une lo que sientes por el cuerpo (tacto, posición, temperatura) y te orienta en el espacio.',
-  'Lóbulo temporal': 'Oído, lenguaje y memoria. En su interior están el hipocampo y la amígdala.',
-  'Lóbulo occipital': 'Es la zona de la vista: convierte la luz que llega a los ojos en imágenes.',
-  'Ínsula': 'Escondida bajo los otros lóbulos, nota lo que pasa dentro del cuerpo (latido, respiración, estómago) y lo convierte en sensaciones.',
-  'Lóbulo límbico (cíngulo)': 'El cíngulo ayuda a regular emociones, a notar errores y a sentir el dolor emocional.',
-  'Corteza cerebral': 'La capa externa y plegada del cerebro: unos 2–4 mm de neuronas que piensan, sienten y deciden.',
-  'Sustancia blanca': 'Los «cables» del cerebro: fibras cubiertas de mielina que conectan unas zonas con otras.',
-  'Cápsula interna': 'Una autopista de fibras que lleva las órdenes de movimiento y la información de los sentidos.',
-  'Cuerpo calloso': 'El gran puente entre los dos hemisferios: unos 200 millones de fibras.',
-  'Comisura anterior': 'Un pequeño puente entre hemisferios que conecta zonas del olfato y de la memoria.',
-  'Fórnix': 'Un arco de fibras que lleva los recuerdos del hipocampo a otras zonas.',
-  'Hipocampo': 'Guarda los recuerdos nuevos y ayuda a orientarte. El estrés mantenido lo afecta, y el ejercicio y el sueño lo cuidan.',
-  'Amígdala': 'La alarma del cerebro: detecta peligro y pone el cuerpo en guardia. Respirar despacio ayuda a calmarla.',
-  'Tálamo': 'La estación central: casi todo lo que ves, oyes o tocas pasa por aquí antes de llegar a la corteza.',
-  'Hipotálamo': 'Regula el hambre, la sed, la temperatura, el sueño y la respuesta al estrés.',
-  'Cuerpos mamilares': 'Pequeños núcleos que participan en la memoria.',
-  'Glándula pineal': 'Produce melatonina cuando hay oscuridad: ayuda a marcar el ritmo del sueño.',
-  'Hipófisis': 'La glándula que dirige a otras glándulas del cuerpo mediante hormonas.',
-  'Núcleo caudado': 'Parte del sistema que aprende hábitos y recompensas.',
-  'Putamen': 'Ayuda a iniciar y suavizar los movimientos y a automatizar hábitos.',
-  'Globo pálido': 'Regula los movimientos para que sean fluidos.',
-  'Ventrículo lateral': 'Cavidades llenas de líquido cefalorraquídeo, que amortigua y nutre el cerebro.',
-  'Tercer ventrículo': 'Cavidad central entre los dos tálamos, llena de líquido cefalorraquídeo.',
-  'Acueducto cerebral': 'Un canal estrecho que comunica el tercer y el cuarto ventrículo.',
-  'Cuarto ventrículo': 'Cavidad entre el tronco y el cerebelo por la que el líquido sale hacia la médula.',
-  'Mesencéfalo': 'Controla reflejos de la vista y el oído y participa en la motivación.',
-  'Protuberancia (puente)': 'Conecta el cerebro con el cerebelo y participa en la respiración y el sueño.',
-  'Bulbo raquídeo': 'Funciones vitales automáticas: latido, respiración, tensión arterial.',
-  'Cerebelo': 'Coordina el equilibrio y la precisión de los movimientos. Por dentro su sustancia blanca dibuja un «árbol de la vida».',
-  'Polígono de Willis (arterias)': 'Un anillo de arterias en la base del cerebro que reparte la sangre y da rutas alternativas.',
-};
-
-// ---------- Modos: cada pestaña enseña el cerebro de una forma ----------
-// capas: se separa por capas (de fuera adentro). zonas: solo la corteza, un color por lóbulo, con nombres.
-// dentro: la corteza se vuelve cristal y se ve lo de dentro; se puede cortar. avanzado: todo, con nombres y conexiones.
-const LOBULOS = ['Lóbulo frontal', 'Lóbulo parietal', 'Lóbulo temporal', 'Lóbulo occipital', 'Ínsula', 'Lóbulo límbico (cíngulo)', 'Cerebelo', 'Tronco del encéfalo'];
-const GRUPOS_DENTRO = {
-  limbico: { nombre: 'Emociones y memoria', color: '#7fd6d0' },
-  nucleos: { nombre: 'Núcleos profundos', color: '#8a6cc0' },
-  ventriculos: { nombre: 'Ventrículos', color: '#9cc3f0' },
-  tronco: { nombre: 'Tronco', color: '#f2a7c8' },
-  arterias: { nombre: 'Arterias', color: '#b3261e' },
-  blanca: { nombre: 'Fibras', color: '#efeaf8' },
-};
-const GUIA = {
-  capas: 'Mueve «Separar» o pulsa «Animar»: el cerebro se abre de fuera hacia dentro. Toca las capas de abajo para ocultarlas.',
-  zonas: 'Cada color es un lóbulo. Toca un nombre o una zona para saber qué hace. «Separar» aparta los lóbulos; «Hemisferios» divide en dos.',
-  dentro: 'La corteza es de cristal: ves lo que hay dentro. Elige un corte y muévelo para rebanar el cerebro.',
-  avanzado: 'Todas las piezas con su nombre. Toca una para ver con qué conecta (en melocotón) y aíslala.',
-};
-const VISTAS = { lado: [1, 0.12, 0.05], frente: [0, 0.1, 1], arriba: [0.001, 1, 0.08], abajo: [0.001, -1, 0.15], detras: [0, 0.15, -1], medial: [-1, 0.1, 0.05] };
-
-const escena = new THREE.Scene();
-const camara = new THREE.PerspectiveCamera(35, innerWidth / innerHeight, 0.01, 50);
-camara.position.set(0.9, 0.35, 2.2);
-const render = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
-render.setPixelRatio(Math.min(devicePixelRatio, 2));
-render.setSize(innerWidth, innerHeight);
-render.toneMapping = THREE.NeutralToneMapping;
-render.outputColorSpace = THREE.SRGBColorSpace;
-render.localClippingEnabled = true;
-document.body.prepend(render.domElement);
-const pmrem = new THREE.PMREMGenerator(render);
-escena.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
-escena.add(new THREE.HemisphereLight(0xffffff, 0x334455, 0.6));
-const sol = new THREE.DirectionalLight(0xffffff, 1.4); sol.position.set(1.5, 2, 2.5); escena.add(sol);
-const contra = new THREE.DirectionalLight(0xffd9c4, 0.6); contra.position.set(-2, 0.5, -2); escena.add(contra);
-
-const ctl = new OrbitControls(camara, render.domElement);
-ctl.enableDamping = true; ctl.autoRotate = true; ctl.autoRotateSpeed = 1.2; ctl.enablePan = false;
-ctl.minDistance = 0.6; ctl.maxDistance = 7;
-
-const params = new URLSearchParams(location.search);
-let modo = ['capas', 'zonas', 'dentro', 'avanzado'].includes(params.get('modo')) ? params.get('modo') : 'capas';
-const piezas = []; let sep = 0, objetivo = 0, autoAnim = false, tAuto = 0, encuadre = true, hemis = 0, hemisObj = 0, vistaDir = null, sinMitad = false;
-ctl.addEventListener('start', () => { encuadre = false; vistaDir = null; marcaVista(null); });
-const ocultas = new Set();
-const raiz = new THREE.Group(); escena.add(raiz);
-// Corte: un plano que rebana todas las piezas (solo en «Por dentro»).
-const plano = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 0.4); let corte = null, posCorte = 0.5;
-const EJES = { lado: new THREE.Vector3(-1, 0, 0), frente: new THREE.Vector3(0, 0, -1), arriba: new THREE.Vector3(0, -1, 0) };
-const RANGO = { lado: [-0.3, 0.3], frente: [-0.42, 0.3], arriba: [-0.45, 0.4] };
-
-const [gltf, info] = await Promise.all([
-  new GLTFLoader().loadAsync('cerebro.glb'),
-  fetch('piezas.json').then((r) => r.json()),
-]);
-const porId = Object.fromEntries(info.piezas.map((p) => [p.id, p]));
-const nombreGrupo = (p) => (p.capa === 'tronco' ? 'Tronco del encéfalo' : p.nombre);
-gltf.scene.traverse((o) => {
-  if (!o.isMesh) return;
-  const p = porId[o.name] ?? porId[o.parent?.name]; if (!p) return;
-  const vidrio = p.capa === 'ventriculos';
-  o.material = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color(colorDe(p.id)), roughness: vidrio ? 0.05 : 0.42, metalness: 0, clearcoat: vidrio ? 1 : 0.6, clearcoatRoughness: 0.25,
-    sheen: vidrio ? 0 : 0.15, sheenColor: new THREE.Color('#ffd6c9'), transparent: vidrio, opacity: vidrio ? 0.55 : 1, transmission: vidrio ? 0.4 : 0, ior: 1.33, side: THREE.DoubleSide,
-  });
-  o.material.userData.base = { t: vidrio, op: vidrio ? 0.55 : 1 };
-  o.geometry.deleteAttribute?.('color');
-  o.geometry.computeVertexNormals();
-  o.geometry.computeBoundingSphere();
-  const c = new THREE.Vector3(...p.centro);
-  const dir = new THREE.Vector3(c.x, 0, c.z).normalize();
-  const lado = p.lado === 'izq' ? -1 : p.lado === 'der' ? 1 : 0;
-  const capa = CAPAS[p.capa];
-  const dCapas = new THREE.Vector3(lado * LATERAL[p.capa], capa.y, p.capa === 'cerebelo' ? -0.25 : p.capa === 'ventriculos' ? 0.05 : 0);
-  if (p.capa === 'corteza') dCapas.addScaledVector(dir, 0.14);
-  // Zonas: cada lóbulo se aparta hacia fuera desde el centro del cerebro.
-  const dZonas = c.clone().sub(new THREE.Vector3(0, 0.02, -0.04)).normalize().multiplyScalar(0.2);
-  if (p.capa === 'cerebelo') dZonas.set(0, -0.1, -0.2);
-  if (p.capa === 'tronco') dZonas.set(0, -0.22, 0);
-  if (p.nombre.startsWith('Ínsula')) dZonas.multiplyScalar(2.2);
-  if (p.nombre.startsWith('Lóbulo límbico')) dZonas.set(0, 0.05, 0);
-  o.userData = { p, dCapas, dZonas, lado: p.lado === 'izq' ? 1 : p.lado === 'der' ? -1 : 0, grupo: nombreGrupo(p) };
-  o.material.clippingPlanes = [];
-  piezas.push(o);
-});
-raiz.add(gltf.scene);
-document.getElementById('cargando').remove();
-
-// ---------- Etiquetas flotantes ----------
-const capaEt = document.getElementById('etiquetas');
-const etiquetas = new Map(); // grupo → { div, mallas }
-for (const o of piezas) {
-  const g = o.userData.grupo;
-  if (!etiquetas.has(g)) {
-    const d = document.createElement('div'); d.className = 'et';
-    d.textContent = g.replace('Lóbulo límbico (cíngulo)', 'Cíngulo').replace('Polígono de Willis (arterias)', 'Arterias').replace('Protuberancia (puente)', 'Puente');
-    d.style.background = colorDe(o.userData.p.id);
-    d.onclick = () => elegir(etiquetas.get(g).mallas.find((m) => m.visible) ?? etiquetas.get(g).mallas[0]);
-    capaEt.appendChild(d); etiquetas.set(g, { div: d, mallas: [] });
-  }
-  etiquetas.get(g).mallas.push(o);
-}
-const ETIQ = {
-  capas: new Set(),
-  zonas: new Set(LOBULOS),
-  dentro: new Set(['Hipocampo', 'Amígdala', 'Tálamo', 'Hipotálamo', 'Hipófisis', 'Núcleo caudado', 'Putamen', 'Ventrículo lateral', 'Cuerpo calloso', 'Cerebelo', 'Tronco del encéfalo', 'Fórnix', 'Glándula pineal']),
-  avanzado: null, // todas
-};
-let mostrarNombres = true;
-const v = new THREE.Vector3(), cam = new THREE.Vector3(), ray = new THREE.Raycaster();
-let marco = 0;
-function colocarEtiquetas() {
-  marco++;
-  const set = ETIQ[modo];
-  camara.getWorldPosition(cam);
-  const ocupados = [];
-  for (const [g, e] of etiquetas) {
-    const visibles = e.mallas.filter((m) => m.visible);
-    if (!mostrarNombres || !visibles.length || (set && !set.has(g)) || (aislada && !visibles.includes(aisladaObj))) { e.div.style.display = 'none'; continue; }
-    // La malla más cercana a la cámara (el hemisferio que miras).
-    let mejor = null, dmin = Infinity;
-    for (const m of visibles) {
-      m.localToWorld(v.copy(m.geometry.boundingSphere.center));
-      const d = v.distanceTo(cam); if (d < dmin) { dmin = d; mejor = v.clone(); e.m = m; }
-    }
-    if (corte && modo === 'dentro' && plano.distanceToPoint(mejor) < -0.02) { e.div.style.display = 'none'; continue; }
-    const s = mejor.clone().project(camara);
-    if (s.z > 1) { e.div.style.display = 'none'; continue; }
-    const x = (s.x + 1) / 2 * innerWidth, y = (1 - s.y) / 2 * innerHeight;
-    // No se pisan: si choca con otra, se desplaza un poco hacia abajo.
-    const ancho = g.length * 3.6 + 22;
-    let yy = null;
-    for (const dy of [0, 20, -20, 40, -40]) { if (!ocupados.some(([ox, oy, ow]) => Math.abs(ox - x) < (ow + ancho) / 2 && Math.abs(oy - (y + dy)) < 20)) { yy = y + dy; break; } }
-    if (yy === null) { e.div.style.display = 'none'; continue; }
-    ocupados.push([x, yy, ancho]);
-    e.div.style.display = 'block'; e.div.style.left = x + 'px'; e.div.style.top = yy + 'px';
-    // Cada 12 fotogramas, si otra pieza la tapa, la etiqueta se atenúa (en «Zonas» se oculta).
-    if (marco % 12 === 0 && modo !== 'dentro') {
-      ray.set(cam, mejor.clone().sub(cam).normalize());
-      const hit = ray.intersectObjects(piezas.filter((o) => o.visible && !o.material.transparent), false)[0];
-      const tapada = hit && hit.object.userData.grupo !== g && hit.distance < dmin - 0.03;
-      e.div.classList.toggle('lejos', !!tapada);
-      e.oculta = tapada && modo !== 'capas';
-    }
-    if (e.oculta) e.div.style.display = 'none';
-  }
-}
-
-// ---------- Controles inferiores según el modo ----------
-const cont = document.getElementById('capas');
-const barra = document.getElementById('sep');
-const lsep = document.getElementById('lsep');
-const btnAuto = document.getElementById('auto');
-function chip(texto, color, activo, fn) {
-  const b = document.createElement('button'); b.className = 'chip' + (activo ? '' : ' off');
-  b.innerHTML = (color ? `<i style="background:${color}"></i>` : '') + texto; b.onclick = () => fn(b); cont.appendChild(b); return b;
-}
-function controles() {
-  cont.innerHTML = '';
-  if (modo === 'capas' || modo === 'avanzado') {
-    for (const [k, c] of Object.entries(CAPAS)) {
-      if (!piezas.some((o) => o.userData.p.capa === k)) continue;
-      chip(c.nombre, c.color, !ocultas.has(k), (b) => { ocultas.has(k) ? ocultas.delete(k) : ocultas.add(k); b.classList.toggle('off'); visibles(); });
-    }
-  }
-  if (modo === 'avanzado') chip('🏷 Nombres', null, mostrarNombres, (b) => { mostrarNombres = !mostrarNombres; b.classList.toggle('off'); });
-  if (modo === 'zonas') {
-    chip('◐ Hemisferios', null, hemisObj > 0, (b) => { hemisObj = hemisObj > 0 ? 0 : 1; b.classList.toggle('off'); encuadre = true; });
-    for (const n of LOBULOS) {
-      const m = piezas.find((o) => o.userData.grupo === n);
-      chip(n.replace('Lóbulo límbico (cíngulo)', 'Cíngulo'), colorDe(m.userData.p.id), true, () => elegir(etiquetas.get(n).mallas[0]));
-    }
-  }
-  if (modo === 'dentro') {
-    const botones = [];
-    for (const [k, t] of [[null, 'Sin corte'], ['lado', '✂ De lado'], ['frente', '✂ De frente'], ['arriba', '✂ Desde arriba']]) {
-      botones.push(chip(t, null, corte === k, (b) => { corte = k; posCorte = 0.5; barra.value = 0.5; botones.forEach((x) => x.classList.add('off')); b.classList.remove('off'); aplicaCorte(); if (k) mira(k === 'arriba' ? 'arriba' : k === 'frente' ? 'frente' : 'lado'); }));
-    }
-    for (const [k, c] of Object.entries(GRUPOS_DENTRO)) {
-      if (!piezas.some((o) => o.userData.p.capa === k)) continue;
-      chip(c.nombre, c.color, !ocultas.has(k), (b) => { ocultas.has(k) ? ocultas.delete(k) : ocultas.add(k); b.classList.toggle('off'); visibles(); });
-    }
-  }
-  lsep.textContent = modo === 'dentro' ? 'Corte' : modo === 'zonas' ? 'Separar lóbulos' : 'Separar';
-  barra.value = modo === 'dentro' ? posCorte : objetivo;
-  btnAuto.style.display = modo === 'dentro' ? 'none' : '';
-}
-barra.oninput = () => {
-  if (modo === 'dentro') { posCorte = +barra.value; aplicaCorte(); return; }
-  objetivo = +barra.value; encuadre = true; autoAnim = false; btnAuto.textContent = '▶ Animar';
-};
-btnAuto.onclick = () => { autoAnim = !autoAnim; encuadre = true; tAuto = 0; btnAuto.textContent = autoAnim ? '❚❚ Pausa' : '▶ Animar'; };
-document.getElementById('giro').onclick = () => { ctl.autoRotate = !ctl.autoRotate; };
-function aplicaCorte() {
-  const r = corte ? RANGO[corte] : null;
-  if (corte) { plano.normal.copy(EJES[corte]); plano.constant = r[0] + (r[1] - r[0]) * posCorte; }
-  for (const o of piezas) o.material.clippingPlanes = corte && modo === 'dentro' ? [plano] : [];
-}
-
-// ---------- Aspecto de cada pieza según el modo ----------
-function visibles() {
-  for (const o of piezas) {
-    const p = o.userData.p, m = o.material, b = m.userData.base;
-    let ver = !ocultas.has(p.capa), cristal = false;
-    if (modo === 'zonas') ver = ['corteza', 'cerebelo', 'tronco'].includes(p.capa);
-    if (modo === 'dentro') { cristal = p.capa === 'corteza'; if (p.capa === 'corteza') ver = true; }
-    if (sinMitad && o.userData.lado === 1) ver = false;
-    if (aislada) ver = o === aisladaObj;
-    o.visible = ver;
-    m.transparent = cristal || b.t; m.opacity = cristal ? 0.13 : b.op; m.depthWrite = !cristal && !b.t; m.needsUpdate = true;
-  }
-}
-function cambiaModo(nuevo) {
-  modo = nuevo; ocultas.clear(); aislada = null; aisladaObj = null; foco = null; elegir(null);
-  hemisObj = 0; corte = null; sinMitad = false;
-  objetivo = 0; autoAnim = false; btnAuto.textContent = '▶ Animar';
-  document.querySelectorAll('#modos button').forEach((b) => b.classList.toggle('on', b.dataset.m === modo));
-  document.getElementById('guia').textContent = GUIA[modo];
-  controles(); visibles(); aplicaCorte(); encuadre = true;
-  if (modo === 'zonas') mira('lado');
-  if (modo === 'avanzado') objetivo = 0.6;
-  const gu = document.getElementById('guia'); gu.style.opacity = 1; clearTimeout(gu._t); gu._t = setTimeout(() => { gu.style.opacity = 0; }, 7000);
-}
-document.querySelectorAll('#modos button').forEach((b) => { b.onclick = () => cambiaModo(b.dataset.m); });
-
-// ---------- Vistas rápidas ----------
-function marcaVista(k) { document.querySelectorAll('#vistas button').forEach((b) => b.classList.toggle('on', b.dataset.v === k)); }
-function mira(k) {
-  sinMitad = k === 'medial'; visibles();
-  vistaDir = new THREE.Vector3(...VISTAS[k]).normalize(); ctl.autoRotate = false; marcaVista(k); encuadre = true;
-}
-document.querySelectorAll('#vistas button').forEach((b) => { b.onclick = () => mira(b.dataset.v); });
-
-// ---------- Tocar una pieza: ficha con lo que hace ----------
-const ficha = document.getElementById('ficha'); let elegida = null, aislada = null, aisladaObj = null, foco = null;
-ficha.querySelector('.x').onclick = () => elegir(null);
-const conexiones = (n) => new Set((DETALLE[n]?.c ?? []).concat(Object.keys(DETALLE).filter((k) => DETALLE[k].c.includes(n))));
-function resaltar(n) {
-  const con = n ? conexiones(n) : new Set();
-  for (const o of piezas) {
-    const pn = o.userData.p.nombre;
-    o.material.emissive.set(pn === n ? 0x3a2560 : con.has(pn) ? 0x4a2418 : 0x000000);
-  }
-}
-const esc = (t) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-function elegir(o) {
-  elegida = o;
-  if (!o) { resaltar(null); ficha.style.display = 'none'; return; }
-  const n = o.userData.p.nombre, d = DETALLE[n];
-  resaltar(n);
-  ficha.querySelector('h2').textContent = n + (o.userData.p.lado !== 'centro' ? (o.userData.p.lado === 'izq' ? ' (izquierdo)' : ' (derecho)') : '');
-  ficha.querySelector('p').textContent = QUE_ES[n] ?? '';
-  ficha.querySelector('.det').innerHTML = d ? `
-    <h3>Qué hace</h3><p>${esc(d.f)}</p>
-    <h3>Con qué conecta</h3><div class="con">${[...conexiones(n)].map((c) => `<button data-n="${esc(c)}">${esc(c)}</button>`).join('')}</div>
-    <h3>Qué libera o usa</h3><p>${esc(d.l)}</p>
-    <h3>En tu día a día</h3><p>${esc(d.b)}</p>
-    <h3>¿Sabías que…?</h3><p>${esc(d.d)}</p>` : '';
-  ficha.querySelectorAll('.con button').forEach((b) => { b.onclick = () => { const x = piezas.find((p) => p.userData.p.nombre === b.dataset.n); if (x) { if (aislada) aislar(x); else elegir(x); } }; });
-  ficha.style.display = 'block'; ficha.scrollTop = 0;
-}
-function aislar(o) {
-  aislada = o.userData.p.nombre; aisladaObj = o; visibles(); elegir(o);
-  o.updateWorldMatrix(true, false);
-  const caja = new THREE.Box3().setFromObject(o);
-  foco = caja.getCenter(new THREE.Vector3());
-  encuadre = false; vistaDir = null;
-  camara.position.sub(ctl.target).setLength(Math.max(0.5, caja.getSize(new THREE.Vector3()).length() * 3.6)).add(foco);
-}
-document.getElementById('aislar').onclick = () => { if (elegida) aislar(elegida); };
-document.getElementById('vertodo').onclick = () => { aislada = null; aisladaObj = null; foco = null; encuadre = true; visibles(); resaltar(elegida?.userData.p.nombre); };
-let inicio = null;
-render.domElement.addEventListener('pointerdown', (e) => { inicio = [e.clientX, e.clientY]; });
-render.domElement.addEventListener('pointerup', (e) => {
-  if (!inicio || Math.hypot(e.clientX - inicio[0], e.clientY - inicio[1]) > 6) return;
-  ray.setFromCamera(new THREE.Vector2((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1), camara);
-  // En «Por dentro» la corteza de cristal no se puede tocar: se toca lo de dentro.
-  const tocables = piezas.filter((o) => o.visible && !(modo === 'dentro' && o.userData.p.capa === 'corteza'));
-  const hits = ray.intersectObjects(tocables, false).filter((h) => !(corte && modo === 'dentro' && plano.distanceToPoint(h.point) < 0));
-  elegir(hits[0] ? hits[0].object : null);
-});
-
-addEventListener('resize', () => { camara.aspect = innerWidth / innerHeight; camara.updateProjectionMatrix(); render.setSize(innerWidth, innerHeight); });
-const reloj = new THREE.Clock();
-const suave = (x) => x * x * (3 - 2 * x);
-cambiaModo(modo);
-if (params.get('vista')) mira(params.get('vista'));
-if (params.get('sep')) { objetivo = +params.get('sep'); sep = objetivo; }
-if (params.get('corte')) { corte = params.get('corte'); posCorte = +(params.get('pos') ?? 0.5); controles(); aplicaCorte(); }
-if (params.get('quieto')) ctl.autoRotate = false;
-if (params.get('foto')) document.body.classList.add('foto');
-render.setAnimationLoop(() => {
-  const dt = Math.min(reloj.getDelta(), 0.1);
-  if (autoAnim) {
-    tAuto = (tAuto + dt) % 12;
-    objetivo = tAuto < 4 ? suave(tAuto / 4) : tAuto < 7 ? 1 : tAuto < 10 ? 1 - suave((tAuto - 7) / 3) : 0;
-    barra.value = objetivo;
-  }
-  sep += (objetivo - sep) * Math.min(1, dt * 6);
-  hemis += (hemisObj - hemis) * Math.min(1, dt * 5);
-  for (const o of piezas) {
-    if (modo === 'zonas') o.position.copy(o.userData.dZonas).multiplyScalar(sep).add(new THREE.Vector3(o.userData.lado * 0.18 * hemis, 0, 0));
-    else if (modo === 'dentro') o.position.set(0, 0, 0);
-    else o.position.copy(o.userData.dCapas).multiplyScalar(sep);
-  }
-  const abierto = modo === 'zonas' ? sep * 0.6 + hemis * 0.4 : modo === 'dentro' ? 0 : sep;
-  if (foco) ctl.target.lerp(foco, 0.12); else ctl.target.lerp(new THREE.Vector3(0, (params.get('foto') ? 0.02 : -0.12) + (modo === 'zonas' ? 0.05 : 0.25) * abierto, 0), 0.2);
-  if (encuadre) {
-    const dist = THREE.MathUtils.lerp(camara.position.distanceTo(ctl.target), (2.9 + abierto * 2.6) * (params.get('foto') ? 0.74 : 1), 0.06);
-    const dir = vistaDir ? camara.position.clone().sub(ctl.target).normalize().lerp(vistaDir, 0.08).normalize() : camara.position.clone().sub(ctl.target).normalize();
-    camara.position.copy(ctl.target).addScaledVector(dir, dist);
-  }
-  const alto = ficha.style.display === 'block' ? innerHeight * 0.24 : 0;
-  if (alto) camara.setViewOffset(innerWidth, innerHeight, 0, alto, innerWidth, innerHeight); else camara.clearViewOffset();
-  ctl.update();
-  render.render(escena, camara);
-  colocarEtiquetas();
-});
-</script>
+<section id="ficha" aria-label="Información"><header><i></i><h2></h2><button class="x" aria-label="Cerrar"></button></header><div id="cuerpo"></div></section>
+<div id="creditos">fsaverage (FreeSurfer) · MNI ICBM 2009c · BodyParts3D © DBCLS, CC BY-SA 2.1 JP</div>
+<div id="carga"><span>Preparando el cerebro…</span><div><i></i></div></div>
+<script type="importmap">{ "imports": { "three": "./lib/three.module.min.js" } }</script>
+<script type="module" src="visor.js"></script>
 </body>
 </html>
