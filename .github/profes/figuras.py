@@ -6,13 +6,13 @@ from lista import HECHAS, LUGARES, POSE, items
 D = os.path.dirname(os.path.abspath(__file__)); T0 = time.time(); B = 'stabilityai/stable-diffusion-xl-base-1.0'; BF = torch.bfloat16
 torch.set_num_threads(int(os.environ.get('HILOS', os.cpu_count()))); _c = open('/proc/cpuinfo').read(); RAPIDO = ('amx_bf16' in _c or 'avx512_bf16' in _c) and not os.environ.get('LENTO')
 HOMBRES = ('kofi', 'hugo', 'wei')
-CARA = dict(lia='beautiful 30 year old woman, brown side braid', awa='beautiful 30 year old black woman, curly afro', kofi='handsome 35 year old black man, buzz cut, trimmed beard, broad shoulders',
+CARA = dict(lia='beautiful 30 year old woman, brown hair in a bun', awa='beautiful 30 year old black woman, curly afro', kofi='handsome 35 year old black man, buzz cut, trimmed beard, broad shoulders',
   hugo='handsome 35 year old blond man, short hair, light stubble, broad shoulders', wei='handsome 35 year old asian man, short black hair, broad shoulders', freya='beautiful 30 year old redhead woman, ponytail')
 # Ropa propia de cada uno y distinta en cada sección; dentro de una clase no cambia.
 ROPA = dict(
-  meditacion=dict(lia='long sage green linen tunic, cream wide pants', awa='long marigold yellow linen tunic, white wide pants', kofi='indigo blue linen shirt, sand linen pants', hugo='terracotta henley shirt, light grey pants', wei='burgundy mandarin collar shirt, charcoal pants', freya='long teal knit sweater, ivory pants'),
-  mindfulness=dict(lia='long dusty rose knit sweater, navy wide pants', awa='long emerald green tunic, beige wide pants', kofi='mustard yellow sweater, dark brown pants', hugo='sky blue linen shirt, cream pants', wei='forest green cardigan over white t-shirt, grey pants', freya='long lavender tunic, denim blue wide pants'),
-  yoga=dict(lia='long coral t-shirt, plum leggings', awa='long turquoise t-shirt, navy leggings', kofi='olive green t-shirt, charcoal joggers', hugo='navy blue t-shirt, beige joggers', wei='white t-shirt, dark green joggers', freya='long lilac t-shirt, burgundy leggings'))
+  meditacion=dict(lia='matching sage green long sleeve crew neck sweater and pants', awa='matching marigold yellow long sleeve crew neck sweater and pants', kofi='matching indigo blue long sleeve crew neck sweater and pants', hugo='matching terracotta long sleeve crew neck sweater and pants', wei='matching burgundy long sleeve crew neck sweater and pants', freya='matching teal long sleeve crew neck sweater and pants'),
+  mindfulness=dict(lia='matching dusty rose long sleeve crew neck sweater and pants', awa='matching emerald green long sleeve crew neck sweater and pants', kofi='matching mustard yellow long sleeve crew neck sweater and pants', hugo='matching sky blue long sleeve crew neck sweater and pants', wei='matching forest green long sleeve crew neck sweater and pants', freya='matching lavender long sleeve crew neck sweater and pants'),
+  yoga=dict(lia='matching coral crew neck t-shirt and leggings', awa='matching turquoise crew neck t-shirt and leggings', kofi='matching olive green crew neck t-shirt and joggers', hugo='matching navy blue crew neck t-shirt and joggers', wei='matching white crew neck t-shirt and joggers', freya='matching plum crew neck t-shirt and leggings'))
 K = {k[7:]: np.array(v, float) for k, v in json.load(open(f'{D}/esq.json')).items()}
 # ---------- esqueletos
 def adulto(k, q):
@@ -55,6 +55,23 @@ def ligera(m):
         if isinstance(x, torch.nn.Linear): x.forward = (lambda s: lambda y, *a: F.linear(y.float(), s.weight.float(), None if s.bias is None else s.bias.float()))(x)
         elif isinstance(x, torch.nn.Conv2d): x.forward = (lambda s: lambda y, *a: F.conv2d(y.float(), s.weight.float(), None if s.bias is None else s.bias.float(), s.stride, s.padding, s.dilation, s.groups))(x)
         elif isinstance(x, (torch.nn.GroupNorm, torch.nn.LayerNorm)): x.float()
+class Memoria:
+    """Cada postura «mira» la imagen de referencia del profesor (la primera, sentado): misma cara, mismo pelo y misma ropa en toda la clase."""
+    def __init__(self, unet, fuerza=1.):
+        self.modo, self.m, self.paso, self.fuerza = None, {}, 0, fuerza
+        for n, a in unet.named_modules():
+            if n.endswith('attn1'): a.set_processor(Atento(self, n))
+        unet.register_forward_pre_hook(lambda *_: setattr(self, 'paso', self.paso + 1))
+    def pon(self, modo): self.modo, self.paso = modo, 0
+class Atento:
+    def __init__(self, mem, n): self.mem, self.n = mem, n
+    def __call__(self, attn, h, encoder_hidden_states=None, attention_mask=None, temb=None, *a, **k):
+        m = self.mem; c = h
+        if m.modo == 'guarda': m.m[m.paso, self.n] = h.clone()
+        elif m.modo == 'mira' and (m.paso, self.n) in m.m: c = torch.cat([h, m.m[m.paso, self.n]], 1)
+        q, ke, v = attn.to_q(h), attn.to_k(c), attn.to_v(c); b, n = h.shape[0], attn.heads; f = lambda t: t.view(b, -1, n, t.shape[-1] // n).transpose(1, 2); ms = None
+        if c is not h and m.fuerza != 1: ms = torch.zeros(1, 1, 1, c.shape[1], dtype=q.dtype); ms[..., h.shape[1]:] = float(np.log(m.fuerza))
+        r = F.scaled_dot_product_attention(f(q), f(ke), f(v), attn_mask=ms).transpose(1, 2).reshape(b, -1, q.shape[-1]); return attn.to_out[0](r)
 def carga(textos):
     from diffusers import AutoencoderKL, ControlNetModel, EulerDiscreteScheduler, StableDiffusionXLControlNetImg2ImgPipeline, StableDiffusionXLControlNetPipeline, StableDiffusionXLPipeline, UNet2DConditionModel
     from huggingface_hub import hf_hub_download
