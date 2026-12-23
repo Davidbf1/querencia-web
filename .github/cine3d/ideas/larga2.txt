@@ -6,7 +6,7 @@ a heavy fog falling on a sofa at midday, a cat looking puzzled
 silver spoons laid on a table like coins to pay for the day
 a big task cut like a cake in small slices, morning light
 a cook sitting on a high stool chopping vegetables calmly, breeze
-an electric cable with worn insulation under a hot sun, sparks losing the way
+an old electric cable with worn covering lying in the summer sun next to a fan and a glass of iced water
 a cooling vest, a fan and a glass with ice cubes shaped like snowflakes
 an iceberg of glass furniture, most of it under a calm sea
 a notebook with small icons on a clinic desk, pen ready, a listening neurologist
@@ -21,7 +21,7 @@ a movie set with fake rain and a director, crossed spoon on a silver plate
 a quiet room after a storm, a chair waiting, sunlight on the floor
 a city bus with people giving space around a fallen backpack, a woman checking her watch
 a folded jacket under a head shaped pillow, hands open and not holding
-a person resting on the side on soft grass, wind calming down
+a folded jacket used as a pillow on soft grass and a caring person kneeling beside with a watch in the hand
 a kind stranger in a red coat speaking softly to a dazed young man on a bench, medical bracelet shining
 an emergency phone with a stopwatch showing five glowing marks
 a traffic light turning from amber to green in a rainy street
@@ -32,7 +32,7 @@ a moonless bed, an empty glass and a forgotten pill box, small clouds over them
 a disco ball with only three of its hundred mirrors blinking
 a pill box as a small lighthouse with seven windows and a ringing bell
 a pregnant woman and a doctor adjusting a delicate scale
-a shower, a swimming buddy and a bicycle helmet like three shields
+a shower, a life ring and a bicycle helmet placed on a shelf like three shields
 a car parked under a calendar tree, keys resting for one year
 a lonely playground slide with whispers as grey butterflies
 an Olympic athlete, a painter and a scientist standing on a podium in the lightning's afterglow
@@ -49,7 +49,7 @@ a dark cave with a cold blue stone on a forehead, silence like velvet
 a pill bottle with a boomerang flying back
 a man inside a revolving door made of blister packs, someone opening a side exit
 a pendulum moving regularly over a week of beds, plates and water
-a swimmer in a blue cap crossing a peaceful pool at sunrise
+a quiet empty pool at sunrise with a blue swimming cap and a towel on the edge
 a hammock on vacation with a storm arriving exactly on the first day
 a man tensing and releasing his fists while mountains go up and down behind him
 a soft hill road compared to a roller coaster
@@ -69,7 +69,7 @@ a cast on a heart shaped cushion in a hospital, tenderness
 a student before an exam with butterflies in the stomach drawn in light
 a spider sized fear casting an elephant sized shadow, a therapist turning on the lamp
 a giant wave rising in the middle of a supermarket, a woman holding her cart
-the wave turning into foam around her feet, five small shells on the floor
+a big wave turning into gentle foam on a calm beach, five small shells in a row on the sand
 two men sitting on a dock, one speaking and the other just listening
 a bouquet of empty phrases withering, a warm coat put on shoulders instead
 a careful hand knocking on a dark door, light underneath
@@ -89,7 +89,7 @@ a lightning bolt running through a tunnel and opening a row of golden gates
 a harbor bell ringing, dock workers waking at once
 thousands of soap bubbles full of colored grains moored in a dock with zippers
 a bubble merging with a wall and releasing a rain of glowing powder into a canyon
-a cloud of tiny travelers crossing an abyss much thinner than a hair, a hair as a giant column beside
+hundreds of tiny paper boats crossing a very narrow canal between two shores of light
 a wall of many different locks and one key gliding to its place
 fast doors sliding open and coins of light rushing in
 a slow chain of messengers passing a letter up to a library in a tower
@@ -131,7 +131,7 @@ a small house under construction with all its rooms outlined in light
 climbers in little helmets going up silk ropes to build layers
 a smooth pebble that begins to wrinkle like a walnut under water
 an inflating walnut shaped balloon with glowing cables being wrapped
-a baby floating in a warm red sea listening to a lullaby as golden waves
+a pregnant woman in a cozy sweater singing by the window, golden sound waves around her belly
 an incubator as a small warm greenhouse with a father's hand
 a newborn's hazy black and white view of a smiling face
 a baby hiding his face from a stranger with a big hat, mother near
@@ -189,7 +189,7 @@ a gentle nurse with a small butterfly shaped needle
 a patient lying on a slim bed with an open helmet like a birdcage
 a hand holding a pear shaped rubber button, soft cushions beside the ears
 hammering sounds as colorful geometric waves inside a white tunnel
-a statue in a hot sun beam, one drop of sweat
+a snowman wearing a scarf staying very still under a warm lamp in a white room
 a silver river entering a blue arm like a cool stream
 a kidney shaped sign and a nursing mother asking a question at a desk
 a person sitting up slowly, slippers, a glass of water
@@ -218,7 +218,7 @@ a calm looking lake hiding a drought underneath
 a tree of red glowing rivers with one dry branch
 a thin fishing rod removing a rock from a river, clock above
 a big open ring like a doughnut with a patient passing through it smiling
-a wave of warmth crossing a body like a sunset
+a wave of warm orange light crossing a white room like a sunset
 a fast red bicycle courier with a camera at a hospital door
 an ambulance flying over a clock city
 ## larga-cerebro-maquina-pet
@@ -253,7 +253,7 @@ huge ocean waves under a moon, tiny sleeping boat
 an eight year old girl with two pigtails staring still in a classroom, chalk dust frozen in the air
 three mountain peaks per heartbeat drawn by a machine in green light
 the same girl with two pigtails playing football at recess, sun
-warm shower washing paste from hair, bubbles
+a hair wash basin in a bright hairdresser with foam and bubbles
 an old seismograph reader with headphones and a cup of tea
 a conductor's ear on the ground listening to an underground orchestra
 a night city changing from fast jazz to a slow lullaby
