@@ -2,6 +2,7 @@ name: Publicar web en GitHub Pages
 on:
   push:
     branches: [main]
+    paths-ignore: ['.github/**']   # los cambios de herramientas no tocan la web: así no cortan una publicación a medias
   workflow_dispatch:
 permissions:
   contents: read

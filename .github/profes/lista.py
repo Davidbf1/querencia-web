@@ -1,7 +1,7 @@
 # Qué hay que pintar, por grupos: un profesor en uno de sus sitios. Primero la imagen de referencia (sentado) y después todo lo demás «mirándola»:
 # así la cara, la ropa y el escenario son los mismos en toda la clase. Sin librerías: lo usa también el reparto.
 # python lista.py meditacion,mindfulness,yoga   → cuántas imágenes faltan según hechas.txt
-import os, sys
+import json, os, sys
 from lugares import LUGARES
 POSE = {'sentado': 'sitting cross-legged, eyes closed, hands resting in lap', 'sentado-rodillas': 'sitting cross-legged, eyes closed, hands on knees',
   'sentado-rezo': 'sitting cross-legged, eyes closed, palms pressed together in prayer at chest', 'sentado-pecho': 'sitting cross-legged, eyes closed, both hands resting over the heart',
@@ -24,13 +24,14 @@ CLAVES = dict(meditacion=[*MANOS, 'montana'], mindfulness=[*MANOS, 'montana'], y
 PASOS = dict(meditacion=[('sentado', n) for n in MANOS], mindfulness=[('sentado', n) for n in MANOS],
   yoga=[('vaca', 'gato'), ('montana', 'brazos-arriba'), ('flexion-adelante', 'media-flexion'), ('plancha-alta', 'cobra'), ('cobra', 'perro'), ('gato', 'nino'), ('sentado', 'sentado-rezo'), ('sentado', 'sentado-arriba')])
 LETRA = dict(meditacion='m', mindfulness='n', yoga='y'); HECHAS = set(open('hechas.txt').read().split()) if os.path.exists('hechas.txt') else set()
+APROBADOS = None if os.environ.get('TODOS') else set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'semillas.json'))))   # solo los sitios cuya primera imagen ya se eligió a ojo
 def grupos(que):
     """[(sección, profesor, sitio, [(nombre, tipo, postura, postura2, tanto)])] con lo que falta de cada grupo."""
     out = []
     for sec in que.split(','):
         for q in LUGARES:
             for l in LUGARES[q]:
-                if l[0] != LETRA[sec]: continue
+                if l[0] != LETRA[sec] or (APROBADOS is not None and f'{l}_{q}' not in APROBADOS): continue
                 b = f'{l}_{q}_'; x = [(b + 'sentado', 'ref', 'sentado', '', 0)] + [(b + n, 'fig', n, '', 0) for n in CLAVES[sec]] + [(b + f'{a}__{c}_{t}', 'paso', a, c, t) for a, c in PASOS[sec] for t in (25, 50, 75)] + [(b + n, 'tum', n, '', 0) for n in ('tumbado', 'tumbado-vientre')]
                 x = [y for y in x if y[0] not in HECHAS]
                 if x: out.append((sec, q, l, x))
