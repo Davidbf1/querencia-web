@@ -9,8 +9,10 @@ class Vida:
         r=np.random.default_rng(semilla);s.esc=esc;s.l=[];R,G,B=esc[...,0],esc[...,1],esc[...,2]
         # la llama es lo más claro (casi blanco amarillo) y más alta que ancha; la cera, aunque brille, no se toca
         m=((R>246)&(G>212)&(R-B>18)&(R>=G)&(G>=B)).astype(np.uint8);n,_,st,ce=cv2.connectedComponentsWithStats(m,connectivity=4)
+        hv=cv2.cvtColor(esc.clip(0,255).astype(np.uint8),cv2.COLOR_RGB2HSV);hojas=cv2.blur((((hv[...,0]>24)&(hv[...,0]<88)&(hv[...,1]>70)).astype(np.float32)),(61,61))   # entre hojas no hay llamas: es sol en las ramas
         for i in range(1,n):
             x,y,w,h,ar=st[i]
+            if hojas[int(ce[i][1]),int(ce[i][0])]>.3:continue
             if not(12<ar<500) or w>18 or w>h*1.25 or h>w*6:continue
             s.l.append((x,y,w,h,(ce[i][0],ce[i][1]),olas(r,6,int(seg*.5),int(seg*4)+2),olas(r,4,int(seg*.3),int(seg*1.5)+2)))
         s.l=sorted(s.l,key=lambda q:-q[2]*q[3])[:24];s.yy,s.xx=np.mgrid[0:T,0:T].astype(np.float32)
