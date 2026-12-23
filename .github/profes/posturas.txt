@@ -119,3 +119,11 @@ hollow|side view, lying on back on a mat, arms stretched overhead|shoulders and 
 toques-talon|side view, lying on back on a mat, knees bent, shoulders lifted|arms along the body|one hand reaching the heel
 colgado-recto|side view, hanging from a bar with straight arms|legs hanging down|both straight legs raised horizontally
 fondos-asistidos|side view, between parallel bars, knees on a padded platform|elbows bent, body low|arms straight, body high
+flexiones-mano-alta|side view, high plank, one hand on a low step, other hand on the floor|arms straight, body straight|chest near the floor, elbows bent, body straight
+jalon-uno|front view, sitting on a gym seat, one hand resting on the thigh|one arm stretched up, closed fist|one elbow bent, closed fist beside the shoulder
+rot-una|front view, standing, one hand on the hip, other elbow at the waist bent at right angle|closed fist in front of the belly|forearm opened outward, closed fist
+ext-una|side view, standing, one hand on the hip|other arm stretched straight up, closed fist|other elbow pointing up, closed fist behind the head
+ext-polea-una|side view, standing, one hand on the hip|other elbow bent at the waist, closed fist in front|other arm stretched down, closed fist beside the thigh
+fondos-sillas|front view, body between two sturdy chairs, hands on the chair backs, knees bent, feet off the floor|elbows bent, body low|arms straight, body high
+arana|side view, chest resting on an incline bench, face down|arms hanging down, closed fists|elbows bent, closed fists near the chin
+lateral-inclinado|front view, standing leaning sideways on an inclined padded bench|one arm along the body, closed fist|one arm raised to the side, closed fist

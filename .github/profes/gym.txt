@@ -70,7 +70,7 @@ jalon-con-banda-elastica|jalon|sitting, pulling an elastic band down from above,
 jalon-al-pecho|jalon|sitting on a lat pulldown machine pulling the wide bar to the chest, front view|gym
 jalon-con-agarre-cerrado|jalon|sitting on a lat pulldown machine, close grip handle, front view|gym
 jalon-con-agarre-supino|jalon|sitting on a lat pulldown machine, underhand grip bar, front view|gym
-jalon-a-un-brazo-en-polea|jalon|sitting at a cable pulldown machine pulling handles, front view|gym
+jalon-a-un-brazo-en-polea|jalon-uno|sitting at a cable pulldown machine pulling one handle with one arm, front view|gym
 dominada-con-banda|dominada|doing a pull-up on a bar with an elastic band, front view|casa
 dominada-negativa|dominada|doing a slow pull-up on a bar, front view|casa
 dominada|dominada|doing a pull-up on a pull-up bar, front view|gym
@@ -101,12 +101,12 @@ flexiones-diamante-con-lastre|flexiones|doing diamond push-ups with a weight pla
 flexiones-con-rodillas|flexiones-rodillas|doing knee push-ups on a mat, side view|casa
 flexiones-sobre-rodillas-con-codos-pegados|flexiones-rodillas|doing knee push-ups, elbows close to the body, side view|casa
 flexiones-inclinadas-en-la-silla|flexiones-inclinadas|doing incline push-ups, hands on a sturdy chair, side view|casa
-flexiones-con-una-mano-alta|flexiones-inclinadas|doing push-ups with hands on a low step, side view|casa
+flexiones-con-una-mano-alta|flexiones-mano-alta|doing push-ups with one hand on a low step, side view|casa
 flexiones-en-la-pared|flexion-pared|standing, doing wall push-ups, hands on the wall, side view|casa
 flexiones-cerradas-en-la-pared|flexion-pared|standing, close grip wall push-ups, hands on the wall, side view|casa
 flexiones-declinadas-con-pies-en-la-silla|flexiones-declinadas|doing decline push-ups, feet on a wooden chair, side view|casa
 flexiones-con-pies-elevados|flexiones-declinadas|doing push-ups with feet raised on a sofa, side view|casa
-fondos-entre-dos-sillas|fondos|doing dips between two sturdy chairs, side view|casa
+fondos-entre-dos-sillas|fondos-sillas|doing dips between two sturdy chairs, front view|casa
 fondos-en-paralelas|fondos|doing dips on parallel bars, side view|gym
 fondos-con-lastre|fondos|doing weighted dips on parallel bars, plate on a belt, side view|gym
 fondos-en-maquina-asistida|fondos-asistidos|doing assisted dips on a dip machine, side view|gym
@@ -187,7 +187,7 @@ press-en-smith|press-barra|pressing the bar overhead in a smith machine, front v
 elevaciones-laterales-con-botellas|elev-lateral|standing lateral raise with two water bottles, front view|casa
 circulos-de-brazos|circulos|standing with arms extended sideways, arm circles, front view|casa
 elevaciones-laterales-con-mancuernas|elev-lateral|standing dumbbell lateral raise, front view|gym
-elevaciones-laterales-inclinado|elev-lateral|dumbbell lateral raise beside an incline bench, front view|gym
+elevaciones-laterales-inclinado|lateral-inclinado|leaning sideways on an incline bench, one arm lateral raise, front view|gym
 elevaciones-frontales-con-botellas|elev-frontal|standing front raise with two water bottles, side view|casa
 elevacion-frontal-con-banda|elev-frontal|standing front raise with an elastic band under the feet, side view|casa
 elevaciones-frontales-con-disco|elev-frontal|standing front raise holding a weight plate, side view|gym
@@ -196,7 +196,7 @@ pajaros-con-mancuernas|pajaros|bent over reverse fly with dumbbells, side view|g
 remo-al-menton-con-mochila|remo-menton|standing upright row with a backpack, elbows high, front view|casa
 remo-al-menton-con-barra|remo-menton|standing upright row with a barbell, elbows high, front view|gym
 rotacion-externa-con-banda|rot-externa|standing, elbows at the waist, opening an elastic band outward, front view|casa
-rotacion-externa-en-polea|rot-externa|standing, elbows at the waist, cable external rotation, front view|gym
+rotacion-externa-en-polea|rot-una|standing, one elbow at the waist, cable external rotation with one arm, front view|gym
 fondos-en-silla|fondos-banco|doing triceps dips on the edge of a sturdy chair, side view|casa
 fondo-lento-de-4-segundos|fondos-banco|slow triceps dips on the edge of a sofa, side view|casa
 fondos-en-banco-con-lastre|fondos-banco|triceps dips on a bench, weight plate on the lap, side view|gym
@@ -207,13 +207,13 @@ extension-tumbado-con-botellas|press-frances|lying on the back on a mat, triceps
 press-frances-con-barra-z|press-frances-banco|lying on a low bench, skull crusher with a curl bar, side view|gym
 extension-tumbado-en-polea|press-frances-banco|lying on a low bench, cable triceps extension, side view|gym
 extension-sobre-la-cabeza-con-mochila|ext-cabeza|standing, overhead triceps extension with a small backpack, side view|casa
-extension-a-una-mano-con-botella|ext-cabeza|standing, overhead triceps extension with a water bottle, side view|casa
+extension-a-una-mano-con-botella|ext-una|standing, overhead triceps extension with a water bottle, side view|casa
 extension-sobre-la-cabeza-con-mancuerna|ext-cabeza|standing, overhead triceps extension with one dumbbell, side view|gym
 extension-inclinada-con-mancuerna|triceps-inclinado|lying back on an incline bench, dumbbell triceps extension, side view|gym
 patada-de-triceps-con-botellas|patada-triceps|bent over, triceps kickback with a water bottle, side view|casa
 patada-de-triceps-en-polea|patada-triceps|bent over, cable triceps kickback, side view|gym
 extension-con-banda-hacia-abajo|ext-polea|standing, pushing an elastic band down, elbows at the waist, side view|casa
-extension-a-una-mano-con-banda|ext-polea|standing, triceps pushdown with an elastic band, side view|casa
+extension-a-una-mano-con-banda|ext-polea-una|standing, triceps pushdown with an elastic band, side view|casa
 extension-en-polea-con-cuerda|ext-polea|standing at a cable machine, rope triceps pushdown, side view|gym
 triceps-en-maquina|triceps-maquina|sitting on a triceps dip machine pushing the handles down, side view|gym
 curl-con-botellas|curl|standing biceps curl with two water bottles, front view|casa
@@ -237,6 +237,6 @@ curl-inclinado-sentado-en-silla|curl-inclinado|sitting back on a chair, biceps c
 curl-inclinado-con-mancuernas|curl-inclinado|sitting back on an incline bench, dumbbell curl, side view|gym
 curl-predicador-con-mochila|curl-predicador|leaning arms on a table edge, curling a small backpack, side view|casa
 curl-predicador-con-barra-z|curl-predicador|preacher bench curl with a curl bar, side view|gym
-curl-arana|curl-predicador|spider curl leaning on an incline bench, side view|gym
+curl-arana|arana|spider curl leaning on an incline bench, side view|gym
 curl-en-maquina|curl-predicador|biceps curl machine, arms on the pad, side view|gym
 curl-scott-en-maquina|curl-predicador|scott curl machine, arms on the pad, side view|gym

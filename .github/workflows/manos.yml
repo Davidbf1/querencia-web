@@ -47,7 +47,7 @@ jobs:
       - if: steps.m.outputs.rapida
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q diffusers==0.29.0 transformers==4.46.3 huggingface_hub==0.36.2 tokenizers==0.20.3 accelerate safetensors pillow numpy opencv-python-headless onnxruntime absl-py flatbuffers
+          pip install -q diffusers==0.29.0 transformers==4.46.3 huggingface_hub==0.36.2 tokenizers==0.20.3 accelerate safetensors pillow numpy opencv-python-headless onnxruntime absl-py flatbuffers matplotlib
           pip install -q --no-deps mediapipe
       - if: steps.m.outputs.rapida
         run: |                                   # cada media hora sube lo hecho
