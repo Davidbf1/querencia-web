@@ -1,0 +1,434 @@
+[
+{
+"n": "m1_awa_piernas-1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long orange trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in warm brown on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but orange fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m1_awa_base-a1.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "m1_freya_piernas-1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long dark gray trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in dark green on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but dark gray fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m1_freya_base-b1.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "m1_hugo_piernas-1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long rust orange trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in beige on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but rust orange fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m1_hugo_base-a1.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "m1_lia_piernas-1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long olive green trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in olive green on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but olive green fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m1_lia_base-a3.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "m1_wei_piernas-1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long dark red trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in dark red on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but dark red fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m1_wei_base-a2.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "m2_awa_piernas-1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long mustard yellow trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in warm brown on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but mustard yellow fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m2_awa_base-a2.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "m2_freya_piernas-1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long dark green trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in dark green on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but dark green fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m2_freya_base-b1.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "m2_hugo_piernas-1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long coral trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in cream on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but coral fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m2_hugo_base-a3.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "m2_kofi_piernas-1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long navy blue trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in light gray on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but navy blue fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m2_kofi_base-b3.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "m2_lia_piernas-1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long olive green trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in olive green on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but olive green fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m2_lia_base-b2.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "m2_wei_piernas-1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long crimson trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in dark gray on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but crimson fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m2_wei_base-b3.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "n1_awa_piernas-1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long green trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in cream on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but green fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/n1_awa_base-a1.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "m1_awa_piernas-2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long orange trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in warm brown on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but orange fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m1_awa_base-a1.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "m1_freya_piernas-2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long dark gray trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in dark green on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but dark gray fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m1_freya_base-b1.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "m1_hugo_piernas-2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long rust orange trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in beige on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but rust orange fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m1_hugo_base-a1.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "m1_lia_piernas-2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long olive green trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in olive green on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but olive green fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m1_lia_base-a3.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "m1_wei_piernas-2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long dark red trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in dark red on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but dark red fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m1_wei_base-a2.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "m2_awa_piernas-2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long mustard yellow trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in warm brown on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but mustard yellow fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m2_awa_base-a2.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "m2_freya_piernas-2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long dark green trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in dark green on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but dark green fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m2_freya_base-b1.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "m2_hugo_piernas-2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long coral trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in cream on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but coral fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m2_hugo_base-a3.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "m2_kofi_piernas-2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long navy blue trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in light gray on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but navy blue fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m2_kofi_base-b3.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "m2_lia_piernas-2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long olive green trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in olive green on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but olive green fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m2_lia_base-b2.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "m2_wei_piernas-2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long crimson trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in dark gray on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but crimson fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/m2_wei_base-b3.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "n1_awa_piernas-2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows how the legs cross and how the shoes sit. Keep everything of image 1: the same person, the same skin, the same top, the same hands on the knees, the same mat, floor, place and light. The legs wear long green trousers; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe in cream on the left and one on the right, resting on the mat of image 1. Exactly two shoes, nothing between the legs but green fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"klein-bases/n1_awa_base-a1.webp",
+".github/klein/ref/piernas.webp"
+],
+"recorte": [
+192,
+480,
+832,
+992
+],
+"w": 1024,
+"h": 816,
+"lado": 1024,
+"sem": 2
+}
+]

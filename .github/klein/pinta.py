@@ -50,7 +50,7 @@ if __name__ == '__main__':
     p = Flux2KleinPipeline(scheduler=FlowMatchEulerDiscreteScheduler.from_pretrained(baja('scheduler')), vae=AutoencoderKLFlux2.from_pretrained(baja('vae'), torch_dtype=BF), text_encoder=None, tokenizer=None, transformer=Flux2Transformer2DModel.from_pretrained(baja('transformer'), torch_dtype=BF)); p.set_progress_bar_config(disable=True); print('pintor listo', round(time.time() - T0), 's', rss(), flush=True)
     for j in J:
         if time.time() - T0 > MIN * 60: print('sin tiempo'); break
-        t = time.time(); R = [abre(r) for r in j.get('ref', [])]; C = j.get('recorte'); R = [x.resize((1024, 1024), Image.LANCZOS).crop(C) if C else x for x in R]; l = j.get('lado', 768);   # recorte: solo esa zona de cada referencia (sobre 1024×1024)
+        t = time.time(); R = [abre(r) for r in j.get('ref', [])]; C = j.get('recorte'); R = [x.resize((1024, 1024), Image.LANCZOS).crop(C) if C and x.width == x.height else x for x in R]; l = j.get('lado', 768);   # recorte: solo esa zona de las referencias cuadradas (sobre 1024×1024)
         R = [x.resize((l, round(x.height * l / x.width / 16) * 16), Image.LANCZOS) for x in R]
         with torch.no_grad(): im = p(image=R or None, prompt_embeds=E[j['texto']], width=j.get('w', 768), height=j.get('h', 768), num_inference_steps=4, guidance_scale=1., generator=torch.Generator().manual_seed(j.get('sem', 1))).images[0]
         im.save(f'{sal}/{j["n"]}.webp', quality=j.get('cal', 94), method=6); print(j['n'], round(time.time() - t), 's', rss(), flush=True)

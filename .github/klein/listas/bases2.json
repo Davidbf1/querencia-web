@@ -1,0 +1,698 @@
+[
+{
+"n": "n1_freya_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"profes/m1_freya_sentado-rodillas.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "n1_hugo_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/n1_hugo_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "n1_kofi_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/n1_kofi_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "n1_lia_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"profes/n1_lia_sentado-rodillas.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "n1_wei_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/n1_wei_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "n2_awa_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/n2_awa_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "n2_freya_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"profes/m1_freya_sentado-rodillas.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "n2_hugo_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/n2_hugo_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "n2_kofi_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/n2_kofi_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "n2_lia_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"profes/n2_lia_sentado-rodillas.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "n2_wei_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/n2_wei_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y1_awa_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y1_awa_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y1_freya_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y1_freya_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y1_hugo_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y1_hugo_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y1_kofi_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y1_kofi_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y1_lia_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y1_lia_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y1_wei_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y1_wei_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y2_awa_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y2_awa_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y2_freya_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y2_freya_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y2_hugo_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y2_hugo_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y2_kofi_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y2_kofi_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y2_lia_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y2_lia_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y2_wei_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y2_wei_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y3_awa_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y3_awa_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y3_freya_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y3_freya_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y3_hugo_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y3_hugo_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y3_kofi_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y3_kofi_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y3_lia_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y3_lia_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "y3_wei_base-p1",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y3_wei_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 1
+},
+{
+"n": "n1_freya_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"profes/m1_freya_sentado-rodillas.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "n1_hugo_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/n1_hugo_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "n1_kofi_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/n1_kofi_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "n1_lia_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"profes/n1_lia_sentado-rodillas.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "n1_wei_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/n1_wei_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "n2_awa_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/n2_awa_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "n2_freya_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"profes/m1_freya_sentado-rodillas.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "n2_hugo_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/n2_hugo_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "n2_kofi_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/n2_kofi_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "n2_lia_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"profes/n2_lia_sentado-rodillas.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "n2_wei_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/n2_wei_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y1_awa_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y1_awa_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y1_freya_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y1_freya_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y1_hugo_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y1_hugo_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y1_kofi_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y1_kofi_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y1_lia_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y1_lia_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y1_wei_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y1_wei_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y2_awa_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y2_awa_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y2_freya_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y2_freya_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y2_hugo_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y2_hugo_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y2_kofi_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y2_kofi_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y2_lia_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y2_lia_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y2_wei_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y2_wei_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y3_awa_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y3_awa_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y3_freya_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y3_freya_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y3_hugo_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y3_hugo_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y3_kofi_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y3_kofi_sentado-11.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y3_lia_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same woman as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. She sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y3_lia_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+},
+{
+"n": "y3_wei_base-p2",
+"texto": "Image 1 with the crossed legs of image 2. Image 2 is a cut-out on plain gray that only shows the pose of the hands and legs and how the shoes sit. The same man as in image 1, same face, hair and skin, same clothes and colors, same place, same camera and same light. He sits upright cross-legged on the mat, eyes closed, both hands resting relaxed on the knees, palms down, five natural fingers. Long trousers in the color of image 1; as in image 2 the front hem falls over the crossing and covers it, then a short smooth ankle, then one complete closed canvas slip-on shoe on the left and one on the right, matching the clothes, resting on the mat. Exactly two shoes, nothing between the legs but fabric in shadow. 3D animated feature film still, highly detailed.",
+"ref": [
+"primeras/y3_wei_sentado-23.webp",
+".github/klein/ref/piernas-entera.webp"
+],
+"w": 1024,
+"h": 1024,
+"lado": 1024,
+"sem": 2
+}
+]
