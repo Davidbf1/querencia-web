@@ -1,0 +1,66 @@
+name: Pintor nuevo
+# Pinta con FLUX.2 klein (.github/klein/pinta.py): una lista de trabajos (listas/<que>.json) o «laminas» (las ideas de cine3d). Lo deja en la rama que se diga.
+# Las máquinas sin instrucciones bf16 tardan diez veces más: se apartan solas y, al acabar, se lanza otra vuelta con lo que falte.
+on:
+  workflow_dispatch:
+    inputs:
+      que: { description: 'Lista (listas/<que>.json) o «laminas»', required: true }
+      rama: { description: 'Rama de salida', required: true }
+      maquinas: { description: 'Máquinas a la vez', required: false, default: '18' }
+      filtro: { description: 'Solo las que contengan este texto', required: false, default: '' }
+      vuelta: { description: 'Número de vuelta (automático)', required: false, default: '1' }
+permissions: { contents: write, actions: write }
+concurrency: { group: 'klein-${{ inputs.rama }}', cancel-in-progress: false }
+env: { QUE: '${{ inputs.que }}', RAMA: '${{ inputs.rama }}', FILTRO: '${{ inputs.filtro }}', TOPE: '${{ inputs.maquinas }}' }
+jobs:
+  reparte:
+    runs-on: ubuntu-latest
+    outputs: { punto: '${{ steps.p.outputs.punto }}', trozos: '${{ steps.p.outputs.trozos }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
+      - id: p
+        run: |
+          P=$(git ls-remote origin "refs/heads/$RAMA" | cut -f1); echo "punto=$P" >> "$GITHUB_OUTPUT"
+          touch hechas.txt; [ -z "$P" ] || (git fetch -q --depth 1 --filter=blob:none origin $P && git ls-tree --name-only FETCH_HEAD | sed -E 's/\.(webp|json)$//' | sort -u > hechas.txt)
+          N=$(python3 .github/klein/pinta.py "$QUE" -1 1 sal "$FILTRO"); echo "faltan $N"
+          python3 -c "print('trozos='+str(list(range(min(int('$TOPE'),($N+6-1)//6)))))" >> "$GITHUB_OUTPUT"
+  pintar:
+    needs: reparte
+    if: needs.reparte.outputs.trozos != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix: { trozo: '${{ fromJSON(needs.reparte.outputs.trozos) }}' }
+    steps:
+      - id: m
+        run: grep -m1 'model name' /proc/cpuinfo; grep -qE 'avx512_bf16|amx_bf16' /proc/cpuinfo && echo "rapida=si" >> "$GITHUB_OUTPUT" || echo "máquina lenta, se aparta"
+      - if: steps.m.outputs.rapida
+        uses: actions/checkout@v4
+        with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
+      - if: steps.m.outputs.rapida
+        run: |
+          touch hechas.txt; P='${{ needs.reparte.outputs.punto }}'; [ -z "$P" ] || (git fetch -q --depth 1 --filter=blob:none origin $P && git ls-tree --name-only FETCH_HEAD | sed -E 's/\.(webp|json)$//' | sort -u > hechas.txt); wc -l hechas.txt
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup; df -h / | tail -1
+      - if: steps.m.outputs.rapida
+        uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - if: steps.m.outputs.rapida
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers==0.43.0 transformers==5.27.1 accelerate==1.16.0 kernels==0.19.1 safetensors pillow numpy
+      - if: steps.m.outputs.rapida
+        run: |                                   # cada cuarto de hora sube lo pintado
+          mkdir -p sal; (while sleep 900; do bash .github/cine3d/sube.sh sal "$U" "$RAMA" || true; done) &
+          python .github/klein/pinta.py "$QUE" ${{ matrix.trozo }} ${{ strategy.job-total }} sal "$FILTRO"
+        env: { MINUTOS: '300', SUELTA: '1', U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
+      - if: always() && steps.m.outputs.rapida
+        run: bash .github/cine3d/sube.sh sal 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' "$RAMA"
+  sigue:
+    needs: [reparte, pintar]
+    if: ${{ always() && !cancelled() && needs.reparte.outputs.trozos != '[]' && fromJSON(inputs.vuelta) < 15 }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/klein.yml/dispatches" -f ref=main -f "inputs[vuelta]=$(( ${{ inputs.vuelta }} + 1 ))" -f "inputs[que]=$QUE" -f "inputs[rama]=$RAMA" -f "inputs[filtro]=$FILTRO" -f "inputs[maquinas]=$TOPE"
+        env: { GH_TOKEN: '${{ github.token }}' }
