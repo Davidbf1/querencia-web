@@ -9,7 +9,7 @@ ESTILO = '3D animated feature film still, {}. Cinematic soft lighting, rich harm
 ORDEN = [('sonido', 'fondo'), ('mini', 'portada', 'cerebroimg'), ('zona', 'larga-cerebro', 'neuro')]               # lo que antes se puede publicar, primero
 def trabajos(que, fil):
     """Una lista de trabajos (listas/*.json) o las ideas de las láminas (../cine3d/ideas/*.txt), con el mismo nombre que ya tenían."""
-    if que != 'laminas': return [j for j in json.load(open(que if os.path.exists(que) else f'{D}/listas/{que}.json')) if re.search(fil, j['n'])]
+    if que != 'laminas': return [j for j in json.load(open(que if os.path.isfile(que) else f'{D}/listas/{que}.json')) if re.search(fil, j['n'])]
     sys.path.insert(0, f'{D}/../cine3d'); from pinta_ideas import ideas; antes = {x: i for i, x in enumerate(open(f'{D}/primero.txt').read().split())} if os.path.exists(f'{D}/primero.txt') else {}; out = []
     for v, _, idea, n in ideas():
         if idea[0] == '@' or v.startswith('plato-') or not re.search(fil, n): continue                              # los platos salen de su receta: listas/platos.json
