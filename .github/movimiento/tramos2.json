@@ -1,0 +1,54 @@
+[
+{
+"n": "kofi-n1-17",
+"ini": "kofi_n1.webp",
+"fin": "m1_kofi_medio.webp",
+"cuadros": 17,
+"orden": "rezo",
+"recorte": "254,392,512",
+"pasos": 20,
+"guia": 5,
+"shift": 3,
+"tam": 480,
+"semilla": 1
+},
+{
+"n": "kofi-n2-17",
+"ini": "m1_kofi_medio.webp",
+"fin": "kofi_n2.webp",
+"cuadros": 17,
+"orden": "rezo",
+"recorte": "254,392,512",
+"pasos": 20,
+"guia": 5,
+"shift": 3,
+"tam": 480,
+"semilla": 1
+},
+{
+"n": "kofi-r1-17",
+"ini": "kofi_n2.webp",
+"fin": "kofi_n3.webp",
+"cuadros": 17,
+"orden": "rezo",
+"recorte": "254,392,512",
+"pasos": 20,
+"guia": 5,
+"shift": 3,
+"tam": 480,
+"semilla": 1
+},
+{
+"n": "kofi-r2-17",
+"ini": "kofi_n3.webp",
+"fin": "m1_kofi_rezo.webp",
+"cuadros": 17,
+"orden": "rezo",
+"recorte": "254,392,512",
+"pasos": 20,
+"guia": 5,
+"shift": 3,
+"tam": 480,
+"semilla": 1
+}
+]
