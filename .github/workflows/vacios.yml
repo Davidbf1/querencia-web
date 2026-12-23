@@ -1,0 +1,35 @@
+name: Gimnasios vacíos
+# Los doce sitios del gimnasio sin nadie, con varias semillas, en la rama «primeras»: se elige a ojo y se apunta en vacios.json.
+on:
+  workflow_dispatch:
+    inputs:
+      semillas: { description: 'Semillas', required: false, default: '5,11,23' }
+permissions: { contents: write }
+concurrency: { group: vacios, cancel-in-progress: false }
+jobs:
+  pintar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - id: m
+        run: grep -m1 'model name' /proc/cpuinfo; grep -qE 'avx512_bf16|amx_bf16' /proc/cpuinfo && echo "rapida=si" >> "$GITHUB_OUTPUT" || echo "máquina lenta, se aparta"
+      - if: steps.m.outputs.rapida
+        uses: actions/checkout@v4
+        with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
+      - if: steps.m.outputs.rapida
+        run: touch hechas.txt
+      - if: steps.m.outputs.rapida
+        uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - if: steps.m.outputs.rapida
+        uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: hf-profes-1 }
+      - if: steps.m.outputs.rapida
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers==0.29.0 transformers==4.46.3 huggingface_hub==0.36.2 tokenizers==0.20.3 accelerate safetensors pillow numpy opencv-python-headless onnxruntime
+      - if: steps.m.outputs.rapida
+        run: python .github/profes/gimnasio.py 0 1
+        env: { VACIOS: '${{ inputs.semillas }}', HF_HUB_DISABLE_XET: '1' }
+      - if: always() && steps.m.outputs.rapida
+        run: bash .github/cine3d/sube.sh sal 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' primeras
