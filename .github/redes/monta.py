@@ -29,7 +29,7 @@ def letras(lineas, f, y, inter, op=1., x=None):
     """Texto blanco con una sombra suave, centrado (o desde x): (color, transparencia) listos para poner encima."""
     c = Image.new('L', (W, H), 0); p = ImageDraw.Draw(c)
     for i, l in enumerate(lineas): p.text((W / 2 if x is None else x, y + i * inter), l, font=f, fill=255, anchor='mm' if x is None else 'lm')
-    s = c.filter(ImageFilter.GaussianBlur(16)); s2 = c.filter(ImageFilter.GaussianBlur(4)); a = np.asarray(c, np.float32) / 255 * op; b = np.clip(np.asarray(s, np.float32) / 255 * 1.35 + np.asarray(s2, np.float32) / 255 * .55, 0, .82) * op
+    s = c.filter(ImageFilter.GaussianBlur(16)); s2 = c.filter(ImageFilter.GaussianBlur(4)); a = np.asarray(c, np.float32) / 255 * op; b = np.clip(np.asarray(s, np.float32) / 255 * 1.35 + np.asarray(s2, np.float32) / 255 * .55 + (0 if x is None else np.asarray(c.filter(ImageFilter.GaussianBlur(70)), np.float32) / 255 * 2.6), 0, .82) * op
     t = np.nonzero(b.max(1) > .004)[0]; r = slice(t[0], t[-1] + 1); return r, a[r][..., None], b[r][..., None]
 def pon(x, capa, op=1.):
     r, a, b = capa; z = x[r].astype(np.float32); z = z * (1 - b * op) + np.float32([30, 18, 34]) * b * op * .55; x[r] = np.clip(z * (1 - a * op) + 255 * a * op, 0, 255).astype(np.uint8)
@@ -76,11 +76,11 @@ def hace(g, IM, VO, MU, SAL):
     LG = g.get('formato') == 'largo'; lienzo(LG); voz, t0, esc = [np.zeros(int(INI * SR), np.float32)], INI, []
     for e in g['escenas']:
         if e.get('capitulo') and esc: voz.append(np.zeros(int(CAP * SR), np.float32)); t0 += CAP
-        w = audio(f"{VO}/{g['quien']}/{e['voz']}.ogg"); T = trozos(e['texto']); q = tiempos(w, T); esc.append(dict(a=t0 if esc else 0., subs=[(t0 + x, t0 + y, s) for x, y, s in zip(q, q[1:], T)], im=e['imagen'], cap=e.get('capitulo'), clave=e.get('clave'), voz=t0)); voz += [w, np.zeros(int(PAUSA * SR), np.float32)]; t0 += len(w) / SR + PAUSA
+        w = audio(f"{VO}/{g['quien']}/{e['voz']}.ogg"); T = trozos(e['texto']); q = tiempos(w, T); esc.append(dict(a=t0 if esc else 0., subs=[(t0 + x, t0 + y, s) for x, y, s in zip(q, q[1:], T)], im=e['imagen'], cap=e.get('capitulo'), clave=e.get('clave'), voz=t0)); calla = PAUSA + e.get('pausa', 0); voz += [w, np.zeros(int(calla * SR), np.float32)]; t0 += len(w) / SR + calla
     fin = t0 - PAUSA + .35; dur = fin + FIN; voz.append(np.zeros(int((dur - t0 + .2) * SR), np.float32)); voz = np.concatenate(voz)[:int(dur * SR)]
     for a, b in zip(esc, esc[1:]): a['b'] = b['a'] = b['a'] - PAUSA * .5 - (CAP * .6 if b['cap'] else 0)                                          # el corte, en medio del silencio
     esc[-1]['b'] = dur; N = round(dur * FPS); d = f"{SAL}/{g['id']}"
-    sub, gan, mar, pie = fu('inter', 62), fu('fraunces', 104), fu('fraunces', 132), fu('inter', 40); fue = 'Fuente: ' + re.sub(r' · doi\S+', '', g['fuente']).replace(' · ', ' y ')
+    sub, gan, mar, pie = fu('inter', 62), fu('fraunces', 104), fu('fraunces', 132), fu('inter', 40); fue = g['fuente'][1:] if g['fuente'][0] == '=' else 'Fuente: ' + re.sub(r' · doi\S+', '', g['fuente']).replace(' · ', '; ')
     if LG:                                                                                          # abajo a la izquierda: el título al empezar, el de cada capítulo y las frases clave
         tit, cap, cla = fu('fraunces', 100), fu('fraunces', 72), fu('fraunces', 60); capas, gl = [], equilibra(g['titulo'], tit, 1250); abajo = lambda t, f, i, an=1250: (lambda l: letras(l, f, 940 - (len(l) - 1) * i, i, 1., 110))(equilibra(t, f, an))
         for k, e in enumerate(esc):

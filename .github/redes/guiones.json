@@ -851,5 +851,868 @@
 "imagen": "2027-01-07-largo-38-a8a7"
 }
 ]
+},
+{
+"id": "2027-01-05-largo",
+"titulo": "La dopamina no es la hormona del placer",
+"miniatura": "No es placer",
+"portada": 8,
+"musica": "musica-claridad",
+"fuente": "Schultz y colaboradores, 1997 · Cannon y Palmiter, 2003 · Berridge y Robinson, 2016 · Treadway y colaboradores, 2012",
+"texto": "Ni es la hormona del placer ni se puede ayunar de ella. En este vídeo vemos qué hace de verdad la dopamina, por qué desear algo no es lo mismo que disfrutarlo y tres pruebas sencillas para esta semana.\n\nEstudios:\n· Schultz, Dayan y Montague (1997), Science: https://doi.org/10.1126/science.275.5306.1593\n· Cannon y Palmiter (2003), Journal of Neuroscience: https://doi.org/10.1523/JNEUROSCI.23-34-10827.2003\n· Berridge y Robinson (2016), American Psychologist: https://doi.org/10.1037/amp0000059\n· Treadway y col. (2012), Journal of Neuroscience: https://doi.org/10.1523/JNEUROSCI.6459-11.2012\n\nEste vídeo es divulgación y no sustituye a un profesional. Animación y voz creadas con IA; guion y fuentes revisados.",
+"etiquetas": [
+"dopamina",
+"cerebro",
+"neurociencia",
+"psicologia",
+"habitos"
+],
+"formato": "largo",
+"quien": "santi",
+"escenas": [
+{
+"voz": "b244e6a0727997d5",
+"texto": "Llevas semanas esperando un paquete. Miras el seguimiento tres veces al día. Llega, lo abres, sonríes. Y a los diez minutos ya estás mirando otra cosa que comprar. ¿Dónde se ha ido la alegría?",
+"imagen": "2027-01-05-largo-00-4a45",
+"capitulo": "El paquete que esperabas"
+},
+{
+"voz": "634824a1cf09b55f",
+"texto": "Mucha gente contestaría con una palabra: dopamina. La hormona del placer, dicen. Sale en camisetas, en anuncios y en vídeos que prometen ayunos milagrosos.",
+"imagen": "2027-01-05-largo-01-84e6"
+},
+{
+"voz": "092b0ee4f6a80894",
+"texto": "Pues ni es la hormona del placer, ni se puede ayunar de ella. Lo que hace de verdad es más raro y más interesante. Y explica lo del paquete bastante mejor.",
+"imagen": "2027-01-05-largo-02-037f"
+},
+{
+"voz": "590e4f00279e191e",
+"texto": "Empecemos por lo pequeño. Tus neuronas casi nunca se tocan. Entre una y otra queda una rendija diminuta. Para pasar un mensaje, la primera suelta unas moléculas y la segunda las recoge.",
+"imagen": "2027-01-05-largo-03-97a5",
+"capitulo": "La rendija"
+},
+{
+"voz": "aa1d1aa58def2503",
+"texto": "Esas moléculas son los neurotransmisores, y hay muchos. El glutamato suele animar a la neurona siguiente. El GABA suele calmarla. Entre los dos llevan buena parte del tráfico.",
+"imagen": "2027-01-05-largo-04-cd90"
+},
+{
+"voz": "32b88ce2638fec52",
+"texto": "La dopamina juega a otra cosa. La fabrican relativamente pocas neuronas, escondidas en lo profundo, pero sus ramas llegan muy lejos. Más que dar un mensaje concreto, cambia cómo se escuchan los demás.",
+"imagen": "2027-01-05-largo-05-a4d2"
+},
+{
+"voz": "7fbbb1cd363535f4",
+"texto": "Y tiene varios oficios: el movimiento, la atención, el aprendizaje. En la enfermedad de Parkinson se pierden neuronas que la fabrican, y lo que más se nota es que moverse cuesta.",
+"imagen": "2027-01-05-largo-06-fa9f"
+},
+{
+"voz": "c2e6cc40c7e5fb09",
+"texto": "El neurocientífico Wolfram Schultz escuchó, una a una, neuronas de dopamina de unos monos mientras recibían gotas de zumo. Al principio pasó lo esperable. Caía la gota y las neuronas se disparaban.",
+"imagen": "2027-01-05-largo-07-7199",
+"capitulo": "El zumo y la luz"
+},
+{
+"voz": "76aaa1d5035cfdd1",
+"texto": "Después añadió una señal, un aviso un poco antes del zumo. Y ocurrió algo extraño. Cuando el mono ya conocía el truco, las neuronas respondían al aviso. Ante el zumo, el mismo zumo, casi ni se inmutaban.",
+"imagen": "2027-01-05-largo-08-4f79",
+"clave": "Ya no era el zumo: era el aviso"
+},
+{
+"voz": "a9a5c4a44a9e5ad1",
+"texto": "Falta la mejor parte. Un día llega el aviso, y el zumo no. Justo cuando tendría que haber caído la gota, las neuronas bajan su actividad. Como un hueco con la forma exacta de lo que faltaba.",
+"imagen": "2027-01-05-largo-09-42e0"
+},
+{
+"voz": "639c034b700e04e8",
+"texto": "Así que aquello no medía el placer. Medía la diferencia entre lo que esperas y lo que pasa. Si es mejor de lo previsto, sube. Si es igual, ni se mueve. Si es peor, baja.",
+"imagen": "2027-01-05-largo-10-c113",
+"clave": "Mide la sorpresa, no el placer"
+},
+{
+"voz": "10fabd3c5b6e06e3",
+"texto": "Vuelve al paquete. Es muy posible que tu mejor momento fuera el aviso de que salía hoy a reparto. Cuando por fin lo abriste, tu cerebro ya lo había dado por hecho.",
+"imagen": "2027-01-05-largo-11-60d0"
+},
+{
+"voz": "9bad7077f577d935",
+"texto": "Quizá pienses: de acuerdo, pero sin dopamina nada sabría bien. Se probó con ratones que no podían fabricarla. Les ofrecieron agua, y agua con azúcar. Prefirieron la dulce.",
+"imagen": "2027-01-05-largo-12-2c9b",
+"capitulo": "Querer y gustar"
+},
+{
+"voz": "6dd41860eb6df14c",
+"texto": "Lo dulce les seguía gustando. Lo que les pasaba era otra cosa: se ponían a beber menos veces. Les costaba arrancar.",
+"imagen": "2027-01-05-largo-13-befe"
+},
+{
+"voz": "4c273ec7c52658e6",
+"texto": "El investigador Kent Berridge lleva décadas separando dos palabras. Querer es el tirón hacia algo. Gustar es disfrutarlo cuando ya lo tienes. Van por caminos distintos, y la dopamina está sobre todo en el primero.",
+"imagen": "2027-01-05-largo-14-3a25",
+"clave": "Querer no es gustar"
+},
+{
+"voz": "9283c03247724601",
+"texto": "Por eso puedes desear muchísimo algo que apenas disfrutas. El décimo vídeo de la noche. El capítulo que pones ya con sueño. Quieres, quieres, quieres. Y gustar, lo que se dice gustar, hace rato que no.",
+"imagen": "2027-01-05-largo-15-f6bf"
+},
+{
+"voz": "9a2aff47a0f22f1a",
+"texto": "La dopamina también aparece cuando toca decidir si algo merece el esfuerzo. A veinticinco personas les midieron cómo respondía su sistema de dopamina. Y aparte les ofrecieron elegir: tarea fácil por poco dinero, o difícil por más.",
+"imagen": "2027-01-05-largo-16-c73d",
+"capitulo": "¿Merece la pena el esfuerzo?"
+},
+{
+"voz": "b73b620a48dad259",
+"texto": "Quienes mostraban una respuesta mayor en ciertas zonas elegían más a menudo la difícil, sobre todo si el premio era poco seguro. Eran pocas personas, y es una relación, no una prueba de causa. Pero encaja con los ratones.",
+"imagen": "2027-01-05-largo-17-0eaf"
+},
+{
+"voz": "34c01a675a3a62de",
+"texto": "Piensa en un día de esos en los que todo da pereza, también lo que te encanta. A veces no se te ha estropeado el gusto. Lo que falla es el arranque. Y un arranque se puede hacer más pequeño.",
+"imagen": "2027-01-05-largo-18-1e26",
+"clave": "A veces falla el arranque, no el gusto"
+},
+{
+"voz": "71134bdfefb79fce",
+"texto": "Marta, a quien me acabo de inventar, tiene una guitarra en un armario. Le encanta tocar. Eso dice, y es verdad. Lleva ocho meses sin abrir el armario. En cambio, cada noche ve una hora de vídeos de gente tocando la guitarra.",
+"imagen": "2027-01-05-largo-19-8e29",
+"capitulo": "Marta y la guitarra"
+},
+{
+"voz": "86370d425c6b1e13",
+"texto": "¿Le ha dejado de gustar? No. Es que el móvil está a un palmo y la guitarra, a seis pasos y una cremallera. Así que un domingo la saca y la deja apoyada en el sofá. Nada más. Ese es todo el plan.",
+"imagen": "2027-01-05-largo-20-f729"
+},
+{
+"voz": "2670b0f075cfa8be",
+"texto": "Esa noche toca cuatro minutos. Mal, porque tiene los dedos blandos. Y al acabar sonríe de una forma que no le sale con los vídeos. Eso es gustar. Solo necesitaba que querer lo tuviera un poco más fácil.",
+"imagen": "2027-01-05-largo-21-084d",
+"clave": "A seis pasos cuesta. A un palmo, no."
+},
+{
+"voz": "d2268a52ffbbad8b",
+"texto": "Ahora piensa en deslizar el dedo por el móvil. Casi todo lo que sale es normalito. Y, de pronto, algo buenísimo. Nunca sabes cuándo vendrá el siguiente. Para un sistema que vive de la sorpresa, eso es un parque de atracciones.",
+"imagen": "2027-01-05-largo-22-b727",
+"capitulo": "El parque de atracciones"
+},
+{
+"voz": "538bc795847fce30",
+"texto": "Las tragaperras usan la misma lógica: premio de vez en cuando, sin avisar. No hace falta que te guste mucho. Basta con que el próximo pueda ser el bueno.",
+"imagen": "2027-01-05-largo-23-f17f"
+},
+{
+"voz": "cda16f9545324d65",
+"texto": "Saberlo no te hace inmune. Yo mismo caería, y eso que soy una voz hecha por ordenador. Pero sí te da una ventaja: puedes ver el truco mientras ocurre.",
+"imagen": "2027-01-05-largo-24-f3dd"
+},
+{
+"voz": "f2f8989a4a36a677",
+"texto": "Entonces, ¿un ayuno de dopamina? No puedes. Tu cerebro la fabrica todo el tiempo, y menos mal: la necesitas hasta para levantarte del sofá. No se vacía ni se recarga en un fin de semana, como si fuera una batería.",
+"imagen": "2027-01-05-largo-25-84d7",
+"capitulo": "El famoso ayuno"
+},
+{
+"voz": "132a676b2240fce0",
+"texto": "Ahora bien, detrás de ese nombre tan malo hay una idea razonable: pasar un rato lejos de lo que te engancha. Puede servir. No porque limpie nada, sino porque dejas de ver la luz que anuncia el zumo.",
+"imagen": "2027-01-05-largo-26-d48c",
+"clave": "No es un ayuno: es quitar señales"
+},
+{
+"voz": "0299bf26215f06f0",
+"texto": "Primera prueba: busca tu aviso. ¿Qué aparece justo antes de las ganas? Un número rojo en una esquina de la pantalla. El mando sobre el sofá. Quita uno, solo uno, durante tres días. A ver qué pasa.",
+"imagen": "2027-01-05-largo-27-45a8",
+"capitulo": "Tres pruebas para esta semana",
+"clave": "1. Quita un aviso"
+},
+{
+"voz": "8ffcf2d67d93c4b3",
+"texto": "Segunda: la pregunta doble. Antes de empezar algo, pregúntate si lo quieres. A la mitad, pregúntate si te está gustando. Si ya no, puedes parar ahí. Nadie te obliga a terminar la temporada.",
+"imagen": "2027-01-05-largo-28-65a8",
+"clave": "2. ¿Lo quiero? ¿Me está gustando?"
+},
+{
+"voz": "cab9dd156be2c04b",
+"texto": "Tercera: guarda un poco de sorpresa para lo bueno. Cambia el camino del paseo. Que hoy la música la elija otra persona. Deja sin planear una hora del sábado. Lo de siempre, a veces, solo necesita una esquina nueva.",
+"imagen": "2027-01-05-largo-29-7e90",
+"clave": "3. Una esquina nueva"
+},
+{
+"voz": "67c6cea242a14ead",
+"texto": "Un aviso honesto. Buena parte de lo que te he contado viene de estudios con animales. En personas hay que mirar desde fuera, con escáneres que lo ven todo un poco borroso. Se sigue investigando, y se sigue discutiendo.",
+"imagen": "2027-01-05-largo-30-49f0",
+"capitulo": "Lo que aún no sabemos"
+},
+{
+"voz": "cfcdea99ff7b4230",
+"texto": "Así que desconfía de quien te explique tu vida con una sola molécula. Ni la tristeza es falta de una cosa, ni la alegría es un chorro de otra. Eres bastante más complicado que eso. Por suerte.",
+"imagen": "2027-01-05-largo-31-6336"
+},
+{
+"voz": "ffeeda2aefa5efe2",
+"texto": "Y si hay algo que hace tiempo que no te gusta, pero no consigues dejar, no lo leas como falta de voluntad. Cuéntaselo a tu médico o a un psicólogo. Ese querer sin gustar es algo que conocen bien.",
+"imagen": "2027-01-05-largo-32-3cbc"
+},
+{
+"voz": "7ceec43fcb9404ed",
+"texto": "La próxima vez que esperes un paquete, busca el instante exacto en el que sonríes. Apuesto a que será un rato antes de abrirlo. Me encantaría leer en los comentarios cuándo fue el tuyo.",
+"imagen": "2027-01-05-largo-33-f00b"
+}
+]
+},
+{
+"id": "2027-01-06-largo",
+"titulo": "Acompañar una emoción difícil · Meditación guiada junto al lago",
+"miniatura": "Quédate conmigo",
+"portada": 0,
+"musica": "musica-meditacion",
+"fuente": "=Práctica RAIN, creada por Michele McDonald y difundida por Tara Brach",
+"texto": "Una meditación guiada de unos diez minutos para cuando algo pesa. Cuatro pasos: reconocer, permitir, investigar y cuidar. Al final, un rato de calma en el fondo del lago.\n\nBusca un sitio cómodo. No la escuches mientras conduces.\n\nBasada en la práctica RAIN, creada por Michele McDonald y difundida por Tara Brach. No sustituye a un tratamiento: si lo que sientes te desborda, habla con un profesional. En España, el 024 atiende gratis a cualquier hora.\n\nAnimación y voz creadas con IA; guion revisado.",
+"etiquetas": [
+"meditacionguiada",
+"mindfulness",
+"emociones",
+"calma",
+"bienestar"
+],
+"formato": "largo",
+"quien": "luna",
+"escenas": [
+{
+"voz": "7284da06b7c85b41",
+"texto": "Hola. Si has llegado hasta aquí con algo que pesa, no tienes que arreglarlo antes de empezar. Puedes traerlo contigo. Hay sitio.",
+"imagen": "2027-01-06-largo-00-6246",
+"capitulo": "Llegar",
+"pausa": 5
+},
+{
+"voz": "1ca503219bcefe16",
+"texto": "Busca una postura que puedas mantener unos minutos sin esfuerzo. Sentada, tumbado, como te venga bien. Si cerrar los ojos te incomoda, déjalos abiertos y descansa la mirada en el agua.",
+"imagen": "2027-01-06-largo-01-875c",
+"pausa": 7
+},
+{
+"voz": "5166950a715c78f9",
+"texto": "Nota los puntos donde tu cuerpo se apoya. Los pies. Las piernas. La espalda. No los sujetas tú. Te sostienen.",
+"imagen": "2027-01-06-largo-02-afce",
+"pausa": 8
+},
+{
+"voz": "8f03a96586e37ad7",
+"texto": "Toma aire por la nariz, sin forzar. Y suéltalo un poco más largo, como quien empaña un cristal.",
+"imagen": "2027-01-06-largo-03-2f3e",
+"pausa": 7
+},
+{
+"voz": "4602cfb998c2993d",
+"texto": "Otra vez. Entra el aire. Y sale, despacio.",
+"imagen": "2027-01-06-largo-04-7e76",
+"pausa": 10
+},
+{
+"voz": "dba040a3a9062a76",
+"texto": "Vamos a hacer un recorrido de cuatro pasos. Lo popularizó la maestra de meditación Tara Brach, y en inglés sus iniciales forman la palabra lluvia. Reconocer. Permitir. Investigar. Y cuidar.",
+"imagen": "2027-01-06-largo-05-9ca5",
+"pausa": 5
+},
+{
+"voz": "054122905b08e9fe",
+"texto": "Elige una emoción de estos días. Una mediana. Si la más grande está cerca, hoy la dejamos descansar. Y si en algún momento es demasiado, abre los ojos, mira a tu alrededor y vuelve a tus pies.",
+"imagen": "2027-01-06-largo-06-2705",
+"pausa": 8
+},
+{
+"voz": "ce00111a70083cd1",
+"texto": "Primer paso: reconocer. Pregúntate en voz baja: ¿qué hay aquí ahora mismo?",
+"imagen": "2027-01-06-largo-07-99a4",
+"capitulo": "Reconocer",
+"pausa": 9
+},
+{
+"voz": "e7dc88530ecb48b5",
+"texto": "Puede que sea tristeza. Puede que sea enfado, o miedo, o una mezcla sin nombre. No busques la palabra exacta. Con una que se acerque es suficiente.",
+"imagen": "2027-01-06-largo-08-73df",
+"pausa": 8
+},
+{
+"voz": "af34b44e157cbfe2",
+"texto": "Y ahora salúdala, por dentro. Tristeza, estás aquí. O enfado, te veo.",
+"imagen": "2027-01-06-largo-09-e669",
+"pausa": 10
+},
+{
+"voz": "a22a19af90baef53",
+"texto": "Fíjate en algo. Tú eres quien la está mirando. Así que hay una parte de ti que no es la tormenta. Es el lago donde se refleja.",
+"imagen": "2027-01-06-largo-10-f37a",
+"pausa": 12
+},
+{
+"voz": "b511cdf7690fe79c",
+"texto": "Segundo paso: permitir. No significa que te guste, ni que estés de acuerdo con lo que pasó. Significa dejar de empujar, solo por un momento.",
+"imagen": "2027-01-06-largo-11-1854",
+"capitulo": "Permitir",
+"pausa": 8
+},
+{
+"voz": "eed0317a7cb786ec",
+"texto": "Prueba a decirle: puedes estar aquí. Y mira qué hace tu cuerpo cuando lo dices.",
+"imagen": "2027-01-06-largo-12-6623",
+"pausa": 11
+},
+{
+"voz": "45e8e1e6b7211980",
+"texto": "Quizá algo afloja. Quizá no. Si aparece un no quiero, también cabe. Puede estar aquí el no quiero.",
+"imagen": "2027-01-06-largo-13-1080",
+"pausa": 10
+},
+{
+"voz": "0b0759a6a947a5b9",
+"texto": "Suelta el aire. Deja que los hombros bajen lo que quieran bajar.",
+"imagen": "2027-01-06-largo-14-8a88",
+"pausa": 12
+},
+{
+"voz": "c9849e85b4cf5477",
+"texto": "Tercer paso: investigar, con curiosidad de persona amable. No hace falta entender por qué. Solo buscar dónde vive.",
+"imagen": "2027-01-06-largo-15-0fa7",
+"capitulo": "Investigar",
+"pausa": 8
+},
+{
+"voz": "88bc41769a92354e",
+"texto": "¿La notas en la garganta? ¿En el pecho? ¿En el estómago? Quizá en la mandíbula, o detrás de los ojos.",
+"imagen": "2027-01-06-largo-16-374a",
+"pausa": 10
+},
+{
+"voz": "b14d9d496d722ed8",
+"texto": "Cuando la encuentres, acércate como te acercarías a un animal asustado. Despacio, y sin hacer ruido.",
+"imagen": "2027-01-06-largo-17-b4e8",
+"pausa": 9
+},
+{
+"voz": "a8cf46d7d03fca24",
+"texto": "¿Tiene un tamaño? ¿Una temperatura? ¿Se mueve, o está quieta?",
+"imagen": "2027-01-06-largo-18-e78e",
+"pausa": 12
+},
+{
+"voz": "e373d1834caf3a49",
+"texto": "Y ahora pregúntale una sola cosa: ¿qué necesitas? No fuerces la respuesta. A veces es una palabra. A veces es silencio.",
+"imagen": "2027-01-06-largo-19-7492",
+"pausa": 15
+},
+{
+"voz": "96b30644caf48365",
+"texto": "Cuarto paso: cuidar. Si te apetece, lleva una mano al lugar donde la notas. Que sientas su peso, y su calor.",
+"imagen": "2027-01-06-largo-20-a078",
+"capitulo": "Cuidar",
+"pausa": 9
+},
+{
+"voz": "16be2669ea1babc4",
+"texto": "Piensa en alguien que te quiere bien. O en alguien a quien tú cuidas. ¿Qué te diría ahora mismo, con esa voz?",
+"imagen": "2027-01-06-largo-21-e926",
+"pausa": 12
+},
+{
+"voz": "c3ce26730e11db06",
+"texto": "Si no llega nada, te presto unas palabras. Esto es difícil. No estoy sola, no estoy solo. Puedo ir poco a poco.",
+"imagen": "2027-01-06-largo-22-bb0a",
+"pausa": 11
+},
+{
+"voz": "94ae98ed9edc78a9",
+"texto": "Repite la que más te sirva, al ritmo de tu respiración.",
+"imagen": "2027-01-06-largo-23-62cf",
+"pausa": 18
+},
+{
+"voz": "3d82c4feb4ff723e",
+"texto": "Ahora suelta los cuatro pasos. Ya no hay nada que hacer. Imagina que eres el lago entero.",
+"imagen": "2027-01-06-largo-24-8dc7",
+"capitulo": "El lago en calma",
+"pausa": 10
+},
+{
+"voz": "b14544c730bebbf2",
+"texto": "En la superficie pasan cosas. Viento. Hojas. La sombra de un pájaro. Todo eso se mueve, y está bien que se mueva.",
+"imagen": "2027-01-06-largo-25-25e3",
+"pausa": 11
+},
+{
+"voz": "f65b5ef0cf3208bb",
+"texto": "Más abajo, el agua está quieta. Baja un poco con el aire que sale. Un poco más.",
+"imagen": "2027-01-06-largo-26-1e77",
+"pausa": 14
+},
+{
+"voz": "c67de6fdc9bb2679",
+"texto": "Aquí se oye menos. No hay que contestar a nadie. No hay que decidir.",
+"imagen": "2027-01-06-largo-27-1bba",
+"pausa": 16
+},
+{
+"voz": "45524cceb2b1b52b",
+"texto": "Si vuelve un pensamiento, es una hoja más. La ves caer desde abajo. Y sigue su camino.",
+"imagen": "2027-01-06-largo-28-b5a6",
+"pausa": 16
+},
+{
+"voz": "0af58ed383b50e08",
+"texto": "Quédate un momento así. Yo estoy aquí contigo.",
+"imagen": "2027-01-06-largo-29-3cf6",
+"pausa": 25
+},
+{
+"voz": "f75ee85d635b3246",
+"texto": "Poco a poco, sube otra vez. Nota la luz. Nota el aire que entra, un poquito más fresco que el que sale.",
+"imagen": "2027-01-06-largo-30-31ea",
+"capitulo": "Volver",
+"pausa": 9
+},
+{
+"voz": "9ebbafc262d02327",
+"texto": "Mueve los dedos de las manos. Y los de los pies. Si has cerrado los ojos, ábrelos cuando quieras.",
+"imagen": "2027-01-06-largo-31-e96d",
+"pausa": 8
+},
+{
+"voz": "10bcfaf41b6b8bea",
+"texto": "Mira cómo está ahora esa emoción. Puede que sea más pequeña. Puede que siga igual, y que lo distinto seas tú, que ya sabes quedarte a su lado.",
+"imagen": "2027-01-06-largo-32-54fa",
+"pausa": 8
+},
+{
+"voz": "141fd9c9f48454bf",
+"texto": "Si lo que has encontrado es muy grande, o lleva mucho tiempo contigo, no tienes que acompañarlo a solas. Un profesional puede sentarse a tu lado en esa orilla.",
+"imagen": "2027-01-06-largo-33-f9f1",
+"pausa": 5
+},
+{
+"voz": "4e52f85095b1573f",
+"texto": "Gracias por este rato. El lago se queda aquí, por si quieres volver. Que tengas un día amable.",
+"imagen": "2027-01-06-largo-34-fc85",
+"pausa": 3
+}
+]
+},
+{
+"id": "2027-01-09-largo",
+"titulo": "Cómo dejar de darle vueltas a todo",
+"miniatura": "Cambia la canción",
+"portada": 0,
+"musica": "musica-calma",
+"fuente": "Killingsworth y Gilbert, 2010 · Bratman y colaboradores, 2015 · Spinhoven y colaboradores, 2018",
+"texto": "Esa conversación que repites, ese error que no se va. En este vídeo vemos en qué se diferencia resolver de rumiar, por qué de noche todo parece peor y un ejercicio (un poco ridículo) para cambiar de canción.\n\nEstudios:\n· Killingsworth y Gilbert (2010), Science: https://doi.org/10.1126/science.1192439\n· Bratman y col. (2015), PNAS: https://doi.org/10.1073/pnas.1510459112\n· Spinhoven y col. (2018), Behaviour Research and Therapy: https://doi.org/10.1016/j.brat.2018.04.002\n\nSi lo estás pasando mal, no te quedes a solas con ello: en España, el 024 atiende gratis a cualquier hora, y el 112 en una emergencia. En otros países, busca la línea de ayuda del tuyo.\n\nEste vídeo es divulgación y no sustituye a un profesional. Animación y voz creadas con IA; guion y fuentes revisados.",
+"etiquetas": [
+"rumiar",
+"ansiedad",
+"psicologia",
+"dormirmejor",
+"bienestar"
+],
+"formato": "largo",
+"quien": "santi",
+"escenas": [
+{
+"voz": "4bb2531718a708f4",
+"texto": "Hay una canción que no elegiste. Suena cuando friegas, cuando conduces, cuando se apaga la luz. Siempre el mismo trozo: lo que dije, lo que no dije, lo que estarán pensando. Y no encuentras el botón de parar.",
+"imagen": "2027-01-09-largo-00-375a",
+"capitulo": "La canción de siempre"
+},
+{
+"voz": "96b7e8e34f45c3c7",
+"texto": "Dos noticias. La primera es que no tienes nada averiado. La segunda, que botón de parar no hay, pero sí hay uno para cambiar de canción. Hoy lo buscamos, y al final lo probamos con calma.",
+"imagen": "2027-01-09-largo-01-ddc8"
+},
+{
+"voz": "ba436b834fd0b528",
+"texto": "Empecemos con una aplicación de móvil. En dos mil diez, dos investigadores de Harvard la usaron para avisar a la gente en momentos al azar y preguntarle qué hacía, en qué pensaba y cómo se sentía.",
+"imagen": "2027-01-09-largo-02-07e9",
+"capitulo": "Una mente viajera"
+},
+{
+"voz": "a4b0bfd77021c012",
+"texto": "Descubrieron que pensamos en cosas que no están ocurriendo casi tan a menudo como en las que sí. Y que, por lo general, en esos ratos la gente se sentía peor.",
+"imagen": "2027-01-09-largo-03-cccf",
+"clave": "La mente se va casi la mitad del tiempo"
+},
+{
+"voz": "5577a002c003b1b4",
+"texto": "Viajar con la cabeza no es malo. Así planeas unas vacaciones o te acuerdas de tu abuela. Lo malo es tener billete siempre para el mismo sitio, y que ese sitio sea un sótano.",
+"imagen": "2027-01-09-largo-04-d4a0"
+},
+{
+"voz": "deab8a11839afe1f",
+"texto": "Hay tres cosas que se parecen mucho. Preocuparse mira hacia delante: ¿y si sale mal? Darle vueltas, que en psicología se llama rumiar, suele mirar hacia atrás o hacia dentro: ¿por qué hice eso?, ¿qué me pasa a mí?",
+"imagen": "2027-01-09-largo-05-bf62",
+"capitulo": "Tres que se parecen"
+},
+{
+"voz": "2cd1eccbfe94abd5",
+"texto": "La tercera es resolver. Se reconoce fácil, porque termina. Sales con algo en la mano: una llamada, una fecha, un no. Las otras dos no terminan, porque buscan una seguridad que nadie te puede dar.",
+"imagen": "2027-01-09-largo-06-6587",
+"clave": "Resolver termina. Rumiar no."
+},
+{
+"voz": "ca39206f7033de1f",
+"texto": "¿Dudas de en cuál estás? Ponle un reloj de cocina. Diez minutos. Si al sonar tienes un paso escrito, sigue. Si tienes las mismas frases con otro tono, era la canción.",
+"imagen": "2027-01-09-largo-07-3b59"
+},
+{
+"voz": "aa276c02d9bf8bf6",
+"texto": "De noche, el mismo problema parece el doble. Y tiene una explicación bastante tonta: a esas horas casi nada se puede arreglar. No puedes llamar, ni preguntar, ni pedir perdón. Solo queda pensar.",
+"imagen": "2027-01-09-largo-08-3eb4",
+"capitulo": "La tienda cerrada"
+},
+{
+"voz": "dfef388de0d61d59",
+"texto": "Es como ir a hacer la compra con la tienda cerrada. Puedes quedarte tres horas mirando el escaparate. No vas a salir con pan.",
+"imagen": "2027-01-09-largo-09-706e"
+},
+{
+"voz": "04b9a022cc27841a",
+"texto": "Por eso ayuda poner una cita. Un papel en la mesilla y una frase: esto lo miro mañana a las once, con un café. No es esconderlo. Es llevarlo al horario en que la tienda abre.",
+"imagen": "2027-01-09-largo-10-b287",
+"clave": "Esto, mañana a las once"
+},
+{
+"voz": "dff50048b015b16b",
+"texto": "Y mañana a las once, ve. De verdad. Si tu cabeza aprende que cumples, le costará menos soltarte por la noche. Si la engañas, volverá a llamar a la puerta.",
+"imagen": "2027-01-09-largo-11-a6f4"
+},
+{
+"voz": "2e89873f8cead606",
+"texto": "En Estados Unidos hicieron una prueba con personas sanas. Unas pasearon noventa minutos por una zona verde. Otras, el mismo tiempo, por la ciudad. Antes y después les preguntaron cuánto le daban vueltas a sus cosas.",
+"imagen": "2027-01-09-largo-12-ab17",
+"capitulo": "Hora y media entre árboles"
+},
+{
+"voz": "3bcdea2fcca3b311",
+"texto": "Quienes fueron entre árboles rumiaban algo menos al volver. Además, estaba menos activa una zona del cerebro relacionada con esa forma de pensar en uno mismo. A quienes pasearon por la ciudad no les pasó.",
+"imagen": "2027-01-09-largo-13-e7fe"
+},
+{
+"voz": "0eb156117aab09fd",
+"texto": "Es un solo estudio, y con gente que se encontraba bien, así que no es ninguna receta. Pero mirar árboles tiene pocos efectos secundarios. Barro, como mucho.",
+"imagen": "2027-01-09-largo-14-26c5"
+},
+{
+"voz": "ff03488f7ba3c731",
+"texto": "Te presento a Nuria, que me acabo de inventar. En una reunión se quedó en blanco. Fueron unos seis segundos. Lleva cuatro días escuchándolos, y en su cabeza ya duran un minuto entero.",
+"imagen": "2027-01-09-largo-15-6de1",
+"capitulo": "Nuria y la reunión"
+},
+{
+"voz": "e8a061d03b92e7ed",
+"texto": "Primero intentó no pensarlo. Mala idea: cuanto más empujaba, más alto sonaba. Luego intentó entenderlo del todo. ¿Por qué me quedé en blanco? ¿Por qué siempre yo? Salió con quince teorías y dolor de cabeza.",
+"imagen": "2027-01-09-largo-16-aa76"
+},
+{
+"voz": "492d164d1efcbd98",
+"texto": "Al final se hizo otra pregunta, más humilde: ¿qué haría falta para cerrar esto? Y apareció algo pequeño. Escribir a su jefa los dos datos que no le salieron. Tardó cuatro minutos.",
+"imagen": "2027-01-09-largo-17-b170",
+"clave": "¿Qué haría falta para cerrar esto?"
+},
+{
+"voz": "30b303908db697b2",
+"texto": "¿Volvió la canción? Claro, el jueves, en el autobús. Pero ya tenía respuesta: esto está mandado. Y miró por la ventana.",
+"imagen": "2027-01-09-largo-18-d725"
+},
+{
+"voz": "071147940e02aa1c",
+"texto": "Quizá no eres tú, sino alguien a quien quieres, y te lo cuenta por décima vez. Lo primero que sale es decir: no le des más vueltas. Si eso funcionara, ya habría parado solo.",
+"imagen": "2027-01-09-largo-19-162f",
+"capitulo": "Si la canción es de otra persona"
+},
+{
+"voz": "a960029a615d66e5",
+"texto": "Tampoco ayuda subirse al carro y añadir motivos, porque entonces la canción suena a dúo. Prueba con dos frases. La primera: entiendo que te duela. La segunda: ¿qué necesitas ahora, que lo pensemos o que lo dejemos descansar?",
+"imagen": "2027-01-09-largo-20-9874",
+"clave": "¿Lo pensamos o lo dejamos descansar?"
+},
+{
+"voz": "68095b22427c9752",
+"texto": "La respuesta te dirá qué toca. A veces, papel y lápiz. A veces, una película mala y palomitas.",
+"imagen": "2027-01-09-largo-21-8abd"
+},
+{
+"voz": "142bba8787d15a9d",
+"texto": "A veces haces esa pregunta y no sale nada. Porque ya no depende de ti, porque esa persona no está, porque lo que pasó, pasó. Ahí no hay nada que resolver.",
+"imagen": "2027-01-09-largo-22-bcf4",
+"capitulo": "Lo que no se puede cerrar"
+},
+{
+"voz": "4c9e6b599ccc761c",
+"texto": "Entonces el trabajo es otro. No es cerrarlo, es llevarlo. Hay cosas que se llevan como una piedra en el bolsillo: al principio solo notas la piedra. Con el tiempo, vuelves a notar el camino.",
+"imagen": "2027-01-09-largo-23-1105",
+"clave": "Algunas cosas no se cierran: se llevan"
+},
+{
+"voz": "2d5fd94176058aa3",
+"texto": "Probamos. Elige una frase de las que se te repiten. Una mediana, no la que más duele. ¿La tienes? Dila por dentro, tal cual suena siempre.",
+"imagen": "2027-01-09-largo-24-0aa2",
+"capitulo": "Vamos a cambiar de canción",
+"pausa": 5
+},
+{
+"voz": "281fb1873e23b087",
+"texto": "Ahora dila mucho más despacio. Como si la leyera un locutor de radio con muchísimo sueño.",
+"imagen": "2027-01-09-largo-25-d22d",
+"pausa": 8
+},
+{
+"voz": "a88a94a549737915",
+"texto": "Y ahora, cántala. Por dentro, con la música de cumpleaños feliz. Sí, lo sé. Hazlo igual.",
+"imagen": "2027-01-09-largo-26-ba3e",
+"pausa": 9
+},
+{
+"voz": "2b25b096e3f1f84c",
+"texto": "La frase es la misma, y no me estoy riendo de lo que te pasa. Lo que cambia es la distancia: hace un minuto vivías dentro de ella, y ahora la estás oyendo.",
+"imagen": "2027-01-09-largo-27-516c",
+"clave": "Oírla, no vivir dentro"
+},
+{
+"voz": "d248ebdc4c210c65",
+"texto": "Para terminar, dale trabajo a las manos. Algo que ocupe lo justo: pelar una mandarina, doblar calcetines, regar. Y pon toda la atención en cómo huele, en cómo pesa. Cuando la canción vuelva, vuelve tú a las manos.",
+"imagen": "2027-01-09-largo-28-a275",
+"pausa": 4
+},
+{
+"voz": "ebcc71ecd19ac12c",
+"texto": "Si la canción suena casi todo el día, si te quita el sueño semana tras semana o si lo que dice se vuelve muy oscuro, no esperes a que se gaste. Hablar con un profesional ayuda, y no hace falta tocar fondo para pedirlo.",
+"imagen": "2027-01-09-largo-29-025b",
+"capitulo": "Si no deja de sonar"
+},
+{
+"voz": "c13c2b91f5d8b947",
+"texto": "Hay tratamientos que trabajan justo esto. Un análisis reunió treinta y seis ensayos con personas con depresión, o que la habían tenido. Los que iban directos a ese darle vueltas consiguieron los mejores resultados.",
+"imagen": "2027-01-09-largo-30-87e6"
+},
+{
+"voz": "674ddb50b7cb5815",
+"texto": "Recuerda la tienda cerrada, la pregunta de Nuria y la canción de cumpleaños. No vas a dejar la mente en silencio, ni falta que hace. Solo vas a elegir disco un poco más a menudo.",
+"imagen": "2027-01-09-largo-31-028e"
+},
+{
+"voz": "16dcb00e2c4b1444",
+"texto": "Cuéntame en los comentarios a qué hora suena la tuya. Vas a ver que no eres la única persona despierta.",
+"imagen": "2027-01-09-largo-32-5d93"
+}
+]
+},
+{
+"id": "2027-01-10-largo",
+"titulo": "Una noche en la cabaña del faro · Relato para dormir",
+"miniatura": "Duerme en el faro",
+"portada": 0,
+"musica": "musica-noche",
+"fuente": "=Relato original de Querencia",
+"texto": "Un camino corto, una cabaña junto al mar y una luz que da vueltas despacio. Un relato original para que el día se apague sin prisa.\n\nBaja el brillo de la pantalla, o déjala boca abajo: la historia no la necesita.\n\nNo lo escuches mientras conduces. Animación y voz creadas con IA; relato original de Querencia.",
+"etiquetas": [
+"relatoparadormir",
+"dormir",
+"cuentosparaadultos",
+"relajacion",
+"faro"
+],
+"formato": "largo",
+"quien": "luna",
+"escenas": [
+{
+"voz": "cb48e852bbf70758",
+"texto": "Esta noche no hay nada que aprender. Solo un camino corto, una cabaña y el mar. Acomódate. Si te duermes antes del final, la historia sabrá seguir sin ti.",
+"imagen": "2027-01-10-largo-00-1be5",
+"capitulo": "El camino",
+"pausa": 5
+},
+{
+"voz": "e31a2521479fe883",
+"texto": "Llegas cuando el día ya se está yendo. El cielo tiene ese color que no es azul ni es gris, y la hierba, a los lados del camino, se inclina un poco, como si saludara.",
+"imagen": "2027-01-10-largo-01-34e8",
+"pausa": 4
+},
+{
+"voz": "82e4e24757e72828",
+"texto": "No llevas prisa. Hace un rato que dejaste de llevarla. Quizá se quedó en el autobús, en el asiento de al lado, mirando por la ventana.",
+"imagen": "2027-01-10-largo-02-e71e",
+"pausa": 4
+},
+{
+"voz": "f4ecb6e6e6b5cd60",
+"texto": "El camino cruje bajo tus pies. Arena, conchas pequeñas, ramitas secas. Y al fondo, el faro. Blanco, redondo, tranquilo. Lleva más de cien años haciendo una sola cosa.",
+"imagen": "2027-01-10-largo-03-528a",
+"pausa": 4
+},
+{
+"voz": "c0617f64d495c451",
+"texto": "Al lado, pegada a él como un gato a una estufa, está la cabaña. Tiene una ventana encendida. Alguien la ha encendido para ti.",
+"imagen": "2027-01-10-largo-04-4adc",
+"pausa": 5
+},
+{
+"voz": "822f5d3f51795201",
+"texto": "La puerta no tiene llave. Tiene un pestillo de madera que se levanta con un dedo. Dentro huele a leña, a sal y a pan de esta tarde.",
+"imagen": "2027-01-10-largo-05-dd86",
+"capitulo": "La cabaña",
+"pausa": 4
+},
+{
+"voz": "84746dc9670cf086",
+"texto": "Dejas los zapatos junto a la entrada. Al lado hay unas zapatillas de lana. No son nuevas. Son mejores que nuevas: ya saben la forma de un pie cansado.",
+"imagen": "2027-01-10-largo-06-4284",
+"pausa": 4
+},
+{
+"voz": "33a51f266b448c8b",
+"texto": "En la mesa hay una nota sin firma. Dice que la sopa está caliente, que la manta azul es la buena, y que de la luz del faro no hay que preocuparse. Se cuida sola.",
+"imagen": "2027-01-10-largo-07-1948",
+"pausa": 5
+},
+{
+"voz": "9e7c3826765c5d1f",
+"texto": "Te sirves un cuenco. Está en ese punto exacto en el que ya no quema. La primera cucharada baja despacio, y por donde pasa, va encendiendo una luz pequeña.",
+"imagen": "2027-01-10-largo-08-9aac",
+"pausa": 5
+},
+{
+"voz": "a86a4fc753ab5056",
+"texto": "Fuera, el mar llega, y se va. Llega, y se va. No tiene nada que contar. Solo respira.",
+"imagen": "2027-01-10-largo-09-07e2",
+"pausa": 8
+},
+{
+"voz": "49308523685db522",
+"texto": "Dicen que el último farero se llamaba Elías. Vivió aquí treinta inviernos. Hablaba poco, y casi siempre con las gaviotas, que son muy buenas guardando secretos porque no escuchan.",
+"imagen": "2027-01-10-largo-10-c8c3",
+"capitulo": "El farero",
+"pausa": 4
+},
+{
+"voz": "b05c02c158f38672",
+"texto": "Cada noche hacía lo mismo. Subía despacio, limpiaba el cristal con un paño, y se quedaba un momento mirando la primera vuelta de la luz.",
+"imagen": "2027-01-10-largo-11-0067",
+"pausa": 5
+},
+{
+"voz": "7f877414141067cb",
+"texto": "Una vez, un niño del pueblo le preguntó si no se aburría de ver siempre el mismo mar. Elías lo pensó un buen rato. Y le dijo: todavía no lo he visto dos veces.",
+"imagen": "2027-01-10-largo-12-867a",
+"pausa": 6
+},
+{
+"voz": "0f3e79bf39817989",
+"texto": "Tenía un cuaderno en el que apuntaba cada día una sola línea. Nada importante. Hoy, niebla por la mañana. Hoy, un barco verde. Hoy, nada, y qué bien.",
+"imagen": "2027-01-10-largo-13-5baf",
+"pausa": 6
+},
+{
+"voz": "19d1398054a974a1",
+"texto": "El cuaderno sigue en el estante. Si quisieras, podrías escribir tu línea de hoy. No tiene que ser bonita. Piénsala un momento. Y déjala ahí, entre las demás.",
+"imagen": "2027-01-10-largo-14-614b",
+"pausa": 12
+},
+{
+"voz": "c2e84529a43e6890",
+"texto": "La cama está debajo de la ventana. Es de madera, ancha, con un colchón que se hunde lo justo. Te tumbas, y la manta azul te cubre hasta los hombros. Sí. Era la buena.",
+"imagen": "2027-01-10-largo-15-c4c5",
+"capitulo": "La ventana",
+"pausa": 6
+},
+{
+"voz": "6748edbb67eb10a3",
+"texto": "Desde aquí se ve la luz. Sale del faro, recorre el agua muy despacio, toca la espalda de las olas, y vuelve.",
+"imagen": "2027-01-10-largo-16-4ffd",
+"pausa": 8
+},
+{
+"voz": "511f3153ef35edb2",
+"texto": "Una vuelta. Y el cuerpo pesa un poco más.",
+"imagen": "2027-01-10-largo-17-231f",
+"pausa": 10
+},
+{
+"voz": "c56eb078f3976552",
+"texto": "Otra vuelta. Y sueltas la frente. La mandíbula. La lengua, que también descansa.",
+"imagen": "2027-01-10-largo-18-4902",
+"pausa": 10
+},
+{
+"voz": "ff5236afdc35584c",
+"texto": "Otra. Y los hombros se deshacen en la almohada.",
+"imagen": "2027-01-10-largo-19-bf29",
+"pausa": 11
+},
+{
+"voz": "a83fae7a4fe4a898",
+"texto": "La luz pasa por encima de lo que has hecho hoy, y no se detiene. Pasa por encima de lo que no has hecho, y tampoco. Lo ilumina un segundo. Y lo deja dormir.",
+"imagen": "2027-01-10-largo-20-bf20",
+"pausa": 10
+},
+{
+"voz": "b220ad508229b115",
+"texto": "Lejos, un barco pequeño vuelve a casa. No lo ves bien. Solo ves su farolillo, que sube y baja, sube y baja, como un pecho dormido.",
+"imagen": "2027-01-10-largo-21-f2c5",
+"capitulo": "La noche",
+"pausa": 9
+},
+{
+"voz": "4d4145640c74f53d",
+"texto": "Quien lo lleva ha visto el faro. Ya sabe dónde está. No necesita saber nada más por esta noche.",
+"imagen": "2027-01-10-largo-22-bc77",
+"pausa": 10
+},
+{
+"voz": "55fc55b0ebebef97",
+"texto": "En la estufa, un tronco se acomoda y suspira. La sombra de la ventana se mueve por el techo, muy, muy despacio.",
+"imagen": "2027-01-10-largo-23-0808",
+"pausa": 11
+},
+{
+"voz": "f2a4b647d368fae3",
+"texto": "Empieza a llover. Muy poco. Lo justo para que el tejado diga: aquí dentro se está bien.",
+"imagen": "2027-01-10-largo-24-5ee6",
+"pausa": 13
+},
+{
+"voz": "beb58fa54d1bd30f",
+"texto": "Las gaviotas ya duermen, con la cabeza guardada bajo el ala. El cuaderno duerme. Las zapatillas de lana, una junto a otra, duermen también.",
+"imagen": "2027-01-10-largo-25-eba2",
+"pausa": 12
+},
+{
+"voz": "e3f83ff74eafd052",
+"texto": "Y tú no tienes que hacer nada para dormirte. El sueño conoce el camino. Es corto, y tiene hierba a los lados.",
+"imagen": "2027-01-10-largo-26-1bdd",
+"pausa": 14
+},
+{
+"voz": "da8d9dfe244cc02d",
+"texto": "El mar llega. Y se va.",
+"imagen": "2027-01-10-largo-27-9ba5",
+"pausa": 14
+},
+{
+"voz": "e8781cf629270921",
+"texto": "Llega.",
+"imagen": "2027-01-10-largo-28-e759",
+"pausa": 12
+},
+{
+"voz": "30a82222a61cc7cc",
+"texto": "Y se va.",
+"imagen": "2027-01-10-largo-29-1f5d",
+"pausa": 16
+},
+{
+"voz": "69011223f6e0483f",
+"texto": "Buenas noches.",
+"imagen": "2027-01-10-largo-30-646a",
+"pausa": 6
+}
+]
 }
 ]
