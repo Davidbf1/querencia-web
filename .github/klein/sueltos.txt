@@ -80,7 +80,7 @@ frittata-de-verduras: a thick round golden frittata with visible zucchini slices
 omelette-de-champinones-y-queso: a folded golden omelette filled with sliced mushrooms and melted cheese
 huevos-cocidos-rellenos-de-atun: six halves of boiled egg filled with creamy tuna and yolk, with a little tomato
 huevos-a-la-mexicana: soft scrambled eggs with diced red tomato, green pepper and spring onion
-tortilla-de-patatas-ligera-al-horno: a whole Spanish tortilla on a plate, a low flat disc of set egg packed with soft sliced potatoes, its top smooth and browned like a pancake, one wedge pulled out so the cut face shows pale yellow egg and potato slices
+tortilla-de-patatas-ligera-al-horno: a triangular wedge of thick potato frittata on a plate beside the rest of the round frittata, golden-brown top and bottom, the cut side dense with stacked potato slices in cooked yellow egg
 huevos-en-cocotte-con-tomate: a small white ramekin with tomato sauce and one baked egg on top
 sopa-de-pollo-y-fideos: a bowl of clear golden broth with thin short noodles, shredded chicken, carrot and celery
 minestrone: a bowl of Italian vegetable soup with zucchini, carrot, green beans, white beans, tomato and small pasta
@@ -176,7 +176,7 @@ nachos-con-queso-alubias-y-guacamole: a plate of corn tortilla chips with melted
 perrito-caliente-con-cebolla-y-patatas: a hot dog in a soft bun with fried onion and small crunchy potato sticks on top
 croquetas-de-jamon: six golden breaded oval croquettes, one open showing creamy white filling with small ham pieces
 pollo-empanado-crujiente-con-patatas: a golden crispy breaded chicken fillet with roasted potato wedges
-tortilla-de-patatas-jugosa: a whole Spanish tortilla on a plate, a low flat disc of set egg packed with soft sliced potatoes, its top smooth and browned like a pancake, one wedge pulled out so the cut face shows pale yellow egg and potato slices, the center a little runny
+tortilla-de-patatas-jugosa: a triangular wedge of thick potato frittata on a plate beside the rest of the round frittata, golden-brown top and bottom, the cut side dense with stacked potato slices in cooked yellow egg, soft and a little runny in the center
 sandwich-mixto-con-huevo: a toasted white bread sandwich with ham and melted cheese, with a fried egg on top
 arroz-frito-tres-delicias: a plate of fried white rice with peas, carrot cubes, strips of omelette and ham pieces
 macarrones-gratinados-con-chorizo: a baking dish of macaroni with tomato sauce, small chorizo pieces and golden melted cheese
@@ -310,7 +310,7 @@ tofu-revuelto-con-verduras: yellow scrambled crumbled tofu with spinach and toma
 guiso-de-alubias-con-calabaza: a bowl of white beans stewed with orange pumpkin cubes and red pepper
 buddha-bowl-de-boniato-y-garbanzos: a bowl with roasted sweet potato cubes, golden chickpeas, spinach and avocado in sections, with tahini sauce
 crema-de-calabaza-y-jengibre-vegana: a bowl of smooth bright orange pumpkin cream with a swirl of coconut milk and green pumpkin seeds
-tortilla-de-patatas-y-calabacin: a whole Spanish tortilla on a plate, a low flat disc of set egg packed with soft sliced potatoes and green zucchini slices, its top smooth and browned like a pancake, one wedge pulled out so the cut face shows pale yellow egg and potato slices with green zucchini
+tortilla-de-patatas-y-calabacin: a triangular wedge of thick potato frittata on a plate beside the rest of the round frittata, golden-brown top and bottom, the cut side dense with stacked potato slices and green zucchini slices in cooked yellow egg
 arroz-con-pollo-y-verduras-sin-gluten: a deep plate of yellow short-grain rice with golden chicken thigh pieces, red pepper, tomato and green beans
 salmon-con-quinoa-y-esparragos: a grilled pink salmon fillet with quinoa and green asparagus spears
 crepes-de-trigo-sarraceno-con-espinacas: two folded brown buckwheat crepes filled with spinach and fresh white cheese
@@ -399,7 +399,7 @@ revuelto-de-gambas-y-ajetes: soft creamy yellow scrambled eggs with pink prawns 
 fajitas-de-pollo-con-queso: flour tortillas filled with golden chicken strips, red pepper strips, onion and melted grated cheese
 bocadillo-de-calamares: a baguette sandwich filled with golden fried battered squid rings
 bocadillo-de-lomo-con-queso: a baguette sandwich filled with grilled pork loin fillets and melted cheese
-bocadillo-de-tortilla-de-patatas: a baguette sandwich cut open, filled with a thick slab of Spanish tortilla, set yellow egg packed with sliced potatoes
+bocadillo-de-tortilla-de-patatas: a baguette sandwich cut open, filled with a thick wedge of potato frittata, stacked potato slices in cooked yellow egg, golden-brown on the outside
 tacos-de-carne-picada: three corn tacos filled with minced beef, lettuce, diced tomato avocado and grated cheese
 tacos-de-pescado: three soft corn tacos filled with golden white fish pieces, shredded cabbage and avocado
 wrap-vegano-de-hummus-y-verduras: a rolled wheat tortilla wrap cut in half showing beige hummus, grated carrot, red pepper strips and spinach leaves
