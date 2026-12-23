@@ -10,9 +10,9 @@ CARA = dict(lia='beautiful 30 year old woman, brown side braid', awa='beautiful 
   hugo='handsome 35 year old blond man, short hair, light stubble, broad shoulders', wei='handsome 35 year old asian man, short black hair, broad shoulders', freya='beautiful 30 year old redhead woman, ponytail')
 # Ropa propia de cada uno y distinta en cada sección; dentro de una clase no cambia.
 ROPA = dict(
-  meditacion=dict(lia='sage green linen wrap blouse, cream wide pants', awa='marigold yellow linen blouse, white wide pants', kofi='indigo blue linen shirt, sand linen pants', hugo='terracotta henley shirt, light grey pants', wei='burgundy mandarin collar shirt, charcoal pants', freya='teal knit sweater, ivory pants'),
-  mindfulness=dict(lia='dusty rose knit sweater, navy wide pants', awa='emerald green blouse, beige wide pants', kofi='mustard yellow sweater, dark brown pants', hugo='sky blue linen shirt, cream pants', wei='forest green cardigan over white t-shirt, grey pants', freya='lavender blouse, denim blue wide pants'),
-  yoga=dict(lia='coral fitted long sleeve top, plum leggings', awa='turquoise fitted top, navy leggings', kofi='olive green t-shirt, charcoal joggers', hugo='navy blue t-shirt, beige joggers', wei='white t-shirt, dark green joggers', freya='lilac fitted top, burgundy leggings'))
+  meditacion=dict(lia='long sage green linen tunic, cream wide pants', awa='long marigold yellow linen tunic, white wide pants', kofi='indigo blue linen shirt, sand linen pants', hugo='terracotta henley shirt, light grey pants', wei='burgundy mandarin collar shirt, charcoal pants', freya='long teal knit sweater, ivory pants'),
+  mindfulness=dict(lia='long dusty rose knit sweater, navy wide pants', awa='long emerald green tunic, beige wide pants', kofi='mustard yellow sweater, dark brown pants', hugo='sky blue linen shirt, cream pants', wei='forest green cardigan over white t-shirt, grey pants', freya='long lavender tunic, denim blue wide pants'),
+  yoga=dict(lia='long coral t-shirt, plum leggings', awa='long turquoise t-shirt, navy leggings', kofi='olive green t-shirt, charcoal joggers', hugo='navy blue t-shirt, beige joggers', wei='white t-shirt, dark green joggers', freya='long lilac t-shirt, burgundy leggings'))
 K = {k[7:]: np.array(v, float) for k, v in json.load(open(f'{D}/esq.json')).items()}
 # ---------- esqueletos
 def adulto(k, q):
