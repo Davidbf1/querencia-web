@@ -10,7 +10,7 @@ ROPA = {
  'hugo':  {'n1': ('light blue cotton shirt', 'navy blue', 'light blue', 'cream'), 'n2': ('dark green knitted sweater', 'brown', 'dark green', 'light gray'), 'y1': ('sky blue long-sleeved top', 'dark gray', 'sky blue', 'yellow'), 'y2': ('white long-sleeved top', 'teal', 'white', 'orange'), 'y3': ('plum purple long-sleeved top', 'charcoal gray', 'plum purple', 'cream')},
  'wei':   {'n1': ('sage green cotton shirt', 'dark olive', 'sage green', 'cream'), 'n2': ('white cotton shirt', 'dark blue', 'white', 'light gray'), 'y1': ('dark blue long-sleeved top', 'light gray', 'dark blue', 'white'), 'y2': ('sand beige long-sleeved top', 'brown', 'sand beige', 'dark red'), 'y3': ('orange long-sleeved top', 'charcoal gray', 'orange', 'blue')},
  'freya': {'n1': ('dusty pink cotton shirt', 'denim blue', 'dusty pink', 'white'), 'n2': ('cream linen shirt', 'lavender', 'cream', 'dark green'), 'y1': ('peach long-sleeved top', 'dusty rose', 'peach', 'light blue'), 'y2': ('navy blue long-sleeved top', 'white', 'navy blue', 'coral'), 'y3': ('mustard yellow long-sleeved top', 'dark brown', 'mustard yellow', 'dark blue')}}
-MUJER = {'lia', 'awa', 'freya'}; J = []; MODELO = {'lia': 'm2_lia'}   # la mejor base de cada uno; si no se dice, m1_<profesor>
+MUJER = {'lia', 'awa', 'freya'}; J = []; MODELO = {}   # la mejor base de cada uno; si no se dice, m1_<profesor>
 for s in (1, 2):
     for q in ROPA:
         for l, (arriba, pan, zap, est) in ROPA[q].items():

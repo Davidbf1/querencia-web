@@ -21,7 +21,8 @@ MANOS = ['sentado-rezo', 'sentado-rodillas', 'sentado-vientre', 'sentado-pecho',
 ESPEJO = ['guerrero1~', 'guerrero2~', 'guerrero3~', 'torsion-sentada~', 'triangulo~', 'arbol~', 'arbol-arriba~', 'zancada-baja~', 'zancada-arriba~', 'lateral~']
 CLAVES = dict(meditacion=[*MANOS, 'montana'], mindfulness=[*MANOS, 'montana'], yoga=[n for n in POSE if n not in ('sentado', 'torsion-tumbado')] + ESPEJO)
 # Cambios de postura con pasos intermedios pintados (los más frecuentes); los demás se funden sobre el mismo escenario.
-PASOS = dict(meditacion=[('sentado', n) for n in MANOS], mindfulness=[('sentado', n) for n in MANOS],
+_SENT = [('sentado', n) for n in ('sentado-cuello-izq', 'sentado-cuello-der', 'sentado-rezo', 'sentado-vientre', 'sentado-pecho', 'sentado-arriba', 'montana')] + [('sentado-rezo', 'sentado-vientre'), ('sentado-cuello-izq', 'sentado-cuello-der'), ('tumbado', 'tumbado-vientre'), ('tumbado', 'sentado'), ('tumbado', 'montana'), ('montana', 'sentado-rezo')]   # los cambios que de verdad salen en las 126 meditaciones
+PASOS = dict(meditacion=_SENT, mindfulness=_SENT,
   yoga=[('vaca', 'gato'), ('montana', 'brazos-arriba'), ('flexion-adelante', 'media-flexion'), ('plancha-alta', 'cobra'), ('cobra', 'perro'), ('gato', 'nino'), ('sentado', 'sentado-rezo'), ('sentado', 'sentado-arriba')])
 LETRA = dict(meditacion='m', mindfulness='n', yoga='y'); HECHAS = set(open('hechas.txt').read().split()) if os.path.exists('hechas.txt') else set()
 APROBADOS = None if os.environ.get('TODOS') else set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'semillas.json'))))   # solo los sitios cuya primera imagen ya se eligió a ojo
