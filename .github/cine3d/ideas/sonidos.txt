@@ -28,7 +28,7 @@ soft pink clouds like cotton, endless gentle sky
 pink sand dunes under a pale moon, smooth curves
 a field of pink cosmos flowers in mist, dawn light
 ## sonido-fuego
-stone fireplace with big logs burning, bright flames and sparks, wool rug
+close view of one stone fireplace with big logs burning, bright flames and sparks, wool rug in front
 close view of glowing embers and small flames, one log cracking, orange light
 basket of firewood beside a low fire, iron kettle, a sleeping cat on a cushion
 ## sonido-arroyo
@@ -44,7 +44,7 @@ forest clearing in the morning, little birds on a branch, sun rays
 a robin singing on a mossy trunk, soft green background
 tall beech trees seen from below, bright leaves, birds flying
 ## sonido-grillos
-summer night meadow, fireflies, moon, tall grass
+summer night meadow full of fireflies, tall grass, dark trees, starry sky
 a cricket on a blade of grass under moonlight, close view
 porch at night with a lantern, warm air, stars above fields
 ## sonido-blanco
@@ -54,7 +54,7 @@ old vintage radio on a white shelf, soft glow, pale room
 ## sonido-ballenas
 a humpback whale swimming in deep blue water, light rays from above
 whale mother and calf near the surface, seen from below, calm ocean
-whale tail rising out of the sea at dusk, still water, violet sky
+one humpback whale swimming under clear blue water, rays of sunlight from above
 ## sonido-hojas
 autumn path covered with dry golden leaves, wind lifting some
 close view of crisp red and brown leaves on the ground, acorns
@@ -232,7 +232,7 @@ mount fuji with cherry blossoms and a lake, pink dawn
 raked sand garden with three rocks and moss
 bamboo water spout dripping into a stone basin
 ## sonido-raga-flauta
-bansuri flute with marigold flowers, warm afternoon
+a bamboo flute lying on a silk cloth with marigold flowers, warm afternoon
 indian garden with peacocks and a marble pavilion
 ## sonido-coro-celestial
 vast bright cathedral of clouds, golden light columns
