@@ -1,0 +1,72 @@
+## fondo-mar
+turquoise sea with a long quiet beach seen from above, soft foam
+## fondo-mar-1
+sea at sunset, orange and violet reflections, wide horizon
+## fondo-mar-2
+sand dunes with grass beside a blue sea, summer light
+## fondo-bosque
+forest floor full of lavender flowers between tall trees
+## fondo-bosque-1
+white birch trees in soft fog, pale green
+## fondo-bosque-2
+autumn forest path, red and gold leaves, low sun
+## fondo-montana
+violet mountains in layers at dusk, first star
+## fondo-montana-1
+mountain peaks emerging from morning mist
+## fondo-montana-2
+rolling hills in bloom, spring colors, blue sky
+## fondo-estrellas
+gentle hills under a sky full of stars
+## fondo-estrellas-1
+lake at night with the milky way reflected
+## fondo-estrellas-2
+pine silhouettes against a deep starry sky
+## fondo-aurora
+northern lights over a still lake, green and violet
+## fondo-aurora-1
+aurora above snowy mountains, pink and turquoise
+## fondo-aurora-2
+aurora over a snowfield with small fir trees
+## fondo-lluvia
+water lilies with raindrops after the rain, soft light
+## fondo-lluvia-1
+green field after the rain, rainbow, wet grass
+## fondo-lluvia-2
+window with raindrops facing a blooming garden
+## fondo-hoguera
+bonfire at sunset on a hill, sparks, wide sky
+## fondo-hoguera-1
+bonfire on a beach at night, waves behind
+## fondo-hoguera-2
+campfire in a pine forest, warm circle of light
+## fondo-arroyo
+forest brook with round stones, morning green
+## fondo-arroyo-1
+stream among tall ferns, filtered light
+## fondo-arroyo-2
+small stream crossing a flowered meadow, mountains behind
+## fondo-amanecer
+sunrise in a wide valley, golden fog
+## fondo-amanecer-1
+sunrise over calm water, pink sky, a heron
+## fondo-amanecer-2
+sunrise behind wild flowers, dew sparkles
+## fondo-lago
+mountain lake with clear reflections, blue morning
+## fondo-lago-1
+lake with water lilies and a willow, soft green
+## fondo-lago-2
+emerald lake surrounded by cliffs and pines
+## fondo-espacio
+purple and pink nebula with stars
+## fondo-espacio-1
+ringed planet above soft glowing clouds
+## fondo-espacio-2
+spiral galaxy in deep blue space
+## fondo-nubes
+afternoon clouds in warm peach light
+## fondo-nubes-1
+high thin clouds in a clean blue sky, a distant bird
+## fondo-nubes-2
+sea of clouds seen from above, sunrise glow

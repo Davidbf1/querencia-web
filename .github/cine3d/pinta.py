@@ -1,6 +1,6 @@
 # Láminas de los vídeos en estilo de película de animación 3D: una imagen pensada para cada escena (ideas/*.txt).
 # SDXL-Lightning (4 pasos) en CPU. Uso: python pinta.py <trozo> <trozos> [filtro]  → sal/<vídeo>-<nn>-<huella>.webp
-import glob, hashlib, os, sys, time, torch
+import glob, hashlib, os, sys, time
 D = os.path.dirname(os.path.abspath(__file__)); W, H = 768, 1344
 ESTILO = '3d animated feature film still, {}, cinematic soft lighting, rich harmonious colors, highly detailed render'
 def ideas(d=f'{D}/ideas'):
@@ -17,9 +17,12 @@ if __name__ == '__main__':
     k, n = int(sys.argv[1]), int(sys.argv[2]); fil = sys.argv[3] if len(sys.argv) > 3 else ''; T0 = time.time(); os.makedirs('sal', exist_ok=True)
     hechas = set(open('hechas.txt').read().split()) if os.path.exists('hechas.txt') else set()
     L = sorted((x for x in ideas() if x[2][0] != '@' and fil in x[3]), key=lambda x: not any(z in x[0] for z in ('zona', 'cerebro', 'neuro')))   # el cerebro, primero
-    L = [x for x in L[k::n] if x[3] not in hechas and not os.path.exists(f'sal/{x[3]}.webp')]                          # se reparte antes de quitar lo hecho: así dos trabajos nunca pintan lo mismo
+    L = [x for x in L if x[3] not in hechas]                                       # todas las máquinas parten de la misma lista de hechas: así nunca pintan lo mismo
+    if k < 0: print(len(L)); sys.exit()                                             # «pinta.py -1 1»: solo cuenta lo que falta
+    L = L[k::n]
     print(len(L), 'láminas', flush=True)
     if not L: sys.exit()
+    import torch
     from diffusers import AutoencoderKL, EulerDiscreteScheduler, StableDiffusionXLPipeline, UNet2DConditionModel
     from huggingface_hub import hf_hub_download
     from safetensors.torch import load_file

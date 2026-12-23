@@ -1,0 +1,254 @@
+# Tres escenas por sonido (se van alternando mientras suena) y los paisajes de fondo de respirar y meditar. Sin personas.
+## sonido-lluvia
+rain drops sliding down big green leaves in a garden, tiny splashes, misty light
+tin roof porch with rain pouring from the eaves into a wooden barrel, potted ferns
+cobblestone alley with puddles reflecting warm windows, gentle rain, an umbrella resting by a door
+## sonido-tormenta
+dark storm clouds over a wide valley, a soft distant lightning glow, rain curtains
+old lighthouse on a hill under heavy purple clouds, rain falling on the sea
+cozy window seen from inside, storm outside, raindrops on the glass, a lamp lit
+## sonido-olas
+turquoise wave curling with white foam, sunlight through the water
+waves breaking on dark rocks, spray in the air, golden light
+foam sliding back over wet sand leaving patterns, a starfish, sunset reflections
+## sonido-mar
+calm sea at dawn, small ripples reaching a sandy shore, pastel sky
+a little wooden boat floating on a quiet bay, clear turquoise water
+seashells and smooth pebbles at the edge of still transparent water
+## sonido-viento
+tall grass bending on a hill in the wind, seeds flying, big sky
+pine trees swaying on a mountain ridge, moving clouds
+white curtains blowing at an open window facing a meadow
+## sonido-marron
+deep underwater blue canyon with slow light rays, vast and quiet
+huge soft brown velvet waves like dunes at night, warm glow
+inside a wide mountain tunnel with a warm light at the end, smooth stone
+## sonido-rosa
+soft pink clouds like cotton, endless gentle sky
+pink sand dunes under a pale moon, smooth curves
+a field of pink cosmos flowers in mist, dawn light
+## sonido-fuego
+stone fireplace with big logs burning, bright flames and sparks, wool rug
+close view of glowing embers and small flames, one log cracking, orange light
+basket of firewood beside a low fire, iron kettle, a sleeping cat on a cushion
+## sonido-arroyo
+clear stream running between mossy stones, ferns, sun spots
+small wooden bridge over a brook, smooth pebbles under transparent water
+tiny water steps between roots, a dragonfly, green light
+## sonido-cascada
+tall waterfall falling into a turquoise pool, jungle, mist and a rainbow
+view from behind a waterfall curtain, cave edge, bright green valley beyond
+wide low cascade over many rock steps, ferns and orchids
+## sonido-bosque
+forest clearing in the morning, little birds on a branch, sun rays
+a robin singing on a mossy trunk, soft green background
+tall beech trees seen from below, bright leaves, birds flying
+## sonido-grillos
+summer night meadow, fireflies, moon, tall grass
+a cricket on a blade of grass under moonlight, close view
+porch at night with a lantern, warm air, stars above fields
+## sonido-blanco
+smooth white snowy field under a pale sky, minimal and quiet
+soft white silk fabric flowing in slow waves, bright light
+old vintage radio on a white shelf, soft glow, pale room
+## sonido-ballenas
+a humpback whale swimming in deep blue water, light rays from above
+whale mother and calf near the surface, seen from below, calm ocean
+whale tail rising out of the sea at dusk, still water, violet sky
+## sonido-hojas
+autumn path covered with dry golden leaves, wind lifting some
+close view of crisp red and brown leaves on the ground, acorns
+old oak tree dropping leaves on a wooden bench, warm light
+## sonido-ventilador
+vintage metal desk fan on a bedside table, moonlit bedroom, moving curtain
+wooden ceiling fan above a tidy bed, tropical house, evening
+small white fan by an open window, summer night, plant leaves moving
+## sonido-cafeteria
+cozy cafe corner with a steaming cup, pastry, rainy window
+barista counter with coffee machine, hanging lamps, jars, warm wood
+small round tables with books and cups, plants, afternoon light
+## sonido-tecleo
+soft pastel mechanical keyboard on a desk at night, small lamp, tea cup
+wooden desk with a laptop, notebook, cactus, warm light
+vintage typewriter with a sheet of paper, dried flowers, window light
+## sonido-paginas
+open old book with pages turning by themselves, warm lamp
+stack of books by an armchair, blanket, reading light
+quiet library aisle with tall shelves, ladder, dust in sunbeams
+## sonido-ronroneo
+a fluffy ginger cat curled asleep on a wool blanket, soft light
+close view of a happy sleeping grey cat face, whiskers, sunbeam
+two kittens sleeping together in a basket by a window
+## sonido-tren
+night train compartment with a bed, moonlit countryside through the window
+old steam train crossing a stone bridge over a forest valley, evening
+train window with raindrops, a teacup on the small table, fields passing
+## sonido-ranas
+a green frog on a lily pad in a pond at night, moon reflection
+pond with reeds and lotus flowers at dusk, small ripples
+tiny tree frog on a wet leaf, dew drops, soft blue light
+## sonido-puerto
+small fishing harbor at dawn, wooden boats rocking, ropes, seagulls
+sailing masts against a pink sky, calm water reflections
+old dock with nets, buoys and lanterns, foggy morning
+## sonido-campanas-viento
+bamboo wind chimes hanging on a porch, garden behind, breeze
+metal wind chimes glowing in the sunset, tree branch
+glass and shell wind chimes by a beach window, sparkles
+## sonido-selva-lluviosa
+rainforest under warm rain, giant leaves, a parrot sheltering
+jungle river with rain circles, vines and orchids
+mossy jungle temple steps wet with rain, mist
+## sonido-costa-tormentosa
+rough sea hitting a cliff under dark clouds, spray, lighthouse beam
+stormy beach with bent palm trees, heavy sky, big waves
+stone house on a coast during a storm, one warm window
+## sonido-cabana-invierno
+snowy log cabin at night, smoke from the chimney, warm windows
+cabin interior with a wood stove, snow outside, knitted blanket
+snow falling on pine trees beside a small lantern path
+## sonido-rio-bosque
+wide forest river with smooth stones, birds, morning haze
+fallen trunk across a clear river, moss and mushrooms
+deer drinking at a river bend in a green forest
+## sonido-noche-fogata
+campfire under the milky way, logs around, no people
+tent glowing beside a small fire, dark pines, crickets night
+close campfire flames with sparks rising to the stars
+## sonido-valle-cascada
+green valley with a distant tall waterfall, flowers, eagles
+mountain cascade among pine trees, wide panorama, sun rays
+stone path leading to a waterfall in a flowered valley
+## sonido-playa-brisa
+palm tree shadow on white sand, gentle breeze, turquoise sea
+hammock between palms facing a calm beach
+beach grass on dunes moving in the wind, blue sea behind
+## sonido-tormenta-chimenea
+living room with fireplace lit while lightning glows outside the window
+armchair, tea and fire, heavy rain on a big window
+dog sleeping by the fire, storm at the window
+## sonido-amanecer-campo
+sunrise over wheat fields, dew, birds flying
+farmhouse with a rooster and fruit trees at dawn, golden mist
+wild flowers with dew drops, sun rising behind hills
+## sonido-lluvia-cabana
+wooden cabin porch in the rain, lantern, forest
+attic skylight with rain, bed with quilts, candle
+cabin roof with rain streams, moss, warm window
+## sonido-musica-calma
+floating paper lanterns on a calm lake at dusk, pastel colors
+soft glowing hills with slow clouds, music box feeling
+## sonido-musica-noche
+small music box open on a night table, tiny stars floating out
+crescent moon over sleeping hills, deep blue
+## sonido-musica-claridad
+crystal prisms spreading rainbow light in a white room
+bright morning sky with light kites, green hills
+## sonido-musica-meditacion
+bronze singing bowl on a cushion, incense smoke, warm light
+stacked zen stones by still water, one ripple
+## sonido-oriental-guzheng
+guzheng zither on a low table, bamboo garden behind
+chinese pavilion on a misty lake, red lanterns
+## sonido-zen-flauta
+bamboo flute on a stone beside raked sand, maple leaf
+misty zen temple garden, stone lantern
+## sonido-cuencos-tibetanos
+tibetan bowls of different sizes on red cloth, candles
+himalayan monastery at sunrise, prayer flags
+## sonido-kalimba
+wooden kalimba on a woven mat, golden light
+african village tree at sunset, warm sky
+## sonido-arpa-celestial
+golden harp on a cloud terrace, soft rays
+harp strings close view with floating light particles
+## sonido-piano-suave
+white grand piano by a tall window, sheer curtains
+piano keys close view with flower petals on them
+## sonido-canon-pachelbel
+baroque hall with a cello and a harpsichord, candle light
+violins resting on velvet chairs, golden chandelier
+## sonido-tambor-chaman
+hand drum with feathers beside a small fire, starry night
+stone circle on a hill at dusk, drum in the center
+## sonido-tanpura
+long indian tanpura on silk cushions, oil lamps
+indian palace balcony over a lake, violet evening
+## sonido-mantra-om
+golden glowing lotus on dark water, concentric light rings
+mountain temple with bells and morning fog
+## sonido-canto-gregoriano
+gothic abbey nave with light through stained glass, empty
+stone cloister garden with a fountain, dawn
+## sonido-cuencos-cuarzo
+white quartz crystal bowls on sand, soft rainbow glow
+crystal cave with a clear pool, pale light
+## sonido-flauta-nativa
+wooden native flute on a blanket, desert canyon behind
+eagle over red canyons at sunset
+## sonido-guitarra-acustica
+acoustic guitar leaning on a porch chair, sunset field
+guitar close view with sunlight on the strings, autumn leaf
+## sonido-bach-preludio
+antique harpsichord with sheet music, morning light
+cello by a baroque window, dust in the sunbeam
+## sonido-chill-out
+infinity pool terrace at sunset, sea horizon, lounge lamps
+city lights seen from a rooftop garden, violet night
+## sonido-ambient-espacial
+spaceship window looking at a blue planet, soft lights
+colorful nebula with tiny stars, slow swirl
+## sonido-satie-gymnopedie
+piano in an empty parisian attic, grey blue light, white roses
+rainy paris rooftops at dusk, one lit window
+## sonido-debussy-claro-luna
+moonlight on a garden pond, silver ripples, willow
+piano by a balcony with a full moon, white curtains
+## sonido-beethoven-luz-luna
+lake at night with a moon path on the water, dark mountains
+candlelit piano in a dark salon, moon at the window
+## sonido-chopin-nocturno
+night garden with white roses and a marble bench, stars
+grand piano with a candelabra, deep blue room
+## sonido-schubert-ave-maria
+small chapel with candles and lilies, soft beams
+harp beside an arched window, evening gold
+## sonido-bach-aria-sol
+string quartet instruments resting in a sunny music room
+baroque garden with fountains and hedges, soft morning
+## sonido-faure-pavana
+flute and guitar on a velvet bench, autumn park window
+elegant empty ballroom with tall mirrors, late sun
+## sonido-romanza-guitarra
+spanish guitar on a chair in an andalusian patio, geraniums
+white village street with flower pots, golden evening
+## sonido-arpa-celta
+celtic harp on a green cliff, sea mist, standing stones
+irish meadow with ruins and wild flowers
+## sonido-koto-sakura
+koto under a cherry blossom tree, petals falling
+mount fuji with cherry blossoms and a lake, pink dawn
+## sonido-jardin-zen
+raked sand garden with three rocks and moss
+bamboo water spout dripping into a stone basin
+## sonido-raga-flauta
+bansuri flute with marigold flowers, warm afternoon
+indian garden with peacocks and a marble pavilion
+## sonido-coro-celestial
+vast bright cathedral of clouds, golden light columns
+angelic light through a high dome, floating feathers
+## sonido-piano-noche-profunda
+black piano on a still dark lake, stars reflected
+bedroom window with a deep blue night, a sleeping moon
+## sonido-kalimba-estrellas
+kalimba on a rock under a sky full of shooting stars
+glowing mushrooms in a night forest, tiny lights
+## sonido-templo-campanas
+big bronze temple bell under a wooden roof, misty cedar forest
+row of small golden bells moving in the wind, pagoda
+## sonido-cajita-musica-sueno
+antique music box with a tiny ballerina figurine, soft pink light
+baby mobile of moons and clouds over a crib, night light
+## sonido-piano-lluvioso
+upright piano by a rainy window, a cup of tea, warm lamp
+wet garden seen through a glass door, piano reflection

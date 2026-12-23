@@ -1,0 +1,50 @@
+# Los sitios donde da clase cada profesor: todos distintos, ninguno se repite. (lugar, suelo visto desde arriba)
+LUGARES = {
+ 'lia': {
+  'm1': ('bamboo pavilion beside a still pond with lotus flowers, dawn mist', 'bamboo floor, lotus flowers, dawn light'),
+  'm2': ('attic room with a big skylight full of stars, paper lanterns, warm wood', 'attic wooden floor, paper lanterns, night starlight'),
+  'n1': ('cozy reading corner with bookshelves and armchair, afternoon sun', 'wooden floor, open books, armchair corner, afternoon sun'),
+  'n2': ('flower meadow with an old oak tree, butterflies, spring sun', 'picnic blanket on a flower meadow, spring sun'),
+  'y1': ('bright yoga studio with tall arched windows, garden outside, morning sun', 'light wooden floor, plants, morning sun'),
+  'y2': ('beach wooden deck with palm trees, turquoise sea, white curtains', 'white wooden deck, palm shadows, seashells'),
+  'y3': ('riverside wooden platform in a jungle, sun rays through leaves', 'wooden platform, jungle leaves, sun rays')},
+ 'awa': {
+  'm1': ('moonlit room, huge round window with full moon over mountains, violet dusk, candles', 'dark wooden floor, candles, violet moonlight'),
+  'm2': ('desert terrace at sunset, clay walls, cushions, dunes in the distance', 'terracotta tiles, woven cushions, sunset light'),
+  'n1': ('rooftop garden with potted plants, city skyline at golden hour', 'rooftop tiles, potted plants, golden hour'),
+  'n2': ('bright ceramic workshop, clay pots on shelves, big windows', 'light concrete floor, clay pots, window light'),
+  'y1': ('terracotta yoga studio with woven lamps and cactus, warm sun', 'terracotta floor, cactus pots, warm sun'),
+  'y2': ('savanna terrace with acacia trees, golden sunrise', 'savanna wooden terrace, dry grass, golden sunrise'),
+  'y3': ('loft yoga studio with brick walls and large plants', 'dark wooden floor, large plants, brick wall edge')},
+ 'kofi': {
+  'm1': ('stone temple hall open to a misty green valley, sunbeams, moss', 'old stone floor, moss, sunbeams'),
+  'm2': ('wooden deck over a calm lake at blue hour, glowing lanterns', 'wooden deck over dark water, lanterns, blue hour'),
+  'n1': ('living room with vinyl records, plants, big window with soft rain outside', 'living room rug, vinyl records, plants, rainy light'),
+  'n2': ('quiet beach at sunrise, smooth sand, gentle waves, driftwood', 'smooth sand, seashells, driftwood, sunrise light'),
+  'y1': ('minimal concrete yoga studio, soft indirect light, olive trees in pots', 'polished concrete floor, olive tree pots'),
+  'y2': ('hilltop meadow above the clouds, sunrise', 'green grass, wild flowers, sunrise light'),
+  'y3': ('andalusian courtyard with arches, mosaics and a fountain behind', 'colorful mosaic tiles, orange tree pots')},
+ 'hugo': {
+  'm1': ('mountain cabin with fireplace, large window with falling snow, wool rugs', 'cabin wooden floor, wool rug, firelight'),
+  'm2': ('white cliff terrace above a calm sea, soft morning sun, bougainvillea', 'white stone floor, bougainvillea petals, morning sun'),
+  'n1': ('wooden porch facing an orchard in bloom, morning light', 'porch planks, apple blossom petals, morning light'),
+  'n2': ('birch forest clearing, sun rays, autumn leaves on the ground', 'autumn leaves, forest ground, sun rays'),
+  'y1': ('alpine wooden yoga studio, panoramic window with mountains', 'pine wood floor, plants, bright alpine light'),
+  'y2': ('lakeside pier with pine forest, clear morning', 'pier planks over a clear lake, morning'),
+  'y3': ('stone barn yoga studio, string lights, open doors to green hills', 'barn stone floor, string lights, hay')},
+ 'wei': {
+  'm1': ('japanese tatami room, open shoji doors to an autumn maple garden', 'tatami floor, red maple leaves, soft light'),
+  'm2': ('cave sanctuary with a small waterfall and glowing crystals, turquoise light', 'smooth cave stone, glowing crystals, turquoise light'),
+  'n1': ('tea house, teapot and cups on a low table at the side, garden view', 'tea house wooden floor, teapot, cups'),
+  'n2': ('park with cherry blossoms, stone path, small red bridge', 'green grass, cherry blossom petals'),
+  'y1': ('japanese dojo with wooden floor, paper lamps, zen garden outside', 'dojo wooden floor, paper lamp, bonsai'),
+  'y2': ('bamboo forest clearing with a wooden platform, green light', 'bamboo platform, green leaves'),
+  'y3': ('rooftop terrace in a big city at dawn, pink sky', 'grey terrace tiles, city plants, dawn light')},
+ 'freya': {
+  'm1': ('glass greenhouse at night with fireflies and ferns, warm string lights', 'greenhouse floor, ferns, string lights, night'),
+  'm2': ('nordic room with northern lights through a wide window, candles', 'white wooden floor, candles, green aurora light'),
+  'n1': ('painter studio, canvases and easels at the sides, skylight', 'painter studio floor, brushes, canvases, skylight'),
+  'n2': ('lavender field terrace at sunset, stone floor, olive tree', 'stone floor, lavender bouquets, sunset light'),
+  'y1': ('pastel yoga studio with round windows and hanging plants', 'pastel floor, hanging plants, soft light'),
+  'y2': ('sea cove beach with clear water and rocks, soft light', 'white sand, clear water edge, pebbles'),
+  'y3': ('autumn park with golden trees, wooden stage', 'wooden stage, golden leaves')}}
