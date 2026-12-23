@@ -16,7 +16,9 @@ def ideas(d=f'{D}/ideas'):
 if __name__ == '__main__':
     k, n = int(sys.argv[1]), int(sys.argv[2]); fil = sys.argv[3] if len(sys.argv) > 3 else ''; T0 = time.time(); os.makedirs('sal', exist_ok=True)
     hechas = set(open('hechas.txt').read().split()) if os.path.exists('hechas.txt') else set()
-    L = [x for x in ideas() if x[2][0] != '@' and fil in x[3] and x[3] not in hechas and not os.path.exists(f'sal/{x[3]}.webp')][k::n]; print(len(L), 'láminas', flush=True)
+    L = sorted((x for x in ideas() if x[2][0] != '@' and fil in x[3]), key=lambda x: not any(z in x[0] for z in ('zona', 'cerebro', 'neuro')))   # el cerebro, primero
+    L = [x for x in L[k::n] if x[3] not in hechas and not os.path.exists(f'sal/{x[3]}.webp')]                          # se reparte antes de quitar lo hecho: así dos trabajos nunca pintan lo mismo
+    print(len(L), 'láminas', flush=True)
     if not L: sys.exit()
     from diffusers import AutoencoderKL, EulerDiscreteScheduler, StableDiffusionXLPipeline, UNet2DConditionModel
     from huggingface_hub import hf_hub_download

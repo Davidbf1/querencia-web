@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
         with: { sparse-checkout: '.github', sparse-checkout-cone-mode: true }
       - name: Lo ya pintado
-        run: git fetch -q --depth 1 origin cine3d 2>/dev/null && git ls-tree --name-only FETCH_HEAD | sed 's/\.webp//' > hechas.txt || touch hechas.txt; wc -l hechas.txt; lscpu | grep 'Model name'
+        run: git fetch -q --depth 1 --filter=blob:none origin cine3d 2>/dev/null && git ls-tree --name-only FETCH_HEAD | sed 's/\.webp//' > hechas.txt || touch hechas.txt; wc -l hechas.txt; lscpu | grep 'Model name'
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - uses: actions/cache@v4
@@ -25,20 +25,9 @@ jobs:
       - run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q diffusers==0.29.0 transformers==4.46.3 huggingface_hub==0.36.2 tokenizers==0.20.3 accelerate safetensors pillow numpy
-      - run: python .github/cine3d/pinta.py ${{ matrix.trozo }} 20 "$FILTRO"
-        env: { FILTRO: '${{ inputs.filtro }}', MINUTOS: '300', HF_HUB_DISABLE_XET: '1' }
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: 'cine-${{ matrix.trozo }}', path: sal, if-no-files-found: ignore, retention-days: 7, compression-level: 0 }
-  juntar:
-    needs: pintar
-    if: always()
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/download-artifact@v4
-        with: { path: nuevo, pattern: 'cine-*', merge-multiple: true }
-      - run: |
-          U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
-          git init -q -b cine3d r && cd r && git config user.name querencia-bot && git config user.email bot@users.noreply.github.com
-          git fetch -q --depth 1 "$U" cine3d && git reset -q --hard FETCH_HEAD || true
-          cp ../nuevo/*.webp . && git add -A && git commit -qm "Láminas en cine de animación" && git push -q "$U" HEAD:cine3d; ls | wc -l
+      - run: |                                   # cada media hora sube lo pintado
+          mkdir -p sal; (while sleep 1800; do bash .github/cine3d/sube.sh sal "$U" || true; done) & 
+          python .github/cine3d/pinta.py ${{ matrix.trozo }} 20 "$FILTRO"
+        env: { FILTRO: '${{ inputs.filtro }}', MINUTOS: '300', HF_HUB_DISABLE_XET: '1', U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
+      - if: always()
+        run: bash .github/cine3d/sube.sh sal 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}'
