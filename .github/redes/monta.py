@@ -1,0 +1,106 @@
+"""Monta los vídeos verticales (1080×1920, 30 fps) a partir de guiones.json: imágenes 3D con cámara que se mueve en profundidad, voz, subtítulos y música.
+python monta.py <guiones.json> <id|todos> <carpeta de imágenes> <carpeta de voces> <carpeta de música> <salida>
+Sale <id>.mp4, <id>.jpg (portada) y <id>.json (texto, etiquetas y fuente para publicar). Nada de fundidos: cortes limpios, siempre nítido."""
+import json, os, re, subprocess, sys, cv2, numpy as np, onnxruntime as ort
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+AQUI = os.path.dirname(os.path.abspath(__file__)); W, H, FPS, SR = 1080, 1920, 30, 48000
+INI, PAUSA, FIN = .15, .42, 2.6                                                                   # segundos: antes de la voz, entre escenas y despedida
+fu = lambda n, t: ImageFont.truetype(f'{AQUI}/fuentes/{n}.ttf', t)
+def audio(f, sr=SR): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'], capture_output=True, check=True).stdout, np.float32)
+RED = ort.InferenceSession(os.environ.get('PROF', f'{AQUI}/prof.onnx'))
+def fondo(im):
+    """Profundidad de 0 (lejos) a 1 (cerca), con los bordes de lo cercano un poco ensanchados para que la cámara no los rompa."""
+    a = cv2.resize(im, (518 * 9 // 14 // 14 * 14, 518 * 16 // 14 // 14 * 14)).astype(np.float32) / 255; a = ((a - [.485, .456, .406]) / [.229, .224, .225]).transpose(2, 0, 1)[None].astype(np.float32)
+    d = RED.run(None, {RED.get_inputs()[0].name: a})[0].squeeze(); lo, hi = np.percentile(d, (1, 99)); d = np.clip((d - lo) / (hi - lo + 1e-6), 0, 1)
+    d = cv2.resize(d, (W, H), interpolation=cv2.INTER_CUBIC); d = cv2.dilate(d, np.ones((13, 13))); return cv2.GaussianBlur(d, (0, 0), 14).astype(np.float32)
+YY, XX = np.mgrid[0:H, 0:W].astype(np.float32); CX, CY = W / 2, H / 2
+# Movimientos de cámara: (acercarse, a un lado, arriba o abajo); cada escena usa uno distinto de la anterior
+CAMARA = [(1, 0, 0), (0, 1, .25), (-1, 0, 0), (0, -1, -.25), (.8, 0, 1), (.6, -.8, 0), (-.7, .7, 0)]
+def plano(g, d, k, u):
+    """El fotograma en el instante u (0…1): lo cercano se mueve más que lo lejano."""
+    z, x, y = CAMARA[k % 7]; s = u - .5; e = 1.075 + z * s * .05; p = d - .45
+    m = 1 / (e + z * s * .07 * p); dx, dy = x * s * 46 * (.35 + p), y * s * 40 * (.35 + p)
+    return cv2.remap(g, CX + (XX - CX) * m + dx, CY + (YY - CY) * m + dy, cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT)
+def letras(lineas, f, y, inter, op=1.):
+    """Texto blanco con una sombra suave, centrado: (color, transparencia) listos para poner encima."""
+    c = Image.new('L', (W, H), 0); p = ImageDraw.Draw(c)
+    for i, l in enumerate(lineas): p.text((W / 2, y + i * inter), l, font=f, fill=255, anchor='mm')
+    s = c.filter(ImageFilter.GaussianBlur(16)); s2 = c.filter(ImageFilter.GaussianBlur(4)); a = np.asarray(c, np.float32) / 255 * op; b = np.clip(np.asarray(s, np.float32) / 255 * 1.35 + np.asarray(s2, np.float32) / 255 * .55, 0, .82) * op
+    t = np.nonzero(b.max(1) > .004)[0]; r = slice(t[0], t[-1] + 1); return r, a[r][..., None], b[r][..., None]
+def pon(x, capa, op=1.):
+    r, a, b = capa; z = x[r].astype(np.float32); z = z * (1 - b * op) + np.float32([30, 18, 34]) * b * op * .55; x[r] = np.clip(z * (1 - a * op) + 255 * a * op, 0, 255).astype(np.uint8)
+def parte(t, f, ancho):
+    out, cur = [], ''
+    for p in t.split():
+        q = (cur + ' ' + p).strip()
+        if cur and f.getlength(q) > ancho: out.append(cur); cur = p
+        else: cur = q
+    return out + [cur]
+def equilibra(t, f, ancho):
+    """Reparte el texto en líneas parecidas, sin una palabra suelta al final."""
+    n = len(parte(t, f, ancho)); a, b = ancho * .4, ancho
+    for _ in range(12):
+        m = (a + b) / 2
+        if len(parte(t, f, m)) > n: a = m
+        else: b = m
+    return parte(t, f, b)
+def trozos(t):
+    """Subtítulos cortos (de 2 a 6 palabras), que se cortan en la puntuación antes que a mitad de una idea."""
+    out = []
+    for f in re.split(r'(?<=[.!?…:;,])\s+', t):
+        P = f.split(); n = max(1, round(len(P) / 4.6 + .2)); k = [round(i * len(P) / n) for i in range(n + 1)]; out += [' '.join(P[a:b]) for a, b in zip(k, k[1:])]
+    i = 0
+    while i < len(out):                                                                             # una palabra sola se une a la vecina si cabe
+        if len(out[i].split()) == 1 and len(out) > 1:
+            j = i + 1 if i + 1 < len(out) and out[i][-1] not in '.!?…' else i - 1
+            if j >= 0 and len((out[i] + out[j]).split()) <= 5: a, b = sorted((i, j)); out[a:b + 1] = [out[a] + ' ' + out[b]]; i = max(0, a - 1); continue
+        i += 1
+    return out
+def tiempos(w, T):
+    """Cuándo empieza cada trozo: por letras, ajustado al hueco de silencio más cercano."""
+    n = sum(map(len, T)); h = int(.02 * SR); e = np.sqrt((w[:len(w) // h * h].reshape(-1, h) ** 2).mean(1)); e = np.convolve(e, np.ones(5) / 5, 'same'); D = len(w) / SR; out, acu = [0.], 0
+    for t in T[:-1]:
+        acu += len(t); c = acu / n * D; r = .5 if t[-1] in '.!?…:;,' else .12; a, b = int(max(c - r, out[-1] + .25) / .02), int(min(c + r, D - .2) / .02)
+        out.append((a + int(np.argmin(e[a:b] + 1e-3 * np.abs(np.arange(a, b) - c / .02)))) * .02 if b > a else c)
+    return out + [D]
+def hace(g, IM, VO, MU, SAL):
+    voz, t0, esc = [np.zeros(int(INI * SR), np.float32)], INI, []
+    for e in g['escenas']:
+        w = audio(f"{VO}/{g['quien']}/{e['voz']}.ogg"); T = trozos(e['texto']); q = tiempos(w, T); esc.append(dict(a=t0 if esc else 0., subs=[(t0 + x, t0 + y, s) for x, y, s in zip(q, q[1:], T)], im=e['imagen'])); voz += [w, np.zeros(int(PAUSA * SR), np.float32)]; t0 += len(w) / SR + PAUSA
+    fin = t0 - PAUSA + .35; dur = fin + FIN; voz.append(np.zeros(int((dur - t0 + .2) * SR), np.float32)); voz = np.concatenate(voz)[:int(dur * SR)]
+    for a, b in zip(esc, esc[1:]): a['b'] = b['a'] = b['a'] - PAUSA * .5                                          # el corte, en medio del silencio
+    esc[-1]['b'] = dur; N = round(dur * FPS); d = f"{SAL}/{g['id']}"
+    sub, gan, mar, pie = fu('inter', 62), fu('fraunces', 104), fu('fraunces', 132), fu('inter', 40)
+    capas = [[(a, b, letras(equilibra(s.rstrip(',;:'), sub, 860), sub, 1392, 78)) for a, b, s in e['subs']] for e in esc]; gl = equilibra(g['gancho'], gan, 900); hg = letras(gl, gan, 470 - (len(gl) - 1) * 58, 116)
+    cierre = [letras(['Querencia'], mar, 800, 0), letras(['Bienestar y calma, en español.', 'Gratis en Google Play.'], fu('inter', 50), 935, 70), letras(equilibra('Fuente: ' + re.sub(r' · doi\S+', '', g['fuente']).replace(' · ', ' y '), pie, 860), pie, 1660, 54, .85)]
+    v = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-vf', 'scale=out_color_matrix=bt709', f'{d}.v.mp4'], stdin=subprocess.PIPE)
+    k, listo = 0, None
+    for i in range(N):
+        t = i / FPS
+        while k + 1 < len(esc) and t >= esc[k]['b']: k += 1
+        e = esc[k]
+        if listo != k:
+            im = cv2.imread(f"{IM}/{e['im']}.webp"); r = max(W / im.shape[1], H / im.shape[0]); im = cv2.resize(im, None, fx=r, fy=r, interpolation=cv2.INTER_LANCZOS4); y, x = (im.shape[0] - H) // 2, (im.shape[1] - W) // 2; im = im[y:y + H, x:x + W]
+            im = cv2.addWeighted(im, 1.35, cv2.GaussianBlur(im, (0, 0), 1.6), -.35, 0); pr = fondo(cv2.cvtColor(im, cv2.COLOR_BGR2RGB)); listo = k
+        x = plano(im, pr, k, (t - e['a']) / (e['b'] - e['a']))
+        if t >= fin - .3: q = min(1, (t - fin + .3) / .5); x = (x.astype(np.float32) * (1 - .5 * q) + np.float32([52, 30, 40]) * .5 * q).astype(np.uint8); [pon(x, c, q) for c in cierre]
+        else:
+            for a, b, c in capas[k]:
+                if a <= t < b: pon(x, c, min(1, (t - a) / .1 + .35))
+        if t < 3.1 and k == 0: pon(x, hg, min(1, (3.1 - t) / .25))
+        if i == int(1.2 * FPS): cv2.imwrite(f'{d}.jpg', x, [cv2.IMWRITE_JPEG_QUALITY, 92])
+        v.stdin.write(x.tobytes())
+    v.stdin.close(); assert v.wait() == 0
+    mus = next(f'{MU}/{f}' for f in sorted(os.listdir(MU), reverse=True) if f.startswith(g['musica'])); voz.astype(np.float32).tofile(f'{d}.f32')
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', f'{d}.v.mp4', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', f'{d}.f32', '-stream_loop', '-1', '-i', mus, '-filter_complex',
+        f"[1:a]highpass=f=70,acompressor=threshold=-20dB:ratio=2.2:attack=15:release=220,loudnorm=I=-16:TP=-2:LRA=9,aresample={SR},aformat=channel_layouts=stereo,asplit[v][s];[2:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:{dur:.2f},loudnorm=I=-26:TP=-6,aresample={SR},afade=t=in:d=0.6,afade=t=out:st={dur - 1.6:.2f}:d=1.6[m];"
+        f"[m][s]sidechaincompress=threshold=0.03:ratio=3:attack=40:release=500[n];[v][n]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.9,atrim=0:{dur:.2f}[a]", '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', f'{d}.tmp.mp4'], check=True)
+    os.replace(f'{d}.tmp.mp4', f'{d}.mp4'); [os.remove(f'{d}{x}') for x in ('.v.mp4', '.f32')]
+    json.dump({k: g[k] for k in ('id', 'titulo', 'gancho', 'texto', 'etiquetas', 'fuente')} | dict(dur=round(dur, 1)), open(f'{d}.json', 'w'), ensure_ascii=False, indent=1); print(g['id'], round(dur, 1), 's', flush=True)
+if __name__ == '__main__':
+    G, cual, IM, VO, MU, SAL = sys.argv[1:7]; os.makedirs(SAL, exist_ok=True)
+    for g in json.load(open(G)):
+        f = [f"{IM}/{e['imagen']}.webp" for e in g['escenas']] + [f"{VO}/{g['quien']}/{e['voz']}.ogg" for e in g['escenas']]; no = [x for x in f if not os.path.exists(x)]
+        if cual not in ('todos', g['id']) or os.path.exists(f"{SAL}/{g['id']}.mp4"): continue
+        if no: print(g['id'], 'faltan', len(no), no[:2]); continue
+        hace(g, IM, VO, MU, SAL)

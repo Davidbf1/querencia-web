@@ -1,0 +1,31 @@
+name: Montar vídeos para redes
+# Monta los verticales de .github/redes/guiones.json con las imágenes de la rama redes3d y las voces de voces-frases. Lo deja en la rama redes-listo.
+on:
+  workflow_dispatch:
+    inputs:
+      cual: { description: 'Identificador del vídeo, o «todos»', required: true, default: 'todos' }
+permissions: { contents: write }
+concurrency: { group: redes-montar, cancel-in-progress: false }
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "/.github/\n/sonidos/musica-*-v7.m4a", sparse-checkout-cone-mode: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          pip install -q opencv-python-headless onnxruntime pillow numpy; which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg) > /dev/null
+          curl -sfL --retry 5 -o .github/redes/prof.onnx https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/main/onnx/model.onnx
+          mkdir -p im vo sal; git fetch -q --depth 1 --filter=blob:none origin redes3d && git archive FETCH_HEAD | tar x -C im
+          python - <<'P' > quiero.txt
+          import json
+          print(*sorted({f"{g['quien']}/{e['voz']}.ogg" for g in json.load(open('.github/redes/guiones.json')) for e in g['escenas']}), sep='\n')
+          P
+          git fetch -q --depth 1 --filter=blob:none origin voces-frases; git ls-tree -r --name-only FETCH_HEAD | grep -Fxf quiero.txt > hay.txt || true; wc -l quiero.txt hay.txt; [ -s hay.txt ] && xargs git archive FETCH_HEAD < hay.txt | tar x -C vo
+          git fetch -q --depth 1 --filter=blob:none origin redes-listo 2>/dev/null && git ls-tree --name-only FETCH_HEAD | grep mp4 | while read f; do touch "sal/$f"; done || true
+      - run: |
+          python .github/redes/monta.py .github/redes/guiones.json "$CUAL" im vo sonidos sal; find sal -size 0 -delete; ls -la sal
+          bash .github/cine3d/sube.sh sal "$U" redes-listo
+        env: { CUAL: '${{ inputs.cual }}', U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
