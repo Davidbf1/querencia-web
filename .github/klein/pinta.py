@@ -5,7 +5,11 @@ Trabajo: {n, texto, ref: [rama/archivo | ruta], recorte: [x0, y0, x1, y1], sem, 
 import gc, glob, hashlib, io, json, os, re, shutil, sys, time, urllib.request
 D = os.path.dirname(os.path.abspath(__file__)); M = os.environ.get('MODELO', 'modelo'); REPO = 'black-forest-labs/FLUX.2-klein-4B'; T0 = time.time(); MIN = float(os.environ.get('MINUTOS', 300))
 TAM = {'mini': (1024, 1024), 'portada': (1536, 640), 'cerebroimg': (1344, 768)}                # láminas; lo demás, en vertical
-ESTILO = '3D animated feature film still, {}. Cinematic soft lighting, rich harmonious colors, highly detailed, a single coherent scene, anatomically correct people and animals, no lettering.'
+ESTILO = '3D animated feature film still, {}. Cinematic soft lighting, rich harmonious colors, highly detailed, a single coherent scene{}, no lettering.'
+# solo se nombra a quien sale: decir «people and animals» en todas metía perros y gatos en habitaciones vacías
+GENTE = re.compile(r'\b(man|men|woman|women|person|people|child|children|boy|girl|baby|friends?|family|couple|doctor|teacher|scientist|student|hands?|mother|father|grand\w+|patient|therapist|character|runner|\w*player|musician|worker|nurse|crowd|someone)\b')
+BICHO = re.compile(r'\b(dogs?|cats?|horses?|birds?|fish|bears?|cows?|foxe?s?|owls?|rabbits?|mouse|mice|elephants?|lions?|deer|sheep|goats?|turtles?|frogs?|bees?|butterfl\w+|ducks?|ducklings?|chicks?|snails?|puppy|kitten|animals?|squirrels?|monkeys?|gulls?|swans?|whales?|dolphins?|parrots?|ants?|hamster|octopus|penguins?|wolf|wolves|hedgehog|crab|donkey|zebra)\b')
+def quien(i): a, b = GENTE.search(i), BICHO.search(i); return ', anatomically correct people and animals' if a and b else ', anatomically correct people' if a else ', the animal has a natural anatomy' if b else ''
 ORDEN = [('sonido', 'fondo'), ('mini', 'portada', 'cerebroimg'), ('zona', 'larga-cerebro', 'neuro')]               # lo que antes se puede publicar, primero
 def trabajos(que, fil):
     """Una lista de trabajos (listas/*.json) o las ideas de las láminas (../cine3d/ideas/*.txt), con el mismo nombre que ya tenían."""
@@ -13,7 +17,7 @@ def trabajos(que, fil):
     sys.path.insert(0, f'{D}/../cine3d'); from pinta_ideas import ideas; antes = {x: i for i, x in enumerate(open(f'{D}/primero.txt').read().split())} if os.path.exists(f'{D}/primero.txt') else {}; out = []
     for v, _, idea, n in ideas():
         if idea[0] == '@' or v.startswith('plato-') or not re.search(fil, n): continue                              # los platos salen de su receta: listas/platos.json
-        w, h = TAM.get(v.split('-')[0], (720, 1280)); out.append(dict(n=n, texto=ESTILO.format(idea.rstrip('.')), w=w, h=h, sem=int(hashlib.sha1(n.encode()).hexdigest()[:8], 16) % 10 ** 6, cal=84))
+        w, h = TAM.get(v.split('-')[0], (720, 1280)); out.append(dict(n=n, texto=ESTILO.format(idea.rstrip('.'), quien(idea.lower())), w=w, h=h, sem=int(hashlib.sha1(n.encode()).hexdigest()[:8], 16) % 10 ** 6, cal=84))
     return sorted(out, key=lambda j: (antes.get(j['n'].rsplit('-', 1)[0], 10 ** 6), next((i for i, z in enumerate(ORDEN) if j['n'].startswith(z)), 5)))
 def baja(sub):
     if not glob.glob(f'{M}/{sub}/*'):
