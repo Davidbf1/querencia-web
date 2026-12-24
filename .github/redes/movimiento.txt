@@ -66,7 +66,7 @@ t01-para-cuando-6-aca4 | The small red parrot sleeps on its perch, its chest ris
 2027-01-04-largo-24-dcc5 | The old steam locomotive puffs in the small station at night, big white clouds of steam pour out and roll along the platform, its lamp glowing.
 2027-01-04-largo-25-b05d | Dark clouds roll fast across the dramatic evening sky while the big boulder rocks very slightly against the smaller one, small pebbles rolling down.
 2027-01-04-largo-26-fcdb | The low candle flame flickers and a drop of wax runs down, while the first light of dawn slowly grows in the dark blue window.
-2027-01-04-largo-27-a81a | Steam rises from the two cups of tea, the corner of the sheet of paper lifts and flutters under the pebble, and leaf shadows dance on the tablecloth.
+2027-01-04-largo-27-fd95 | Steam rises from the two cups of tea, the corner of the paper flutters under the pebble and the flowers sway in the sun.
 2027-01-04-largo-28-9669 | The garden gate swings slowly wide open, flowers and grass along the winding path sway in the bright morning breeze.
 2027-01-04-largo-24-3199 | The wide wooden door swings a little further open, sunlight spreads over the floor and dust floats in the sunny room.
 2027-01-04-largo-25-a4d2 | The hare hops along the garden path and looks back, while the tortoise rolls forward smoothly on its roller skates.
@@ -183,7 +183,7 @@ t13-lunes-triste-6-8c8d | Steam rises from the two cups on the snowy bench as th
 2027-01-09-corto-4-d106 | The little wooden train with its wagons rolls forward along the track and passes through the small open gate.
 2027-01-09-corto-5-41c3 | Rain runs down the dark window while the tiny candle flame stays steady, glowing warmly.
 2027-01-09-corto-6-80ea | The acorn sprout grows slowly upward and unfolds a small leaf while light flickers through the oak behind.
-tk-para-cuando-0-2777 | The colourful speech balloons bob and float above the festive table, gently bumping each other, candle flames flickering.
+tk-para-cuando-0-2777 | The colourful balloons bob and float above the festive table, gently bumping each other, candle flames flickering.
 tk-para-cuando-1-0311 | The closed red velvet curtain ripples from side to side as if someone passed behind it, warm light moving on its folds.
 tk-para-cuando-2-3782 | Warm light slides over the small golden envelope and its red wax seal, golden dust floating down.
 tk-para-cuando-3-776f | The wooden stamp comes down on a blank card, presses it and lifts again.
