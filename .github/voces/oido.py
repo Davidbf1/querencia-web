@@ -110,6 +110,8 @@ class Oido:
             c += sum(.9 * sobra[i] for i in ix[1:]); v = [i for i in ix if esp[i] in VOC and par[i][0] == '' and par[i][1] == 1.0 and not (i and esp[i - 1] == esp[i]) and i != ix[0]]
             g = c / len(ix)
             if g > umbral and c >= .95 or (len(v) >= 1 and len(ix) >= 4 and c >= 1.0): mal[k] = (p, ''.join(par[i][0] for i in ix), round(g, 2))
+            # los números en «veinti-»: la i del medio se tiene que oír entera («ventin», «veintcuatro» y «veinte cuatro» no valen)
+            elif p.startswith('veinti') and not ''.join(par[i][0] for i in ix).startswith('beinti'): mal[k] = (p, ''.join(par[i][0] for i in ix), 1.0)
         cola = sobra[len(esp)]
         if cola >= 2: mal[len(pal)] = (('(final)', 'sobran ' + str(cola) + ' sonidos', 1.0))
         if sobra[0] >= 2: mal[-1] = (('(principio)', 'sobran ' + str(sobra[0]) + ' sonidos', 1.0))
