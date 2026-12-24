@@ -2014,5 +2014,29 @@
 "h": 640,
 "sem": 106984,
 "cal": 93
+},
+{
+"n": "t-bosque~2",
+"texto": "3D animated feature film still, a single red and white mushroom growing on soft green moss in a sunny forest. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 521576,
+"cal": 93
+},
+{
+"n": "t-sonidos~2",
+"texto": "3D animated feature film still, a small brass hand bell with a wooden handle standing on a wooden table. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 181124,
+"cal": 93
+},
+{
+"n": "s-zen-flauta~2",
+"texto": "3D animated feature film still, one simple bamboo flute with six round finger holes lying flat on smooth raked white sand, one small green bamboo leaf beside it, seen from above. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 653822,
+"cal": 93
 }
 ]
