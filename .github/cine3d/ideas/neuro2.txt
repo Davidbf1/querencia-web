@@ -21,10 +21,10 @@ an owl teaching a small bird to turn its head to the other side
 a stained glass window with one panel missing, light still coming through
 a hand sliding along a hedge toward a gate while eyes are closed, spring morning
 ## neuro-cerebelo
-a woman in a white blouse standing still on one spot while hundreds of tiny strings adjust her like a mast
+a sailing boat mast held by many thin ropes, blue sky
 a sturdy chair and a kitchen counter with a hand resting on it, safe warm light
-footprints painted on the floor, wide, then closer, then one in front of the other
-a circus rope lying safely on the floor, an elderly man in striped shirt walking on it proudly
+a line of small round carpets on a wooden floor, each one closer to the next
+a circus rope lying on the floor in a straight line under a warm spotlight
 a wooden cane transforming into a tree with leaves along a sunny walkway
 a path changing from grass to sand to stone, a physiotherapist walking next to a young man
 a tower of colored tokens, a finger touching a red nose and a small bell
@@ -46,7 +46,7 @@ a child's roly poly toy tilting and coming back to the center, sunbeam
 ## neuro-ganglios
 two feet in brown shoes glued to the floor right in front of an open door, a painted line glowing ahead
 a railway signal box with a sleeping switchman and a small marching band arriving to help
-bright parallel stripes on a corridor floor with footprints landing on each, a metronome beside them
+bright parallel stripes on a corridor floor with a metronome beside them
 a drum major lifting a baton in front of a stuck wagon that begins to roll
 handwriting that gets smaller and smaller like a mouse tunnel
 a man in a yellow sweatshirt taking a giant step across a painted river, arms wide open
@@ -65,14 +65,14 @@ a music playlist turning into stepping stones over a stream
 a couple in their seventies dancing tango in a community hall, red dress and dark suit
 a friendly boxing gym, elders in colorful gloves hitting the air, laughing together
 a woman near a wall taking a huge heel first step, a giant shadow of herself in front
-a small footprint and a very big footprint drawn with colored chalk on a playground floor
+a hopscotch drawn with coloured chalk on a playground floor
 a traffic officer directing colorful little cars of habits in a roundabout
 a street guitarist and a man starting to walk as the notes reach his shoes
 ## neuro-talamo
 a hand over a basin of water, one side with ice cubes and the other with steam
 a house of sensations with some windows dark and others too bright
 an oven glove and a thermometer beside a steaming bathtub, soft protective light
-a thermometer shaped like a duck in a basin of water, a clean towel and a small mirror
+a yellow rubber duck in a basin of water with a clean towel beside it
 closed eyes and fingers over cotton, sandpaper, wool and a coin arranged like a small landscape
 a hand searching inside a bowl of rice and finding a small golden key
 a bramble of red light around an arm in the snow, a doctor bringing a lantern
@@ -97,9 +97,9 @@ a speech therapist with curly red hair smiling next to a tray with a spoon
 a man in a checked shirt sitting very upright at a table with a small spoon, a clock beside him
 two bowls apart from each other, smooth cream in one and pieces in the other, a glass with thick juice
 a toothbrush, a glass and a shiny small castle of clean teeth guarded by tiny knights
-a daughter gently helping her mother in front of a bathroom mirror
+a daughter gently combing the hair of her elderly mother, side view, sunny room
 a gaze as a beam of light choosing between a sun up and a moon down
-a transparent letter board held between two people looking at each other's eyes
+a transparent board standing on a table between two chairs, soft light
 a family listening to an old radio song beside a bed, a tiny green shoot appearing on the pillow
 a wife holding her husband's hand and telling him a story, city lights outside
 a man of forty nine lying in bed with bright alert eyes, a colorful board in front of him
@@ -109,13 +109,13 @@ an old brass diving helmet on a hospital bedside table with one yellow butterfly
 an eye tracking screen speaking with a small sound wave, a boy in a wheelchair laughing
 a quiet laboratory where a cap with little lights moves a cursor shaped like a star
 an old lighthouse foundation with pumps working under the waves, steady rhythm
-a stone statue with a living garden and birds inside its chest, someone whispering to it
+a stone statue covered with flowers and green leaves in a garden, two small birds on its shoulder
 ## neuro-callosos
 a dinner table with fast conversation as flying swallows, a woman in a blue dress still following the first one
 a hidden iceberg in the shape of a brain, a friendly sailor pointing below the waterline
 a highway network seen from above with orange cones, cars of light moving slowly
 a juggler with too many balls in a noisy fair, sounds as colored smoke
-a hand turning a big clock slightly slower, a smile, a letter on the table
+a big round golden clock on a wall above an envelope on a table
 a tidy desk with a large hourglass and a cup of coffee by a window
 a phone battery icon as a glass heart draining suddenly at noon
 a notebook where each activity is a small battery drawn with different levels
@@ -143,9 +143,9 @@ a family cloud of reproach dissolving as they look at an x-ray of a small broken
 a wall with a daily schedule made of drawings, a bell and a leash with a happy dog
 one pair of white sneakers and a dog leash waiting on a doormat beside a sunny open door
 a large mountain cut into small stairs, each with a sticker star
-a pottery workshop with people of all ages, hands in clay, one chair pulled out for a newcomer
+a pottery workshop with clay bowls on a long table and one empty chair pulled out
 wooden color blocks painted with mismatching colors, a puzzled girl with freckles
-a magnifying glass over a painting of a harbor with little boats, a pencil beside it
+a painting of a harbour with little boats on an easel, a pencil beside it
 two rainy windows, one with a sad blue figure, the other with an unlit lamp and no tears
 a doctor's desk with two different keys for two similar locks
 an empty sofa with a hollow in the cushion and a blanket, a clock on the wall, one dog lying on the rug
@@ -155,6 +155,6 @@ a paint tube labeled with a color but pouring a different one, an alarm lamp bli
 a train switch operator choosing between two crossing tracks with effort
 a five minute sand timer next to a broom, a little smile
 a wheel at the top of a gentle slope just after the first push, daisies around
-a conductor holding a red card and a green card in the middle of a crowd of tasks
+a red card and a green card on a conductor's stand, a baton between them
 friends pushing a stuck colorful van out of the mud, laughing
 a row of dominoes, a finger touching the first one, morning light

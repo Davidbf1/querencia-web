@@ -24,10 +24,10 @@ a lone violin glowing on a chair among a huge orchestra of glowing instruments l
 a nineteenth century Paris hospital ward, a doctor in a frock coat listening with attention to a seated patient in a white shirt
 a man in a sweater holding a big golden key in front of a closed door
 a luminous bridge between two glowing islands with little lights travelling across it
-a woman in a yellow raincoat reaching for a floating glowing word cloud just out of reach above her
+a yellow raincoat on a hook and a small glowing cloud above it
 @z
 a quiet Paris museum of anatomy at night, wooden cabinets, one glass jar softly lit by a lamp
-an elderly woman in a blue cardigan smiling as a forgotten word pops up like a light bulb while she waters plants
+an elderly woman in a blue cardigan watering plants and smiling, sunny balcony
 a deep night view of a sleeping village with one glowing window, stars above shaped like a brain
 ## zona-parietal
 @z
@@ -47,9 +47,9 @@ a hidden treasure chamber inside a glowing cave, a small seahorse and an almond 
 a circle of four storytellers of different ages around a campfire passing a glowing thread
 an old man in a hat stopping in the street as music from a cafe turns into a floating memory of a young couple dancing
 @z
-a train station crowd where every face is a smooth blank mask, a girl recognizing her father by his red scarf and wave
+a girl running to hug her father with a red scarf in a train station, side view
 a woman taking off big headphones on a quiet lakeshore, an audiologist's small hearing aid shining in her palm
-a choir of people in colorful clothes singing together under a glowing dome
+a row of empty choir chairs under a glowing golden dome
 ## zona-wernicke
 @z
 a young man with a beard and round glasses studying by an oil lamp in an old library
@@ -59,12 +59,12 @@ a teapot whose shadow on the wall is an elephant, playful warm light
 @z
 a wall map of glowing telegraph stations connected by many wires, a young doctor in a frock coat pointing at the lines
 a person in a wool hat reading a novel in an armchair, the story characters rising from the pages as tiny lights
-hands of two people talking with gestures and small drawings on a notebook, kitchen table, soft light
+two cups and a notebook with small drawings on a kitchen table, soft light
 ## zona-occipital
 @z
 a cinema projection room at the back of a theatre, light beam traveling to the screen, seen from behind
 a big workshop with colored paints on the left, spinning tops in the middle and wooden shapes on the right
-an owl eye reflecting a glowing tunnel that leads into a hall of mirrors
+one owl face in close view with two big golden eyes, night forest
 a distant silhouette of a man walking on a foggy pier, a dog recognizing him by his walk
 @z
 a blindfolded woman in a grey coat pointing exactly at a small floating light in a dark room
@@ -75,9 +75,9 @@ a kaleidoscope of glowing butterflies opening from an eye
 a small round bakery at the back of a giant building, crowded with thousands of tiny glowing workers
 a little girl with helmet riding her first bicycle, her father letting go, dotted light curve showing balance
 an underground railway hub with three glowing lines going up and down
-a man in a suit walking down a spiral staircase while reading a letter, feet perfectly placed
-a watchmaker comparing two golden pendulums with a magnifying glass, tiny corrections of light
-a woman in sportswear juggling two oranges in a sunny kitchen, one falling, laughing
+a spiral staircase of white marble seen from the side, soft light
+two golden pendulums side by side on a watchmaker's table
+a woman in sportswear holding two oranges in a sunny kitchen, laughing
 a bicycle balanced alone on a quiet town square at dusk, long soft shadows
 ## zona-tronco
 @z
@@ -104,12 +104,12 @@ a small captain on the bridge of a ship giving signals to a glowing harbor
 three neighbours talking through lit windows of a crooked tall house at night
 a farmer in a straw hat under strong sun, sweat drops shining like jewels, a glass of water
 a 1960s underground bunker living room without windows, a young volunteer in a sweater playing cards alone, no clocks
-a woman opening the front door to a cloudy bright morning, light flowing into her chest as a sundial
+an open front door with a bright morning garden and a stone sundial
 a thermostat, a water jug, a loaf of bread and a moon balanced on a delicate scale
 ## zona-amigdala
 @z
-a smoke alarm shaped like a glowing red almond ringing over a sleeping house before the people wake
-an oversensitive alarm with one falling leaf setting it off, a calm firefighter lowering the volume knob
+a round red alarm light glowing on the ceiling of a quiet bedroom at night
+one yellow leaf beside a small red alarm bell on a table
 a guard dog in a courtyard, a gentle keeper in a hat holding its leash with kindness
 a coiled rope on a forest trail casting a long shadow that looks like a snake, low sun
 a woman in a denim jacket walking curious and smiling through a haunted house corridor with paper ghosts
@@ -138,7 +138,7 @@ a compass glowing under the skin of a snowy landscape
 ## zona-insula
 @z
 an explorer with a headlamp inside a warm cave whose walls beat softly like a heart
-a stomach shaped knot of rope being untied gently by two hands, soft light
+a thick knot of rope half untied on a dark table, soft light
 a listening radio station in a small island receiving signals from the sea depths
 a heart shaped lantern glowing softly on a wooden table inside a cosy wooden house
 a person with eyes closed in a quiet lab, wearing a shirt, counting glowing pulses as floating pearls
@@ -168,7 +168,7 @@ a sunflower turning toward the light at dawn
 a huge bridge made of millions of glowing fibers joining two cliffs
 two halves of a stage, on both sides musicians and mathematicians mixed together working on the same score
 a zipper of light joining two halves of a landscape
-a girl reading aloud from a floating letter seen in one eye, sound coming from the other side
+a girl reading a big open book on a carpet, sunny window
 a wooden drawbridge open in the middle of a canal, two halves of the same town looking at each other at dawn
 a gold medal on velvet beside an old notebook with drawings of two hemispheres
 a woman knitting a colorful scarf by the window, each hand trailing a different color of light
@@ -176,7 +176,7 @@ two rowers in one boat rowing in perfect rhythm at sunrise
 ## zona-hipofisis
 @z
 a tiny pea shaped orchestra conductor on a hanging balcony directing a hall of glowing glands like lanterns
-a row of dominoes of light falling from a mountain top to a valley, storm clouds
+a line of small lights going down from a mountain top to a village at dusk
 a wide red river at sunset carrying little glass bottles with tiny lights inside
 a girl next to her own pencil height marks on a door frame, moon phases above
 an ancient physician in a robe looking at a scroll with a wrong drawing, a tiny glowing pearl unnoticed on the table
@@ -196,7 +196,7 @@ night blooming flowers opening under the moon
 a small mine of dark crystals that glow gold when touched, tiny miners in overalls
 an old man's trembling hand held gently by a younger hand, a slow clock behind
 a fountain of golden sparks feeding two water wheels
-a young woman in overalls jumping up from the sofa with an idea, a spark over her head
+a young woman in overalls standing up from a sofa with a big smile, warm light
 a dark velvet seam of rock with a scientist in a 1950s lab coat holding a glowing golden vial
 a golden medal and an open window with morning light over Stockholm water
 a hand pushing a big snowball just past the top of the hill, it begins to roll by itself

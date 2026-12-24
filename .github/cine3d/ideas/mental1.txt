@@ -6,13 +6,13 @@ a big friendly guard dog sitting alert in front of a small house at dusk
 a ladder with ten steps, each with a small thermometer, the first beside an open door
 a paper elevator climbing one floor hanging from two balloons
 a small sailor sitting calm in a tiny cabin while a wave outside goes down
-a librarian stamping the word book of a new memory in golden light, no letters
+an old library desk with one big closed golden book under a lamp
 a woman with a braid running in place inside a sunny gym, her heart as a red balloon
 the red balloon tied softly to her wrist, floating calm
 a dandelion losing its seeds with a very slow breath
 ten small feathers floating one after another over a pond
-a detective with a magnifying glass studying a glass box full of blue air
-an alarm bell with a rescue climber and a rope coming down
+a clear glass box full of blue light on a table
+a red alarm bell on a wall beside a coiled orange rope
 a narrow old iron elevator in a foreign hotel with red carpet
 an old path covered with leaves appearing under a new road after the rain
 a father letting go of the bicycle seat of his grown daughter
@@ -23,35 +23,35 @@ a white tunnel shaped machine with an open end full of sky and a friendly nurse
 a girl with a green dress holding a big glass with both hands at a party, the water making rings
 a bright yellow t-shirt with a big smiling duck drawn on it hanging in front of rows of classroom desks
 four students, only one looking at the duck, the others looking at the window
-a speaker with a transparent chest who believes that everyone sees his butterflies
-the audience seeing just a calm person with a nice tie
+a glass jar with colourful butterflies inside on a speaker's desk
+a wooden speaker's stand on a stage with a glass of water and a warm spotlight
 the glass left on the table, hands flying like birds in conversation
 a long dinner table with laughter, small tremor as ripples nobody sees
 a small theatre with a camera on a tripod and a red curtain
-two portraits of the same person side by side, one distorted as in a funhouse mirror and one natural
+two empty picture frames side by side on a wall, one bent and one straight
 a bakery where a customer asks for a pair of shoes, everyone smiling
 a coin purse spilling its coins and turning into flowers
-three small lanterns around another person's face, a scarf, an earring and a word bubble
+three small lanterns, a blue scarf and a pair of earrings on a table
 a flashlight turned from one's own face to a friend across the table
 a movie projector being gently switched off at the end of the night
 the morning after, yesterday's monster is a sock on a chair
 an old telephone on a small hill with stairs of three steps
 a wall of confidence built with small bricks each with a photo
 a door of a clinic painted as a stage door, soft light
-a crowd in a square, each person carrying their own mirror
+a round square with many open umbrellas of different colours seen from above
 ## larga-sm-ansiedad-situaciones
 smoke entering quietly under a kitchen door shaped as many small envelopes
 a wardrobe with many coats, a hand picking only one
 an alarm clock with legs running with a list longer than the bed
 one single slipper on the floor lit by the first sunlight
 an email envelope casting the shadow of a guillotine, tiny desk
-the same envelope with three different shadows, a cake, a cup, a calendar
+a closed white envelope on a table beside a cup and a slice of cake
 a house key with a camera eye clicking a picture
 a door being locked again and again by ten equal hands
 a small message growing as big as a hippopotamus on a sofa
 a big grey balloon shaped like a hippopotamus slowly deflating on a living room rug
 a man whose shoulders are touching his ears as in a too small coat
-a big rope with many knots being untied knot by knot by patient hands
+a thick rope with three knots, the first one already loose, on a table
 a small room with a clock where all the worries sit in chairs waiting for their turn
 the worry room nearly empty, one of them given a stamp and another a balloon
 a man at two in the morning reading in an armchair in the light of a tiny lamp, bed glowing behind
@@ -82,17 +82,17 @@ a family and a therapist playing with a puppet named worry monster
 a small dark cloud drifting away in a wide clear blue sky over a green hill
 the front door closed behind him and the street full of morning
 ## larga-sm-paranoia
-a crowded bus where two people laughing cast a long shadow over a man with a grey hood
+an empty city bus at dusk with one grey hood jacket on a seat
 a slow path with benches between tall quiet pines
 a savanna at night with a bush shaped as a lion, an ancestor with fire
 the same bush by day, only a bush with birds
-a wall calendar with small moons, a messy unmade bed and a thin cloud of smoke at a window
+a messy unmade bed at night with a small moon in the window
 the cameras closing and turning into flowers after rest
 a notebook with four columns drawn as four doors
 a smartphone on a cafe table with a funny cat picture on its screen, two cups of coffee, daylight
 a gardener reducing the wood given to a fire
 the smoke from the campfire shrinking, silhouettes becoming neighbors
-two people having coffee on a terrace without sunglasses or hood
+two cups of coffee on a sunny terrace table, sunglasses folded beside them
 a door opened to the street where only the postman passes with a whistle
 a bed as a repair shop with small mechanics over the pillows
 curtains, a cup turned upside down and a regular sun on rails
@@ -107,7 +107,7 @@ a bed in a dark room and a clown in a car in the rain, under the same moon
 one brown bear sleeping curled up in a cave entrance among orange autumn leaves, first snow falling
 a bright lamp like a small sun on a breakfast table, snow outside
 a man of forty with grey skin in a grey street who believes that grey is his color
-the first yellow reflection in the grey man's hands
+one yellow flower in a grey stone vase, first ray of sun
 a young mother with a bathrobe crying in a laundry room among tiny clothes
 a midwife holding both the mother and the crib as two boats
 the young mother and the baby under a blanket, a window with cherry blossom
@@ -129,7 +129,7 @@ a single slice of toast as big as a sun on a small plate
 a list with three tiny drawings each with a green sprout
 a walk around the block where the shadow is lighter at each corner
 the city block drawn as a pill of light in a hand
-a sneaker leaving footprints that turn grass green
+a pair of trainers on a path where the grass is turning green
 an office table with two trays and a chatting friend, steam of soup
 two marks on a door frame, the second a little higher
 a mountain of groceries divided into small paper bags in line
@@ -147,7 +147,7 @@ a quiet bridge made of small planks being laid one a day
 a crowded fair seen through dark glasses that someone cleans
 the glasses clean and faces now looking back with warmth
 a phone on a table with a paper smile peeling off its screen, warm light behind the paper
-two cups of coffee meeting on Thursday, two people arriving under the rain
+two cups of coffee on a cafe table by a rainy window, two umbrellas leaning
 a train seat with an invisible wall between strangers
 the wall becoming a card table between the two strangers
 a small climbing wall in the gym with always the same faces, winter to summer
@@ -163,8 +163,8 @@ a porch light on in the middle of the night, a voice as a blanket
 hunger drawn as an empty chair and thirst as an empty glass on the same table
 ## larga-sm-duelo
 an old coat hanging alone in a wardrobe with light coming through its buttons
-a calendar with rain, snow, sun and a white candle
-a woman with a black turtleneck walking through an office with autopilot wings, snow falling indoors
+a white candle on a windowsill, one half of the garden with snow and the other in bloom
+a grey office desk with a black coat on the chair, snow falling outside the window
 snow covering a broken roof softly before the repair
 friends' cars leaving a house while the big wave arrives late
 a neighbor coming back in the third month with a warm casserole
@@ -190,10 +190,10 @@ a closed factory gate at the back and a small workbench in front
 a woman under an avalanche of open browser windows like paper
 a nurse with an apron handing her a small lamp and a short list
 two women on a bench on the same mountain, one coming down and one starting
-a grandmother in the middle of a rope pulled by two women
-the rope laid on the ground as a table cloth, tea served when nobody is tired
+a long rope lying in a curve on green grass between two trees
+a picnic cloth on the grass with a teapot and three cups, a coiled rope beside it
 three circles drawn in chalk in a yard with a woman standing in the center
-a compass needle returning to the center of the circles in a gale
+a brass compass on a wet rock, a stormy sea behind
 a ceramic bowl of cold water with ice cubes on a wooden table, a folded blue towel beside it
 a muddy glass of water that becomes clear when left still
 a warrior tending her own wound as she would do with a friend
@@ -205,14 +205,14 @@ a hand taking out a phone from the toolbox at night, line lit
 a workshop at sunset with crooked and beautiful repairs
 ## larga-sm-despersonalizacion
 a woman looking at her own hands behind a frosted glass, city as a stage set
-a soft rope of colored knots coming through the glass
-a mind as a snow globe shaken, a person outside holding it with calm
+a soft rope with coloured knots lying on a windowsill, misty garden outside
+a snow globe with a tiny house inside on a wooden table, soft light
 a brass compass on a mossy rock with soft morning fog behind it
 a foggy valley clearing slowly with the sun, bridges appearing
 a man who stops wrestling with a cloud and sits next to it
 an orange, a cat, a lamp, a bell and a plant shining with intense color
 the smell of coffee and a mint leaf as two ribbons
-an empty chair in a room of tall mirrors, blue soft light
+an empty chair in the middle of a blue room, soft light
 the woman in a pottery class with mud up to her elbows while the glass has a crack
 a bedroom reflected in rippling water at night, unmade bed and a clock, bluish strange light
 a bed with a clear moon and the smoke leaving through the window
@@ -227,13 +227,13 @@ a woman with a camel coat on a sidewalk, half of her world is a night road with 
 a frozen clock on a dashboard with a hand reaching for it
 a cinema projector stuck on one frame and a therapist opening its cover
 a smoke alarm connected by a wire to a horn in the street
-the film projected slowly while two people hold hands in the front row
+two empty cinema seats side by side in front of a softly lit white screen
 the film getting a last scene and being placed in a box on a shelf
 a heavy backpack full of stones with the shape of if, a judge being asked
 the stones taken out one by one by two hands on a table
 an empty parking lot at dawn with a parked blue car
 a woman driving a blue car along a sunny coast road, window open, calm face
-feet on the ground with roots, a calendar and an open window
+green roots of a tree spreading on the ground beside an open window
 a photograph held at arm's length with today's garden behind
 a nightmare corridor being repainted by the dreamer with a brush
 the corridor now ending in a beach, sleeping face relaxed
@@ -244,7 +244,7 @@ a lit phone booth on the night road, its door open
 ## larga-sm-epilepsia
 a schoolgirl with short hair and a yellow pencil frozen in the air, a paused classroom
 a bridge from a school desk to a university campus
-an ancient Greek doctor pushing away masks of gods from a sleeping patient
+an ancient greek temple with an olive tree and a clay cup on the steps
 a chain made of old whispers breaking in a modern street
 a girl blowing on a windmill in front of a machine that draws green mountains
 a missing piece of film found in a drawer, relief like sun
@@ -254,28 +254,28 @@ a strange smell of burnt oranges rising as a violet ribbon with a repeated door
 a sailor reading the sky and sitting down before the wind
 a dance club with strobe light and a small group stepping aside
 a girl with polarized glasses playing in a well lit room
-a circle of people opening space, a coat under a head, a watch
+a folded coat on the floor and a wristwatch beside it, soft light
 a man in a sweater resting on his side on a sofa with a folded jacket under his head, a friend beside him
 a boat returning to the port after the storm with torn sails
 a cup of water and a hand, question marks waiting outside
 a young woman with short hair laughing on campus stairs with friends, a card in the pocket
 one thread of a different color in a rich tapestry
-a map with a doctor's lamp and many people walking
+a doctor's lamp lighting a big unrolled map on a table
 a first aid class in a village square with smiling elders
 ## larga-sm-tca
 a small green path that little by little becomes a corridor of thorns
 an open gate in the thorns, a bench to stop
 a control panel of a ship held very tight in the middle of a storm
 a big storm in a family, school and city, a girl holding a single small steering wheel
-different people of all ages with the same invisible raincoat
+six transparent raincoats of different sizes hanging on a rack
 a beautiful fruit basket covered with a dark veil
 a small grey parrot dictating orders from a shoulder
 one colorful parrot standing on a wooden perch, full side view, plain sunny room
 a week of set tables with a warm clock and flowers
 a fire that finally gets wood and the house warms, a family eating together
-a mirror maze in a fairground
+a green garden maze at dusk with a warm light at the exit
 a painter describing a landscape of hills with calm and no judgement
-a hand sweeping false glossy masks out of a phone
+a phone lying face down on a table beside a bowl of ripe peaches
 the phone now with friends, dogs and mountains
 two friends on a swing at dusk far away from any table
 a door left ajar with a night light after a shout
@@ -297,7 +297,7 @@ a big stack of papers beside a neat row of tiny colored wooden cubes on a desk, 
 a very heavy cart pushed only one centimeter and then rolling alone
 an hourglass on a desk with a rocket launching in short trips
 a round visual timer clock with a red slice getting smaller on a tidy desk
-two people working in silence at the same table like two candles
+two candles lit side by side on a big wooden table with open books
 a kite kept in the sky thanks to a friend holding the reel's end
 a man cycling to work leaving behind a cloud of bees
 the bees resting in a hive, clear mind like a lake

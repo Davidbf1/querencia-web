@@ -1,38 +1,38 @@
 ## neuro-prefrontal
 a woman in a mustard cardigan at a kitchen table, ten paper planes of tasks circling her head like a storm
-a workshop wall with a compass, a map, a notebook and a small red stop sign hanging neatly, warm lamp
+a workshop wall with a compass, a hammer and a small red flag hanging in order, warm lamp
 four glowing doors in a row on a mountain path, a young man in a green jacket choosing the first one
 eggs, potatoes and an onion lined up in order on a wooden counter, a glowing thread connecting each step
-a grandfather in an apron looking at a recipe card with a magnifying glass before cracking an egg
+a grandfather in an apron cracking an egg into a bowl, sunny kitchen
 a robot pilot asleep at the wheel of a small airplane, a girl gently tapping its shoulder
 a red kite string pulled softly to a halt in the sky, a small bell ringing beside a clock
 a hiker resting on a stone beside a wooden gate, the path ahead becoming clear and bright
 an orchestra stand with a glowing music score placed in front of empty chairs
 a refrigerator door covered with colorful notes, a single big agenda and a pill box on the counter, sunny morning
 a wooden walking stick turning into a small bridge over a stream, a woman in a purple coat crossing it
-a man in a grey tracksuit sitting on the edge of a bed, an unlit engine drawn in light on his chest
+an old motorbike engine resting on a workbench, one soft light above
 an alarm clock and a pair of walking shoes on a sunbeam next to an open curtain
 a man in his late thirties in a blue shirt lost among ten half finished sandcastles on an office carpet
 a tidy quiet office with a glass door, a note with three stars, an hourglass and a plant
 two sisters on a sofa, one giving the other a single stepping stone made of light
-an umbrella opened over two people while an angry red cloud passes over them and leaves
-a telephone cord turning into a circle of people holding hands around a tired caregiver
+a big yellow umbrella open on a wet street while a dark red cloud goes away
+an old telephone with a long curly cord lying in a circle on a table
 an iron rod standing in a snowy railway field with an old hat resting on it, lantern light
 a horse drawn stagecoach traveling along the Chilean coast at sunrise, driver in a long coat seen from behind
 milestones along a coastal road, each with a small lamp lit, stagecoach tracks between them
-a hand writing on a blank sheet of paper with a glowing pencil, three little steps drawn under it
+a blank sheet of paper with a glowing pencil resting on it
 a man in a red sweater crossing out a drawn step with satisfaction, a tiny flag at the end of the page
 a toolbox open with a target, a map, a pause button and a bell inside, soft glow
-a single footprint, a small pause stone and a lit house at the end of a path at dawn
+a lit house at the end of a straight path at dawn, one flat stone in the middle
 ## neuro-motora
 a closed hand made of stone beginning to open like a flower, light between the fingers
 a physiotherapist in a teal uniform walking beside an elderly man on a bridge of light
-a pianist's hands repeating a scale, each note leaving a glowing thread that grows into a rope
+a thick rope made of golden threads lying over the keys of a piano
 a kitchen clock with ten small lights around it, a hand lifting a spoon at the table
 an old tool in a workshop waking up as a hand picks it up, dust turning to gold
 a woman with silver hair holding a cup with her weak hand while the other hand pours coffee
 a family at a table waiting patiently with a smile while grandfather buttons his own jacket
-a mirror standing on a table between two hands, the reflection glowing brighter than the hidden hand
+a woollen glove and its empty pair side by side on a table, soft light
 a puzzle of a hand being completed inside a brain of glass
 a man with closed eyes in an armchair, a glowing transparent copy of his arm reaching out
 a glass of cold water with drops shining, an imaginary hand of light around it
@@ -45,7 +45,7 @@ a friendly exoskeleton arm and an old lady in a yellow blouse playing with float
 a human therapist and a small robot assistant working side by side with a patient in a bright gym
 a bowl of fruit, a wooden spoon in a pot, an open recipe book, a hand choosing an orange
 a breakfast table seen as a small training field, toast, jar and cup placed like hurdles
-drops falling one after another carving a riverbed in a rock that becomes a hand shape
+a river that has carved a deep smooth channel in a rock, water drops shining
 a small seedling pushing up a pebble, some petals fallen beside it, morning dew
 ## neuro-broca
 a woman in a green dress with a glowing bird behind her lips that wants to fly out
@@ -53,8 +53,8 @@ two men on a park bench, one drawing a pair of scissors in the air with light
 a calm lake at evening, two friends in a rowing boat with time to talk
 a choir teacher and an elderly man singing together at a piano, warm light
 wooden toy blocks numbered as a train rolling smoothly along rails
-short stitches in a colorful embroidery, a needle resting, a small clock
-two people sitting face to face near a window, the television covered with a blanket
+a colourful embroidery in a wooden hoop, coloured threads beside it
+two armchairs facing each other by a window, a television covered with a blanket
 a wooden board with small drawings of a cup, a house and a sun, a hand pointing at the sun
 a waiter showing two plates, a pear and an apple, while a smiling customer chooses
 an hourglass between two cups of tea, a woman in a headscarf waiting kindly
@@ -78,7 +78,7 @@ two fingers walking on a table toward a small paper park, a man in a hat smiling
 a photo wall with family portraits, a beach and a plate of paella, soft lamp light
 a warm smiling old woman pointing to a big red heart painted on a wooden board
 a little boy in a raincoat pointing at a medicine shelf like a treasure hunt
-a heart shaped compass on a map without names, its needle glowing
+a heart shaped compass on an old map, golden light
 a father handing over a loaf of bread with a wink at a kitchen table
 an empty classroom at sunset with a chalkboard and a red pencil resting
 a vintage tape recorder playing sound waves that a man in glasses compares with his own drawing
@@ -91,7 +91,7 @@ a constellation of many stars linked by lines over a sleeping city
 a mother and son practicing with a real cup and a milk carton on a sunny balcony
 two dancers learning a slow step, counting on the floor marks
 an ambulance light far away in the night and a hand holding a phone, reassuring tone
-a tangled ball of colored wool on the floor and two people sitting beside it holding hands
+a big tangled ball of coloured wool on the floor beside a chair
 ## neuro-hipocampo
 an old woman in a lilac robe at an empty lunch table asking, plates already washed behind her
 one single red notebook on a hall table glowing among many faded loose notes
@@ -100,7 +100,7 @@ a talking alarm clock with a tiny speech bubble showing a white pill and a drawe
 a vintage pager lighting a path of stepping stones across a foggy field
 a hallway with hooks for keys, wallet and glasses each with its own little lamp, labeled cupboards with icons
 a whiteboard with a photo of a smiling visitor, a door about to open
-footprints in fresh snow going the wrong way and freezing into ice
+a snowy path at night that turns into ice, one lantern far away
 a teacher drawing a dotted line that a learner follows with a pencil, dots slowly fading
 a man in a scarf saying something to himself while placing one glowing marble in a jar
 a loaf of bread happily bathing in a tub of milk, playful
@@ -108,28 +108,28 @@ a woman of forty five in a striped sweater standing in her living room, clouds w
 the same living room, the clouds opening as she reads a phone diary, family around her
 a patient daughter answering while the same question returns as a small boomerang
 an empty colorful hammock with a soft blanket between two trees in a flowering garden, afternoon light
-a grand piano in a white room, hundreds of blank diary pages flying around it
+a grand piano in a white room with blank sheets of paper flying around it
 a conductor's hands and a red haired woman in a doorway, warm light crossing the room
 a cinema seat with a tear shaped lamp still glowing although the screen is empty
 an empty visitor's chair by a window, the warm glow of a hug still floating above it
 a small wooden house with a clock, a lamp and an open drawer, all softly shining
 a leather notebook with a tiny door, and a lit room inside its pages
 ## neuro-amigdala
-a drinking glass falling from a kitchen table, water drops frozen in the air, afternoon light
+a glass of water tipping over on a kitchen table, drops in the air, afternoon light
 a kettle beginning to steam, a hand noticing it before it whistles
 a weather map of a living room showing noise, hunger and tiredness as little clouds
 a traffic light in a quiet street at dusk with the yellow light glowing the most
 a man breathing slowly on a balcony at sunset, plants around him
-a theatre stage with a sun and a rain cloud hanging from ropes, both moving at the same time
-a woman counting blue objects in a room, small glowing numbers over a vase, a book and a cup
-a cup overflowing under too many taps, people, music and lights pouring in
+a small theatre stage with a cardboard sun and a cardboard rain cloud
+a blue vase, a blue book and a blue cup on a white shelf
+a cup overflowing with water under an open tap, sunny kitchen
 blue headphones resting on a folded wool blanket on a sunny library table
 a father with a calm face lowering the volume of a storm with a wooden knob, opening a garden door
 a detective board made with autumn leaves, clocks and coffee cups joined with string
 a construction worker in his forties in an orange vest sitting on steps, regret as a heavy backpack
 a closed bedroom door with warm light under it and an hourglass on the floor
 a woman seen from behind walking through a dark jungle unafraid, silhouettes of harmless creatures
-a hiker without fear too near a cliff edge and a glowing guard rail appearing
+a safe wooden handrail along a mountain path, wide valley beyond
 a small guardian dog made of light barking at a real danger, protecting a child
 a candle flame bending softly with a long breath, close up, dark blue background
 a slowing swing in an evening garden, long shadow, calm
@@ -150,8 +150,8 @@ a daughter helping her father put on the left sleeve first, bright bedroom
 a seventy two year old woman with pearl earrings frowning at a half eaten hospital tray
 a hand rotating a plate like a steering wheel, a red tape on the tray edge
 an old woman with pearl earrings reading a book on a park bench, smiling
-a clock drawn on paper with all its numbers crowded in the right half
-a half finished clock completing itself number by number with golden light
+an unfinished clock drawn with chalk on a dark board
+a round golden clock on a wall half in shadow and half in warm light
 the Milan cathedral square imagined as a cloud model, only one half of the buildings visible
 the same square seen from the other side, the missing buildings appearing in light
 a world globe with a dark left half slowly being lit by a small lantern

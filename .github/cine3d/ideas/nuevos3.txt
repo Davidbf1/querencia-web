@@ -1,7 +1,7 @@
 ## larga-cerebro-dislexia
 a girl with a red headband looking at an open book from which small silver fish are jumping
 a boy crossing a long wooden footbridge over a meadow, slowly, an adult waiting at the end
-the same cup placed left and right on a workshop shelf, like in a mirror
+two identical blue cups on a workshop shelf, one with the handle to the left and one to the right
 two identical twins of wood standing back to back, a child tilting the head between them
 a boy at the back of a classroom counting desks with worried eyes, a bathroom door drawn as an exit
 a boy lying on a rug reading aloud to an attentive golden dog, a mother listening behind the door
@@ -13,7 +13,7 @@ a chef hat, a rolled architect plan and a small shop bell together on one wooden
 a hedge maze with a boy who has decided to build a small ladder
 a woman in an estate agency office with a house model on her desk and her daughter's drawing on the wall
 a woman talking to her phone while neat paper planes fly out of it
-colored counting rods and stones on a floor with a number line, a girl jumping along it
+coloured wooden counting rods and round stones in a row on the floor
 a calculator resting on a picnic blanket next to coins and a sleeping cat
 a boy climbing a hill with a backpack twice as big as the others and a lantern in his hand
 a teacher giving one folded sheet with a bow to a child at the school gate in the evening
@@ -24,7 +24,7 @@ a tiny golden key missing from its hook in a wall full of keys
 a tired teacher looking at his bed as if it were a dark ocean, eight in the evening light
 a therapist and a man looking at a map of the week drawn as seven small hills
 a sleep diary with five moons colored in, a clock covered with a cloth
-a fear shaped clerk counting wrong with an abacus
+an old wooden abacus with coloured beads beside a bed at night
 a very narrow bed between two tall walls, a man sitting in the early morning kitchen waiting
 a bed growing slowly like a plant, a watering can with stars
 a man reading calmly in an armchair with a low lamp, the bed resting in the other room
@@ -32,7 +32,7 @@ a dog being gently taught that the sofa is not the garden, soft night light
 sun rays entering through the curtains of a child's bedroom, a wooden toy train on the floor
 a teacher in class with tired eyes and smiling students, his sister waving from the lunch table
 a woman awake holding a phone near her snoring husband, his breath drawn as a train that stops at a tunnel
-a man with a soft mask sleeping and a whole theatre of dreams opening above him
+a small theatre with red curtains opening over a bed, night sky inside the stage
 a hand turning a tuning peg on the horizon as the sun rises over a balcony
 ## larga-sm-psicosis
 a university hallway with a girl carrying books, a soft golden ribbon of voice floating beside her shoulder
@@ -41,7 +41,7 @@ a kind psychologist and a young woman on a bench, between them a trunk of memori
 a woman with a calm face in a room with many old radios, each one now with a small blanket
 an old widow at a window hearing footsteps of light in the hallway, two cups on the table
 a young man covering a window with tape, one thin line of sun still entering, his sister on the other side
-two people on both sides of a burning rug, one holding a glass of water instead of arguing
+a glass of water on a small table between two empty armchairs, calm light
 two siblings sitting on the floor back to back, one lamp between them
 a brother and a sister walking to a small clinic with a dog, umbrellas under soft rain
 a very quiet living room with a dimmed lamp, an open door and only two chairs
@@ -56,14 +56,14 @@ an abandoned hospital kitchen in Australia with sleepy guinea pigs in a basket a
 a doctor in rolled sleeves looking at his own glass of water with salt, morning light
 a man closing his suitcase to go back to work, a big wooden door opening by itself
 a woman in overalls painting a huge blue mural at three in the morning, paint flying like comets
-a bright comet racing over the rooftops of a sleeping city, a big tower clock behind
+a bright comet crossing the sky over a sleeping city, tall clock tower behind
 the same huge blue mural in winter light and a woman seen from behind in bed under heavy blankets
 a doctor's office with two sisters, one of them placing a small blue brush on the table
 a notebook where a mountain line rises and falls with small moons below
 three very small moons in a row lighting a red lantern
 two sisters shaking hands over a kitchen table with a bank card in an envelope
 a sunny woman wrapping her stormy twin shadow with a yellow raincoat
-a woman writing at a desk with a steady flame inside a glass lantern, books around
+a glass lantern with a steady flame on a writing desk, books around
 a hand turning softly the wick of an oil lamp, neither dark nor burning
 a brother lowering the blinds and offering a plate of soup to someone full of sparks
 two glasses of orange juice clinking over a cake, ordinary happy evening
@@ -73,7 +73,7 @@ a woman reading the tide marks on a harbour stone, calm sea and boats
 a girl in a dark corridor lighting a candle and looking back for others
 a woman with short white hair building a wooden staircase out of a deep well
 an auditorium where an elderly woman opens her jacket and a warm light comes out, a patient crying with relief
-two hands meeting through a mirror, one young and one old
+two woollen mittens, one small and one big, touching on a windowsill
 two flowers of opposite colors growing from the same stem, a small bridge between them
 a couple hugging in the rain, half the sky red and half blue
 a phone glowing like a coal on a dark table, a glass of cold water beside it
@@ -84,11 +84,11 @@ a surfboard standing in the sand next to an hourglass while a big wave rises far
 hands peeling an orange in one long spiral beside a kitchen timer
 a phone at night with an empty speech balloon turning into a storm over a sofa
 a cat picture and a small heart arriving by paper plane, a wall clock behind
-two people with a clear drawn line on the ground between them and a bouquet passing over it
+a line of white stones across a garden with a bouquet of flowers resting on it
 a lit phone box at eight in the evening with a person always arriving on time
-a chain of people climbing out of a valley each one lending a hand to the next, sunrise
+a green valley at sunrise with a stone path climbing gently out of it
 ## larga-sm-perinatal
-a mother in a rocking chair at night with a baby asleep on her chest, a small star lamp
+a mother in a rocking chair at night with a sleeping baby in her arms, a small star lamp
 a scientist entering a round white scanner tunnel with a big belly, twenty six little moons in the air
 a glass head where the roads become wider and golden like rivers after rain
 a woman leaving home alone and coming back with a double shadow
@@ -106,7 +106,7 @@ a man in a parked car in a garage with his hands on the wheel, small light on th
 two houses across a street at night, one window lit and a second one just lighting up
 a night operator with headphones and a kind smile, a cable of light reaching many bedrooms
 ## larga-cerebro-neurotecnologia
-a robotic arm of white porcelain reaching slowly for a bottle with a straw, a woman's thoughts as golden threads
+a white robotic arm beside a bottle with a straw on a table, soft golden light
 a woman smiling after a sip of coffee, a laboratory team in silence with hands on their hearts
 an enormous stadium at night seen from outside with only a few microphones hanging over it
 a clumsy friendly robot dancing with a woman in a wheelchair, stepping on her shoe
@@ -115,22 +115,22 @@ an old scientist looking at a wavy line of light that comes out of a sleeping he
 a baby with a small device behind the ear opening the eyes wide toward the mother
 a small golden piano on an empty concert stage with notes of light rising toward an orchestra of empty chairs
 a trembling hand becoming still over shirt buttons, a small golden remote control
-an elderly man buttoning his shirt in front of a mirror as if it were a medal
-an office worker with a shiny helmet from which colored thoughts leak into a file cabinet
+a clean blue shirt with golden buttons hanging on a bedroom door
+a shiny silver helmet on an office desk beside a grey file cabinet
 a dinner table where lawyers, doctors and neighbors draw a fence around a glass brain
 three golden keys hanging on a wooden wall, a hand choosing the first one
 a wooden drawer full of shiny flying toys
 an ancient storyteller by a fire in a cave, his breath becoming a deer in the listeners' heads
 a cup of coffee shining inside a thinking head like a little moon
 ## larga-cerebro-pantallas
-a white pigeon in a vintage laboratory in front of a round button, one grain falling
-a smartphone standing on a table as a tiny slot machine with a lever on its side, colorful blurred lights, no letters
+one white pigeon beside a round red button in an old laboratory, side view, two legs
+a toy slot machine beside a phone on a dark table, colourful blurred lights
 an alert meerkat inside a brain looking at a closed gift box on the horizon
 an endless corridor of doors opening one after another with nothing inside
 a hand looking at a phone full of tally marks made by little doors
 a mailbox where only one handwritten envelope with a heart remains, the rest thrown out as confetti
 a phone tucked in a bread basket in the kitchen at night, a round red alarm clock by the bed
-a woman caught falling into a tiny carpet workshop inside her phone, laughing
+a phone on a cushion with a tiny loom weaving a colourful carpet beside it
 a man waiting for a bus with empty hands, a small cloud starting to walk above his head
 a hidden garden inside a head that lights up when all the machines are off
 a woman pruning a wall of framed faces with garden scissors
@@ -151,18 +151,18 @@ a full wooden toolbox next to an empty shiny golden box on a school desk
 five colored cards on a desk in front of a friendly round robot with a whistle
 a robot trainer holding a punching bag for a girl with gloves made of paper
 a courtroom with a judge blowing on a stack of books that become smoke, a nervous lawyer
-a mirror congratulating itself in front of a man in a suit
+a shiny golden trophy beside a computer on an office desk
 a woman talking at night with a soft glowing cloud that always nods
 two friends on a park bench disagreeing with affection, a cloud waiting alone
-a man writing a postcard by hand with ink stains, a folded map unused in his pocket
+a blank postcard with ink stains beside a folded map and a fountain pen
 a small seed bag with a handwritten poem inside kept in a shirt pocket
 two hands exchanging a lantern for a book over a balance, a river of light between
 ## larga-cerebro-menopausia
-a meeting room in winter where one woman in a burgundy blouse has a warm sunrise rising from her chest
+a winter meeting room with a warm orange lamp on the table, snow outside
 a tiny firefighter the size of an almond opening all the windows of a house by mistake
 an old orca leading her family through deep green water
 silver salmon crossing a cold sea and a grandmother orca in front of the group
-a history teacher in front of an old map with one hole shaped like a word
+an old school map on a wall with one round hole of light
 three teachers laughing until they cry in a bar with a napkin in the middle
 a notebook with three columns drawn as a sun, a moon and a cloud, a glass of wine and a chili
 a doctor and a patient talking with a clear page of drawings between them
@@ -201,9 +201,9 @@ a bathroom door from which whistled notes come out, a wife smiling in the hallwa
 an empty comfortable chair and a woman in a brown jacket with her head low, a doctor sitting next to her
 a doctor offering a second and a third door to a patient with a hand on the shoulder
 a quiet room with a couch, headphones, a blindfold and two caring guides sitting
-a mushroom alone under a glass dome and next to it a table with people talking, plants and notebooks
+one mushroom under a glass dome on a table with plants and notebooks
 a sugar cube with a tiny cape on a silver tray, a brain smiling
-a microphone with gold paint and next to it two equal groups of people on a balance
+a golden microphone beside an old brass scale in balance
 a salesman selling smoke bottles from a colorful cart, a girl looking through the smoke
 a scientist speaking softly with a small lantern beside a shouting megaphone
 a sunday table with an empty chair being pulled out for someone who arrives
@@ -215,21 +215,21 @@ a trumpet from which colored shapes come out and enter an ear
 a small boy and his mother on a carpet with wooden blocks that shine in different colors
 a family portrait in which everyone sees a different rainbow over the same white page
 a man with one sleeve pinned looking at a clenched fist of mist next to him
-a wooden box with a mirror and an open hand reflected twice, golden light
+an open wooden box with golden light coming out, on a table
 a rubber glove and two soft paintbrushes on a table behind a cardboard screen, a surprised girl
 a clay vase changing shape on a turning potter's wheel in a sunny workshop
-a bearded man apologizing to his own reflection in a hallway
-a garden party where all the guests wear smooth white masks and different flowers
+two identical hats on the hooks of an old hallway
+a garden party table with five different bouquets of flowers, lights in the trees
 a shy woman at the edge of a square and a neighbour touching her own hat to be recognised
-two people crossing on a bridge, one surrounded by fog, the other turning back with a smile
+a small bridge with fog at one side and clear sun at the other
 an eye like a planet with one small hole being mended with thread of the same color
 a tailor inside an eye sewing quietly since dawn
 a dinner table where every head has a different planet floating above, an apple in the center
 a couple married for years looking at each other as two explorers for the first time
-a man carrying a wooden mirror box home under his arm at sunset
+a man carrying a small wooden box home under his arm at sunset, seen from behind
 one white dove flying away with both wings open over a sunny field, soft clouds
 ## larga-sm-ansiedad
-a small castle on a hill at night with a tired guard in armour pulling the rope of a bell, a cat on the wall
+a small stone castle on a hill at night with a golden bell in its tower
 villagers in nightcaps looking out of the castle windows, a cup of tea offered to the guard
 a woman in a kitchen saying hello to a tiny armoured guard sitting on her shoulder
 a gap of light between two heavy curtains, a person fitting in it comfortably
@@ -237,8 +237,8 @@ a map of a body made of glass with a stone, a cable and a swarm of bees in diffe
 one small hedgehog in the corner of a quiet room, a soft blanket and a bowl of water near it, gentle light
 a little girl in pajamas listening at the top of the stairs, long hallway, shadows
 the same kind of guard with his ear on the wall of a quiet sunny apartment, a hand on his back
-a long hanging bridge over a deep canyon moving in the wind, two people at the end
-a big drum beating inside a chest while different masks wait to be chosen
+a long bridge over a green valley in the wind, soft evening light
+a big round drum on a dark stage under a red light
 a girl backstage with a violin and a thunderbolt in her hands turning into a ribbon
 a microphone on an empty theater stage under a warm spotlight, golden dust floating in the light
 an unopened envelope on a table growing until it touches the ceiling
@@ -264,13 +264,13 @@ a hole opened in the wall with a window, a coffee table and a friend waving insi
 a list hanging as a heavy bag from a branch, a hand helping to hold it
 a red button on a night table that opens a warm door with someone inside
 seven small stepping stones across a week, a flag on the fifth
-a man lying in a hammock on a saturday with his small fear asleep at his feet
+a hammock between two trees with a small cat asleep under it
 a stone castle window lit at night with a folded blanket and a bowl of steaming soup on the sill
 a castle asleep under a huge starry sky, one little lamp still on
 ## larga-sm-depresion
 a man in a heavy soaked wool coat in the middle of a sunny street where nobody notices the puddle under him
 an arm trying to lift a toothbrush as big as a wardrobe
-a blind lifted a little with a line of morning sun falling on a heavy blanket
+a window blind lifted a little with a line of morning sun over a heavy blanket
 a single brick placed on the grass with great care
 a tall thin young lawyer of the nineteenth century seen from behind at a rainy window, friends sitting near
 a guest room with a soft bed, a bowl of soup and an open book on a chair
@@ -288,17 +288,17 @@ a northern café in winter where people have breakfast in front of a big round l
 a man in a dripping coat sitting on a bench under a pale sky with a coffee, his face to the light
 five little objects on a tray: headphones, a chair in the sun, a coffee, a cat and a shell
 a thermometer going from two to three, a small lamp next to it
-a bare almond tree in January with little workers counting snowflakes inside the trunk
+a bare almond tree in the snow with one pink bud
 the same valley with one branch about to bloom, melting snow
 three lines of light on a folded paper in the hand of a patient in a waiting room
 a paper boat with a red flag placed first in front of the others on a doctor's desk
 a drawer with many eyeglasses and an optician patiently trying one on a customer
 a lens being changed and a grey landscape turning into color
 a covered plate of hot lentils with a note on a doormat in front of a half open door, warm hallway
-two people sitting on a step at night, one asking softly with an open hand
+two people sitting on a front step at night, a small lantern between them
 a woman in a doorway with a small honest umbrella answering a neighbor
 a phone with two small lights and a friend already on the way on his bicycle
-a man writing a letter under a tree to someone with the same coat as him in the distance
+a blank sheet of paper and a pen on a wooden bench under a big tree
 an envelope kept behind a magnet with a dried flower
 two names drawn as houses and a telephone on a sheet of paper on the refrigerator, night light
 a hand pressing a warm round light in the dark, a voice like a blanket
@@ -310,13 +310,13 @@ a mouth's breath drawing a circle of fog on a window at dusk
 ten lanterns in a row turning on one by one along a garden wall
 a wooden chair in a meadow with someone sitting calmly, the last lantern lit
 a goat legged forest god waking up from his nap and shouting, sheep running in all directions
-an ancient Greek vase with people running around it in a circle
+an ancient greek vase with a pattern of waves on a stone table
 an old film museum hall with friendly movie monster statues behind glass and soft lights
-a small bellows and a red bell inside a glass chest, researchers surprised with their notebooks
+a small leather bellows and a red bell on a laboratory table
 a very sensitive smoke detector with big ears over a steaming shower
 a technician turning gently the screw of a small alarm, a cloud of steam next to it
 a tall straight tree with a line of silver light rising inside its trunk
-a person with strong crossed legs like tied roots in a blood donation chair, looking away
+a reclining chair in a bright clinic with a juice and a biscuit beside it
 a spinning office chair with a laughing therapist holding a stopwatch, a person dizzy and safe
 a furry monster yawning with boredom on a sofa next to a drinking straw
 a long bridge and a small car stopped before it, the city shrinking to four streets inside a snow globe
@@ -324,11 +324,11 @@ two cousins eating churros at a fair stall at the end of a bridge, sugar and eve
 a neighborhood map on a table with green, orange and red pieces like a board game
 one orange tile being painted next to a green one by a careful hand
 a wallet from which a small card shines like a lamp
-a hand writing with a blue pen while a storm shouts outside the window
+a blue pen resting on a blank notebook, a storm outside the window
 a man floating on his back over a big green wave, sky above
 three figures at the beach, one standing against the wave, one running, one floating
 a woman kneeling at the height of a man sitting in a subway station, a circle of calm around them
-two people whose breaths are drawn as the same slow ribbon, an emergency phone in the wall
+two long blue ribbons floating at the same height in a calm room
 an apartment after moving day with boxes and a tired person on the floor, a mosquito whispering
 a man walking out with an apple in his hand to do one small errand, sun on the street
 a flock of white sheep grazing calmly in a sunny clearing under an old olive tree
