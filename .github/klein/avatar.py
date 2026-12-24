@@ -19,13 +19,13 @@ P = {
  'yara': ('a young Indigenous Latin American woman with brown skin, very long straight black hair and dark eyes', 'a jade-green hoodie, sand trousers and green sneakers'),
  'carmen': ('a woman in her sixties with fair skin with soft wrinkles, a silver-grey bob haircut, square glasses and grey-blue eyes', 'a dusty-rose shirt, navy trousers and burgundy sneakers'),
  'sana': ('a young woman with dark brown skin, long curly dark-brown hair, round glasses and dark eyes', 'a raspberry-pink high-neck jumper, mustard trousers and white sneakers'),
- 'leo': ('a man in his thirties with fair skin, a brown quiff, a short brown beard and brown eyes', 'a royal-blue shirt, beige trousers and brown sneakers'),
+ 'leo': ('a man in his thirties with fair skin, a brown quiff, a short brown beard and brown eyes', 'a royal-blue shirt with long sleeves buttoned at the wrists, beige trousers and brown sneakers'),
  'hugo': ('the man of the reference picture, a young man with very fair skin and short blond hair', 'a green long-sleeved T-shirt, navy trousers and white sneakers'),
  'omar': ('a man in his thirties with brown skin, short curly black hair, a black beard and dark eyes', 'an amber hoodie, dark-green trousers and white sneakers'),
  'kofi': ('the man of the reference picture, a Black man with a shaved head and a trimmed beard', 'a coral high-neck jumper, dark-blue trousers and white sneakers'),
  'marc': ('a young man with fair skin, spiky blue hair and blue eyes', 'a raspberry-pink high-neck jumper, black trousers and white sneakers'),
  'iker': ('a young man with olive light-brown skin of a natural rosy tone, short dark-brown hair, round glasses and brown eyes', 'a violet long-sleeved T-shirt, sand trousers and white sneakers'),
- 'dani': ('a young man with cinnamon skin, dark-brown curls, square glasses, a thin moustache and dark eyes', 'a mint-green shirt, brown trousers and white sneakers'),
+ 'dani': ('a young man with cinnamon skin, dark-brown curls, square glasses, a thin moustache and dark eyes', 'a mint-green shirt with long sleeves buttoned at the wrists, brown trousers and white sneakers'),
  'pablo': ('a man in his sixties with light-brown skin, a bald head, a grey beard, square glasses and brown eyes', 'a slate-blue jacket over a white T-shirt, grey trousers and navy sneakers'),
  'teo': ('a man in his twenties with light-brown skin, a black quiff, a small goatee and dark eyes', 'an amber jacket over a white T-shirt, blue jeans and white sneakers'),
  'rio': ('a young androgynous person with olive light-brown skin of a natural rosy tone, spiky pink hair, thick-framed glasses and dark eyes', 'a turquoise hoodie, lilac trousers and white sneakers'),
@@ -51,12 +51,12 @@ R = {
  'robot-gato': 'a small friendly rounded robot with a light-grey shell, two pointed cat ears with blue inside, a dark-blue glass face screen and two glowing tall oval cyan eyes',
 }
 FONDO = ' Plain seamless pale lavender studio background, soft even light, small soft shadow under the feet, nothing else in the picture. 3D animated feature film character, appealing stylised proportions with a slightly large head and big expressive eyes, highly detailed, everything in sharp focus, no lettering.'
-MANOS = ' Exactly two arms, two hands with five natural fingers each, two legs and two shoes.'
+MANOS = ' Exactly two arms, two hands with five natural fingers each, two legs and two shoes. The skin of the forearm continues smoothly into the hand through a natural wrist, like a living person, never like a jointed doll.'
 IGUAL = 'Same character, same face, same hair, same clothes, same shoes, same plain background, same camera, the whole body visible from head to shoes. Now '
 G = {
  'saluda': 'the character waves hello: one arm raised with the open palm facing the camera at the height of the head, the other arm relaxed at the side, a wide warm smile.',
  'alegre': 'the character celebrates with joy: both arms raised high above the head with closed fists, a big happy open smile, both feet on the ground.',
- 'emocion': 'the character is deeply moved: both hands resting one over the other on the chest, over the heart, tender eyebrows, bright shining eyes and a soft smile.',
+ 'emocion': 'the character is happily moved by something beautiful: both hands resting one over the other on the chest, over the heart, a big warm happy smile, relaxed raised eyebrows and bright shining happy eyes looking at the camera, touched and grateful, not sad and not worried.',
  'calma': 'the character breathes calmly: eyes gently closed, a peaceful face, both palms resting on the belly.',
  'anima': 'the character encourages us: one arm forward showing a thumbs up, the other hand resting on the hip, a confident smile.',
  'piensa': 'the character is thinking: one hand touching the chin, the other arm crossed under it, the eyes looking up to one side, a curious face.',
@@ -65,7 +65,7 @@ G = {
 }
 GR = {
  'saluda': 'the robot waves hello with one arm raised and the hand open, the other arm at its side, the glowing eyes curved upwards like a smile.',
- 'alegre': 'the robot celebrates with both arms raised high, the glowing eyes shaped like two happy arches.',
+ 'alegre': 'the robot celebrates with both arms raised high, the two open hands showing their five short rounded fingers, the glowing eyes shaped like two happy arches.',
  'emocion': 'the robot is moved: both hands together on its chest, the glowing eyes soft and round with a small glowing heart on the chest.',
  'calma': 'the robot rests calmly: the glowing eyes closed as two gentle curved lines, both hands on its belly.',
  'anima': 'the robot gives a thumbs up with one arm forward, the other hand on its hip, the glowing eyes curved upwards like a smile.',
@@ -81,6 +81,6 @@ for k, (i, (q, r)) in enumerate(P.items()):
 for k, (i, q) in enumerate(R.items()):
     J.append(dict(n=f'{i}_base', texto=f'Full body picture of {q}. It has two short arms with simple rounded five-finger hands and two short legs. Standing upright, facing the camera, the whole body visible with some space around, arms relaxed at the sides.' + FONDO, sem=300 + k, **W))
 for g in G:
-    for k, i in enumerate(P): J.append(dict(n=f'{i}_{g}', texto=IGUAL + G[g] + MANOS + FONDO, ref=[f'avatar/{i}_base.webp'], lado=768, sem=500 + k, **W))
+    for k, i in enumerate(P): J.append(dict(n=f'{i}_{g}', texto=IGUAL + G[g] + (' The character keeps the same glasses on.' if 'glasses' in P[i][0] else '') + MANOS + FONDO, ref=[f'avatar/{i}_base.webp'], lado=768, sem=500 + k, **W))
     for k, i in enumerate(R): J.append(dict(n=f'{i}_{g}', texto=IGUAL.replace('shoes', 'feet').replace('same hair, same clothes, ', '') + GR[g] + ' Exactly two arms and two legs.' + FONDO, ref=[f'avatar/{i}_base.webp'], lado=768, sem=700 + k, **W))
 json.dump(J, open(f'{D}/listas/avatar.json', 'w'), ensure_ascii=False, indent=0); print(len(J), 'trabajos,', sum('_base' in j['n'] for j in J), 'bases')
