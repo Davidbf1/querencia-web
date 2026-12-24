@@ -10,7 +10,7 @@ ocean waves rolling gently on a shore under a peach sky, a large seashell on the
 ## portada-frecuencias
 flowing aurora ribbons of light over a quiet night landscape, lavender and teal waves in the sky
 ## portada-conocerme
-an ornate round mirror among flowers reflecting a bright sky
+one large open sunflower among wildflowers in a sunlit meadow, seen up close, soft morning light
 ## portada-animo
 soft sun breaking through colourful clouds after the rain, faint rainbow over meadows
 ## portada-diario
@@ -28,7 +28,7 @@ dreamlike sky with layered clouds, floating petals and soft light rays, surreal 
 ## portada-aprende
 a stack of old books with a reading lamp and flowers by a sunlit window
 ## portada-frases
-sunrise over a field of wildflowers with small birds flying
+sunrise over a wide field of wildflowers, long soft sun rays, one tree on the horizon
 ## portada-ajustes
 a cozy workshop table with small brass gears, a screwdriver and a warm lamp
 ## portada-apoyo
@@ -38,9 +38,9 @@ a lit window of a small cosy cottage at dusk among trees, welcoming light
 ## portada-cerebro
 a large tree whose rounded crown resembles a glowing human brain, colourful leaves in pink, violet, blue and green, sunset hills
 ## portada-corazon
-a heart shape made of wildflowers and leaves on a wooden table
+a heart-shaped wreath of wildflowers and leaves on a wooden table, seen from above
 ## portada-ciclo
-moon phases in an arc above a branch of pink cherry blossoms, night to dawn sky
+a full moon above a branch of pink cherry blossoms, violet dawn sky
 ## portada-grafica
 rolling hills forming gentle rising waves, sun above, layered colours, tiny path
 ## portada-hablar
@@ -50,7 +50,7 @@ a sunlit forest clearing with ferns and a small stream
 ## portada-libro
 an open book with flowers and butterflies rising from its blank pages
 ## portada-eneagrama
-nine different flowers arranged in a circle on a wooden table
+a round wreath of different colourful flowers lying on a wooden table, seen from above
 ## portada-yoga
 a rolled yoga mat and a folded blanket on a wooden terrace overlooking misty mountains at sunrise
 ## portada-pensamientos
