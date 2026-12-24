@@ -174,7 +174,7 @@ def hace(g, IM, VO, MU, SAL):
             ro = Rollo(f"{IM}/{e['im']}.mp4"); listo = k; assert ro.dura() * 1.6 >= e['b'] - e['a'] - .2, ('plano corto', e['im'], ro.dura(), e['b'] - e['a'])
             if LG and k == g.get('portada', 0): miniatura(llena(ro.F[0]), g['miniatura'], f'{d}.jpg')
         elif listo != k:
-            assert os.environ.get('FIJAS'), ('sin plano animado', e['im']); ro = None; im = cv2.imread(f"{IM}/{e['im']}.webp"); r = max(W / im.shape[1], H / im.shape[0]); im = cv2.resize(im, None, fx=r, fy=r, interpolation=cv2.INTER_LANCZOS4); y, x = (im.shape[0] - H) // 2, (im.shape[1] - W) // 2; im = im[y:y + H, x:x + W]
+            ro = None; im = cv2.imread(f"{IM}/{e['im']}.webp"); r = max(W / im.shape[1], H / im.shape[0]); im = cv2.resize(im, None, fx=r, fy=r, interpolation=cv2.INTER_LANCZOS4); y, x = (im.shape[0] - H) // 2, (im.shape[1] - W) // 2; im = im[y:y + H, x:x + W]
             im = cv2.addWeighted(im, 1.35, cv2.GaussianBlur(im, (0, 0), 1.6), -.35, 0); pr = fondo(cv2.cvtColor(im, cv2.COLOR_BGR2RGB)); listo = k
             if LG and k == g.get('portada', 0): miniatura(im, g['miniatura'], f'{d}.jpg')
         if ro:                                                                                      # en TikTok, además, un corte de encuadre cada segundo y medio
@@ -206,7 +206,9 @@ if __name__ == '__main__':
     G, cual, IM, VO, MU, SAL = sys.argv[1:7]; os.makedirs(SAL, exist_ok=True)
     pide = False
     for g in json.load(open(G)):
-        f = [f"{IM}/{e['imagen']}.{'webp' if os.environ.get('FIJAS') else 'mp4'}" for e in g['escenas']] + [f"{VO}/{g['quien']}/{e['voz']}.ogg" for e in g['escenas']]; no = [x for x in f if not os.path.exists(x)]
+        fijas = [not os.path.exists(f"{IM}/{e['imagen']}.mp4") for e in g['escenas']]                    # casi todo es vídeo: como mucho una lámina fija de cada cuatro planos, nunca dos seguidas ni la primera
+        if cual in ('todos', g['id']) and not os.environ.get('FIJAS') and (sum(fijas) > len(fijas) / 4 or fijas[0] or any(a and b for a, b in zip(fijas, fijas[1:]))): print(g['id'], 'faltan planos animados:', sum(fijas), 'de', len(fijas)); pide = pide or cual == g['id']; continue
+        f = [f"{IM}/{e['imagen']}.webp" for e in g['escenas']] + [f"{VO}/{g['quien']}/{e['voz']}.ogg" for e in g['escenas']]; no = [x for x in f if not os.path.exists(x)]
         if cual not in ('todos', g['id']) or os.path.exists(f"{SAL}/{g['id']}.mp4"): continue
         if no: print(g['id'], 'faltan', len(no), no[:2]); pide = pide or cual == g['id']; continue
         hace(g, IM, VO, MU, SAL)
