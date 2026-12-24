@@ -1,0 +1,32 @@
+[
+{
+"n": "m1_wei-manos-r75-s1",
+"de": "m1_wei_manos.mp4",
+"fuerza": 0.75,
+"tam": 576,
+"recorte": "306,440,400",
+"ini": "m1_wei_sentado.webp",
+"fin": "m1_wei_rezo.webp",
+"semilla": 1,
+"pasos": 20,
+"guia": 5,
+"shift": 3,
+"cuadros": 81,
+"orden": "manos-rezo"
+},
+{
+"n": "m1_wei-manos-r88-s1",
+"de": "m1_wei_manos.mp4",
+"fuerza": 0.88,
+"tam": 576,
+"recorte": "306,440,400",
+"ini": "m1_wei_sentado.webp",
+"fin": "m1_wei_rezo.webp",
+"semilla": 1,
+"pasos": 20,
+"guia": 5,
+"shift": 3,
+"cuadros": 81,
+"orden": "manos-rezo"
+}
+]
