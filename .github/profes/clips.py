@@ -21,6 +21,8 @@ def pecho(k):
     """Hacia dónde se mueve cada punto al llenarse el pecho. Sirve en cualquier postura: el eje va de la cadera a los hombros."""
     k = k[:, :2] * T / 480; h, c = k[5:7].mean(0), k[11:13].mean(0); e = h - c; largo = max(np.hypot(*e), 90); e = e / max(np.hypot(*e), 1); n = np.array([-e[1], e[0]]); an = max(abs((k[5] - k[6]) @ n), largo * .55)
     y, x = np.mgrid[0:T, 0:T].astype(np.float32); u = ((x - c[0]) * e[0] + (y - c[1]) * e[1]) / largo; v = ((x - h[0]) * n[0] + (y - h[1]) * n[1]) / an
+    if abs(e[0]) > abs(e[1]):   # tumbado: solo sube el pecho y el vientre; la cabeza, los brazos apoyados y las piernas no se mueven del suelo
+        g = np.exp(-np.abs((u - .5) / .46) ** 2.6) * np.exp(-(v / .72) ** 4); return x, y, np.zeros_like(x), (-6.5 * g).astype(np.float32)
     s = np.clip(u, 0, 1); s = s * s * (3 - 2 * s) * np.exp(-(v / 1.5) ** 4) * np.exp(-(np.maximum(u - 1.6, 0) / .5) ** 2); p = np.exp(-((u - .62) / .42) ** 2) * np.exp(-(v / .8) ** 4)
     sube, abre = 5. * s, 3.4 * v * p; return x, y, (sube * e[0] + abre * n[0]).astype(np.float32), (sube * e[1] + abre * n[1]).astype(np.float32)
 def suave(t): return t * t * t * (t * (6 * t - 15) + 10)
