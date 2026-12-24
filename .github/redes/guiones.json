@@ -2331,5 +2331,1027 @@
 }
 ],
 "ambiente": "lluvia"
+},
+{
+"id": "2027-01-14-largo",
+"titulo": "No ves lo que tienes delante: haz la prueba en este vídeo",
+"miniatura": "Cuenta las velas",
+"portada": 7,
+"musica": "musica-claridad",
+"fuente": "Simons y Chabris, 1999 · doi.org/10.1068/p281059",
+"texto": "Cuenta las velas. Nada más. Después te hago una pregunta.\n\nEstudios:\n· Simons y Chabris (1999), Perception: https://doi.org/10.1068/p281059\n· Drew, Võ y Wolfe (2013), Psychological Science: https://doi.org/10.1177/0956797613479386\n\nEste vídeo es divulgación y no sustituye a un profesional. Animación y voz creadas con IA; guion y fuentes revisados.",
+"etiquetas": [
+"atencion",
+"psicologia",
+"experimento",
+"cerebro",
+"curiosidades"
+],
+"formato": "largo",
+"quien": "santi",
+"escenas": [
+{
+"voz": "8aac1ccca34442fd",
+"texto": "Hola. Hoy no te voy a contar un experimento. Te lo voy a hacer.",
+"imagen": "2027-01-14-largo-00-0bdc",
+"capitulo": "Antes de empezar, una prueba"
+},
+{
+"voz": "dbd34dce713ffd0a",
+"texto": "No hace falta papel ni bolígrafo. Solo tus ojos y unas pocas ganas de jugar.",
+"imagen": "2027-01-14-largo-01-6baa"
+},
+{
+"voz": "029f6c7dcae87651",
+"texto": "Las reglas son estas. Van a salir cuatro imágenes. En cada una hay velas encendidas. Tienes que sumarlas todas, de la primera a la última.",
+"imagen": "2027-01-14-largo-02-85d5"
+},
+{
+"voz": "2da8642146fb7541",
+"texto": "No pares el vídeo y no vuelvas atrás. Y no digas el número en voz alta, que a lo mejor hay alguien contando contigo.",
+"imagen": "2027-01-14-largo-03-d899"
+},
+{
+"voz": "34eb404c4a5a9839",
+"texto": "¿Lo tienes? Respira. Empezamos.",
+"imagen": "2027-01-14-largo-04-7cc5",
+"pausa": 1
+},
+{
+"voz": "1b17b764ec2b7fb5",
+"texto": "Primera.",
+"imagen": "2027-01-14-largo-05-7eb5",
+"capitulo": "Cuenta las velas",
+"pausa": 4
+},
+{
+"voz": "0a6c0bbf43ed23bb",
+"texto": "Segunda.",
+"imagen": "2027-01-14-largo-06-8b5a",
+"pausa": 3
+},
+{
+"voz": "d1b0aa688cd86044",
+"texto": "Tercera. No te distraigas.",
+"imagen": "2027-01-14-largo-07-5f28",
+"pausa": 4
+},
+{
+"voz": "6fafc57ab5b84a15",
+"texto": "Cuarta y última.",
+"imagen": "2027-01-14-largo-08-9683",
+"pausa": 4
+},
+{
+"voz": "e1b57c7c5e7c1336",
+"texto": "Fin. ¿Cuántas te salen? Guárdate el número un segundo.",
+"imagen": "2027-01-14-largo-09-3181",
+"pausa": 2
+},
+{
+"voz": "39eea89f4e1d0acb",
+"texto": "Eran ocho. Si has acertado, muy bien. Si te ha salido otro número, también. Ahora viene la pregunta de verdad.",
+"imagen": "2027-01-14-largo-10-2699"
+},
+{
+"voz": "a734e72fae062378",
+"texto": "¿Has visto el caracol?",
+"imagen": "2027-01-14-largo-11-450b",
+"pausa": 4
+},
+{
+"voz": "7c420e5addf014d6",
+"texto": "Estaba en las cuatro imágenes. Quieto, con sus cuernos, al lado de las velas. No se escondía.",
+"imagen": "2027-01-14-largo-12-7bd9",
+"capitulo": "Había un caracol"
+},
+{
+"voz": "88076250c575172b",
+"texto": "Si lo has visto, disfruta del momento. Tienes permiso para contarlo en la cena.",
+"imagen": "2027-01-14-largo-13-f378"
+},
+{
+"voz": "299ab16afd060e7b",
+"texto": "Si no lo has visto, no le pasa nada a tus ojos. El caracol entró en ellos cuatro veces. Donde no entró fue en la cuenta.",
+"imagen": "2027-01-14-largo-14-5fce"
+},
+{
+"voz": "41df02b1ade2dc6a",
+"texto": "Y si lo has visto, has pensado qué raro y has seguido contando, eso también es interesante. Luego volvemos.",
+"imagen": "2027-01-14-largo-15-25b7"
+},
+{
+"voz": "59942e37f30d80be",
+"texto": "Una cosa más. Si ahora volvieras a empezar, ya no podrías dejar de verlo. Pruébalo al terminar: el caracol te estará esperando.",
+"imagen": "2027-01-14-largo-16-e85a"
+},
+{
+"voz": "c512ff5661d779ee",
+"texto": "Este juego es pariente de uno muy conocido. En mil novecientos noventa y nueve, Daniel Simons y Christopher Chabris grabaron a unas personas pasándose un balón.",
+"imagen": "2027-01-14-largo-17-35f3",
+"capitulo": "El pariente famoso",
+"clave": "Simons y Chabris, 1999"
+},
+{
+"voz": "149fb26a35892e06",
+"texto": "Quien miraba el vídeo tenía que contar los pases de un equipo. Y a la mitad, una persona disfrazada de gorila cruzaba la escena.",
+"imagen": "2027-01-14-largo-18-03b4"
+},
+{
+"voz": "58f75bf17b75fad4",
+"texto": "No pasaba corriendo. Caminaba tranquila entre los jugadores. Y una parte enorme de la gente, cerca de la mitad, no la vio.",
+"imagen": "2027-01-14-largo-19-0ca2"
+},
+{
+"voz": "633bad8feb2c5c7b",
+"texto": "Lo curioso es que la cercanía no ayudaba. El gorila podía pasar justo por donde la gente miraba y seguir siendo invisible. Atendemos a cosas, no a sitios.",
+"imagen": "2027-01-14-largo-20-1db5",
+"clave": "Atendemos a cosas, no a sitios"
+},
+{
+"voz": "d8bb62d4c4162ac4",
+"texto": "Vale, un juego tonto con un balón. Pero alguien que trabaja mirando no caería. ¿O sí?",
+"imagen": "2027-01-14-largo-21-3b67",
+"capitulo": "¿Y los expertos?"
+},
+{
+"voz": "688cb880978c1874",
+"texto": "En dos mil trece se lo preguntaron a veinticuatro radiólogos. Les dieron su tarea de todos los días: buscar nódulos diminutos en imágenes del pulmón.",
+"imagen": "2027-01-14-largo-22-a144",
+"clave": "Drew, Võ y Wolfe, 2013"
+},
+{
+"voz": "86d777858c1c71b0",
+"texto": "En el último caso alguien había colado un gorila. Era cuarenta y ocho veces más grande que uno de esos nódulos.",
+"imagen": "2027-01-14-largo-23-dc8c"
+},
+{
+"voz": "350432c3bd8968a1",
+"texto": "Veinte de los veinticuatro no lo vieron.",
+"imagen": "2027-01-14-largo-24-71fb",
+"pausa": 2
+},
+{
+"voz": "095453542b3ed1ce",
+"texto": "Y ahora, lo mejor. Un aparato seguía sus ojos. La mayoría de los que no lo vieron había mirado exactamente ahí.",
+"imagen": "2027-01-14-largo-25-3596"
+},
+{
+"voz": "f9799000a474ca32",
+"texto": "No eran malos en lo suyo. Al revés. Se habían entrenado tanto para encontrar una cosa que todo lo demás se había vuelto papel pintado.",
+"imagen": "2027-01-14-largo-26-f158"
+},
+{
+"voz": "8ddd826ca0013b8a",
+"texto": "Solemos creer que los ojos graban y el cerebro mira la grabación. No va así.",
+"imagen": "2027-01-14-largo-27-cc09",
+"capitulo": "El portero"
+},
+{
+"voz": "f954148d4d7fcaa2",
+"texto": "Se parece más a una sala pequeña con portero. Fuera hay muchísima gente: ruidos, colores, el roce de la camiseta. Dentro caben cuatro.",
+"imagen": "2027-01-14-largo-28-816e"
+},
+{
+"voz": "0cfdeedb1265ffc1",
+"texto": "¿Y quién decide quién entra? En buena parte, la pregunta que llevas puesta. Si preguntas por velas, pasan las velas.",
+"imagen": "2027-01-14-largo-29-46f5",
+"clave": "Pasa lo que preguntas"
+},
+{
+"voz": "bf17579efc78ba03",
+"texto": "El caracol llegó a la puerta, dio las buenas noches y se quedó en la calle.",
+"imagen": "2027-01-14-largo-30-5921"
+},
+{
+"voz": "0b13ec497afcb0eb",
+"texto": "Esto no es un defecto. Sin portero no podrías leer en un tren, ni cruzar una plaza, ni escuchar a una amiga en un bar lleno.",
+"imagen": "2027-01-14-largo-31-a020"
+},
+{
+"voz": "ad4aa6dea3275f88",
+"texto": "El precio es que a veces se queda fuera justo lo que importaba.",
+"imagen": "2027-01-14-largo-32-4bcf"
+},
+{
+"voz": "a6221918cf438860",
+"texto": "Había prometido volver a quienes visteis el caracol. No tenéis mejores ojos. Seguramente, contar os estaba costando poco.",
+"imagen": "2027-01-14-largo-33-c544",
+"capitulo": "Si lo viste"
+},
+{
+"voz": "c783281c57bd8930",
+"texto": "En el estudio del gorila pasaba eso: cuanto más difícil era el recuento, menos gente lo notaba. La atención que sobra es la que encuentra caracoles.",
+"imagen": "2027-01-14-largo-34-1be8",
+"clave": "La atención que sobra encuentra cosas"
+},
+{
+"voz": "dddf2df88576468e",
+"texto": "También contaba el parecido. Si lo inesperado se parecía a lo que buscabas, era más fácil que lo vieras. Un caracol blanco entre velas blancas habría tenido más suerte.",
+"imagen": "2027-01-14-largo-35-d581"
+},
+{
+"voz": "05822b2af64da5c4",
+"texto": "Así que piensa en esos días en los que no ves nada: ni el jardín nuevo de al lado, ni la cara de quien tienes delante. A lo mejor no te falta interés. Te falta hueco.",
+"imagen": "2027-01-14-largo-36-6db6"
+},
+{
+"voz": "1aa8813b08a60409",
+"texto": "Un día con menos cosas que contar es un día con más caracoles.",
+"imagen": "2027-01-14-largo-37-991a"
+},
+{
+"voz": "3701eba6955027be",
+"texto": "Vamos a la vida real. Buscas el móvil por toda la casa mientras hablas por el móvil.",
+"imagen": "2027-01-14-largo-38-de42",
+"capitulo": "Fuera de la pantalla"
+},
+{
+"voz": "c3c2327bc637774e",
+"texto": "Miras en el cruce, no viene ningún coche, sales, y venía una bicicleta. Habías mirado. Pero habías preguntado por coches.",
+"imagen": "2027-01-14-largo-39-a48a"
+},
+{
+"voz": "ba59d76ed8ab7a25",
+"texto": "Por eso tiene sentido cambiar la pregunta. ¿Viene una moto? ¿Viene una bici? Decirlo suena tonto, pero cambia lo que el portero deja pasar.",
+"imagen": "2027-01-14-largo-40-fc47"
+},
+{
+"voz": "91fedd210d14a179",
+"texto": "En casa pasa igual. Si llevas la cuenta de lo que el otro hace mal, te va a salir una cuenta larguísima. Y muy exacta.",
+"imagen": "2027-01-14-largo-41-2f72"
+},
+{
+"voz": "57238f79880fbd85",
+"texto": "Y a lo mejor había un caracol. Un café que te habían dejado hecho. Una luz que alguien apagó sin decir nada.",
+"imagen": "2027-01-14-largo-42-5620"
+},
+{
+"voz": "9ed681ecc791e679",
+"texto": "Y si vas al médico por la rodilla, di también lo otro, eso pequeño que no venía en la pregunta. El portero de la consulta solo esperaba una rodilla.",
+"imagen": "2027-01-14-largo-43-ae7e"
+},
+{
+"voz": "193e590e59e821d2",
+"texto": "O en una reunión: cuando todos miran el mismo número de la misma hoja, alguien debería tener un trabajo muy raro. Mirar lo demás.",
+"imagen": "2027-01-14-largo-44-33a0"
+},
+{
+"voz": "60a1fc3e1ec487b9",
+"texto": "No puedes verlo todo. Nadie puede. Pero puedes hacer tres cosas.",
+"imagen": "2027-01-14-largo-45-4a37",
+"capitulo": "Tres trucos"
+},
+{
+"voz": "3a1e94ee5aa2df9a",
+"texto": "Una. Cuando algo sea importante, haz solo eso. Contar velas y vigilar caracoles a la vez sale mal.",
+"imagen": "2027-01-14-largo-46-d4e1",
+"clave": "Una sola tarea"
+},
+{
+"voz": "7996b0ecaadc1988",
+"texto": "Dos. Mira dos veces, con dos preguntas distintas. La primera, qué busco. La segunda, qué hay aquí que no esperaba.",
+"imagen": "2027-01-14-largo-47-f03d",
+"clave": "Dos miradas, dos preguntas"
+},
+{
+"voz": "633aca4ff85a13ea",
+"texto": "Tres. Pide otros ojos. Pero no le digas a esa persona lo que buscas tú: si se lo dices, contratará al mismo portero.",
+"imagen": "2027-01-14-largo-48-5b63",
+"clave": "Otros ojos"
+},
+{
+"voz": "a797a6d1fb1a23b3",
+"texto": "Antes de irte, un regalo. La misma prueba, al revés. Ahora no cuentes nada.",
+"imagen": "2027-01-14-largo-49-8bd6",
+"capitulo": "Otra vez, al revés"
+},
+{
+"voz": "88e3cc2542e1cc20",
+"texto": "Mira esta imagen unos segundos y deja que te enseñe algo que no habías pedido.",
+"imagen": "2027-01-14-largo-50-0969",
+"pausa": 16
+},
+{
+"voz": "19d06da06cd4cd9f",
+"texto": "¿Qué has encontrado? Escríbelo en los comentarios. Me interesan sobre todo los detalles que no va a decir nadie más.",
+"imagen": "2027-01-14-largo-51-1b4b"
+},
+{
+"voz": "0c5a91e7f59a444f",
+"texto": "Y si le mandas este vídeo a alguien, dile solo: cuenta las velas. Lo del caracol, te lo callas.",
+"imagen": "2027-01-14-largo-52-6b9b"
+},
+{
+"voz": "a1a0477b4895fa89",
+"texto": "Hasta la próxima.",
+"imagen": "2027-01-14-largo-53-9ae4"
+}
+]
+},
+{
+"id": "2027-01-16-largo",
+"titulo": "Te voy a colar un recuerdo falso (con tu permiso)",
+"miniatura": "Esto no pasó",
+"portada": 0,
+"musica": "musica-claridad",
+"fuente": "Stadler, Roediger y McDermott, 1999 · doi.org/10.3758/bf03211543",
+"texto": "Quince palabras, una charla sobre cocinas y una pregunta. A ver si picas.\n\nEstudios:\n· Stadler, Roediger y McDermott (1999), Memory & Cognition: https://doi.org/10.3758/bf03211543\n· Roediger y col. (2001), Psychonomic Bulletin & Review: https://doi.org/10.3758/bf03196177\n\nLas cifras son de las listas originales, en inglés. Este vídeo es divulgación y no sustituye a un profesional. Animación y voz creadas con IA; guion y fuentes revisados.",
+"etiquetas": [
+"memoria",
+"psicologia",
+"experimento",
+"recuerdos",
+"cerebro"
+],
+"formato": "largo",
+"quien": "santi",
+"escenas": [
+{
+"voz": "9cb8a0376002a068",
+"texto": "Voy a colarte un recuerdo falso. Con tu permiso. Dura unos minutos, no duele, y casi nadie nota en qué momento ocurre.",
+"imagen": "2027-01-16-largo-00-4dd8",
+"capitulo": "Un truco sin cartas"
+},
+{
+"voz": "26956bb688ddd394",
+"texto": "Solo necesito que escuches unas palabras. Sin apuntar. Luego hablaremos de otra cosa, y más tarde te preguntaré por ellas.",
+"imagen": "2027-01-16-largo-01-676d"
+},
+{
+"voz": "cd149d40c1c6b8f8",
+"texto": "Son quince. ¿Lo tienes? Allá van.",
+"imagen": "2027-01-16-largo-02-dd96",
+"pausa": 1
+},
+{
+"voz": "f934ff0b31c411dd",
+"texto": "Cama. Descanso. Despertar.",
+"imagen": "2027-01-16-largo-03-5345",
+"capitulo": "Quince palabras",
+"pausa": 2
+},
+{
+"voz": "f2b7b54158302cfa",
+"texto": "Cansancio. Soñar. Siesta.",
+"imagen": "2027-01-16-largo-04-98f1",
+"pausa": 2
+},
+{
+"voz": "bf4b4b19234e8cbf",
+"texto": "Manta. Cabezada. Ronquido.",
+"imagen": "2027-01-16-largo-05-2616",
+"pausa": 2
+},
+{
+"voz": "0b441f9a51c42d36",
+"texto": "Almohada. Paz. Bostezo.",
+"imagen": "2027-01-16-largo-06-25f5",
+"pausa": 2
+},
+{
+"voz": "f9f703e7d60bb943",
+"texto": "Noche. Silencio. Pijama.",
+"imagen": "2027-01-16-largo-07-26ab",
+"pausa": 2
+},
+{
+"voz": "21fc740c329131be",
+"texto": "Ya está. No las repitas. Vamos a hablar de cocinas.",
+"imagen": "2027-01-16-largo-08-8c33"
+},
+{
+"voz": "a81df6f54f93061e",
+"texto": "Piensa en la cocina de cuando eras pequeño. ¿De qué color eran los azulejos? ¿Dónde estaba la ventana? ¿Qué había encima de la mesa?",
+"imagen": "2027-01-16-largo-09-f970",
+"capitulo": "La cocina de tu infancia",
+"pausa": 5
+},
+{
+"voz": "afb72fa1a129ad65",
+"texto": "Seguramente has visto algo. Y seguramente una parte de lo que has visto la has puesto tú ahora mismo, sin avisarte.",
+"imagen": "2027-01-16-largo-10-8b64"
+},
+{
+"voz": "05ea64be9dc51418",
+"texto": "Solemos creer que recordar es poner un vídeo. Se parece más a repetir un guiso de tu abuela sin tener la receta.",
+"imagen": "2027-01-16-largo-11-b6ce",
+"clave": "Recordar es volver a cocinar"
+},
+{
+"voz": "2cdf7fd5a114a4db",
+"texto": "Lo esencial está. Y lo que falta lo completas con lo que suele llevar un guiso. Un poco de laurel, una patata, un domingo.",
+"imagen": "2027-01-16-largo-12-15a0"
+},
+{
+"voz": "da7cd3ef38f9b159",
+"texto": "Casi siempre sale bueno. Y casi siempre sabe a verdad. Ahí está la gracia, y ahí está el peligro.",
+"imagen": "2027-01-16-largo-13-93ab"
+},
+{
+"voz": "18a220302125737f",
+"texto": "Si tienes hermanos, pregúntales luego por esa cocina. Puede que descubras que crecisteis en dos cocinas distintas.",
+"imagen": "2027-01-16-largo-14-4dac"
+},
+{
+"voz": "46972e70fe4fb9cc",
+"texto": "Volvemos a las palabras. Te digo tres, y tú me dices si estaban en la lista. Sin trampas.",
+"imagen": "2027-01-16-largo-15-a267",
+"capitulo": "La pregunta"
+},
+{
+"voz": "377250b897980765",
+"texto": "¿Estaba almohada?",
+"imagen": "2027-01-16-largo-16-0cef",
+"pausa": 4
+},
+{
+"voz": "3f8fd9d513e24e5b",
+"texto": "¿Estaba barco?",
+"imagen": "2027-01-16-largo-17-3282",
+"pausa": 4
+},
+{
+"voz": "067519141b9e9c3d",
+"texto": "¿Estaba dormir?",
+"imagen": "2027-01-16-largo-18-d0b6",
+"pausa": 5
+},
+{
+"voz": "a88bbb2eaa9a990b",
+"texto": "Almohada, sí. Barco, no. Y dormir, tampoco. No lo dije. Puedes volver atrás y comprobarlo.",
+"imagen": "2027-01-16-largo-19-6299",
+"pausa": 1
+},
+{
+"voz": "d0128ae56375da2c",
+"texto": "Si lo has oído en tu cabeza, con mi voz y todo, te doy la bienvenida a un grupo enorme de gente.",
+"imagen": "2027-01-16-largo-20-698b"
+},
+{
+"voz": "87e0cc6221f856ad",
+"texto": "Y si no has picado, tampoco pasa nada: ya ibas con aviso. Pruébalo con alguien que no haya visto el título.",
+"imagen": "2027-01-16-largo-21-bb61"
+},
+{
+"voz": "7d776da9d1ef1fd8",
+"texto": "La idea se le ocurrió a James Deese en los años cincuenta. En mil novecientos noventa y cinco, Henry Roediger y Kathleen McDermott la hicieron famosa.",
+"imagen": "2027-01-16-largo-22-1ffa",
+"capitulo": "El laboratorio",
+"clave": "Deese · Roediger · McDermott"
+},
+{
+"voz": "223a712c46166b83",
+"texto": "Leían listas de quince palabras. Todas giraban alrededor de una que nunca se decía. Y mucha gente recordaba haberla oído.",
+"imagen": "2027-01-16-largo-23-47bf"
+},
+{
+"voz": "c408e2bd9063b735",
+"texto": "En mil novecientos noventa y nueve midieron treinta y seis listas, una por una. En la que gira alrededor de dormir, seis de cada diez personas, o más, escribían la palabra ausente.",
+"imagen": "2027-01-16-largo-24-783f",
+"clave": "Stadler, Roediger y McDermott, 1999"
+},
+{
+"voz": "d3b27a4b2e0a3f28",
+"texto": "Y cuando solo tenían que decir si la reconocían, más de ocho de cada diez decían que sí, que estaba.",
+"imagen": "2027-01-16-largo-25-3622"
+},
+{
+"voz": "eafba38aa63a9195",
+"texto": "No todas las listas engañan igual. Con la que gira alrededor de rey, solo picaba una de cada diez personas.",
+"imagen": "2027-01-16-largo-26-27a9"
+},
+{
+"voz": "e0b1a7106b11bd3f",
+"texto": "¿De qué depende? Sobre todo, de cuánto tiran las demás palabras hacia ella. Cama, manta, almohada, siesta. Todas señalan el mismo hueco.",
+"imagen": "2027-01-16-largo-27-3b9e"
+},
+{
+"voz": "7ccd16e19f78905f",
+"texto": "Porque no guarda solo palabras sueltas. Guarda de qué iba la cosa. Y para vivir, eso suele ser más útil que la copia exacta.",
+"imagen": "2027-01-16-largo-28-4a35",
+"capitulo": "Por qué lo hace tu cabeza"
+},
+{
+"voz": "b5177f04db27f629",
+"texto": "Es lo que hace un buen resumen. Se queda con la película y deja caer los nombres de quienes salían al fondo.",
+"imagen": "2027-01-16-largo-29-9fe6"
+},
+{
+"voz": "a7461990d820fd2a",
+"texto": "Si alguien te cuenta sus vacaciones, no te quedas con cada frase. Te quedas con que llovió, con que se rieron y con que volverían.",
+"imagen": "2027-01-16-largo-30-5e9c"
+},
+{
+"voz": "703ba6693c226a54",
+"texto": "El precio es este: a veces el tema está tan claro que tu cabeza rellena el hueco. Y no deja una nota que diga: esto lo he puesto yo.",
+"imagen": "2027-01-16-largo-31-87cf",
+"clave": "Rellena el hueco sin avisar"
+},
+{
+"voz": "10db446819c512ad",
+"texto": "Una lista de palabras no es una infancia. Conviene decirlo, porque de estos estudios se ha sacado de todo.",
+"imagen": "2027-01-16-largo-32-409b",
+"capitulo": "Lo que no quiere decir"
+},
+{
+"voz": "69e69d8834ebc4b6",
+"texto": "Que la memoria rellene huecos no significa que tus recuerdos sean mentira. Si recuerdas algo que te dolió, un juego de palabras no lo pone en duda.",
+"imagen": "2027-01-16-largo-33-fcc8",
+"clave": "Tus recuerdos no son mentira"
+},
+{
+"voz": "88ba30a0767693e3",
+"texto": "Significa algo más pequeño y más útil: la seguridad y la exactitud no siempre van juntas. Se puede estar muy seguro de un detalle, y que el detalle sea de otro día.",
+"imagen": "2027-01-16-largo-34-2b39"
+},
+{
+"voz": "54c673d69403e39d",
+"texto": "Por eso dos hermanos pueden discutir veinte años por el mismo verano. Los dos estuvieron allí. Y los dos lo han vuelto a cocinar muchas veces.",
+"imagen": "2027-01-16-largo-35-795d"
+},
+{
+"voz": "73ca4a45caee81a4",
+"texto": "Esto te pasa cualquier martes. Juras que cerraste con llave. Ves tu mano, ves la puerta. Y lo que ves es la suma de todas las veces que la has cerrado.",
+"imagen": "2027-01-16-largo-36-0428",
+"capitulo": "Un martes cualquiera"
+},
+{
+"voz": "f359b86ae3ca7947",
+"texto": "O vas a por las llaves a donde siempre, y donde siempre no están. Tu memoria te ha enseñado la costumbre, no el día de hoy.",
+"imagen": "2027-01-16-largo-37-0e5b"
+},
+{
+"voz": "d70d657d782820e2",
+"texto": "Por eso a mucha gente le ayuda decirlo en voz alta mientras lo hace: cierro con llave, es martes y llueve. Ese momento ya no se parece a los demás.",
+"imagen": "2027-01-16-largo-38-0eeb"
+},
+{
+"voz": "b40ee3ad66afc343",
+"texto": "¿Quieres hacerlo en casa? Te enseño a fabricar una lista. Elige una palabra corriente. Por ejemplo, mar.",
+"imagen": "2027-01-16-largo-39-9a7a",
+"capitulo": "Haz tu propia lista"
+},
+{
+"voz": "bb16c4f98da5e1a2",
+"texto": "Escribe todo lo que te venga al pensar en ella. Ola, arena, sal, gaviota, sombrilla, azul, pez, orilla, puerto.",
+"imagen": "2027-01-16-largo-40-49c4"
+},
+{
+"voz": "6590b5d080a5b7a7",
+"texto": "No vale cualquier palabra. Tienen que tirar todas hacia el mismo sitio. Si metes una grapadora, el truco se rompe.",
+"imagen": "2027-01-16-largo-41-9fc1"
+},
+{
+"voz": "4e4baaea39dc237d",
+"texto": "Léelas despacio. Después cuéntale a esa persona algo que no tenga nada que ver: qué has comido, qué tiempo hace.",
+"imagen": "2027-01-16-largo-42-f0cb"
+},
+{
+"voz": "3ec86e5a4934869f",
+"texto": "Y entonces, la pregunta. Pero no la hagas con cara de mago. Métela en medio de otras tres, como quien pregunta la hora.",
+"imagen": "2027-01-16-largo-43-4c9b"
+},
+{
+"voz": "c6dc4f42e0083531",
+"texto": "Luego cuéntale siempre la verdad. El juego termina cuando los dos sabéis cómo funciona.",
+"imagen": "2027-01-16-largo-44-b14a"
+},
+{
+"voz": "f1812c0d7cd2572a",
+"texto": "Uno. Lo que importe, apúntalo pronto. Una frase esa misma noche vale más que un esfuerzo enorme tres años después.",
+"imagen": "2027-01-16-largo-45-91bf",
+"capitulo": "Qué hacer con esto",
+"clave": "Apuntarlo pronto"
+},
+{
+"voz": "54810e9d543a99ae",
+"texto": "Y si es algo serio, como un accidente, escríbelo a solas y antes de comentarlo con nadie. Luego ya hablaréis.",
+"imagen": "2027-01-16-largo-46-d0b8"
+},
+{
+"voz": "fc68d60182b55d0d",
+"texto": "Dos. Cuando no estéis de acuerdo sobre el pasado, pregunta: ¿y tú qué recuerdas? A lo mejor entre los dos juntáis la cocina entera.",
+"imagen": "2027-01-16-largo-47-a4fd",
+"clave": "¿Y tú qué recuerdas?"
+},
+{
+"voz": "8d480375efa07bc7",
+"texto": "Tres. Haz fotos, pero cuenta también la historia. De la foto sale una imagen. De contarla salen el olor, la risa y quién se manchó la camisa.",
+"imagen": "2027-01-16-largo-48-c4d7",
+"clave": "Contar la historia"
+},
+{
+"voz": "8409d06368ce8448",
+"texto": "Al principio te dije que casi nadie nota en qué momento ocurre. ¿Cuándo crees que fue?",
+"imagen": "2027-01-16-largo-49-f12c",
+"capitulo": "La última pregunta",
+"pausa": 3
+},
+{
+"voz": "16d3b0a309c574f0",
+"texto": "Probablemente no fue al hacerte la pregunta. Fue antes. La palabra ya estaba allí, sentada entre las demás, como si la hubieran invitado.",
+"imagen": "2027-01-16-largo-50-be45"
+},
+{
+"voz": "b3f5282449940052",
+"texto": "Cuéntame en los comentarios si picaste. Y mándaselo a alguien sin explicarle nada. Solo dile: escucha estas quince palabras.",
+"imagen": "2027-01-16-largo-51-ec07"
+},
+{
+"voz": "59e1b7b931470936",
+"texto": "Buenas noches. Y que puedas dormir bien. Esta vez sí lo he dicho.",
+"imagen": "2027-01-16-largo-52-735c"
+}
+]
+},
+{
+"id": "2027-01-15-largo",
+"titulo": "Tormenta lejana · Truenos suaves para dormir",
+"miniatura": "Truena muy lejos",
+"portada": 0,
+"musica": "musica-noche",
+"fuente": "=Relato original de Querencia",
+"texto": "Una tormenta que se aleja, una casa de piedra y truenos muy suaves. Para dormir, leer o no hacer nada.\n\nNo lo escuches mientras conduces. Animación y voz creadas con IA; texto original de Querencia.",
+"etiquetas": [
+"tormenta",
+"truenos",
+"dormir",
+"relajacion",
+"sonidosparadormir"
+],
+"formato": "largo",
+"quien": "luna",
+"escenas": [
+{
+"voz": "519726904f9cbce0",
+"texto": "Algo ha sonado detrás de las montañas. No ha sido un golpe. Ha sido como si alguien moviera un mueble en la casa de al lado del mundo.",
+"imagen": "2027-01-15-largo-00-4c8d",
+"capitulo": "Muy lejos",
+"pausa": 7
+},
+{
+"voz": "5a3be3815406d1ac",
+"texto": "Es una tormenta. Está muy lejos, y no viene hacia aquí. Esta noche solo la vamos a escuchar.",
+"imagen": "2027-01-15-largo-01-4a2e",
+"pausa": 8
+},
+{
+"voz": "f5f74d7a8045427f",
+"texto": "Tú estás dentro. La casa es de piedra, las ventanas cierran bien, y la cama lleva un rato esperándote.",
+"imagen": "2027-01-15-largo-02-41be",
+"pausa": 8
+},
+{
+"voz": "ac248eb2aae18c9f",
+"texto": "No hace falta que te quedes hasta el final. Lo mejor que puede pasar es que no sepas cómo acaba.",
+"imagen": "2027-01-15-largo-03-6ee9",
+"pausa": 10
+},
+{
+"voz": "e0f7d9ae544281bc",
+"texto": "De pequeños, muchos aprendimos a contar. Se enciende el cielo, y empiezas: uno, dos, tres.",
+"imagen": "2027-01-15-largo-04-1d94",
+"capitulo": "Contar",
+"pausa": 8
+},
+{
+"voz": "90cb890410878de1",
+"texto": "El sonido tarda unos tres segundos en recorrer un kilómetro. La luz llega casi al momento. Por eso, cuanto más cuentas, más lejos está.",
+"imagen": "2027-01-15-largo-05-1e05",
+"clave": "Tres segundos, un kilómetro",
+"pausa": 6
+},
+{
+"voz": "87cd699a913920e6",
+"texto": "Allí al fondo, el cielo acaba de encenderse. Cuenta conmigo, sin prisa.",
+"imagen": "2027-01-15-largo-06-962b",
+"pausa": 3
+},
+{
+"voz": "af4f266a92c1fdd4",
+"texto": "Uno. Dos. Tres. Cuatro. Cinco.",
+"imagen": "2027-01-15-largo-07-3702",
+"pausa": 3
+},
+{
+"voz": "e36c9cc72e360ff6",
+"texto": "Seis. Siete. Ocho. Nueve. Diez.",
+"imagen": "2027-01-15-largo-08-1f87",
+"pausa": 10
+},
+{
+"voz": "074b848c5a4c5141",
+"texto": "Más de tres kilómetros. Y cada vez serán más.",
+"imagen": "2027-01-15-largo-09-b8c0",
+"pausa": 12
+},
+{
+"voz": "eb30f25382dea619",
+"texto": "La casa conoce las tormentas. Ha pasado cientos. Cruje un poco, como quien se acomoda en un sillón.",
+"imagen": "2027-01-15-largo-10-0099",
+"capitulo": "La casa",
+"pausa": 10
+},
+{
+"voz": "d5c02bb4c3ba3324",
+"texto": "En la cocina queda el calor de la tarde, y una jarra con agua que apenas tiembla.",
+"imagen": "2027-01-15-largo-11-0555",
+"pausa": 10
+},
+{
+"voz": "3571ac08cb58f6bd",
+"texto": "El gato ha levantado una oreja. Ha decidido que no es asunto suyo.",
+"imagen": "2027-01-15-largo-12-7aaf",
+"pausa": 12
+},
+{
+"voz": "692b3df4b5efd3e9",
+"texto": "Haz como él. Que escuche una oreja. El resto puede irse tumbando.",
+"imagen": "2027-01-15-largo-13-2de6",
+"pausa": 14
+},
+{
+"voz": "098909218fe83ef3",
+"texto": "Nota dónde te sostiene el colchón. Los talones. Las piernas. La espalda, que hoy ha trabajado más de lo que parece.",
+"imagen": "2027-01-15-largo-14-7ff5",
+"capitulo": "El cuerpo",
+"pausa": 16
+},
+{
+"voz": "a74ffdf8e037caab",
+"texto": "Cuando suene el próximo trueno, suelta el aire despacio, como si lo acompañaras hasta las montañas.",
+"imagen": "2027-01-15-largo-15-d689",
+"pausa": 20
+},
+{
+"voz": "c678b9f097bdc0ae",
+"texto": "La mandíbula también puede soltarse. Ya no hay que contestar a nadie.",
+"imagen": "2027-01-15-largo-16-a17d",
+"pausa": 20
+},
+{
+"voz": "2a83566ea29488e8",
+"texto": "Y las manos, abiertas. Hoy ya no tienen que sujetar nada.",
+"imagen": "2027-01-15-largo-17-8355",
+"pausa": 22
+},
+{
+"voz": "6f613c58a08602cf",
+"texto": "Ahora hay que contar más. Se enciende el cielo, y da tiempo a pensar en otra cosa antes de que suene.",
+"imagen": "2027-01-15-largo-18-cf92",
+"capitulo": "Se aleja",
+"pausa": 22
+},
+{
+"voz": "5bdb9e9ed99339ae",
+"texto": "La lluvia se ha quedado en el tejado, muy fina, como si no quisiera despertar a nadie.",
+"imagen": "2027-01-15-largo-19-4371",
+"pausa": 24,
+"efecto": "lluvia"
+},
+{
+"voz": "6805c7139952345d",
+"texto": "En el campo, la tierra bebe despacio. Mañana olerá todo a nuevo.",
+"imagen": "2027-01-15-largo-20-a68b",
+"pausa": 24,
+"efecto": "lluvia"
+},
+{
+"voz": "2fdd587454862dac",
+"texto": "Si te viene un pensamiento, cuéntale los kilómetros. También se va.",
+"imagen": "2027-01-15-largo-21-7084",
+"pausa": 26
+},
+{
+"voz": "8099b7d2c220b4cb",
+"texto": "Ya casi no se oye. Queda la luz, sin ruido, como si el cielo parpadeara de sueño.",
+"imagen": "2027-01-15-largo-22-961c",
+"pausa": 26
+},
+{
+"voz": "885af4d8b7a38f41",
+"texto": "La tormenta está tan lejos que ya es de otros.",
+"imagen": "2027-01-15-largo-23-409d",
+"capitulo": "Queda la noche",
+"pausa": 26
+},
+{
+"voz": "e87d8b0e5bfd31a3",
+"texto": "Aquí se ha quedado la noche, lavada y quieta.",
+"imagen": "2027-01-15-largo-24-c097",
+"pausa": 26
+},
+{
+"voz": "5782e33a61f46cba",
+"texto": "Duerme, si quieres. La casa se queda despierta.",
+"imagen": "2027-01-15-largo-25-b7ba",
+"pausa": 26
+},
+{
+"voz": "69011223f6e0483f",
+"texto": "Buenas noches.",
+"imagen": "2027-01-15-largo-26-b8c8",
+"pausa": 10
+}
+],
+"ambiente": "tormenta"
+},
+{
+"id": "2027-01-17-largo",
+"titulo": "Un invernadero bajo la lluvia · Relajación guiada",
+"miniatura": "Suelta los hombros",
+"portada": 0,
+"musica": "musica-calma",
+"fuente": "=Relajación original de Querencia",
+"texto": "Un invernadero antiguo, lluvia en los cristales y el cuerpo que se suelta de abajo arriba. Para acabar el día o para dormir.\n\nSi algún movimiento te duele, sáltatelo. No lo escuches mientras conduces. Animación y voz creadas con IA; texto original de Querencia.",
+"etiquetas": [
+"relajacion",
+"lluvia",
+"dormir",
+"relajacionguiada",
+"calma"
+],
+"formato": "largo",
+"quien": "luna",
+"escenas": [
+{
+"voz": "3b9d146540442d7b",
+"texto": "Empuja la puerta. Es de cristal y de hierro, y pesa menos de lo que esperabas. Dentro huele a tierra mojada y a hoja.",
+"imagen": "2027-01-17-largo-00-8935",
+"capitulo": "La puerta de cristal",
+"pausa": 6,
+"efecto": "lluvia"
+},
+{
+"voz": "8dbd9c4fd188dfe7",
+"texto": "Fuera llueve. Se oye en todos los cristales a la vez, como un aplauso muy suave que no se acaba.",
+"imagen": "2027-01-17-largo-01-72da",
+"pausa": 8
+},
+{
+"voz": "133c5d2c6900a568",
+"texto": "Al fondo hay un banco de madera con cojines. Siéntate, o túmbate. Es tuyo hasta que quieras.",
+"imagen": "2027-01-17-largo-02-455d",
+"pausa": 8
+},
+{
+"voz": "6d226c90ce05c488",
+"texto": "Una cosa antes de empezar: nada de esto tiene que salir bien. Si un músculo no se suelta, no le riñas. Las plantas tampoco crecen a gritos.",
+"imagen": "2027-01-17-largo-03-fb91",
+"pausa": 7
+},
+{
+"voz": "28715bad8ecc915c",
+"texto": "Empezamos por abajo. Aprieta los dedos de los pies, como raíces que agarran la tierra. Sin forzar.",
+"imagen": "2027-01-17-largo-04-8e74",
+"capitulo": "Las raíces",
+"pausa": 5
+},
+{
+"voz": "260bcfb2c211cdde",
+"texto": "Y suelta. Nota la diferencia. No hace falta nada más que notarla.",
+"imagen": "2027-01-17-largo-05-f7f9",
+"pausa": 14
+},
+{
+"voz": "d0a0c6322125e20d",
+"texto": "Ahora las pantorrillas. Lleva las puntas de los pies hacia ti, suave. Si algo te duele, sáltatelo.",
+"imagen": "2027-01-17-largo-06-7315",
+"pausa": 5
+},
+{
+"voz": "373ff3d3cfecbab9",
+"texto": "Suelta. Que las piernas pesen lo que pesan.",
+"imagen": "2027-01-17-largo-07-885b",
+"pausa": 16
+},
+{
+"voz": "168515c1e1f97f76",
+"texto": "Los muslos. Apriétalos un poco, donde estén.",
+"imagen": "2027-01-17-largo-08-a5a5",
+"pausa": 5
+},
+{
+"voz": "918249a5a0b39a68",
+"texto": "Y suelta. Toda la mitad de abajo se queda en la tierra.",
+"imagen": "2027-01-17-largo-09-2bdf",
+"pausa": 18
+},
+{
+"voz": "b24a25c16febf57a",
+"texto": "La barriga no se aprieta. Solo se deja. Que suba cuando entre el aire y baje cuando salga, sin que la ayudes.",
+"imagen": "2027-01-17-largo-10-5995",
+"capitulo": "El tronco",
+"pausa": 20
+},
+{
+"voz": "65db53bbdd65321f",
+"texto": "Sube los hombros hacia las orejas, como una hoja que se enrolla.",
+"imagen": "2027-01-17-largo-11-947d",
+"pausa": 5
+},
+{
+"voz": "1cd44098b1a3a7c3",
+"texto": "Déjalos caer. Con el ruido de la lluvia. Repítelo una vez más, si te ha gustado.",
+"imagen": "2027-01-17-largo-12-19bc",
+"pausa": 18
+},
+{
+"voz": "ca335710c88dcf04",
+"texto": "Cierra las manos, sin apretar demasiado. Nota los antebrazos.",
+"imagen": "2027-01-17-largo-13-8b0d",
+"capitulo": "Las ramas",
+"pausa": 5
+},
+{
+"voz": "c5626c4f891caa14",
+"texto": "Ábrelas. Las palmas hacia arriba, como una hoja grande que recoge agua.",
+"imagen": "2027-01-17-largo-14-56e5",
+"pausa": 18
+},
+{
+"voz": "2511e21a018b6655",
+"texto": "Por cada brazo baja un peso agradable. Del hombro al codo. Del codo a la muñeca. De la muñeca a la punta de los dedos.",
+"imagen": "2027-01-17-largo-15-358c",
+"pausa": 18
+},
+{
+"voz": "af2e01a319589c31",
+"texto": "Arruga la cara entera. La frente, la nariz, la boca. No mira nadie. Solo hay un helecho, y es muy discreto.",
+"imagen": "2027-01-17-largo-16-32d4",
+"capitulo": "La flor",
+"pausa": 5
+},
+{
+"voz": "6eb0daad702f7bdd",
+"texto": "Suelta. La frente se alisa. Los ojos descansan en su sitio. La lengua deja de empujar.",
+"imagen": "2027-01-17-largo-17-8638",
+"pausa": 18
+},
+{
+"voz": "839f7d8c9e6e8cbf",
+"texto": "En una esquina del invernadero, una flor blanca se ha abierto esta noche. No lo ha intentado. Le ha pasado.",
+"imagen": "2027-01-17-largo-18-d722",
+"pausa": 18
+},
+{
+"voz": "ed47303af026848a",
+"texto": "Ahora no hay que hacer nada. La lluvia trabaja por ti.",
+"imagen": "2027-01-17-largo-19-78ae",
+"capitulo": "La lluvia trabaja",
+"pausa": 26
+},
+{
+"voz": "3d432e3ff3e03b6d",
+"texto": "Cada gota en el cristal es una cosa que hoy ya no tienes que resolver.",
+"imagen": "2027-01-17-largo-20-ffe8",
+"pausa": 26
+},
+{
+"voz": "b151574c2375320d",
+"texto": "Si tu cabeza se ha ido, tráela de vuelta por el oído. ¿Dónde suena más fuerte? ¿Y dónde casi no suena?",
+"imagen": "2027-01-17-largo-21-c392",
+"pausa": 26
+},
+{
+"voz": "e0e3fe80ebef4021",
+"texto": "Respira como respira este sitio: el cristal se empaña un poco, y luego se aclara.",
+"imagen": "2027-01-17-largo-22-ceb6",
+"pausa": 26
+},
+{
+"voz": "db418eba35df92a7",
+"texto": "Puedes quedarte a dormir aquí. El banco es blando, y la luz se apagará sola.",
+"imagen": "2027-01-17-largo-23-0a1e",
+"capitulo": "La salida, si quieres",
+"pausa": 16
+},
+{
+"voz": "314d30be30670fb5",
+"texto": "Si prefieres volver, mueve los dedos. Despacio. Estira lo que te pida estirarse.",
+"imagen": "2027-01-17-largo-24-aea0",
+"pausa": 12
+},
+{
+"voz": "4e0cdafe44c21cb7",
+"texto": "Abre los ojos cuando te apetezca. Las plantas no miran el reloj.",
+"imagen": "2027-01-17-largo-25-5b27",
+"pausa": 10
+},
+{
+"voz": "8989bceb587ce238",
+"texto": "Llévate una cosa contigo: este peso tranquilo en los hombros.",
+"imagen": "2027-01-17-largo-26-f27b",
+"pausa": 8
+},
+{
+"voz": "5b302b0fc1ec2028",
+"texto": "Buenas noches, o buenos días. Donde estés, gracias por venir.",
+"imagen": "2027-01-17-largo-27-174c",
+"pausa": 8
+}
+],
+"ambiente": "lluvia-cabana"
 }
 ]
