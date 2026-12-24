@@ -3,13 +3,13 @@ name: Montar vídeos para redes
 on:
   workflow_dispatch:
     inputs:
-      cual: { description: 'Identificador del vídeo, o «todos»', required: true, default: 'todos' }
+      cual: { description: 'Lista JSON de identificadores (un vídeo por máquina)', required: true, default: '["todos"]' }
 permissions: { contents: write }
-concurrency: { group: redes-montar, cancel-in-progress: false }
 jobs:
   montar:
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    strategy: { fail-fast: false, max-parallel: 4, matrix: { cual: '${{ fromJSON(inputs.cual) }}' } }
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "/.github/\n/sonidos/musica-*-v7.m4a\n/sonidos/lluvia-v7.m4a", sparse-checkout-cone-mode: false }
@@ -28,4 +28,4 @@ jobs:
       - run: |
           python .github/redes/monta.py .github/redes/guiones.json "$CUAL" im vo sonidos sal; find sal -size 0 -delete; ls -la sal
           bash .github/cine3d/sube.sh sal "$U" redes-listo
-        env: { CUAL: '${{ inputs.cual }}', U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
+        env: { CUAL: '${{ matrix.cual }}', U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
