@@ -84,8 +84,10 @@ for g in G:
     for k, i in enumerate(P): J.append(dict(n=f'{i}_{g}', texto=IGUAL + G[g] + (' The character keeps the same glasses on.' if 'glasses' in P[i][0] else '') + MANOS + FONDO, ref=[f'avatar/{i}_base.webp'], lado=768, sem=500 + k, **W))
     for k, i in enumerate(R): J.append(dict(n=f'{i}_{g}', texto=IGUAL.replace('shoes', 'feet').replace('same hair, same clothes, ', '') + GR[g] + ' Exactly two arms and two legs.' + FONDO, ref=[f'avatar/{i}_base.webp'], lado=768, sem=700 + k, **W))
 # repintadas tras revisarlas de cerca: seis dedos, asas donde estaban las orejas, manos de otro tono
-OTRA = {'carmen_saluda': ' The raised hand has exactly five digits: one thumb and four fingers, no more.', 'amir_emocion': ' The hands have exactly the same warm brown skin as the face.',
-        'robot-menta_alegre': ' The arms open wide to both sides, far from the head, and the two round ears of the robot stay exactly the same as before, solid and closed.'}
+OTRA = {'carmen_saluda': ' The raised hand has exactly five digits in total: one thumb and four long fingers, clearly separated, no more and no fewer.', 'amir_emocion': ' The hands have exactly the same warm brown skin as the face.',
+        'robot-menta_alegre': ' The arms open wide to both sides, far from the head, and the two round ears of the robot stay exactly the same as before, solid and closed.',
+        'amir_saluda': ' The raised hand has exactly five digits in total: one thumb and four long fingers, clearly separated, no more and no fewer.', 'priya_saluda': ' The raised hand has exactly five digits in total: one thumb and four long fingers, clearly separated, no more and no fewer.',
+        'robot-menta_alegre': ' The two round green ear caps stay complete and attached to the sides of the head, clearly in front of the raised arms, both arms raised a little apart from the head.'}
 for j in J:
     if j['n'] in OTRA: j['texto'] = j['texto'].replace(' Plain seamless', OTRA[j['n']] + ' Plain seamless', 1); j['sem'] += 4000
 json.dump(J, open(f'{D}/listas/avatar.json', 'w'), ensure_ascii=False, indent=0); print(len(J), 'trabajos,', sum('_base' in j['n'] for j in J), 'bases')

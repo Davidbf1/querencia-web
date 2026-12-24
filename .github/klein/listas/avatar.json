@@ -505,7 +505,7 @@
 },
 {
 "n": "carmen_saluda",
-"texto": "Same character, same face, same hair, same clothes, same shoes, same plain background, same camera, the whole body visible from head to shoes. Now the character waves hello: one arm raised with the open palm facing the camera at the height of the head, the other arm relaxed at the side, a wide warm smile. The character keeps the same glasses on. Exactly two arms, two hands with five natural fingers each, two legs and two shoes. The skin of the forearm continues smoothly into the hand through a natural wrist, like a living person, never like a jointed doll. The raised hand has exactly five digits: one thumb and four fingers, no more. Plain seamless pale lavender studio background, soft even light, small soft shadow under the feet, nothing else in the picture. 3D animated feature film character, appealing stylised proportions with a slightly large head and big expressive eyes, highly detailed, everything in sharp focus, no lettering.",
+"texto": "Same character, same face, same hair, same clothes, same shoes, same plain background, same camera, the whole body visible from head to shoes. Now the character waves hello: one arm raised with the open palm facing the camera at the height of the head, the other arm relaxed at the side, a wide warm smile. The character keeps the same glasses on. Exactly two arms, two hands with five natural fingers each, two legs and two shoes. The skin of the forearm continues smoothly into the hand through a natural wrist, like a living person, never like a jointed doll. The raised hand has exactly five digits in total: one thumb and four long fingers, clearly separated, no more and no fewer. Plain seamless pale lavender studio background, soft even light, small soft shadow under the feet, nothing else in the picture. 3D animated feature film character, appealing stylised proportions with a slightly large head and big expressive eyes, highly detailed, everything in sharp focus, no lettering.",
 "ref": [
 "avatar/carmen_base.webp"
 ],
@@ -673,12 +673,12 @@
 },
 {
 "n": "priya_saluda",
-"texto": "Same character, same face, same hair, same clothes, same shoes, same plain background, same camera, the whole body visible from head to shoes. Now the character waves hello: one arm raised with the open palm facing the camera at the height of the head, the other arm relaxed at the side, a wide warm smile. Exactly two arms, two hands with five natural fingers each, two legs and two shoes. The skin of the forearm continues smoothly into the hand through a natural wrist, like a living person, never like a jointed doll. Plain seamless pale lavender studio background, soft even light, small soft shadow under the feet, nothing else in the picture. 3D animated feature film character, appealing stylised proportions with a slightly large head and big expressive eyes, highly detailed, everything in sharp focus, no lettering.",
+"texto": "Same character, same face, same hair, same clothes, same shoes, same plain background, same camera, the whole body visible from head to shoes. Now the character waves hello: one arm raised with the open palm facing the camera at the height of the head, the other arm relaxed at the side, a wide warm smile. Exactly two arms, two hands with five natural fingers each, two legs and two shoes. The skin of the forearm continues smoothly into the hand through a natural wrist, like a living person, never like a jointed doll. The raised hand has exactly five digits in total: one thumb and four long fingers, clearly separated, no more and no fewer. Plain seamless pale lavender studio background, soft even light, small soft shadow under the feet, nothing else in the picture. 3D animated feature film character, appealing stylised proportions with a slightly large head and big expressive eyes, highly detailed, everything in sharp focus, no lettering.",
 "ref": [
 "avatar/priya_base.webp"
 ],
 "lado": 768,
-"sem": 526,
+"sem": 4526,
 "w": 768,
 "h": 1024,
 "cal": 93
@@ -769,12 +769,12 @@
 },
 {
 "n": "amir_saluda",
-"texto": "Same character, same face, same hair, same clothes, same shoes, same plain background, same camera, the whole body visible from head to shoes. Now the character waves hello: one arm raised with the open palm facing the camera at the height of the head, the other arm relaxed at the side, a wide warm smile. Exactly two arms, two hands with five natural fingers each, two legs and two shoes. The skin of the forearm continues smoothly into the hand through a natural wrist, like a living person, never like a jointed doll. Plain seamless pale lavender studio background, soft even light, small soft shadow under the feet, nothing else in the picture. 3D animated feature film character, appealing stylised proportions with a slightly large head and big expressive eyes, highly detailed, everything in sharp focus, no lettering.",
+"texto": "Same character, same face, same hair, same clothes, same shoes, same plain background, same camera, the whole body visible from head to shoes. Now the character waves hello: one arm raised with the open palm facing the camera at the height of the head, the other arm relaxed at the side, a wide warm smile. Exactly two arms, two hands with five natural fingers each, two legs and two shoes. The skin of the forearm continues smoothly into the hand through a natural wrist, like a living person, never like a jointed doll. The raised hand has exactly five digits in total: one thumb and four long fingers, clearly separated, no more and no fewer. Plain seamless pale lavender studio background, soft even light, small soft shadow under the feet, nothing else in the picture. 3D animated feature film character, appealing stylised proportions with a slightly large head and big expressive eyes, highly detailed, everything in sharp focus, no lettering.",
 "ref": [
 "avatar/amir_base.webp"
 ],
 "lado": 768,
-"sem": 534,
+"sem": 4534,
 "w": 768,
 "h": 1024,
 "cal": 93
@@ -1333,7 +1333,7 @@
 },
 {
 "n": "robot-menta_alegre",
-"texto": "Same character, same face, same feet, same plain background, same camera, the whole body visible from head to feet. Now the robot celebrates with both arms raised high, the two open hands showing their five short rounded fingers, the glowing eyes shaped like two happy arches. Exactly two arms and two legs. The arms open wide to both sides, far from the head, and the two round ears of the robot stay exactly the same as before, solid and closed. Plain seamless pale lavender studio background, soft even light, small soft shadow under the feet, nothing else in the picture. 3D animated feature film character, appealing stylised proportions with a slightly large head and big expressive eyes, highly detailed, everything in sharp focus, no lettering.",
+"texto": "Same character, same face, same feet, same plain background, same camera, the whole body visible from head to feet. Now the robot celebrates with both arms raised high, the two open hands showing their five short rounded fingers, the glowing eyes shaped like two happy arches. Exactly two arms and two legs. The two round green ear caps stay complete and attached to the sides of the head, clearly in front of the raised arms, both arms raised a little apart from the head. Plain seamless pale lavender studio background, soft even light, small soft shadow under the feet, nothing else in the picture. 3D animated feature film character, appealing stylised proportions with a slightly large head and big expressive eyes, highly detailed, everything in sharp focus, no lettering.",
 "ref": [
 "avatar/robot-menta_base.webp"
 ],
