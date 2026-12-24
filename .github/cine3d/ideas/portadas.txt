@@ -12,7 +12,7 @@ flowing aurora ribbons of light over a quiet night landscape, lavender and teal 
 ## portada-conocerme
 one large open sunflower among wildflowers in a sunlit meadow, seen up close, soft morning light
 ## portada-animo
-soft sun breaking through colourful clouds after the rain, faint rainbow over meadows
+warm sun coming out from behind one big soft white cloud over a wide meadow full of yellow and white flowers, fresh drops on the grass
 ## portada-diario
 an open blank notebook with a fountain pen, a cup of tea and lavender sprigs on a wooden table near a window
 ## portada-suenos
@@ -30,7 +30,7 @@ a stack of old books with a reading lamp and flowers by a sunlit window
 ## portada-frases
 sunrise over a wide field of wildflowers, long soft sun rays, one tree on the horizon
 ## portada-ajustes
-a cozy workshop table with small brass gears, a screwdriver and a warm lamp
+three polished brass gears of different sizes lying on a clean wooden workbench next to one small screwdriver, soft window light, empty background
 ## portada-apoyo
 two empty wooden chairs side by side under a large blossoming tree, warm light
 ## portada-asistente
@@ -62,7 +62,7 @@ a sunny breakfast table with fruit, tea and a small vase of flowers by an open w
 ## portada-programas
 stepping stones crossing a calm stream towards a blooming garden
 ## portada-ejercicio
-running shoes, a skipping rope and a water bottle on grass in a park in the morning
+a pair of white running shoes side by side on the green grass of a sunny park, a coiled skipping rope next to them, morning light
 ## portada-comida
 a colourful mediterranean spread with tomatoes, olive oil, bread, fruit and greens on a table
 ## portada-juegos
