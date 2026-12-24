@@ -16,13 +16,13 @@ two hearts made of rose petals on a wooden table
 ## mini-m-rain-8
 a rose with raindrops under a gentle rain, soft light
 ## mini-m-montana-6
-majestic mountain peak above clouds with a violet sky
+one majestic snowy mountain peak above a sea of clouds, violet sky
 ## mini-m-lago-7
 perfectly still lake mirror under an aurora sky
 ## mini-m-miedo-6
-small warm lantern in a forest, safe light
+one warm lantern on a mossy path in a quiet misty forest at night
 ## mini-m-noche-gratitud-6
-night sky with a bright star over calm rooftops, grateful peaceful
+one bright star in a clear night sky over calm tiled rooftops with a few lit windows
 ## mini-m-cansancio-7
 a soft pillow and a folded blanket on a sofa by the window at sunset
 ## mini-m-enfado-cuerpo-6
@@ -40,7 +40,7 @@ a small candle flame among flowers
 ## mini-m-pensamientos-6
 soft clouds drifting across a wide blue sky with a kite
 ## mini-m-dormir-10
-bed under a moonlit window with floating dream particles
+an empty cosy bed under a big moonlit window, tiny golden specks of light in the air
 ## mini-m-gratitud-5
 warm rising sun with golden rays through a window
 ## mini-m-bondad-8
@@ -250,7 +250,7 @@ a stack of wooden rings of different sizes on a peg
 ## mini-j-codigo
 an old brass padlock and key among flowers
 ## mini-j-sopa
-a magnifying glass over a flower
+one big pink daisy in close view with drops of dew, green blurred garden behind
 ## mini-j-intruso
 a red tulip among many white tulips
 ## mini-j-digitos

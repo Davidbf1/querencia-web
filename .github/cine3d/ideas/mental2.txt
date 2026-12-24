@@ -52,7 +52,7 @@ a small group having breakfast in a square, one more chair arriving
 ## ficha-trauma
 a field after a hailstorm, a sunflower still standing
 a house with broken windows and someone inside with a blanket
-a deep canyon at night with rings of blue light echoing between its walls
+rings of blue light spreading over the dark water of a quiet canyon lake at night
 five pebbles, four leaves, three bells, two flowers and a berry on a cloth
 a young man with a denim jacket avoiding a dark street, taking a very long detour
 a young fir tree standing upright in a clearing after a storm, last raindrops shining on its branches, sun coming back
@@ -66,7 +66,7 @@ a tiny storm inside a closed glass jar on a shelf
 ## ficha-pedir-ayuda
 a rope bridge whose first plank is a welcome mat
 a mountaineer throwing a rope upwards to a smiling partner
-a bright welcoming health center waiting room with three empty chairs, a plant and a warm lamp
+a bright welcoming waiting room with three empty chairs, a big plant and a warm floor lamp
 a red lifebuoy flying in the night like a moon
 a waiting room with a fish tank and a chair that opens its arms
 two armchairs, one too hard and one too big, and a third one being tried
@@ -100,8 +100,8 @@ a pillow at night with a market full of loud sellers over it
 a paper with two columns, clouds on the left and small shoes on the right
 a phone sleeping in a kitchen basket under a cloth
 a sunny breakfast table by a window at dawn with toast, orange juice and a steaming cup, unmade bed behind
-a tiny needle whose shadow is a dagger over a man with a thermometer
-a doctor closing a big encyclopedia with a kind hand
+a small thimble on a table with a huge soft shadow behind it on the wall, lamp light
+a big closed encyclopedia on a wooden desk with a pair of glasses folded on top, warm light
 a new bird at the window that does deserve a look
 a person in a jacket learning to row in a small calm lake, the open sea far behind
 a small accordion resting on a bedroom chair by an open window, gentle morning light
@@ -115,7 +115,7 @@ a half washed dish with a medal
 a cup of coffee and a song like two old friends waiting at the door
 a washing machine turning like a planet and one folded shirt
 a ruler of ten small lamps, two on
-a detective brain finding a yellow footprint in the grey snow
+one yellow crocus flower opening through grey melting snow, soft light
 an old clock whose gears are put back with a ray of sun
 soup at the same hour every day drawn as a string of lanterns
 a scolding parrot of coal over a shoulder
@@ -131,7 +131,7 @@ two shoulders touching on the steps of a house at dawn
 a phone full of tiny faces like a beehive and a finger not knowing where to land
 a stone dropped in a pond forming three rings, a pencil drawing them
 little paper people being placed on the rings
-an old friend's bicycle bell sounding from a faded postcard
+an old green bicycle with a shiny brass bell leaning on a sunny white wall, flowers in the basket
 the receiver of an unexpected letter jumping with joy in the kitchen
 a baker, a bus driver and a doorman lighting up as they hear their names
 small coins of conversation falling in a warm piggy bank
@@ -151,7 +151,7 @@ a lit window in front of another lit window at night, both with a phone in hand
 ## ficha-larga-trauma
 a door slammed by the wind and a hallway that stretches toward the past
 a red pin on a map saying here with light and a calendar on the wall
-a hand on a green velvet sofa, colors coming back to a grey room
+a green velvet sofa in a grey room, a ray of sun giving colour to the cushions
 an ice cube shining in a warm palm
 a jar of cinnamon and mint leaves opening as a small firework
 a closed eyelid as a door to a hidden garden
