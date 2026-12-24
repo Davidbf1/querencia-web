@@ -1431,6 +1431,633 @@
 ]
 },
 {
+"id": "tk-golpes",
+"gancho": "Pegarle al cojín no funciona",
+"titulo": "Pegarle al cojín no te calma",
+"musica": "musica-claridad",
+"fuente": "Kjærvik y Bushman, 2024 · doi.org/10.1016/j.cpr.2024.102414",
+"texto": "Desahogarse a golpes suena bien. Funciona mejor frenar.\n\n¿Tú explotas o te lo callas?",
+"etiquetas": [
+"enfado",
+"psicologia",
+"mitos",
+"aprendeentiktok"
+],
+"quien": "cerebro-m2",
+"escenas": [
+{
+"voz": "14913a54e9c74c4c",
+"texto": "¿Pegarle a un cojín te quita el enfado? No.",
+"imagen": "tk-golpes-0-52fd"
+},
+{
+"voz": "fa4f33eeeb64bb8a",
+"texto": "Lo dicen ciento cincuenta y cuatro estudios juntos: acelerarte no baja la rabia, de media.",
+"imagen": "tk-golpes-1-e424"
+},
+{
+"voz": "5799564d335b6850",
+"texto": "¿Y qué la baja? Frenar.",
+"imagen": "tk-golpes-2-3575"
+},
+{
+"voz": "f4dcd408da3083bf",
+"texto": "Respirar lento. Aflojar el cuerpo. Meditar.",
+"imagen": "tk-golpes-3-6bd9"
+},
+{
+"voz": "2d3e37a709cd19df",
+"texto": "Así que la próxima vez no pegues: suelta el aire hasta el final.",
+"imagen": "tk-golpes-4-757d"
+},
+{
+"voz": "c5011189db901fe7",
+"texto": "¿Tú explotas o te lo callas?",
+"imagen": "tk-golpes-5-3ad2"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-suspira",
+"gancho": "Hazlo conmigo: 15 segundos",
+"titulo": "El suspiro doble, conmigo",
+"musica": "musica-calma",
+"fuente": "Balban y colaboradores, 2023 · doi.org/10.1016/j.xcrm.2022.100895",
+"texto": "Dos veces coges aire. Una lo sueltas, muy largo. Si te mareas, para.\n\n¿Cómo te has quedado?",
+"etiquetas": [
+"respiracion",
+"ansiedad",
+"calma",
+"psicologia"
+],
+"quien": "yoga-h",
+"escenas": [
+{
+"voz": "23798a89d31f1d20",
+"texto": "Para un momento. Haz esto conmigo.",
+"imagen": "tk-suspira-0-9ee3"
+},
+{
+"voz": "c82e9124420a4f14",
+"texto": "Coge aire por la nariz.",
+"imagen": "tk-suspira-1-cd5d",
+"pausa": 1.3
+},
+{
+"voz": "74f53da271a13c75",
+"texto": "Y ahora, un poquito más.",
+"imagen": "tk-suspira-2-8a2f",
+"pausa": 0.9
+},
+{
+"voz": "25a29b99a2ace745",
+"texto": "Suéltalo por la boca. Largo. Muy largo.",
+"imagen": "tk-suspira-3-2c3f",
+"pausa": 3.2
+},
+{
+"voz": "c5af8329aa111a61",
+"texto": "Se llama suspiro doble. En un estudio pequeño, cinco minutos al día subieron el buen ánimo más que meditar.",
+"imagen": "tk-suspira-4-cfcb"
+},
+{
+"voz": "095b28a2f7bb926d",
+"texto": "Si te mareas, respira normal. Si no, otra vez.",
+"imagen": "tk-suspira-5-9c82"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-para-cuando",
+"gancho": "¿Y el novio, para cuándo?",
+"titulo": "¿Y el novio, para cuándo?",
+"musica": "musica-claridad",
+"fuente": "ElBarazi y colaboradores, 2024 · doi.org/10.4103/jehp.jehp_264_23",
+"texto": "La misma frase, la misma sonrisa. Y el pan.\n\n¿Cuál es la pregunta de tu familia?",
+"etiquetas": [
+"navidad",
+"familia",
+"limites",
+"psicologia"
+],
+"quien": "gimnasio-m",
+"escenas": [
+{
+"voz": "cfd66bdcd814adf5",
+"texto": "¿Y el novio, para cuándo? ¿Y los hijos? ¿Y el piso?",
+"imagen": "tk-para-cuando-0-2777"
+},
+{
+"voz": "50148cbf9c89bbc9",
+"texto": "Respira. No tienes que dar explicaciones.",
+"imagen": "tk-para-cuando-1-0311"
+},
+{
+"voz": "ea9dc5f076484f19",
+"texto": "Di solo esto: cuando haya algo que contar, os lo cuento.",
+"imagen": "tk-para-cuando-2-3782"
+},
+{
+"voz": "0640b8c879d7fde9",
+"texto": "¿Insisten? La misma frase, con la misma sonrisa.",
+"imagen": "tk-para-cuando-3-776f"
+},
+{
+"voz": "1e3f7e8f0e7808a5",
+"texto": "Y pasas el pan.",
+"imagen": "tk-para-cuando-4-228d"
+},
+{
+"voz": "e380b151e613e452",
+"texto": "Mándaselo a quien lo vaya a necesitar estas fiestas.",
+"imagen": "tk-para-cuando-5-e1ba"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-mensaje",
+"gancho": "Escríbele. En serio.",
+"titulo": "Escríbele. En serio.",
+"musica": "musica-calma",
+"fuente": "Liu y colaboradores, 2023 · doi.org/10.1037/pspi0000402",
+"texto": "«Me he acordado de ti». Copiar, pegar, enviar.\n\n¿A quién se lo has mandado?",
+"etiquetas": [
+"amistad",
+"psicologia",
+"mensajes",
+"navidad"
+],
+"quien": "cerebro-m",
+"escenas": [
+{
+"voz": "f15d99d37af513c0",
+"texto": "Esa persona en la que acabas de pensar. Esa.",
+"imagen": "tk-mensaje-0-6951"
+},
+{
+"voz": "0c1538858e572d00",
+"texto": "Crees que escribirle ahora quedaría raro.",
+"imagen": "tk-mensaje-1-ed87"
+},
+{
+"voz": "4c5b3f1846aeaee5",
+"texto": "Lo han estudiado: ese mensaje se agradece más de lo que tú imaginas.",
+"imagen": "tk-mensaje-2-1075"
+},
+{
+"voz": "e8f5ee1cc555f547",
+"texto": "Y si no se lo espera, todavía más.",
+"imagen": "tk-mensaje-3-e32a"
+},
+{
+"voz": "92d585d2f68a89b6",
+"texto": "Copia esto: me he acordado de ti.",
+"imagen": "tk-mensaje-4-0011"
+},
+{
+"voz": "a80d2e24311462b3",
+"texto": "Ya. Mándalo. Te espero aquí.",
+"imagen": "tk-mensaje-5-3361"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-silla",
+"gancho": "Reír también está permitido",
+"titulo": "Reír también está permitido",
+"musica": "musica-noche",
+"fuente": "Stroebe y Schut, 1999 · doi.org/10.1080/074811899201046",
+"texto": "Un rato duele y otro rato descansas. Las dos cosas son duelo.\n\nSi aparecen ideas de hacerte daño: 024 en España (gratis, a cualquier hora) o 112 si hay peligro. En otro país, su teléfono de ayuda.",
+"etiquetas": [
+"duelo",
+"navidad",
+"psicologia",
+"emociones"
+],
+"quien": "cuento-h",
+"escenas": [
+{
+"voz": "57207e1cb812cbfc",
+"texto": "Falta alguien en la mesa. Y aun así te has reído.",
+"imagen": "tk-silla-0-9a22"
+},
+{
+"voz": "f128ffe32c0a8fa9",
+"texto": "¿Has sentido culpa? No has hecho nada malo.",
+"imagen": "tk-silla-1-c92c"
+},
+{
+"voz": "ddeac3b874be4c4a",
+"texto": "El duelo va y viene. Un rato duele y otro rato descansas.",
+"imagen": "tk-silla-2-b515"
+},
+{
+"voz": "a2794866c2981e22",
+"texto": "Descansar no es olvidar.",
+"imagen": "tk-silla-3-2c9e"
+},
+{
+"voz": "38ca10b71e786fc1",
+"texto": "Enciende una vela, cuenta algo suyo, o no hagas nada. Todo vale.",
+"imagen": "tk-silla-4-553a"
+},
+{
+"voz": "454231e6a74cc72f",
+"texto": "Y si no puedes con ello, pide ayuda.",
+"imagen": "tk-silla-5-48fb"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-amigo",
+"gancho": "¿Se lo dirías a tu mejor amigo?",
+"titulo": "No seas tu peor jefe",
+"musica": "musica-calma",
+"fuente": "Neff y Vonk, 2009 · doi.org/10.1111/j.1467-6494.2008.00537.x",
+"texto": "No es creerte mejor que nadie. Es dejar de ser tu peor jefe.\n\n¿Qué frase te repites tú?",
+"etiquetas": [
+"autocompasion",
+"autoestima",
+"psicologia",
+"aprendeentiktok"
+],
+"quien": "2misterio",
+"escenas": [
+{
+"voz": "7db7a0a5bc29b26b",
+"texto": "«Qué desastre». ¿A quién le has dicho eso hoy?",
+"imagen": "tk-amigo-0-4c87"
+},
+{
+"voz": "26a07c271b86956c",
+"texto": "A tu mejor amigo, seguro que no.",
+"imagen": "tk-amigo-1-12ca"
+},
+{
+"voz": "51bf571b04d82310",
+"texto": "En un estudio con más de dos mil personas, quien se trataba bien tenía una opinión de sí más estable.",
+"imagen": "tk-amigo-2-90eb"
+},
+{
+"voz": "02396cb41f10149c",
+"texto": "No es creerse mejor que nadie. Es no ser tu peor jefe.",
+"imagen": "tk-amigo-3-d173"
+},
+{
+"voz": "9a0691a47d0db8fc",
+"texto": "La próxima vez que falles, háblate como a un amigo.",
+"imagen": "tk-amigo-4-ec43"
+},
+{
+"voz": "dfaf827b3a8eb2d3",
+"texto": "¿Qué frase te repites tú?",
+"imagen": "tk-amigo-5-ddea"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-soledad",
+"gancho": "20 personas en la cena. Y soledad.",
+"titulo": "Mucha gente y soledad",
+"musica": "musica-noche",
+"fuente": "Masi y colaboradores, 2011 · doi.org/10.1177/1088868310377394",
+"texto": "«Seguro que molesto» suele ser miedo, no un dato.\n\n¿A quién llamas cinco minutos?\n\nSi aparecen ideas de hacerte daño: 024 en España o 112 si hay peligro. En otro país, su teléfono de ayuda.",
+"etiquetas": [
+"soledad",
+"nochevieja",
+"psicologia",
+"emociones"
+],
+"quien": "psico-m",
+"escenas": [
+{
+"voz": "1ee972b894e5647e",
+"texto": "Veinte personas en la cena. Y tú, con una soledad enorme.",
+"imagen": "tk-soledad-0-6d79"
+},
+{
+"voz": "f2ed5ed863f643eb",
+"texto": "No te pasa nada raro.",
+"imagen": "tk-soledad-1-0bf2"
+},
+{
+"voz": "c8bcceff4bbb041b",
+"texto": "La soledad no cuenta personas. Mide lo que echas de menos.",
+"imagen": "tk-soledad-2-803e"
+},
+{
+"voz": "ed83cbcfa11ccac4",
+"texto": "Y suele venir con una frase: seguro que molesto.",
+"imagen": "tk-soledad-3-7989"
+},
+{
+"voz": "c645965373d207f7",
+"texto": "Muchas veces es miedo, no un dato.",
+"imagen": "tk-soledad-4-230d"
+},
+{
+"voz": "a7b43fec87afa598",
+"texto": "Hoy, una llamada de cinco minutos. ¿A quién?",
+"imagen": "tk-soledad-5-0af1"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-propositos",
+"gancho": "Tu propósito está mal escrito",
+"titulo": "Tu propósito está mal escrito",
+"musica": "musica-claridad",
+"fuente": "Oscarsson y colaboradores, 2020 · doi.org/10.1371/journal.pone.0234097",
+"texto": "Quita el «dejar de» y pon un «voy a».\n\nEscribe el tuyo ya dado la vuelta.",
+"etiquetas": [
+"propositos",
+"añonuevo",
+"habitos",
+"psicologia"
+],
+"quien": "gimnasio-h",
+"escenas": [
+{
+"voz": "2b9fc99426a8f05e",
+"texto": "Tu propósito de año nuevo está mal escrito. Vamos a arreglarlo.",
+"imagen": "tk-propositos-0-6eb8"
+},
+{
+"voz": "4445c9fa0a210bcd",
+"texto": "Si empieza por «dejar de», cuesta más.",
+"imagen": "tk-propositos-1-85ba"
+},
+{
+"voz": "f8df0403beeaf035",
+"texto": "En Suecia siguieron a más de mil personas. Les fue mejor a las que iban hacia algo.",
+"imagen": "tk-propositos-2-207c"
+},
+{
+"voz": "3d6b5b0f71b5bf31",
+"texto": "No digas «dejar el móvil». Di «leer diez minutos en la cama».",
+"imagen": "tk-propositos-3-b6a1"
+},
+{
+"voz": "20ed74039459f1ae",
+"texto": "No digas «dejar el sofá». Di «pasear después de comer».",
+"imagen": "tk-propositos-4-1cd8"
+},
+{
+"voz": "bd8fb12d949ad005",
+"texto": "Escribe el tuyo y dale la vuelta.",
+"imagen": "tk-propositos-5-3690"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-sin-internet",
+"gancho": "14 días sin internet en el móvil",
+"titulo": "14 días sin internet en el móvil",
+"musica": "musica-claridad",
+"fuente": "Castelo y colaboradores, 2025 · doi.org/10.1093/pnasnexus/pgaf017",
+"texto": "Dos semanas sin internet en el móvil. Nueve de cada diez mejoraron en algo.\n\n¿Aguantas tú una tarde?",
+"etiquetas": [
+"movil",
+"desconexion",
+"atencion",
+"psicologia"
+],
+"quien": "cerebro-m",
+"escenas": [
+{
+"voz": "1f6070c8fdb86efd",
+"texto": "Le quitaron internet al móvil durante dos semanas.",
+"imagen": "tk-sin-internet-0-d184"
+},
+{
+"voz": "4f197c7866711166",
+"texto": "Nueve de cada diez personas mejoraron en algo.",
+"imagen": "tk-sin-internet-1-cacc"
+},
+{
+"voz": "aa09978f14eea723",
+"texto": "Más atención. Mejor ánimo.",
+"imagen": "tk-sin-internet-2-01c1"
+},
+{
+"voz": "a53026c0df8dac7f",
+"texto": "¿Y el tiempo que sobró? Gente, movimiento y naturaleza.",
+"imagen": "tk-sin-internet-3-d6c5"
+},
+{
+"voz": "ce2e0100ba882870",
+"texto": "Lo difícil: solo una de cada cuatro aguantó casi todos los días.",
+"imagen": "tk-sin-internet-4-ea1a"
+},
+{
+"voz": "fba46072ee548ce4",
+"texto": "¿Aguantas tú una tarde? Di la verdad.",
+"imagen": "tk-sin-internet-5-2c78"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-ridicula",
+"gancho": "Haz la versión ridícula",
+"titulo": "Haz la versión ridícula",
+"musica": "musica-claridad",
+"fuente": "Toli y colaboradores, 2016 · doi.org/10.1111/bjc.12086",
+"texto": "Una sentadilla también cuenta.\n\n¿Cuál es tu versión ridícula?",
+"etiquetas": [
+"habitos",
+"propositos",
+"motivacion",
+"psicologia"
+],
+"quien": "cerebro-m2",
+"escenas": [
+{
+"voz": "9078c53e3ecaa053",
+"texto": "No vas a ir una hora al gimnasio. Y lo sabes.",
+"imagen": "tk-ridicula-0-c070"
+},
+{
+"voz": "94acabe559ec1ec6",
+"texto": "Haz la versión ridícula.",
+"imagen": "tk-ridicula-1-6c4d"
+},
+{
+"voz": "8b092aecb52af476",
+"texto": "Una sentadilla. Una página. Una respiración.",
+"imagen": "tk-ridicula-2-c050"
+},
+{
+"voz": "78f6e348b924015d",
+"texto": "Y pégala a algo que ya haces: si dejo la taza, entonces salgo cinco minutos.",
+"imagen": "tk-ridicula-3-8b5b"
+},
+{
+"voz": "b7e5e8e3b65073df",
+"texto": "Esos planes de «si, entonces» ayudaron en veintinueve estudios.",
+"imagen": "tk-ridicula-4-734b"
+},
+{
+"voz": "06ccb947ac2508c7",
+"texto": "¿Cuál es la tuya? Cuanto más ridícula, mejor.",
+"imagen": "tk-ridicula-5-6df8"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-tres-am",
+"gancho": "Tu cabeza a las 3 de la mañana",
+"titulo": "Tu cabeza a las 3 de la mañana",
+"musica": "musica-noche",
+"fuente": "McCarrick y colaboradores, 2025 · doi.org/10.1080/08870446.2025.2590072",
+"texto": "Apuntar, poner hora, soltar. No arregla el sueño, pero sí quita vueltas.\n\n¿Qué hora le pones tú?",
+"etiquetas": [
+"sobrepensar",
+"ansiedad",
+"noche",
+"psicologia"
+],
+"quien": "psico-m",
+"escenas": [
+{
+"voz": "c8a75419f7a87d45",
+"texto": "Tres de la mañana. Y tu cabeza, repasando el correo del lunes.",
+"imagen": "tk-tres-am-0-39c6"
+},
+{
+"voz": "61fa531cb5e77fed",
+"texto": "No la calles. Dale hora.",
+"imagen": "tk-tres-am-1-b4bf"
+},
+{
+"voz": "b0c501bd59710518",
+"texto": "Apunta la preocupación y ponle cita: mañana, a las seis.",
+"imagen": "tk-tres-am-2-bb82"
+},
+{
+"voz": "5274e4b25254a1b0",
+"texto": "En un ensayo, hacerlo con un plan exacto quitó unos quince minutos de vueltas al día.",
+"imagen": "tk-tres-am-3-8f08"
+},
+{
+"voz": "8874efcfcd3f05a1",
+"texto": "Dormir mejor, no lo consiguió. Aquí no vendemos humo.",
+"imagen": "tk-tres-am-4-65ed"
+},
+{
+"voz": "7c220032cf4bad5b",
+"texto": "¿Qué hora le pones?",
+"imagen": "tk-tres-am-5-3e58"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-foco",
+"gancho": "Nadie te estaba mirando",
+"titulo": "Nadie te estaba mirando",
+"musica": "musica-claridad",
+"fuente": "Gilovich y colaboradores, 2000 · doi.org/10.1037//0022-3514.78.2.211",
+"texto": "Cada cual va pendiente de su propio foco.\n\n¿Qué harías si nadie mirara?",
+"etiquetas": [
+"verguenza",
+"farmearaura",
+"psicologia",
+"aprendeentiktok"
+],
+"quien": "gimnasio-h",
+"escenas": [
+{
+"voz": "d8e584867e353e4a",
+"texto": "Te has tropezado. ¿Quién lo ha visto? Casi nadie.",
+"imagen": "tk-foco-0-a810"
+},
+{
+"voz": "cc51c1927e9c70b0",
+"texto": "Un equipo de psicología lo probó con camisetas vergonzosas.",
+"imagen": "tk-foco-1-1cd3"
+},
+{
+"voz": "0b2637f6ad40fc8e",
+"texto": "Quien la llevaba creía que se había fijado mucha más gente de la real.",
+"imagen": "tk-foco-2-0e4b"
+},
+{
+"voz": "9b924ac04aaa38a6",
+"texto": "Se llama efecto foco. Tú ves tu foco. Los demás, el suyo.",
+"imagen": "tk-foco-3-f8b9"
+},
+{
+"voz": "7aefb88104e3af09",
+"texto": "Así que levanta la mano, canta, baila.",
+"imagen": "tk-foco-4-b47a"
+},
+{
+"voz": "2710974a2e6424a0",
+"texto": "¿Qué harías si nadie mirara?",
+"imagen": "tk-foco-5-0a26"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-pasos",
+"gancho": "Los 10.000 pasos son un anuncio",
+"titulo": "Los 10.000 pasos son un anuncio",
+"musica": "musica-claridad",
+"fuente": "Paluch y colaboradores, 2022 · doi.org/10.1016/S2468-2667(21)00302-9",
+"texto": "Un anuncio decidió tu meta diaria. Pasar de casi nada a un poco es donde más se nota.\n\n¿Cuántos llevas hoy?",
+"etiquetas": [
+"pasos",
+"caminar",
+"mitos",
+"salud"
+],
+"quien": "cerebro-m",
+"escenas": [
+{
+"voz": "3ccc7fab1ac0e1d8",
+"texto": "Los diez mil pasos no los puso un médico. Salieron de un anuncio.",
+"imagen": "tk-pasos-0-e5bd"
+},
+{
+"voz": "451aa4a0f4b6d6cb",
+"texto": "Japón, hace unos sesenta años.",
+"imagen": "tk-pasos-1-1b8d"
+},
+{
+"voz": "9b2327d210103e9f",
+"texto": "¿Y lo que se ve en quince estudios? A partir de los sesenta años, la ventaja se frena entre seis y ocho mil.",
+"imagen": "tk-pasos-2-b725"
+},
+{
+"voz": "780c780f36ec408d",
+"texto": "Por debajo de esa edad, entre ocho y diez mil.",
+"imagen": "tk-pasos-3-4b37"
+},
+{
+"voz": "8ab08f29f26ca562",
+"texto": "Y donde más se nota es al pasar de casi nada a un poco.",
+"imagen": "tk-pasos-4-ce37"
+},
+{
+"voz": "077e9a5f3c6f0de0",
+"texto": "¿Cuántos llevas hoy? Sin mentir.",
+"imagen": "tk-pasos-5-aa98"
+}
+],
+"formato": "rapido"
+},
+{
 "id": "2027-01-04-largo",
 "titulo": "Dejarlo para mañana no es pereza",
 "miniatura": "No es pereza",
@@ -1579,6 +2206,34 @@
 "voz": "6e9d1771a08ee7c8",
 "texto": "El domingo siguiente abrió el archivo con ese sobre al lado. Tardó cuarenta minutos en escribir una versión bastante mala. La mejoró el martes. El currículum perfecto sigue sin existir, y tampoco le ha hecho falta.",
 "imagen": "2027-01-04-largo-23-7fd3"
+},
+{
+"voz": "3e3d67fb38e7b9f1",
+"texto": "Hay una frase que sale siempre en este punto: es que yo trabajo mejor con presión. Suena a talento. Vamos a mirarla con cariño, y también con un poco de mala idea.",
+"imagen": "2027-01-04-largo-24-dcc5",
+"capitulo": "Trabajo mejor con presión"
+},
+{
+"voz": "5db8008069fd7109",
+"texto": "Cuando la entrega es mañana, la tarea no se ha vuelto más fácil. Lo que cambia es que no hacerla empieza a dar más miedo que hacerla. No es inspiración. Es un susto empujando a otro.",
+"imagen": "2027-01-04-largo-25-b05d",
+"clave": "No es inspiración: es un susto"
+},
+{
+"voz": "c1caab22dadedc9c",
+"texto": "Y funciona, claro. Por eso repites. Pero mira la factura: una noche corta, un trabajo sin repasar y la sospecha de que, con dos días más, habría quedado mejor.",
+"imagen": "2027-01-04-largo-26-fcdb"
+},
+{
+"voz": "4a63a5042f344cf2",
+"texto": "Si lo que te ayuda es tener una fecha, fabrícala tú y hazla pequeña. El jueves a las seis le enseño la primera página a alguien. Con una persona esperando, el plazo existe. Y tú duermes.",
+"imagen": "2027-01-04-largo-27-a81a",
+"clave": "Una fecha pequeña y alguien esperando"
+},
+{
+"voz": "bb94e370f6b1773c",
+"texto": "¿Y si solo te sale el último día? Entonces pregúntate qué te da la prisa. Quizá, permiso para que no quede perfecto. Ese permiso te lo puedes dar un martes por la mañana.",
+"imagen": "2027-01-04-largo-28-9669"
 },
 {
 "voz": "d370255dec177b12",

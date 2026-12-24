@@ -1,6 +1,334 @@
 [
 {
+"voz": "cerebro-m2",
+"texto": "¿Pegarle a un cojín te quita el enfado? No."
+},
+{
+"voz": "cerebro-m2",
+"texto": "Lo dicen ciento cincuenta y cuatro estudios juntos: acelerarte no baja la rabia, de media."
+},
+{
+"voz": "cerebro-m2",
+"texto": "¿Y qué la baja? Frenar."
+},
+{
+"voz": "cerebro-m2",
+"texto": "Respirar lento. Aflojar el cuerpo. Meditar."
+},
+{
+"voz": "cerebro-m2",
+"texto": "Así que la próxima vez no pegues: suelta el aire hasta el final."
+},
+{
+"voz": "cerebro-m2",
+"texto": "¿Tú explotas o te lo callas?"
+},
+{
+"voz": "yoga-h",
+"texto": "Para un momento. Haz esto conmigo."
+},
+{
+"voz": "yoga-h",
+"texto": "Coge aire por la nariz."
+},
+{
+"voz": "yoga-h",
+"texto": "Y ahora, un poquito más."
+},
+{
+"voz": "yoga-h",
+"texto": "Suéltalo por la boca. Largo. Muy largo."
+},
+{
+"voz": "yoga-h",
+"texto": "Se llama suspiro doble. En un estudio pequeño, cinco minutos al día subieron el buen ánimo más que meditar."
+},
+{
+"voz": "yoga-h",
+"texto": "Si te mareas, respira normal. Si no, otra vez."
+},
+{
+"voz": "gimnasio-m",
+"texto": "¿Y el novio, para cuándo? ¿Y los hijos? ¿Y el piso?"
+},
+{
+"voz": "gimnasio-m",
+"texto": "Respira. No tienes que dar explicaciones."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Di solo esto: cuando haya algo que contar, os lo cuento."
+},
+{
+"voz": "gimnasio-m",
+"texto": "¿Insisten? La misma frase, con la misma sonrisa."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Y pasas el pan."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Mándaselo a quien lo vaya a necesitar estas fiestas."
+},
+{
+"voz": "cerebro-m",
+"texto": "Esa persona en la que acabas de pensar. Esa."
+},
+{
+"voz": "cerebro-m",
+"texto": "Crees que escribirle ahora quedaría raro."
+},
+{
+"voz": "cerebro-m",
+"texto": "Lo han estudiado: ese mensaje se agradece más de lo que tú imaginas."
+},
+{
+"voz": "cerebro-m",
+"texto": "Y si no se lo espera, todavía más."
+},
+{
+"voz": "cerebro-m",
+"texto": "Copia esto: me he acordado de ti."
+},
+{
+"voz": "cerebro-m",
+"texto": "Ya. Mándalo. Te espero aquí."
+},
+{
+"voz": "cuento-h",
+"texto": "Falta alguien en la mesa. Y aun así te has reído."
+},
+{
+"voz": "cuento-h",
+"texto": "¿Has sentido culpa? No has hecho nada malo."
+},
+{
+"voz": "cuento-h",
+"texto": "El duelo va y viene. Un rato duele y otro rato descansas."
+},
+{
+"voz": "cuento-h",
+"texto": "Descansar no es olvidar."
+},
+{
+"voz": "cuento-h",
+"texto": "Enciende una vela, cuenta algo suyo, o no hagas nada. Todo vale."
+},
+{
+"voz": "cuento-h",
+"texto": "Y si no puedes con ello, pide ayuda."
+},
+{
 "voz": "2misterio",
-"texto": "En los próximos minutos vamos a ver qué ocurre de verdad cuando aplazas, qué se ha medido, y vas a empezar una cosa concreta antes de que termine el vídeo. Elígela ya. Con una basta."
+"texto": "«Qué desastre». ¿A quién le has dicho eso hoy?"
+},
+{
+"voz": "2misterio",
+"texto": "A tu mejor amigo, seguro que no."
+},
+{
+"voz": "2misterio",
+"texto": "En un estudio con más de dos mil personas, quien se trataba bien tenía una opinión de sí más estable."
+},
+{
+"voz": "2misterio",
+"texto": "No es creerse mejor que nadie. Es no ser tu peor jefe."
+},
+{
+"voz": "2misterio",
+"texto": "La próxima vez que falles, háblate como a un amigo."
+},
+{
+"voz": "2misterio",
+"texto": "¿Qué frase te repites tú?"
+},
+{
+"voz": "psico-m",
+"texto": "Veinte personas en la cena. Y tú, con una soledad enorme."
+},
+{
+"voz": "psico-m",
+"texto": "No te pasa nada raro."
+},
+{
+"voz": "psico-m",
+"texto": "La soledad no cuenta personas. Mide lo que echas de menos."
+},
+{
+"voz": "psico-m",
+"texto": "Y suele venir con una frase: seguro que molesto."
+},
+{
+"voz": "psico-m",
+"texto": "Muchas veces es miedo, no un dato."
+},
+{
+"voz": "psico-m",
+"texto": "Hoy, una llamada de cinco minutos. ¿A quién?"
+},
+{
+"voz": "gimnasio-h",
+"texto": "Tu propósito de año nuevo está mal escrito. Vamos a arreglarlo."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Si empieza por «dejar de», cuesta más."
+},
+{
+"voz": "gimnasio-h",
+"texto": "En Suecia siguieron a más de mil personas. Les fue mejor a las que iban hacia algo."
+},
+{
+"voz": "gimnasio-h",
+"texto": "No digas «dejar el móvil». Di «leer diez minutos en la cama»."
+},
+{
+"voz": "gimnasio-h",
+"texto": "No digas «dejar el sofá». Di «pasear después de comer»."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Escribe el tuyo y dale la vuelta."
+},
+{
+"voz": "cerebro-m",
+"texto": "Le quitaron internet al móvil durante dos semanas."
+},
+{
+"voz": "cerebro-m",
+"texto": "Nueve de cada diez personas mejoraron en algo."
+},
+{
+"voz": "cerebro-m",
+"texto": "Más atención. Mejor ánimo."
+},
+{
+"voz": "cerebro-m",
+"texto": "¿Y el tiempo que sobró? Gente, movimiento y naturaleza."
+},
+{
+"voz": "cerebro-m",
+"texto": "Lo difícil: solo una de cada cuatro aguantó casi todos los días."
+},
+{
+"voz": "cerebro-m",
+"texto": "¿Aguantas tú una tarde? Di la verdad."
+},
+{
+"voz": "cerebro-m2",
+"texto": "No vas a ir una hora al gimnasio. Y lo sabes."
+},
+{
+"voz": "cerebro-m2",
+"texto": "Haz la versión ridícula."
+},
+{
+"voz": "cerebro-m2",
+"texto": "Una sentadilla. Una página. Una respiración."
+},
+{
+"voz": "cerebro-m2",
+"texto": "Y pégala a algo que ya haces: si dejo la taza, entonces salgo cinco minutos."
+},
+{
+"voz": "cerebro-m2",
+"texto": "Esos planes de «si, entonces» ayudaron en veintinueve estudios."
+},
+{
+"voz": "cerebro-m2",
+"texto": "¿Cuál es la tuya? Cuanto más ridícula, mejor."
+},
+{
+"voz": "psico-m",
+"texto": "Tres de la mañana. Y tu cabeza, repasando el correo del lunes."
+},
+{
+"voz": "psico-m",
+"texto": "No la calles. Dale hora."
+},
+{
+"voz": "psico-m",
+"texto": "Apunta la preocupación y ponle cita: mañana, a las seis."
+},
+{
+"voz": "psico-m",
+"texto": "En un ensayo, hacerlo con un plan exacto quitó unos quince minutos de vueltas al día."
+},
+{
+"voz": "psico-m",
+"texto": "Dormir mejor, no lo consiguió. Aquí no vendemos humo."
+},
+{
+"voz": "psico-m",
+"texto": "¿Qué hora le pones?"
+},
+{
+"voz": "gimnasio-h",
+"texto": "Te has tropezado. ¿Quién lo ha visto? Casi nadie."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Un equipo de psicología lo probó con camisetas vergonzosas."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Quien la llevaba creía que se había fijado mucha más gente de la real."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Se llama efecto foco. Tú ves tu foco. Los demás, el suyo."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Así que levanta la mano, canta, baila."
+},
+{
+"voz": "gimnasio-h",
+"texto": "¿Qué harías si nadie mirara?"
+},
+{
+"voz": "cerebro-m",
+"texto": "Los diez mil pasos no los puso un médico. Salieron de un anuncio."
+},
+{
+"voz": "cerebro-m",
+"texto": "Japón, hace unos sesenta años."
+},
+{
+"voz": "cerebro-m",
+"texto": "¿Y lo que se ve en quince estudios? A partir de los sesenta años, la ventaja se frena entre seis y ocho mil."
+},
+{
+"voz": "cerebro-m",
+"texto": "Por debajo de esa edad, entre ocho y diez mil."
+},
+{
+"voz": "cerebro-m",
+"texto": "Y donde más se nota es al pasar de casi nada a un poco."
+},
+{
+"voz": "cerebro-m",
+"texto": "¿Cuántos llevas hoy? Sin mentir."
+},
+{
+"voz": "2misterio",
+"texto": "Hay una frase que sale siempre en este punto: es que yo trabajo mejor con presión. Suena a talento. Vamos a mirarla con cariño, y también con un poco de mala idea."
+},
+{
+"voz": "2misterio",
+"texto": "Cuando la entrega es mañana, la tarea no se ha vuelto más fácil. Lo que cambia es que no hacerla empieza a dar más miedo que hacerla. No es inspiración. Es un susto empujando a otro."
+},
+{
+"voz": "2misterio",
+"texto": "Y funciona, claro. Por eso repites. Pero mira la factura: una noche corta, un trabajo sin repasar y la sospecha de que, con dos días más, habría quedado mejor."
+},
+{
+"voz": "2misterio",
+"texto": "Si lo que te ayuda es tener una fecha, fabrícala tú y hazla pequeña. El jueves a las seis le enseño la primera página a alguien. Con una persona esperando, el plazo existe. Y tú duermes."
+},
+{
+"voz": "2misterio",
+"texto": "¿Y si solo te sale el último día? Entonces pregúntate qué te da la prisa. Quizá, permiso para que no quede perfecto. Ese permiso te lo puedes dar un martes por la mañana."
 }
 ]
