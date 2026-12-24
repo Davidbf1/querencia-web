@@ -60,6 +60,38 @@ class Oido:
             z = np.pad(w, p); veces.append(s._una(z + r.normal(0, .002, len(z)).astype(np.float32), texto, umbral))
         comunes = set.intersection(*[{(k, x[0]) for k, x in v[0].items()} for v in veces])
         return [min((v[0][k] for v in veces), key=lambda x: x[2]) for k, _ in sorted(comunes)], veces[1][1]
+    def segunda(s, w, texto, mal, palabras):
+        """Segunda escucha de lo que sonó mal: solo ese trozo, con más o menos margen y con la voz algo más aguda o más lenta (las muy graves y los años largos se le escapan enteros).
+        Como no usa diccionario, un «ventin» sigue sonando «bentin» en todas; lo bien dicho se entiende en alguna. palabras: [(palabra con letras, ini, fin)] de un transcriptor, solo para saber dónde está."""
+        import difflib, librosa
+        lim = lambda p: unicodedata.normalize('NFD', p.lower()).encode('ascii', 'ignore').decode()
+        pal = re.findall(r"[a-záéíóúüñ]+", texto.lower()); oye = [(lim(q), a, b) for p, a, b in palabras for q in re.findall(r"[a-záéíóúüñ]+", p.lower())]; usados, idx, bien = set(), [], []
+        for m in mal:
+            k = next((i for i, p in enumerate(pal) if p == m[0] and i not in usados), None); usados.add(k); idx.append(k)
+        A, B = [lim(p) for p in pal], [o[0] for o in oye]; de = {i + k: j + k for i, j, n in difflib.SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks() for k in range(n)}
+        w = np.asarray(w, np.float32); w = w / max(1e-6, np.abs(w).max()) * .7; r = np.random.default_rng(1)
+        for m, k in zip(mal, idx):
+            if k is None: continue
+            # la palabra con una vecina a cada lado; si el año va en una sola pieza, todo el año
+            i = k; j = k
+            while i > 0 and (i - 1) in de and i in de and oye[de[i - 1]][1:] == oye[de[i]][1:]: i -= 1
+            while j + 1 < len(pal) and (j + 1) in de and j in de and oye[de[j + 1]][1:] == oye[de[j]][1:]: j += 1
+            i, j = max(0, i - 1), min(len(pal) - 1, j + 1); q = lambda k, c, d: oye[de[k]][c] if k in de else d
+            a, b = q(i, 1, None), q(j, 2, None)
+            if a is None: a = next((oye[de[x]][2] for x in range(i, -1, -1) if x in de), 0)
+            if b is None: b = next((oye[de[x]][1] for x in range(j, len(pal)) if x in de), len(w) / 16000)
+            ok = False
+            for tono, vel in ((0, 1), (4, 1), (0, .8), (7, 1), (4, .85), (-3, 1)):
+                for g in (.05, .2, .4):
+                    x = w[max(0, int((a - g) * 16000)):int((b + g) * 16000)]
+                    if len(x) < 3000: continue
+                    if tono: x = librosa.effects.pitch_shift(x, sr=16000, n_steps=tono)
+                    if vel != 1: x = librosa.effects.time_stretch(x, rate=vel)
+                    y = np.pad(x, 6000); f, _ = s._una(y + r.normal(0, .002, len(y)).astype(np.float32), ' '.join(pal[i:j + 1]), .34)
+                    if (k - i) not in f: ok = True; break
+                if ok: break
+            if not ok: bien.append(m)
+        return bien
     def _una(s, w, texto, umbral):
         pal = re.findall(r"[a-záéíóúüñ]+", texto.lower()); esp, de = [], []
         for k, p in enumerate(pal):

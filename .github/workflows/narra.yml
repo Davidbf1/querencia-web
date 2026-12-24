@@ -1,0 +1,38 @@
+name: Narrar con las voces nuevas
+# Graba una lista de frases con un timbre fijo y comprueba cada palabra de oído (voces/narra.py). Deja <voz>/<sha1>.ogg y .json en la rama que se diga.
+on:
+  workflow_dispatch:
+    inputs:
+      lista: { description: 'listas/<nombre>.json o redes:<id>:<voz>', required: true }
+      rama: { description: 'Rama de salida', default: 'voces-frases' }
+      maquinas: { description: 'Lista JSON de trozos', default: '[0]' }
+permissions: { contents: write }
+jobs:
+  grabar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy: { fail-fast: false, matrix: { trozo: '${{ fromJSON(inputs.maquinas) }}' } }
+    env: { LISTA: '${{ inputs.lista }}', RAMA: '${{ inputs.rama }}', K: '${{ matrix.trozo }}', N: '${{ strategy.job-total }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: ".github/voces\n.github/redes", sparse-checkout-cone-mode: true }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Instalar
+        run: |
+          lscpu | grep 'Model name'; sudo apt-get install -y -q sox ffmpeg >/dev/null 2>&1 || true
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts faster-whisper librosa soundfile num2words
+          git fetch -q --depth 1 --filter=blob:none origin "$RAMA" 2>/dev/null && git ls-tree -r --name-only FETCH_HEAD | grep '\.ogg$' | sed 's/\.ogg//' > hechos.txt || true; touch hechos.txt
+      - run: python .github/voces/narra.py "$LISTA" "$K" "$N" res
+      - name: Subir
+        if: always()
+        run: |
+          [ -d res ] || exit 0
+          U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git init -q -b "$RAMA" r && cd r && git config user.name "querencia-bot" && git config user.email "bot@users.noreply.github.com"
+          for i in $(seq 1 15); do
+            git fetch -q --depth 1 --filter=blob:none "$U" "$RAMA" 2>/dev/null && git reset -q --soft FETCH_HEAD && git read-tree FETCH_HEAD || true
+            (cd ../res && find . -type f | sed 's#^\./##') | while read f; do git update-index --add --cacheinfo "100644,$(git hash-object -w "../res/$f"),$f"; done
+            git diff --cached --quiet FETCH_HEAD 2>/dev/null || git commit -qm "Narraciones $LISTA"
+            git push -q "$U" HEAD:"$RAMA" && exit 0; sleep $((RANDOM % 9 + 2)); done; exit 1
