@@ -21,11 +21,11 @@ jobs:
       - name: Instalar
         run: |
           lscpu | grep 'Model name'; sudo apt-get install -y -q sox ffmpeg >/dev/null 2>&1 || true
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q ${{ matrix.motor == 'vox' && 'torch==2.8.0 torchaudio==2.8.0' || 'torch torchaudio' }} --index-url https://download.pytorch.org/whl/cpu
           pip install -q ${{ matrix.motor == 'vox' && 'voxcpm' || 'qwen-tts' }} faster-whisper librosa soundfile
       - name: Grabar
         env: { TOMAS: '${{ inputs.tomas }}' }
-        run: python .github/voces/casting.py ${{ matrix.motor }} ${{ matrix.papel }}
+        run: python .github/voces/${{ matrix.motor == 'clon' && 'clon.py' || format('casting.py {0}', matrix.motor) }} ${{ matrix.papel }}
       - name: Subir
         if: always()
         run: |
