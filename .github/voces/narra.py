@@ -12,7 +12,8 @@ if que.startswith('redes:'):
     _, i, voz = que.split(':'); g = json.load(open(f'{D}/../redes/guiones.json')); L = [{'voz': voz, 'texto': e['texto']} for x in g if x['id'] == i for e in x['escenas']]
 else: L = json.load(open(que if os.path.exists(que) else f'{D}/listas/{que}.json'))
 hechos = set(open('hechos.txt').read().split()) if os.path.exists('hechos.txt') else set()
-L = [x for x in L if f"{x['voz']}/{sha(x['texto'])}" not in hechos][k::n]; print(len(L), 'frases', flush=True)
+L = L[k * len(L) // n:(k + 1) * len(L) // n]      # trozos seguidos: el 0 lleva lo más urgente. Se parte ANTES de quitar lo hecho, para que ningún trozo se deje frases
+L = [x for x in L if f"{x['voz']}/{sha(x['texto'])}" not in hechos]; print(len(L), 'frases', flush=True)
 if not L: sys.exit()
 from faster_whisper import WhisperModel
 from qwen_tts import Qwen3TTSModel

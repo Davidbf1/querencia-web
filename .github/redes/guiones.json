@@ -1,5 +1,694 @@
 [
 {
+"id": "t01-para-cuando",
+"gancho": "«¿Y tú, para cuándo?»",
+"titulo": "«¿Y tú, para cuándo?»: cómo responder sin discutir",
+"musica": "musica-calma",
+"fuente": "ElBarazi y colaboradores, 2024 · doi.org/10.4103/jehp.jehp_264_23",
+"texto": "Una frase corta, amable y sin explicaciones: «cuando haya algo que contar, os lo cuento». Y si insisten, la misma.\n\nEntrenar la asertividad bajó el estrés en un ensayo con 100 estudiantes. Es un estudio pequeño, pero ensayar la frase es gratis.\n\n¿Qué pregunta te hacen a ti todos los años?",
+"etiquetas": [
+"navidad",
+"familia",
+"limites",
+"psicologia",
+"asertividad"
+],
+"quien": "psico-m",
+"escenas": [
+{
+"voz": "c064017a8a03b5e2",
+"texto": "«¿Y tú, para cuándo?» Cada Navidad hay una pregunta que se sienta a la mesa sin que nadie la invite.",
+"imagen": "t01-para-cuando-0-522b"
+},
+{
+"voz": "e434d3c5954b2b71",
+"texto": "No le debes a nadie un informe de tu vida.",
+"imagen": "t01-para-cuando-1-42b9"
+},
+{
+"voz": "587d3393295d277f",
+"texto": "Sirve una frase corta, amable y sin explicaciones: «cuando haya algo que contar, os lo cuento».",
+"imagen": "t01-para-cuando-2-bcec"
+},
+{
+"voz": "753fcaa359faa62a",
+"texto": "Si insisten, la misma frase, con la misma calma. No hace falta inventar otra.",
+"imagen": "t01-para-cuando-3-5855"
+},
+{
+"voz": "338869834a05b983",
+"texto": "Poner límites se entrena. En un ensayo con cien estudiantes, quienes practicaron acabaron con menos estrés que el resto.",
+"imagen": "t01-para-cuando-4-17cb"
+},
+{
+"voz": "fdcdde0cb2e332fd",
+"texto": "Es un estudio pequeño. Pero ensayar la frase antes de la cena es gratis.",
+"imagen": "t01-para-cuando-5-4bcc"
+},
+{
+"voz": "7b995009a768bdb2",
+"texto": "¿Qué pregunta te hacen a ti todos los años?",
+"imagen": "t01-para-cuando-6-aca4"
+}
+]
+},
+{
+"id": "t02-ese-mensaje",
+"gancho": "Ese mensaje que no mandas",
+"titulo": "Ese mensaje que no te atreves a mandar",
+"musica": "musica-calma",
+"fuente": "Liu y colaboradores, 2023 · doi.org/10.1037/pspi0000402",
+"texto": "Creemos que escribir a alguien después de tanto tiempo va a quedar raro. En varios experimentos, la gente lo agradecía más de lo que imaginaba quien escribía, sobre todo si no se lo esperaba.\n\n«Me he acordado de ti» ya es un mensaje entero. ¿A quién le escribes hoy?",
+"etiquetas": [
+"amistad",
+"navidad",
+"soledad",
+"psicologia",
+"vinculos"
+],
+"quien": "4cuento",
+"escenas": [
+{
+"voz": "05f950c17e69b45d",
+"texto": "Hay alguien a quien hace meses que quieres escribir.",
+"imagen": "t02-ese-mensaje-0-840c"
+},
+{
+"voz": "19823deba692ec45",
+"texto": "Y no lo haces, porque piensas: qué raro va a quedar, a estas alturas.",
+"imagen": "t02-ese-mensaje-1-e9a5"
+},
+{
+"voz": "b00fb38432fe0a38",
+"texto": "Un equipo de investigación se fijó justo en eso: cuánto creemos que se agradece un mensaje, y cuánto se agradece de verdad.",
+"imagen": "t02-ese-mensaje-2-f5d9"
+},
+{
+"voz": "985e8b8f87d5e534",
+"texto": "Nos quedamos cortos. Gusta más de lo que imaginamos.",
+"imagen": "t02-ese-mensaje-3-d729"
+},
+{
+"voz": "1375c2287e76c750",
+"texto": "Y se agradece todavía más cuando la otra persona no se lo esperaba.",
+"imagen": "t02-ese-mensaje-4-5042"
+},
+{
+"voz": "45aea8204f8fb635",
+"texto": "No hace falta un discurso. «Me he acordado de ti» es un mensaje entero.",
+"imagen": "t02-ese-mensaje-5-e8be"
+},
+{
+"voz": "3cdf75eabc586e60",
+"texto": "¿A quién le escribes hoy?",
+"imagen": "t02-ese-mensaje-6-801c"
+}
+]
+},
+{
+"id": "t03-silla-vacia",
+"gancho": "Cuando falta alguien en la mesa",
+"titulo": "Cuando falta alguien en la mesa",
+"musica": "musica-noche",
+"fuente": "Stroebe y Schut, 1999 · doi.org/10.1080/074811899201046",
+"texto": "El duelo no va en línea recta. El modelo del proceso dual lo describe como un vaivén: ratos de mirar la pérdida y ratos de descansar de ella. Los dos hacen falta.\n\nSi la pena no te deja vivir, habla con un profesional. Si aparecen ideas de hacerte daño: 024 en España (gratis, a cualquier hora) o 112 si hay peligro. En otro país, su teléfono de ayuda.\n\nSi quieres, deja aquí su nombre.",
+"etiquetas": [
+"duelo",
+"navidad",
+"emociones",
+"psicologia",
+"calma"
+],
+"quien": "0noche",
+"escenas": [
+{
+"voz": "f602d0cd510a097e",
+"texto": "En estas fechas hay mesas en las que falta alguien.",
+"imagen": "t03-silla-vacia-0-0dff"
+},
+{
+"voz": "1f2e7a4c75620e3a",
+"texto": "No hay una manera correcta de pasar por eso.",
+"imagen": "t03-silla-vacia-1-4f4c"
+},
+{
+"voz": "1bba59a648d06262",
+"texto": "Quienes estudian el duelo describen un vaivén: ratos de echar de menos y ratos de seguir con la vida.",
+"imagen": "t03-silla-vacia-2-f493"
+},
+{
+"voz": "f3009d8be6c4da67",
+"texto": "Las dos cosas hacen falta. Descansar de la pena no es olvidar.",
+"imagen": "t03-silla-vacia-3-d857"
+},
+{
+"voz": "486a33846a804938",
+"texto": "Puedes reírte en la cena y llorar en el pasillo. El mismo día. Y está bien.",
+"imagen": "t03-silla-vacia-4-0ea8"
+},
+{
+"voz": "89754ffad190b045",
+"texto": "Si te ayuda, enciende una vela, di su nombre o cuenta una historia suya.",
+"imagen": "t03-silla-vacia-5-831b"
+},
+{
+"voz": "576f695678262e55",
+"texto": "Y si la pena no te deja vivir, pide ayuda. No tienes que poder con todo.",
+"imagen": "t03-silla-vacia-6-b6fc"
+}
+]
+},
+{
+"id": "t04-sin-internet",
+"gancho": "2 semanas sin internet en el móvil",
+"titulo": "Dos semanas sin internet en el móvil: qué pasó",
+"musica": "musica-claridad",
+"fuente": "Castelo y colaboradores, 2025 · doi.org/10.1093/pnasnexus/pgaf017",
+"texto": "Un ensayo bloqueó el internet del móvil durante dos semanas (llamadas y SMS seguían). El 91 % mejoró en al menos una cosa: atención, salud mental o bienestar. Solo una de cada cuatro personas mantuvo el bloqueo 10 días o más.\n\n¿Te atreves con una tarde? Cuéntame qué hiciste con ese rato.",
+"etiquetas": [
+"movil",
+"desconexion",
+"atencion",
+"psicologia",
+"habitos"
+],
+"quien": "cerebro-h",
+"escenas": [
+{
+"voz": "664dbe785e743e9f",
+"texto": "¿Qué pasa si le quitas internet al móvil durante dos semanas? Alguien lo ha probado.",
+"imagen": "t04-sin-internet-0-055c"
+},
+{
+"voz": "508794368e4e964e",
+"texto": "Solo internet. Las llamadas y los mensajes de texto seguían funcionando.",
+"imagen": "t04-sin-internet-1-1e3e"
+},
+{
+"voz": "1f6b7dbab0e919fb",
+"texto": "Mejoró la capacidad de mantener la atención. Y también el ánimo.",
+"imagen": "t04-sin-internet-2-be5f"
+},
+{
+"voz": "30dcabec0bb91443",
+"texto": "Nueve de cada diez personas mejoraron en algo: la atención, la salud mental o el bienestar.",
+"imagen": "t04-sin-internet-3-2a9b"
+},
+{
+"voz": "79012a660128d1af",
+"texto": "¿Por qué? En parte, porque ese tiempo se fue a ver a gente, a moverse y a estar en la naturaleza.",
+"imagen": "t04-sin-internet-4-1313"
+},
+{
+"voz": "c000e2731c203a1d",
+"texto": "Ojo: solo una de cada cuatro aguantó casi todos los días. Cuesta, y aun así se notó.",
+"imagen": "t04-sin-internet-5-910a"
+},
+{
+"voz": "efd27a3f167422a8",
+"texto": "Prueba con una tarde. Deja el móvil en otra habitación y mira qué aparece.",
+"imagen": "t04-sin-internet-6-9ab1"
+}
+]
+},
+{
+"id": "t05-soledad",
+"gancho": "Una mesa llena y sentir soledad",
+"titulo": "Estar solo no es lo mismo que sentirse solo",
+"musica": "musica-noche",
+"fuente": "Masi y colaboradores, 2011 · doi.org/10.1177/1088868310377394",
+"texto": "La soledad no cuenta personas: mide la distancia entre lo que tienes y lo que necesitas. Una revisión de ensayos encontró que lo más eficaz era trabajar pensamientos como «seguro que molesto».\n\nSi aparecen ideas de hacerte daño: 024 en España (gratis, a cualquier hora) o 112 si hay peligro. En otro país, su teléfono de ayuda.\n\n¿A quién llamarías cinco minutos?",
+"etiquetas": [
+"soledad",
+"nochevieja",
+"psicologia",
+"emociones",
+"bienestar"
+],
+"quien": "2misterio",
+"escenas": [
+{
+"voz": "f6052ebf39b62f6f",
+"texto": "Se puede cenar en una mesa llena y sentir soledad. Y se puede cenar sin compañía y estar en paz.",
+"imagen": "t05-soledad-0-5c78"
+},
+{
+"voz": "24a54140ba99e6fe",
+"texto": "Porque la soledad no cuenta personas. Mide la distancia entre lo que tienes y lo que necesitas.",
+"imagen": "t05-soledad-1-fab8"
+},
+{
+"voz": "93f0a55415031058",
+"texto": "Al juntar los ensayos que probaban remedios, lo que mejor funcionó no fue conocer a más gente.",
+"imagen": "t05-soledad-2-677d"
+},
+{
+"voz": "3c66760244da8b31",
+"texto": "Fue revisar pensamientos como «seguro que molesto» o «no le importo a nadie».",
+"imagen": "t05-soledad-3-e177"
+},
+{
+"voz": "2529ee3ed80d6086",
+"texto": "Parecen hechos. Muchas veces son miedo.",
+"imagen": "t05-soledad-4-4341"
+},
+{
+"voz": "b9a850c94f4ffcc2",
+"texto": "Si hoy te pesa, haz algo pequeño. Una llamada de cinco minutos también cuenta.",
+"imagen": "t05-soledad-5-0e69"
+},
+{
+"voz": "5e75c6eb5dfc0c19",
+"texto": "Y si te pesa todos los días, cuéntaselo a un profesional.",
+"imagen": "t05-soledad-6-bdee"
+}
+]
+},
+{
+"id": "t06-dejar-de",
+"gancho": "¿Tu propósito empieza por «dejar de»?",
+"titulo": "Si tu propósito empieza por «dejar de», dale la vuelta",
+"musica": "musica-claridad",
+"fuente": "Oscarsson y colaboradores, 2020 · doi.org/10.1371/journal.pone.0234097",
+"texto": "1.066 personas, un año. Los propósitos de acercarse a algo salieron mejor que los de evitar algo: 58,9 % frente a 47,1 %, según contaba cada persona.\n\nEscribe el tuyo aquí sin «no» y sin «dejar de».",
+"etiquetas": [
+"propositos",
+"añonuevo",
+"habitos",
+"psicologia",
+"motivacion"
+],
+"quien": "gimnasio-m",
+"escenas": [
+{
+"voz": "4eab2f0917f3a001",
+"texto": "¿Tu propósito empieza por «dejar de»? Dale la vuelta hoy mismo.",
+"imagen": "t06-dejar-de-0-2209"
+},
+{
+"voz": "3d4b1c035d9931de",
+"texto": "En Suecia siguieron durante un año los propósitos de más de mil personas.",
+"imagen": "t06-dejar-de-1-c104"
+},
+{
+"voz": "bb3a29c0d8a06cb2",
+"texto": "A quienes iban hacia algo les fue mejor que a quienes huían de algo.",
+"imagen": "t06-dejar-de-2-67c3"
+},
+{
+"voz": "e6049fa6427d8b6c",
+"texto": "Cincuenta y nueve de cada cien decían haberlo cumplido, frente a cuarenta y siete.",
+"imagen": "t06-dejar-de-3-bc05"
+},
+{
+"voz": "d46b21b26dcd239f",
+"texto": "«Dejar de trasnochar» pesa. «Apagar la luz a las once» se puede hacer esta noche.",
+"imagen": "t06-dejar-de-4-1cb7"
+},
+{
+"voz": "0e23045d2c311b57",
+"texto": "Así que escribe el tuyo sin el «no» y sin el «dejar de».",
+"imagen": "t06-dejar-de-5-c277"
+},
+{
+"voz": "e284adf362695f00",
+"texto": "¿Cómo te queda?",
+"imagen": "t06-dejar-de-6-8e8a"
+}
+]
+},
+{
+"id": "t07-dar-cita",
+"gancho": "Las 11 de la noche y tu cabeza",
+"titulo": "Dale cita a tus preocupaciones",
+"musica": "musica-noche",
+"fuente": "McCarrick y colaboradores, 2025 · doi.org/10.1080/08870446.2025.2590072",
+"texto": "Aplazar la preocupación: apuntarla y dejarla para una hora fija. En un ensayo con 186 personas, quien además tenía un plan «si… entonces…» pasó unos 15 minutos menos al día preocupándose. El sueño no mejoró.\n\n¿A qué hora le das cita a tu cabeza?",
+"etiquetas": [
+"sobrepensar",
+"preocupacion",
+"ansiedad",
+"psicologia",
+"noche"
+],
+"quien": "2misterio",
+"escenas": [
+{
+"voz": "92eb329ecbb67032",
+"texto": "Son las once de la noche y tu cabeza abre la tienda.",
+"imagen": "t07-dar-cita-0-c5de"
+},
+{
+"voz": "04b16595e5d15ad1",
+"texto": "No le digas que pare. Dale cita.",
+"imagen": "t07-dar-cita-1-bd79"
+},
+{
+"voz": "5ba323875f4c64b9",
+"texto": "Se llama aplazar la preocupación: la apuntas y la dejas para una hora fija.",
+"imagen": "t07-dar-cita-2-6f70"
+},
+{
+"voz": "6e07afad7c4e661f",
+"texto": "Un ensayo con ciento ochenta y seis personas lo probó durante dos semanas.",
+"imagen": "t07-dar-cita-3-6e0f"
+},
+{
+"voz": "2568eaa0aa6e3f91",
+"texto": "Funcionó mejor con un plan exacto: «si me preocupo en la cama, lo apunto y lo miro mañana a las seis». Unos quince minutos menos de vueltas al día.",
+"imagen": "t07-dar-cita-4-91f4"
+},
+{
+"voz": "f56c2268f87ce567",
+"texto": "Dormir mejor, no lo consiguieron. Te lo digo para que nadie te lo venda.",
+"imagen": "t07-dar-cita-5-9961"
+},
+{
+"voz": "882dc60ff6adb8fb",
+"texto": "¿A qué hora le das cita a tu cabeza?",
+"imagen": "t07-dar-cita-6-964f"
+}
+]
+},
+{
+"id": "t08-cinco-senales",
+"gancho": "«5 señales de que tienes…»",
+"titulo": "Los vídeos de «cinco señales»: qué hay detrás",
+"musica": "musica-claridad",
+"fuente": "Yeung y colaboradores, 2022 · doi.org/10.1177/07067437221082854",
+"texto": "De los 100 vídeos más populares de TikTok sobre TDAH, 52 eran engañosos y 21, útiles. Quien se reconoce en uno no se lo inventa: pero el diagnóstico se hace en consulta, con tu historia entera.\n\n¿Has visto alguno que te hiciera dudar?",
+"etiquetas": [
+"tdah",
+"psicologia",
+"saludmental",
+"mitos",
+"ciencia"
+],
+"quien": "cerebro-m2",
+"escenas": [
+{
+"voz": "736264b5a833131b",
+"texto": "Ves un vídeo: «cinco señales de que tienes déficit de atención». Y las cumples todas.",
+"imagen": "t08-cinco-senales-0-ad5a"
+},
+{
+"voz": "f319d477959a0538",
+"texto": "Un equipo de psiquiatras revisó los cien vídeos más populares sobre el tema.",
+"imagen": "t08-cinco-senales-1-7acd"
+},
+{
+"voz": "8cc43063938b5fcc",
+"texto": "Cincuenta y dos eran engañosos. Solo veintiuno resultaban útiles.",
+"imagen": "t08-cinco-senales-2-94ba"
+},
+{
+"voz": "45d2c65460be2424",
+"texto": "Perder las llaves, aburrirse o dejar cosas para mañana le pasa a casi todo el mundo.",
+"imagen": "t08-cinco-senales-3-92a8"
+},
+{
+"voz": "32ede51feb5ea77e",
+"texto": "Para saberlo hace falta mirar tu historia entera, desde la infancia, y no solo hoy.",
+"imagen": "t08-cinco-senales-4-85a0"
+},
+{
+"voz": "305cc6247670a374",
+"texto": "Si te has reconocido en uno de esos vídeos, no lo ignores: llévalo a una consulta.",
+"imagen": "t08-cinco-senales-5-b734"
+},
+{
+"voz": "202d87c2ebfe9929",
+"texto": "Un vídeo puede abrir la puerta. No puede ponerte nombre.",
+"imagen": "t08-cinco-senales-6-1f8b"
+}
+]
+},
+{
+"id": "t09-apego",
+"gancho": "«Es evitativo.» ¿Seguro?",
+"titulo": "«Es evitativo»: lo que dicen los datos sobre el apego",
+"musica": "musica-calma",
+"fuente": "Fraley y colaboradores, 2015 · doi.org/10.1037/pspp0000027",
+"texto": "El apego adulto se entiende mejor como una escala que como cajas cerradas, y puede ser distinto con cada persona. Lo vieron con dos muestras y varios tipos de relación.\n\nMejor que «¿qué eres?», prueba con «¿qué necesitas?». ¿Te han puesto alguna vez una etiqueta?",
+"etiquetas": [
+"apego",
+"relaciones",
+"pareja",
+"psicologia",
+"mitos"
+],
+"quien": "psico-m",
+"escenas": [
+{
+"voz": "7e528fb04375fb8a",
+"texto": "«Es evitativo». «Soy ansiosa». Últimamente todo el mundo tiene una etiqueta de apego.",
+"imagen": "t09-apego-0-6b58"
+},
+{
+"voz": "7e410ffd59708fc4",
+"texto": "El apego existe y se investiga desde hace décadas. Las cajas, no tanto.",
+"imagen": "t09-apego-1-2c74"
+},
+{
+"voz": "56c0945916a6cdfa",
+"texto": "Al comprobarlo con datos, no salen tipos de persona. Sale una escala, como el volumen.",
+"imagen": "t09-apego-2-b981"
+},
+{
+"voz": "2340fd007fd79ed4",
+"texto": "Más o menos miedo a perder a alguien. Más o menos ganas de salir corriendo.",
+"imagen": "t09-apego-3-73f7"
+},
+{
+"voz": "f1bcc805f703fd9b",
+"texto": "Y puede cambiar según con quién estés: tu madre, tu pareja o tu mejor amistad.",
+"imagen": "t09-apego-4-b857"
+},
+{
+"voz": "2fc05ef31ca22d25",
+"texto": "Que alguien tarde en contestar no es un diagnóstico.",
+"imagen": "t09-apego-5-46d6"
+},
+{
+"voz": "4cd8b05c52888033",
+"texto": "Mejor que «¿qué eres?», pregunta «¿qué necesitas?».",
+"imagen": "t09-apego-6-ad05"
+}
+]
+},
+{
+"id": "t10-dormir-perfecto",
+"gancho": "La moda de dormir perfecto",
+"titulo": "Dormir perfecto: la moda que quita el sueño",
+"musica": "musica-noche",
+"fuente": "Green y colaboradores, 2026 · doi.org/10.1016/j.sleh.2026.11.007 · Baron y colaboradores, 2017 · doi.org/10.5664/jcsm.6472",
+"texto": "Lo llaman «sleepmaxxing»: dormir perfecto a base de aparatos y notas. Cuando perseguir el sueño perfecto acaba quitándolo, en consulta se habla de ortosomnia.\n\nEn una encuesta a 1.050 personas, medir el sueño iba unido a más ansiedad solo en las más perfeccionistas.\n\n¿Te mira el reloj o lo miras tú?",
+"etiquetas": [
+"dormir",
+"sueño",
+"sleepmaxxing",
+"psicologia",
+"descanso"
+],
+"quien": "cerebro-m",
+"escenas": [
+{
+"voz": "484d7e7440640566",
+"texto": "Hay una moda que consiste en dormir perfecto. Con aparatos, tablas y notas.",
+"imagen": "t10-dormir-perfecto-0-5eea"
+},
+{
+"voz": "c1485d0f7bd27a23",
+"texto": "Suena bien. Hasta que la nota de anoche te quita el sueño de hoy.",
+"imagen": "t10-dormir-perfecto-1-8539"
+},
+{
+"voz": "e036b41fd7497827",
+"texto": "Tiene nombre: ortosomnia. Buscar el sueño perfecto hasta perderlo.",
+"imagen": "t10-dormir-perfecto-2-aca2"
+},
+{
+"voz": "269ae7c07c9cc0bd",
+"texto": "En una encuesta a mil cincuenta personas, medir el sueño no inquietaba a todo el mundo por igual.",
+"imagen": "t10-dormir-perfecto-3-9b79"
+},
+{
+"voz": "56e3d4095c120b1c",
+"texto": "Quienes lo medían tenían más ansiedad al dormir solo si eran muy perfeccionistas.",
+"imagen": "t10-dormir-perfecto-4-55a2"
+},
+{
+"voz": "92871701a563dee0",
+"texto": "Es la foto de un momento: no demuestra qué causa qué.",
+"imagen": "t10-dormir-perfecto-5-69c3"
+},
+{
+"voz": "6669f30d45e52b06",
+"texto": "Si tu reloj te agobia, pasa una semana sin mirarlo. Tu cuerpo ya sabía dormir antes.",
+"imagen": "t10-dormir-perfecto-6-431d"
+}
+]
+},
+{
+"id": "t11-efecto-foco",
+"gancho": "¿Has perdido aura? Tranquilidad",
+"titulo": "Todo el mundo me mira: el efecto foco",
+"musica": "musica-claridad",
+"fuente": "Gilovich y colaboradores, 2000 · doi.org/10.1037//0022-3514.78.2.211",
+"texto": "El efecto foco: creemos que los demás se fijan en nosotros mucho más de lo que se fijan. Pasaba con lo que daba vergüenza y también con lo que daba buena imagen.\n\nTu aura sigue entera. ¿Qué harías hoy si nadie mirara?",
+"etiquetas": [
+"farmearaura",
+"verguenza",
+"psicologia",
+"autoestima",
+"mitos"
+],
+"quien": "cerebro-m2",
+"escenas": [
+{
+"voz": "618f0287c33cf5c2",
+"texto": "Te tropiezas en la calle y piensas: lo ha visto todo el mundo.",
+"imagen": "t11-efecto-foco-0-c22b"
+},
+{
+"voz": "866959cbb733446c",
+"texto": "Un equipo de psicología pidió a sus participantes que llevaran puesta una camiseta vergonzosa delante de otras personas.",
+"imagen": "t11-efecto-foco-1-f31e"
+},
+{
+"voz": "208f580a852123ea",
+"texto": "Luego les preguntó cuánta gente se habría fijado en el dibujo.",
+"imagen": "t11-efecto-foco-2-2206"
+},
+{
+"voz": "3f340db7a1474a2c",
+"texto": "Calcularon de más. Se acordaba bastante menos gente de la que creían.",
+"imagen": "t11-efecto-foco-3-cf45"
+},
+{
+"voz": "e037d0e5aa918ba9",
+"texto": "Se llama efecto foco. Vives con la luz puesta encima, y crees que los demás también la ven.",
+"imagen": "t11-efecto-foco-4-98c7"
+},
+{
+"voz": "4cb996f5b0f88628",
+"texto": "Los demás andan pendientes de su propio foco.",
+"imagen": "t11-efecto-foco-5-0d97"
+},
+{
+"voz": "f87c1c195502804d",
+"texto": "Así que tu aura sigue entera. ¿Qué harías hoy si nadie mirara?",
+"imagen": "t11-efecto-foco-6-4086"
+}
+]
+},
+{
+"id": "t12-contarselo-a-una-ia",
+"gancho": "¿Le cuentas tus cosas a una IA?",
+"titulo": "¿Le cuentas tus cosas a una máquina?",
+"musica": "musica-calma",
+"fuente": "Li y colaboradores, 2023 · doi.org/10.1038/s41746-023-00979-5",
+"texto": "15 ensayos: los programas de conversación con IA bajaron los síntomas de depresión y el malestar, pero no mejoraron de forma clara el bienestar, y faltan estudios a largo plazo.\n\nUna IA no es un psicólogo ni un servicio de emergencias. Si piensas en hacerte daño: 024 en España, 112 si hay peligro. En otro país, su teléfono de ayuda.\n\n¿Tú se lo has contado alguna vez?",
+"etiquetas": [
+"ia",
+"saludmental",
+"psicologia",
+"terapia",
+"tecnologia"
+],
+"quien": "2misterio",
+"escenas": [
+{
+"voz": "758e0f7e146d7274",
+"texto": "Cada vez más gente le cuenta a una máquina lo que no le cuenta a nadie.",
+"imagen": "t12-contarselo-a-una-ia-0-f274"
+},
+{
+"voz": "fb128dad0ba57cce",
+"texto": "¿Ayuda? Al juntar quince ensayos, bajaban los síntomas de depresión y el malestar.",
+"imagen": "t12-contarselo-a-una-ia-1-5d35"
+},
+{
+"voz": "65d57d0a34b227cf",
+"texto": "Pero el bienestar general no mejoró de forma clara. Y falta saber qué pasa a la larga.",
+"imagen": "t12-contarselo-a-una-ia-2-7d1e"
+},
+{
+"voz": "0c38c19c9f35d665",
+"texto": "Una máquina contesta a las tres de la madrugada. Eso vale.",
+"imagen": "t12-contarselo-a-una-ia-3-fa7d"
+},
+{
+"voz": "3c530b0eb25aa87f",
+"texto": "Lo que no hace es conocerte de verdad, ni hacerse responsable de ti.",
+"imagen": "t12-contarselo-a-una-ia-4-b19c"
+},
+{
+"voz": "9605b5599c6e55da",
+"texto": "Úsala para ordenar ideas. Para lo que duele, busca a una persona.",
+"imagen": "t12-contarselo-a-una-ia-5-ac8a"
+},
+{
+"voz": "7a22819e03b63c3b",
+"texto": "Y si estás en peligro, no escribas a un chat: llama a emergencias.",
+"imagen": "t12-contarselo-a-una-ia-6-35d0"
+}
+]
+},
+{
+"id": "t13-lunes-triste",
+"gancho": "El día más triste del año",
+"titulo": "«Blue Monday»: el día más triste del año salió de un anuncio",
+"musica": "musica-claridad",
+"fuente": "Kerr y colaboradores, 2013 · doi.org/10.1016/j.jad.2013.07.019",
+"texto": "El «Blue Monday» nació en 2005 en la campaña de una empresa de viajes. Dos estudios que siguieron durante años a 762 personas vieron algo más de tristeza al empezar el invierno, pero poca.\n\nSi la tuya dura más de dos semanas o te frena, habla con un profesional.\n\n¿Cómo estás tú hoy, de verdad?",
+"etiquetas": [
+"bluemonday",
+"tristeza",
+"psicologia",
+"mitos",
+"enero"
+],
+"quien": "2misterio",
+"escenas": [
+{
+"voz": "fce867637441b2ee",
+"texto": "Dicen que hoy es el día más triste del año. Lo dijo un anuncio.",
+"imagen": "t13-lunes-triste-0-65e3"
+},
+{
+"voz": "226e91a668664261",
+"texto": "La famosa fórmula salió de la campaña de una empresa de viajes.",
+"imagen": "t13-lunes-triste-1-c80a"
+},
+{
+"voz": "a6c9b8d9c3d1b4d9",
+"texto": "La ciencia hizo algo más aburrido: preguntar por su ánimo a más de setecientas personas, durante años.",
+"imagen": "t13-lunes-triste-2-7977"
+},
+{
+"voz": "c4027804e06ffac3",
+"texto": "El ánimo bajaba un poco al empezar el invierno. Un poco, nada más.",
+"imagen": "t13-lunes-triste-3-3341"
+},
+{
+"voz": "4bef4b9227e3ca52",
+"texto": "Y no lo explicaba el sol que había hecho esos días.",
+"imagen": "t13-lunes-triste-4-da8f"
+},
+{
+"voz": "5e76f72790119090",
+"texto": "Tu tristeza no necesita una fecha para ser de verdad.",
+"imagen": "t13-lunes-triste-5-f92d"
+},
+{
+"voz": "4a97ed3fd6762c46",
+"texto": "Si dura dos semanas o te frena, cuéntaselo a alguien. Hoy también es buen día.",
+"imagen": "t13-lunes-triste-6-8c8d"
+}
+]
+},
+{
 "id": "2027-01-04-corto",
 "gancho": "¿21 días para un hábito?",
 "titulo": "El mito de los 21 días",
@@ -172,7 +861,7 @@
 "examenes",
 "cerebro"
 ],
-"quien": "2misterio",
+"quien": "cerebro-m",
 "escenas": [
 {
 "voz": "750da80edf37c29a",
@@ -225,7 +914,7 @@
 "mitos",
 "movimiento"
 ],
-"quien": "2misterio",
+"quien": "gimnasio-h",
 "escenas": [
 {
 "voz": "4b5440e01aba2627",
@@ -384,7 +1073,7 @@
 "psicologia",
 "mitos"
 ],
-"quien": "2misterio",
+"quien": "cerebro-h",
 "escenas": [
 {
 "voz": "c35f726308aa205d",
@@ -437,7 +1126,7 @@
 "mitos",
 "autocuidado"
 ],
-"quien": "1luna",
+"quien": "psico-m",
 "escenas": [
 {
 "voz": "c9c1a695b1ecff0c",
@@ -490,7 +1179,7 @@
 "psicologia",
 "presente"
 ],
-"quien": "2misterio",
+"quien": "yoga-h",
 "escenas": [
 {
 "voz": "b6a4b7650c5bd26c",
@@ -543,7 +1232,7 @@
 "autoconocimiento",
 "calma"
 ],
-"quien": "1luna",
+"quien": "psico-m",
 "escenas": [
 {
 "voz": "b4272d979167e725",
@@ -596,7 +1285,7 @@
 "atencion",
 "psicologia"
 ],
-"quien": "2misterio",
+"quien": "cerebro-m2",
 "escenas": [
 {
 "voz": "4b26911b8dc7d750",
@@ -690,7 +1379,7 @@
 },
 {
 "id": "2027-01-17-corto",
-"gancho": "Escribe a esa persona",
+"gancho": "¿Con quién puedes contar?",
 "titulo": "Los vínculos nos cuidan",
 "musica": "musica-calma",
 "fuente": "Holt-Lunstad y colaboradores, 2010 · doi.org/10.1371/journal.pmed.1000316",
@@ -702,7 +1391,7 @@
 "psicologia",
 "bienestar"
 ],
-"quien": "1luna",
+"quien": "cuento-h",
 "escenas": [
 {
 "voz": "2cc8f662b010e50f",
@@ -735,8 +1424,8 @@
 "imagen": "2027-01-17-corto-5-7866"
 },
 {
-"voz": "06c7523e22077c7a",
-"texto": "Hoy es domingo. Un mensaje corto basta: me he acordado de ti.",
+"voz": "bee2c15aa7bae5aa",
+"texto": "No hace falta verse a menudo. Basta con saber a quién llamarías.",
 "imagen": "2027-01-17-corto-6-f8d4"
 }
 ]
@@ -1005,13 +1694,13 @@
 "bienestar"
 ],
 "formato": "largo",
-"quien": "2misterio",
+"quien": "psico-m",
 "escenas": [
 {
-"voz": "9d9f441731e00747",
-"texto": "Hoy es siete de enero. En algún lugar hay unas zapatillas nuevas que ya han vuelto a su caja. Si son las tuyas, tranquilo: este vídeo no viene a reñirte.",
+"voz": "b25e262684541834",
+"texto": "Empieza el año. Y dentro de una semana, en algún lugar, habrá unas zapatillas nuevas que ya han vuelto a su caja. Si acaban siendo las tuyas, este vídeo no viene a reñirte.",
 "imagen": "2027-01-07-largo-00-c7d3",
-"capitulo": "Siete de enero"
+"capitulo": "Las zapatillas nuevas"
 },
 {
 "voz": "c4be4bc3dd8ffb3e",
@@ -1174,8 +1863,8 @@
 "clave": "La mitad: unos 2 meses o más"
 },
 {
-"voz": "e5762214e5c3d75e",
-"texto": "Muchos de esos estudios tenían problemas de calidad, así que quédate con la idea y no con el decimal. La idea es que, el siete de enero, lo normal es que todavía cueste.",
+"voz": "d732f4f1be6a29e5",
+"texto": "Muchos de esos estudios tenían problemas de calidad, así que quédate con la idea y no con el decimal. La idea es que, a la semana de empezar, lo normal es que todavía cueste.",
 "imagen": "2027-01-07-largo-30-6935"
 },
 {
@@ -1239,7 +1928,7 @@
 "habitos"
 ],
 "formato": "largo",
-"quien": "2misterio",
+"quien": "cerebro-h",
 "escenas": [
 {
 "voz": "b244e6a0727997d5",
@@ -2130,7 +2819,7 @@
 "petricor"
 ],
 "formato": "largo",
-"quien": "1luna",
+"quien": "7bruma",
 "escenas": [
 {
 "voz": "c2dfcc1f9b08b9e6",
@@ -2981,7 +3670,7 @@
 "sonidosparadormir"
 ],
 "formato": "largo",
-"quien": "1luna",
+"quien": "7bruma",
 "escenas": [
 {
 "voz": "519726904f9cbce0",
@@ -3370,7 +4059,7 @@
 "bienestar"
 ],
 "formato": "largo",
-"quien": "2misterio",
+"quien": "psico-m",
 "escenas": [
 {
 "voz": "0608488ecdd11678",
@@ -3939,7 +4628,7 @@
 "bienestar"
 ],
 "formato": "largo",
-"quien": "1luna",
+"quien": "0noche",
 "escenas": [
 {
 "voz": "2976a65f24e615ea",
