@@ -1,0 +1,1255 @@
+1
+00:00:00,500 --> 00:00:02,840
+Llevas semanas esperando un paquete.
+
+2
+00:00:02,840 --> 00:00:04,500
+Miras el seguimiento tres
+
+3
+00:00:04,500 --> 00:00:05,360
+veces al día.
+
+4
+00:00:05,360 --> 00:00:07,300
+Llega, lo abres, sonríes.
+
+5
+00:00:07,300 --> 00:00:07,820
+Y a los diez
+
+6
+00:00:07,820 --> 00:00:09,400
+minutos ya estás mirando
+
+7
+00:00:09,400 --> 00:00:10,800
+otra cosa que comprar.
+
+8
+00:00:10,800 --> 00:00:11,680
+¿Dónde se ha
+
+9
+00:00:11,680 --> 00:00:12,568
+ido la alegría?
+
+10
+00:00:13,068 --> 00:00:14,648
+Mucha gente contestaría
+
+11
+00:00:14,648 --> 00:00:16,348
+con una palabra: dopamina.
+
+12
+00:00:16,348 --> 00:00:18,208
+La hormona del placer, dicen.
+
+13
+00:00:18,208 --> 00:00:19,428
+Sale en camisetas,
+
+14
+00:00:19,428 --> 00:00:20,548
+en anuncios y en
+
+15
+00:00:20,548 --> 00:00:23,128
+vídeos que prometen ayunos milagrosos.
+
+16
+00:00:23,628 --> 00:00:24,448
+Pues ni es la
+
+17
+00:00:24,448 --> 00:00:25,528
+hormona del placer,
+
+18
+00:00:25,528 --> 00:00:26,648
+ni se puede
+
+19
+00:00:26,648 --> 00:00:27,608
+ayunar de ella.
+
+20
+00:00:27,608 --> 00:00:28,608
+Lo que hace de
+
+21
+00:00:28,608 --> 00:00:29,568
+verdad es más
+
+22
+00:00:29,568 --> 00:00:31,088
+raro y más interesante.
+
+23
+00:00:31,088 --> 00:00:32,248
+Y explica lo del
+
+24
+00:00:32,248 --> 00:00:33,776
+paquete bastante mejor.
+
+25
+00:00:35,176 --> 00:00:36,916
+Empecemos por lo pequeño.
+
+26
+00:00:36,916 --> 00:00:37,996
+Tus neuronas casi
+
+27
+00:00:37,996 --> 00:00:39,136
+nunca se tocan.
+
+28
+00:00:39,136 --> 00:00:40,236
+Entre una y otra
+
+29
+00:00:40,236 --> 00:00:42,116
+queda una rendija diminuta.
+
+30
+00:00:42,116 --> 00:00:43,776
+Para pasar un mensaje,
+
+31
+00:00:43,776 --> 00:00:45,896
+la primera suelta unas moléculas
+
+32
+00:00:45,896 --> 00:00:47,521
+y la segunda las recoge.
+
+33
+00:00:48,021 --> 00:00:50,881
+Esas moléculas son los neurotransmisores,
+
+34
+00:00:50,881 --> 00:00:51,761
+y hay muchos.
+
+35
+00:00:51,761 --> 00:00:53,361
+El glutamato suele animar
+
+36
+00:00:53,361 --> 00:00:55,081
+a la neurona siguiente.
+
+37
+00:00:55,081 --> 00:00:56,741
+El GABA suele calmarla.
+
+38
+00:00:56,741 --> 00:00:57,921
+Entre los dos llevan
+
+39
+00:00:57,921 --> 00:00:59,705
+buena parte del tráfico.
+
+40
+00:01:00,205 --> 00:01:01,385
+La dopamina juega
+
+41
+00:01:01,385 --> 00:01:02,205
+a otra cosa.
+
+42
+00:01:02,205 --> 00:01:05,025
+La fabrican relativamente pocas neuronas,
+
+43
+00:01:05,025 --> 00:01:06,825
+escondidas en lo profundo,
+
+44
+00:01:06,825 --> 00:01:07,665
+pero sus ramas
+
+45
+00:01:07,665 --> 00:01:08,945
+llegan muy lejos.
+
+46
+00:01:08,945 --> 00:01:09,785
+Más que dar
+
+47
+00:01:09,785 --> 00:01:11,085
+un mensaje concreto,
+
+48
+00:01:11,085 --> 00:01:12,025
+cambia cómo se
+
+49
+00:01:12,025 --> 00:01:13,361
+escuchan los demás.
+
+50
+00:01:13,861 --> 00:01:15,021
+Y tiene varios oficios:
+
+51
+00:01:15,021 --> 00:01:16,341
+el movimiento,
+
+52
+00:01:16,341 --> 00:01:16,981
+la atención,
+
+53
+00:01:16,981 --> 00:01:18,081
+el aprendizaje.
+
+54
+00:01:18,081 --> 00:01:19,421
+En la enfermedad de
+
+55
+00:01:19,421 --> 00:01:20,581
+Parkinson se pierden
+
+56
+00:01:20,581 --> 00:01:22,281
+neuronas que la fabrican,
+
+57
+00:01:22,281 --> 00:01:23,341
+y lo que más se
+
+58
+00:01:23,341 --> 00:01:25,051
+nota es que moverse cuesta.
+
+59
+00:01:26,451 --> 00:01:29,271
+El neurocientífico Wolfram Schultz escuchó,
+
+60
+00:01:29,271 --> 00:01:30,211
+una a una,
+
+61
+00:01:30,211 --> 00:01:31,431
+neuronas de dopamina de
+
+62
+00:01:31,431 --> 00:01:32,671
+unos monos mientras
+
+63
+00:01:32,671 --> 00:01:34,171
+recibían gotas de zumo.
+
+64
+00:01:34,171 --> 00:01:36,191
+Al principio pasó lo esperable.
+
+65
+00:01:36,191 --> 00:01:37,131
+Caía la gota y
+
+66
+00:01:37,131 --> 00:01:38,881
+las neuronas se disparaban.
+
+67
+00:01:39,381 --> 00:01:41,141
+Después añadió una señal,
+
+68
+00:01:41,141 --> 00:01:42,381
+un aviso un poco
+
+69
+00:01:42,381 --> 00:01:43,421
+antes del zumo.
+
+70
+00:01:43,421 --> 00:01:45,161
+Y ocurrió algo extraño.
+
+71
+00:01:45,161 --> 00:01:46,301
+Cuando el mono ya
+
+72
+00:01:46,301 --> 00:01:47,581
+conocía el truco,
+
+73
+00:01:47,581 --> 00:01:49,861
+las neuronas respondían al aviso.
+
+74
+00:01:49,861 --> 00:01:50,841
+Ante el zumo,
+
+75
+00:01:50,841 --> 00:01:51,861
+el mismo zumo,
+
+76
+00:01:51,861 --> 00:01:53,369
+casi ni se inmutaban.
+
+77
+00:01:53,869 --> 00:01:55,389
+Falta la mejor parte.
+
+78
+00:01:55,389 --> 00:01:57,189
+Un día llega el aviso,
+
+79
+00:01:57,189 --> 00:01:58,289
+y el zumo no.
+
+80
+00:01:58,289 --> 00:01:59,569
+Justo cuando tendría que
+
+81
+00:01:59,569 --> 00:02:01,089
+haber caído la gota,
+
+82
+00:02:01,089 --> 00:02:03,389
+las neuronas bajan su actividad.
+
+83
+00:02:03,389 --> 00:02:04,689
+Como un hueco con
+
+84
+00:02:04,689 --> 00:02:05,769
+la forma exacta
+
+85
+00:02:05,769 --> 00:02:07,009
+de lo que faltaba.
+
+86
+00:02:07,509 --> 00:02:08,729
+Así que aquello no
+
+87
+00:02:08,729 --> 00:02:09,649
+medía el placer.
+
+88
+00:02:09,649 --> 00:02:11,309
+Medía la diferencia entre
+
+89
+00:02:11,309 --> 00:02:12,169
+lo que esperas
+
+90
+00:02:12,169 --> 00:02:12,789
+y lo que pasa.
+
+91
+00:02:12,789 --> 00:02:13,649
+Si es mejor
+
+92
+00:02:13,649 --> 00:02:14,749
+de lo previsto, sube.
+
+93
+00:02:14,749 --> 00:02:15,509
+Si es igual,
+
+94
+00:02:15,509 --> 00:02:16,329
+ni se mueve.
+
+95
+00:02:16,329 --> 00:02:17,572
+Si es peor, baja.
+
+96
+00:02:18,072 --> 00:02:19,172
+Vuelve al paquete.
+
+97
+00:02:19,172 --> 00:02:20,192
+Es muy posible que
+
+98
+00:02:20,192 --> 00:02:21,452
+tu mejor momento fuera
+
+99
+00:02:21,452 --> 00:02:22,392
+el aviso de que
+
+100
+00:02:22,392 --> 00:02:23,692
+salía hoy a reparto.
+
+101
+00:02:23,692 --> 00:02:25,272
+Cuando por fin lo abriste,
+
+102
+00:02:25,272 --> 00:02:26,332
+tu cerebro ya lo
+
+103
+00:02:26,332 --> 00:02:27,512
+había dado por hecho.
+
+104
+00:02:28,912 --> 00:02:29,832
+Quizá pienses:
+
+105
+00:02:29,832 --> 00:02:30,472
+de acuerdo,
+
+106
+00:02:30,472 --> 00:02:31,652
+pero sin dopamina
+
+107
+00:02:31,652 --> 00:02:32,952
+nada sabría bien.
+
+108
+00:02:32,952 --> 00:02:34,412
+Se probó con ratones
+
+109
+00:02:34,412 --> 00:02:35,992
+que no podían fabricarla.
+
+110
+00:02:35,992 --> 00:02:37,172
+Les ofrecieron agua,
+
+111
+00:02:37,172 --> 00:02:38,632
+y agua con azúcar.
+
+112
+00:02:38,632 --> 00:02:40,072
+Prefirieron la dulce.
+
+113
+00:02:40,572 --> 00:02:42,532
+Lo dulce les seguía gustando.
+
+114
+00:02:42,532 --> 00:02:43,712
+Lo que les pasaba
+
+115
+00:02:43,712 --> 00:02:44,552
+era otra cosa:
+
+116
+00:02:44,552 --> 00:02:45,472
+se ponían a
+
+117
+00:02:45,472 --> 00:02:46,592
+beber menos veces.
+
+118
+00:02:46,592 --> 00:02:48,011
+Les costaba arrancar.
+
+119
+00:02:48,511 --> 00:02:50,191
+El investigador Kent Berridge
+
+120
+00:02:50,191 --> 00:02:52,331
+lleva décadas separando dos palabras.
+
+121
+00:02:52,331 --> 00:02:53,011
+Querer es el
+
+122
+00:02:53,011 --> 00:02:54,051
+tirón hacia algo.
+
+123
+00:02:54,051 --> 00:02:55,611
+Gustar es disfrutarlo cuando
+
+124
+00:02:55,611 --> 00:02:56,371
+ya lo tienes.
+
+125
+00:02:56,371 --> 00:02:58,231
+Van por caminos distintos,
+
+126
+00:02:58,231 --> 00:02:59,011
+y la dopamina está
+
+127
+00:02:59,011 --> 00:03:00,365
+sobre todo en el primero.
+
+128
+00:03:00,865 --> 00:03:02,225
+Por eso puedes desear
+
+129
+00:03:02,225 --> 00:03:04,525
+muchísimo algo que apenas disfrutas.
+
+130
+00:03:04,525 --> 00:03:05,405
+El décimo vídeo
+
+131
+00:03:05,405 --> 00:03:06,345
+de la noche.
+
+132
+00:03:06,345 --> 00:03:07,745
+El capítulo que pones
+
+133
+00:03:07,745 --> 00:03:08,505
+ya con sueño.
+
+134
+00:03:08,505 --> 00:03:10,245
+Quieres, quieres, quieres.
+
+135
+00:03:10,245 --> 00:03:10,945
+Y gustar,
+
+136
+00:03:10,945 --> 00:03:12,185
+lo que se dice gustar,
+
+137
+00:03:12,185 --> 00:03:13,295
+hace rato que no.
+
+138
+00:03:14,695 --> 00:03:16,375
+La dopamina también aparece
+
+139
+00:03:16,375 --> 00:03:17,915
+cuando toca decidir si
+
+140
+00:03:17,915 --> 00:03:19,595
+algo merece el esfuerzo.
+
+141
+00:03:19,595 --> 00:03:21,255
+A veinticinco personas les
+
+142
+00:03:21,255 --> 00:03:22,895
+midieron cómo respondía
+
+143
+00:03:22,895 --> 00:03:24,215
+su sistema de dopamina.
+
+144
+00:03:24,215 --> 00:03:26,375
+Y aparte les ofrecieron elegir:
+
+145
+00:03:26,375 --> 00:03:28,495
+tarea fácil por poco dinero,
+
+146
+00:03:28,495 --> 00:03:29,625
+o difícil por más.
+
+147
+00:03:30,125 --> 00:03:32,605
+Quienes mostraban una respuesta mayor
+
+148
+00:03:32,605 --> 00:03:34,145
+en ciertas zonas elegían
+
+149
+00:03:34,145 --> 00:03:35,605
+más a menudo la difícil,
+
+150
+00:03:35,605 --> 00:03:36,845
+sobre todo si el
+
+151
+00:03:36,845 --> 00:03:38,205
+premio era poco seguro.
+
+152
+00:03:38,205 --> 00:03:39,605
+Eran pocas personas,
+
+153
+00:03:39,605 --> 00:03:40,785
+y es una relación,
+
+154
+00:03:40,785 --> 00:03:42,485
+no una prueba de causa.
+
+155
+00:03:42,485 --> 00:03:44,365
+Pero encaja con los ratones.
+
+156
+00:03:44,865 --> 00:03:46,085
+Piensa en un día
+
+157
+00:03:46,085 --> 00:03:47,285
+de esos en los
+
+158
+00:03:47,285 --> 00:03:48,685
+que todo da pereza,
+
+159
+00:03:48,685 --> 00:03:50,665
+también lo que te encanta.
+
+160
+00:03:50,665 --> 00:03:51,945
+A veces no se
+
+161
+00:03:51,945 --> 00:03:54,425
+te ha estropeado el gusto.
+
+162
+00:03:54,425 --> 00:03:55,145
+Lo que falla
+
+163
+00:03:55,145 --> 00:03:56,285
+es el arranque.
+
+164
+00:03:56,285 --> 00:03:57,665
+Y un arranque se
+
+165
+00:03:57,665 --> 00:03:59,515
+puede hacer más pequeño.
+
+166
+00:04:00,915 --> 00:04:01,935
+Marta, a quien me
+
+167
+00:04:01,935 --> 00:04:03,235
+acabo de inventar,
+
+168
+00:04:03,235 --> 00:04:04,535
+tiene una guitarra
+
+169
+00:04:04,535 --> 00:04:05,215
+en un armario.
+
+170
+00:04:05,215 --> 00:04:06,575
+Le encanta tocar.
+
+171
+00:04:06,575 --> 00:04:07,215
+Eso dice,
+
+172
+00:04:07,215 --> 00:04:08,055
+y es verdad.
+
+173
+00:04:08,055 --> 00:04:09,355
+Lleva ocho meses sin
+
+174
+00:04:09,355 --> 00:04:10,515
+abrir el armario.
+
+175
+00:04:10,515 --> 00:04:11,395
+En cambio,
+
+176
+00:04:11,395 --> 00:04:12,175
+cada noche ve una
+
+177
+00:04:12,175 --> 00:04:13,415
+hora de vídeos de
+
+178
+00:04:13,415 --> 00:04:15,201
+gente tocando la guitarra.
+
+179
+00:04:15,701 --> 00:04:17,481
+¿Le ha dejado de gustar? No.
+
+180
+00:04:17,481 --> 00:04:18,481
+Es que el móvil
+
+181
+00:04:18,481 --> 00:04:18,921
+está a un
+
+182
+00:04:18,921 --> 00:04:20,161
+palmo y la guitarra,
+
+183
+00:04:20,161 --> 00:04:21,021
+a seis pasos
+
+184
+00:04:21,021 --> 00:04:22,061
+y una cremallera.
+
+185
+00:04:22,061 --> 00:04:23,281
+Así que un domingo
+
+186
+00:04:23,281 --> 00:04:24,261
+la saca y la deja
+
+187
+00:04:24,261 --> 00:04:25,281
+apoyada en el sofá.
+
+188
+00:04:25,281 --> 00:04:26,161
+Nada más.
+
+189
+00:04:26,161 --> 00:04:27,421
+Ese es todo el plan.
+
+190
+00:04:27,921 --> 00:04:29,901
+Esa noche toca cuatro minutos.
+
+191
+00:04:29,901 --> 00:04:32,041
+Mal, porque tiene los dedos blandos.
+
+192
+00:04:32,041 --> 00:04:33,261
+Y al acabar sonríe de
+
+193
+00:04:33,261 --> 00:04:34,161
+una forma que no
+
+194
+00:04:34,161 --> 00:04:35,721
+le sale con los vídeos.
+
+195
+00:04:35,721 --> 00:04:36,641
+Eso es gustar.
+
+196
+00:04:36,641 --> 00:04:38,461
+Solo necesitaba que querer lo
+
+197
+00:04:38,461 --> 00:04:39,989
+tuviera un poco más fácil.
+
+198
+00:04:41,389 --> 00:04:42,849
+Ahora piensa en deslizar
+
+199
+00:04:42,849 --> 00:04:44,169
+el dedo por el móvil.
+
+200
+00:04:44,169 --> 00:04:45,229
+Casi todo lo que
+
+201
+00:04:45,229 --> 00:04:46,349
+sale es normalito.
+
+202
+00:04:46,349 --> 00:04:47,189
+Y, de pronto,
+
+203
+00:04:47,189 --> 00:04:48,209
+algo buenísimo.
+
+204
+00:04:48,209 --> 00:04:49,249
+Nunca sabes cuándo
+
+205
+00:04:49,249 --> 00:04:50,549
+vendrá el siguiente.
+
+206
+00:04:50,549 --> 00:04:51,689
+Para un sistema que
+
+207
+00:04:51,689 --> 00:04:52,949
+vive de la sorpresa,
+
+208
+00:04:52,949 --> 00:04:53,609
+eso es un
+
+209
+00:04:53,609 --> 00:04:54,909
+parque de atracciones.
+
+210
+00:04:55,409 --> 00:04:56,609
+Las tragaperras usan
+
+211
+00:04:56,609 --> 00:04:57,869
+la misma lógica:
+
+212
+00:04:57,869 --> 00:04:59,389
+premio de vez en cuando,
+
+213
+00:04:59,389 --> 00:05:00,109
+sin avisar.
+
+214
+00:05:00,109 --> 00:05:01,169
+No hace falta que
+
+215
+00:05:01,169 --> 00:05:02,289
+te guste mucho.
+
+216
+00:05:02,289 --> 00:05:03,209
+Basta con que el
+
+217
+00:05:03,209 --> 00:05:05,088
+próximo pueda ser el bueno.
+
+218
+00:05:05,588 --> 00:05:07,428
+Saberlo no te hace inmune.
+
+219
+00:05:07,428 --> 00:05:08,368
+Yo mismo caería,
+
+220
+00:05:08,368 --> 00:05:09,368
+y eso que soy
+
+221
+00:05:09,368 --> 00:05:11,608
+una voz hecha por ordenador.
+
+222
+00:05:11,608 --> 00:05:12,268
+Pero sí te
+
+223
+00:05:12,268 --> 00:05:13,408
+da una ventaja:
+
+224
+00:05:13,408 --> 00:05:14,268
+puedes ver el
+
+225
+00:05:14,268 --> 00:05:15,736
+truco mientras ocurre.
+
+226
+00:05:17,136 --> 00:05:19,516
+Entonces, ¿un ayuno de dopamina?
+
+227
+00:05:19,516 --> 00:05:19,916
+No puedes.
+
+228
+00:05:19,916 --> 00:05:21,416
+Tu cerebro la fabrica
+
+229
+00:05:21,416 --> 00:05:22,476
+todo el tiempo,
+
+230
+00:05:22,476 --> 00:05:23,156
+y menos mal:
+
+231
+00:05:23,156 --> 00:05:25,036
+la necesitas hasta para
+
+232
+00:05:25,036 --> 00:05:26,556
+levantarte del sofá.
+
+233
+00:05:26,556 --> 00:05:27,376
+No se vacía ni
+
+234
+00:05:27,376 --> 00:05:28,316
+se recarga en
+
+235
+00:05:28,316 --> 00:05:29,696
+un fin de semana,
+
+236
+00:05:29,696 --> 00:05:31,346
+como si fuera una batería.
+
+237
+00:05:31,846 --> 00:05:32,626
+Ahora bien,
+
+238
+00:05:32,626 --> 00:05:34,206
+detrás de ese nombre tan
+
+239
+00:05:34,206 --> 00:05:36,466
+malo hay una idea razonable:
+
+240
+00:05:36,466 --> 00:05:37,366
+pasar un rato lejos
+
+241
+00:05:37,366 --> 00:05:39,026
+de lo que te engancha.
+
+242
+00:05:39,026 --> 00:05:40,066
+Puede servir.
+
+243
+00:05:40,066 --> 00:05:41,706
+No porque limpie nada,
+
+244
+00:05:41,706 --> 00:05:42,746
+sino porque dejas de
+
+245
+00:05:42,746 --> 00:05:43,586
+ver la luz
+
+246
+00:05:43,586 --> 00:05:44,874
+que anuncia el zumo.
+
+247
+00:05:46,274 --> 00:05:47,314
+Primera prueba:
+
+248
+00:05:47,314 --> 00:05:48,354
+busca tu aviso.
+
+249
+00:05:48,354 --> 00:05:49,894
+¿Qué aparece justo antes
+
+250
+00:05:49,894 --> 00:05:50,914
+de las ganas?
+
+251
+00:05:50,914 --> 00:05:52,174
+Un número rojo en
+
+252
+00:05:52,174 --> 00:05:53,574
+una esquina de la pantalla.
+
+253
+00:05:53,574 --> 00:05:55,194
+El mando sobre el sofá.
+
+254
+00:05:55,194 --> 00:05:55,914
+Quita uno,
+
+255
+00:05:55,914 --> 00:05:56,734
+solo uno,
+
+256
+00:05:56,734 --> 00:05:58,094
+durante tres días.
+
+257
+00:05:58,094 --> 00:05:59,154
+A ver qué pasa.
+
+258
+00:05:59,654 --> 00:06:01,574
+Segunda: la pregunta doble.
+
+259
+00:06:01,574 --> 00:06:03,334
+Antes de empezar algo,
+
+260
+00:06:03,334 --> 00:06:04,714
+pregúntate si lo quieres.
+
+261
+00:06:04,714 --> 00:06:05,634
+A la mitad,
+
+262
+00:06:05,634 --> 00:06:07,874
+pregúntate si te está gustando.
+
+263
+00:06:07,874 --> 00:06:08,694
+Si ya no,
+
+264
+00:06:08,694 --> 00:06:09,834
+puedes parar ahí.
+
+265
+00:06:09,834 --> 00:06:10,814
+Nadie te obliga a
+
+266
+00:06:10,814 --> 00:06:12,494
+terminar la temporada.
+
+267
+00:06:12,994 --> 00:06:14,814
+Tercera: guarda un poco de
+
+268
+00:06:14,814 --> 00:06:16,314
+sorpresa para lo bueno.
+
+269
+00:06:16,314 --> 00:06:18,154
+Cambia el camino del paseo.
+
+270
+00:06:18,154 --> 00:06:19,354
+Que hoy la música
+
+271
+00:06:19,354 --> 00:06:20,714
+la elija otra persona.
+
+272
+00:06:20,714 --> 00:06:22,154
+Deja sin planear una
+
+273
+00:06:22,154 --> 00:06:23,254
+hora del sábado.
+
+274
+00:06:23,254 --> 00:06:24,614
+Lo de siempre,
+
+275
+00:06:24,614 --> 00:06:24,854
+a veces,
+
+276
+00:06:24,854 --> 00:06:26,918
+solo necesita una esquina nueva.
+
+277
+00:06:28,318 --> 00:06:29,458
+Un aviso honesto.
+
+278
+00:06:29,458 --> 00:06:30,418
+Buena parte de lo
+
+279
+00:06:30,418 --> 00:06:31,918
+que te he contado viene
+
+280
+00:06:31,918 --> 00:06:33,558
+de estudios con animales.
+
+281
+00:06:33,558 --> 00:06:34,578
+En personas hay que
+
+282
+00:06:34,578 --> 00:06:35,858
+mirar desde fuera,
+
+283
+00:06:35,858 --> 00:06:36,998
+con escáneres que lo
+
+284
+00:06:36,998 --> 00:06:38,698
+ven todo un poco borroso.
+
+285
+00:06:38,698 --> 00:06:40,178
+Se sigue investigando,
+
+286
+00:06:40,178 --> 00:06:41,559
+y se sigue discutiendo.
+
+287
+00:06:42,059 --> 00:06:43,359
+Así que desconfía de
+
+288
+00:06:43,359 --> 00:06:44,979
+quien te explique tu vida
+
+289
+00:06:44,979 --> 00:06:46,259
+con una sola molécula.
+
+290
+00:06:46,259 --> 00:06:47,479
+Ni la tristeza es
+
+291
+00:06:47,479 --> 00:06:48,439
+falta de una cosa,
+
+292
+00:06:48,439 --> 00:06:49,759
+ni la alegría es
+
+293
+00:06:49,759 --> 00:06:50,659
+un chorro de otra.
+
+294
+00:06:50,659 --> 00:06:51,999
+Eres bastante más
+
+295
+00:06:51,999 --> 00:06:53,019
+complicado que eso.
+
+296
+00:06:53,019 --> 00:06:53,879
+Por suerte.
+
+297
+00:06:54,379 --> 00:06:55,099
+Y si hay algo
+
+298
+00:06:55,099 --> 00:06:56,079
+que hace tiempo
+
+299
+00:06:56,079 --> 00:06:56,959
+que no te gusta,
+
+300
+00:06:56,959 --> 00:06:58,559
+pero no consigues dejar,
+
+301
+00:06:58,559 --> 00:06:59,659
+no lo leas como
+
+302
+00:06:59,659 --> 00:07:00,939
+falta de voluntad.
+
+303
+00:07:00,939 --> 00:07:02,239
+Cuéntaselo a tu médico
+
+304
+00:07:02,239 --> 00:07:03,479
+o a un psicólogo.
+
+305
+00:07:03,479 --> 00:07:04,759
+Ese querer sin gustar
+
+306
+00:07:04,759 --> 00:07:06,469
+es algo que conocen bien.
+
+307
+00:07:06,969 --> 00:07:08,209
+La próxima vez que
+
+308
+00:07:08,209 --> 00:07:09,309
+esperes un paquete,
+
+309
+00:07:09,309 --> 00:07:10,849
+busca el instante exacto
+
+310
+00:07:10,849 --> 00:07:12,129
+en el que sonríes.
+
+311
+00:07:12,129 --> 00:07:13,089
+Apuesto a que será
+
+312
+00:07:13,089 --> 00:07:14,689
+un rato antes de abrirlo.
+
+313
+00:07:14,689 --> 00:07:16,249
+Me encantaría leer en los
+
+314
+00:07:16,249 --> 00:07:18,249
+comentarios cuándo fue el tuyo.
