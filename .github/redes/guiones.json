@@ -371,6 +371,377 @@
 ]
 },
 {
+"id": "2027-01-11-corto",
+"gancho": "¿Haces dos cosas a la vez?",
+"titulo": "Multitarea: lo que hace tu cerebro en realidad",
+"musica": "musica-claridad",
+"fuente": "Rubinstein y colaboradores, 2001 · doi.org/10.1037/0096-1523.27.4.763",
+"texto": "Hacer dos cosas que piden pensar es, en realidad, ir saltando de una a otra. En estos cuatro experimentos cada cambio costaba tiempo, más cuanto más compleja era la tarea, y las señales claras lo aliviaban.\n\n¿Qué dos cosas haces siempre a la vez?",
+"etiquetas": [
+"multitarea",
+"concentracion",
+"cerebro",
+"psicologia",
+"mitos"
+],
+"quien": "santi",
+"escenas": [
+{
+"voz": "c35f726308aa205d",
+"texto": "Contestas un mensaje mientras escuchas la reunión. ¿Dos cosas a la vez? Casi nunca.",
+"imagen": "2027-01-11-corto-0-143a"
+},
+{
+"voz": "58fec3e4487e22fa",
+"texto": "Cuando las dos piden pensar, el cerebro no las hace juntas: salta de una a otra.",
+"imagen": "2027-01-11-corto-1-48d4"
+},
+{
+"voz": "831e56152ece32a8",
+"texto": "En un experimento, la gente alternaba entre problemas de cálculo o los hacía seguidos.",
+"imagen": "2027-01-11-corto-2-77a9"
+},
+{
+"voz": "c8f7565db1c223b1",
+"texto": "Alternar siempre costaba tiempo. Y cuanto más complicada era la regla, más tiempo se perdía.",
+"imagen": "2027-01-11-corto-3-da17"
+},
+{
+"voz": "227be6d371ef9e96",
+"texto": "En cada salto, la mente cambia de meta y vuelve a cargar las instrucciones.",
+"imagen": "2027-01-11-corto-4-3299"
+},
+{
+"voz": "79e77fa49b076a9e",
+"texto": "Hubo algo que ayudó: una señal clara de qué tocaba en cada momento.",
+"imagen": "2027-01-11-corto-5-8558"
+},
+{
+"voz": "39bd6d8ec74367bf",
+"texto": "Prueba hoy: una sola cosa, diez minutos. Luego, la otra.",
+"imagen": "2027-01-11-corto-6-e4fb"
+}
+]
+},
+{
+"id": "2027-01-12-corto",
+"gancho": "¿Hay que estar muy mal para ir?",
+"titulo": "«Al psicólogo solo va quien está muy mal»",
+"musica": "musica-calma",
+"fuente": "Reins y colaboradores, 2021 · doi.org/10.1159/000507819",
+"texto": "No hace falta tocar fondo. En siete ensayos (2.186 personas con síntomas leves de depresión), quienes siguieron un programa psicológico por internet desarrollaron menos depresión en un año: 19 % frente a 26 %.\n\nSi lo estás pasando mal, habla con un profesional. Y si es urgente, llama al número de emergencias de tu país.\n\n¿Qué te frenaría a ti?",
+"etiquetas": [
+"psicologia",
+"terapia",
+"saludmental",
+"mitos",
+"autocuidado"
+],
+"quien": "luna",
+"escenas": [
+{
+"voz": "c9c1a695b1ecff0c",
+"texto": "Yo no estoy tan mal como para ir al psicólogo. ¿Te suena?",
+"imagen": "2027-01-12-corto-0-4de6"
+},
+{
+"voz": "cb2ef79ba67171d6",
+"texto": "A la dentista no esperas a ir cuando ya no puedes masticar.",
+"imagen": "2027-01-12-corto-1-f92a"
+},
+{
+"voz": "ad840be244395de8",
+"texto": "Se juntaron siete ensayos con más de dos mil personas que tenían síntomas leves de depresión.",
+"imagen": "2027-01-12-corto-2-27d1"
+},
+{
+"voz": "85dd8bfe93a4f30f",
+"texto": "Una parte recibió un programa psicológico por internet. La otra siguió como estaba.",
+"imagen": "2027-01-12-corto-3-20e4"
+},
+{
+"voz": "a0cae7b33d08447c",
+"texto": "Al cabo de un año, en el primer grupo hubo menos depresión: diecinueve de cada cien, frente a veintiséis.",
+"imagen": "2027-01-12-corto-4-f367"
+},
+{
+"voz": "8495b2ede5bb30fa",
+"texto": "No es magia, y no evita todos los casos. Pero llegar pronto cuenta.",
+"imagen": "2027-01-12-corto-5-6938"
+},
+{
+"voz": "93f4ce5b55ba8085",
+"texto": "Pedir ayuda a tiempo también es cuidarse.",
+"imagen": "2027-01-12-corto-6-13ad"
+}
+]
+},
+{
+"id": "2027-01-13-corto",
+"gancho": "Casi la mitad del día no estás aquí",
+"titulo": "La mitad del día pensamos en otra cosa",
+"musica": "musica-noche",
+"fuente": "Killingsworth y Gilbert, 2010 · doi.org/10.1126/science.1192439",
+"texto": "Pensamos en lo que no está pasando casi tan a menudo como en lo que sí, y de media eso va de la mano de sentirse peor. Es una relación observada en el día a día, no una condena: divagar también sirve.\n\n¿A dónde se va tu cabeza cuando se va?",
+"etiquetas": [
+"mindfulness",
+"atencion",
+"mente",
+"psicologia",
+"presente"
+],
+"quien": "santi",
+"escenas": [
+{
+"voz": "b6a4b7650c5bd26c",
+"texto": "Ahora mismo hay casi un cincuenta por ciento de posibilidades de que estés pensando en otra cosa.",
+"imagen": "2027-01-13-corto-0-2905"
+},
+{
+"voz": "fcfb11a57fa42fe4",
+"texto": "Lo midieron con una aplicación que preguntaba, en cualquier momento: ¿qué haces y en qué piensas?",
+"imagen": "2027-01-13-corto-1-4de0"
+},
+{
+"voz": "4682888e61f97159",
+"texto": "La mente se iba casi tan a menudo como se quedaba.",
+"imagen": "2027-01-13-corto-2-9499"
+},
+{
+"voz": "70a1255f22a4f3f9",
+"texto": "Y, de media, la gente se sentía peor cuando la cabeza estaba en otro sitio.",
+"imagen": "2027-01-13-corto-3-0057"
+},
+{
+"voz": "6a03a7ffff4669e5",
+"texto": "Soñar despierto no es malo: también sirve para planear y crear. El truco es darse cuenta.",
+"imagen": "2027-01-13-corto-4-c8de"
+},
+{
+"voz": "0b8ccd2deb8366a3",
+"texto": "Así que no te riñas. Cuando notes que te has ido, vuelve.",
+"imagen": "2027-01-13-corto-5-5fc9"
+},
+{
+"voz": "72260cc706668215",
+"texto": "Vuelve a tus pies, al sonido de alrededor, a esto.",
+"imagen": "2027-01-13-corto-6-3f9a"
+}
+]
+},
+{
+"id": "2027-01-14-corto",
+"gancho": "Ponle nombre a lo que sientes",
+"titulo": "¿Por qué ayuda nombrar una emoción?",
+"musica": "musica-calma",
+"fuente": "Kircanski y colaboradores, 2012 · doi.org/10.1177/0956797612443830",
+"texto": "Decir en voz alta «tengo miedo» mientras te acercas a lo que temes rebajó la reacción del cuerpo una semana después. El miedo que contaban, en cambio, no cambió más que en los otros grupos.\n\n¿Qué palabra describe cómo estás hoy? Una sola.",
+"etiquetas": [
+"emociones",
+"psicologia",
+"miedo",
+"autoconocimiento",
+"calma"
+],
+"quien": "luna",
+"escenas": [
+{
+"voz": "b4272d979167e725",
+"texto": "Estoy mal. Vale. Pero ¿mal cómo?",
+"imagen": "2027-01-14-corto-0-0651"
+},
+{
+"voz": "785040f02ba08656",
+"texto": "Un grupo de personas con miedo a las arañas se fue acercando a una de verdad, varias veces.",
+"imagen": "2027-01-14-corto-1-2dae"
+},
+{
+"voz": "c3b7cc2da63eedec",
+"texto": "Unas intentaban distraerse. Otras decían en voz alta lo que sentían: tengo miedo, me da asco.",
+"imagen": "2027-01-14-corto-2-15f1"
+},
+{
+"voz": "7a3ab988c51d5001",
+"texto": "Una semana después, el cuerpo de quienes pusieron nombre reaccionaba menos.",
+"imagen": "2027-01-14-corto-3-bdfd"
+},
+{
+"voz": "a54f0216045a62c0",
+"texto": "Curioso: ellas decían tener el mismo miedo. El cambio se vio en la piel, no en lo que contaban.",
+"imagen": "2027-01-14-corto-4-ae1c"
+},
+{
+"voz": "f9ab848330997ee5",
+"texto": "Es un estudio pequeño, pero la idea es sencilla de probar.",
+"imagen": "2027-01-14-corto-5-31e4"
+},
+{
+"voz": "46e77032764c2aa8",
+"texto": "¿Triste, cansada, decepcionada, sola? Busca la palabra justa.",
+"imagen": "2027-01-14-corto-6-c271"
+}
+]
+},
+{
+"id": "2027-01-15-corto",
+"gancho": "Tu móvil distrae aunque no suene",
+"titulo": "Tu móvil en la mesa, aunque no suene",
+"musica": "musica-claridad",
+"fuente": "Böttger y colaboradores, 2023 · doi.org/10.3390/bs13090751",
+"texto": "¿Distrae el móvil aunque no suene? Una revisión de 22 estudios encuentra un efecto negativo de usarlo o tenerlo cerca, con resultados muy distintos entre tareas y países. Hace falta investigar más.\n\nHaz la prueba: una hora con el móvil en otra habitación. ¿Qué has notado?",
+"etiquetas": [
+"movil",
+"concentracion",
+"estudiar",
+"atencion",
+"psicologia"
+],
+"quien": "santi",
+"escenas": [
+{
+"voz": "4b26911b8dc7d750",
+"texto": "El móvil está boca abajo, en silencio. ¿Ya no molesta?",
+"imagen": "2027-01-15-corto-0-84a1"
+},
+{
+"voz": "f64488d80ee43e26",
+"texto": "En dos mil diecisiete, un estudio dijo que solo tenerlo cerca ya nos quitaba capacidad.",
+"imagen": "2027-01-15-corto-1-0504"
+},
+{
+"voz": "dec1cc8064f20207",
+"texto": "Después, otros equipos lo repitieron y no a todos les salió igual.",
+"imagen": "2027-01-15-corto-2-7bbf"
+},
+{
+"voz": "3fabb538a7cc99f1",
+"texto": "Al juntar veintidós estudios, el efecto de usarlo o tenerlo cerca aparece, pero cambia mucho según la tarea y el país.",
+"imagen": "2027-01-15-corto-3-357f"
+},
+{
+"voz": "f55fba1ceee6fa13",
+"texto": "O sea: algo hay, y todavía se está midiendo.",
+"imagen": "2027-01-15-corto-4-57c4"
+},
+{
+"voz": "e780ed5d6930a7b5",
+"texto": "Mientras la ciencia se aclara, haz tu propia prueba.",
+"imagen": "2027-01-15-corto-5-3730"
+},
+{
+"voz": "8b51b7db17a273b1",
+"texto": "Una hora con el móvil en otra habitación. ¿Notas algo?",
+"imagen": "2027-01-15-corto-6-958c"
+}
+]
+},
+{
+"id": "2027-01-16-corto",
+"gancho": "Mira esta vela 30 segundos",
+"titulo": "Treinta segundos para volver",
+"musica": "musica-meditacion",
+"fuente": "Lutz y colaboradores, 2008 · doi.org/10.1016/j.tics.2008.01.005",
+"texto": "Un ejercicio de atención enfocada: eliges un objeto, lo miras y, cada vez que la mente se va, vuelves. No hay que dejar la mente en blanco.\n\nGuárdalo para cuando lo necesites. ¿Cuántas veces se te ha ido la cabeza?",
+"etiquetas": [
+"meditacion",
+"mindfulness",
+"atencion",
+"calma",
+"respiracion"
+],
+"quien": "luna",
+"escenas": [
+{
+"voz": "62dcba7022da6d5b",
+"texto": "No deslices todavía. Mira esta llama.",
+"imagen": "2027-01-16-corto-0-e131"
+},
+{
+"voz": "d10bfc42f71bdc77",
+"texto": "Solo la llama. Su color por abajo, su punta.",
+"imagen": "2027-01-16-corto-1-1ac7"
+},
+{
+"voz": "d02c5d5b71e7fa00",
+"texto": "Si la cabeza se va, está bien. Se va la de todo el mundo.",
+"imagen": "2027-01-16-corto-2-fdde"
+},
+{
+"voz": "3cd914396fb3c609",
+"texto": "Vuelve a la luz, sin prisa.",
+"imagen": "2027-01-16-corto-3-162c"
+},
+{
+"voz": "16450b07e1669993",
+"texto": "Coge aire por la nariz. Suéltalo despacio, como si no quisieras apagarla.",
+"imagen": "2027-01-16-corto-4-9bcd"
+},
+{
+"voz": "d1273b404aa49243",
+"texto": "Esto se llama atención enfocada, y es una de las dos formas de meditar que más se han estudiado.",
+"imagen": "2027-01-16-corto-5-8d34"
+},
+{
+"voz": "2473312468b43748",
+"texto": "Ya está. Medio minuto tuyo. ¿Cómo te has quedado?",
+"imagen": "2027-01-16-corto-6-3932"
+}
+]
+},
+{
+"id": "2027-01-17-corto",
+"gancho": "Escribe a esa persona",
+"titulo": "Los vínculos nos cuidan",
+"musica": "musica-calma",
+"fuente": "Holt-Lunstad y colaboradores, 2010 · doi.org/10.1371/journal.pmed.1000316",
+"texto": "148 estudios y 308.849 personas: quienes tenían relaciones más sólidas tenían un 50 % más de probabilidad de supervivencia durante el seguimiento. Es una asociación, no una prueba de causa.\n\nMándale este vídeo a esa persona. O escríbele, que es mejor.",
+"etiquetas": [
+"amistad",
+"soledad",
+"vinculos",
+"psicologia",
+"bienestar"
+],
+"quien": "luna",
+"escenas": [
+{
+"voz": "2cc8f662b010e50f",
+"texto": "Piensa en alguien a quien hace tiempo que no escribes.",
+"imagen": "2027-01-17-corto-0-b05a"
+},
+{
+"voz": "6b7c428ea67926b0",
+"texto": "Se juntaron ciento cuarenta y ocho estudios, con más de trescientas mil personas.",
+"imagen": "2027-01-17-corto-1-8c9c"
+},
+{
+"voz": "d7ff83b6c2d9d2b3",
+"texto": "Quienes tenían vínculos más fuertes tenían un cincuenta por ciento más de probabilidad de seguir vivos al final.",
+"imagen": "2027-01-17-corto-2-565e"
+},
+{
+"voz": "2977a595e6e58357",
+"texto": "No prueba que una cosa cause la otra: la salud también influye en la vida social.",
+"imagen": "2027-01-17-corto-3-ebad"
+},
+{
+"voz": "619aeda512334a59",
+"texto": "Pero la relación es tan fuerte como la de otros riesgos muy conocidos.",
+"imagen": "2027-01-17-corto-4-d080"
+},
+{
+"voz": "b8c49a7ce21c669d",
+"texto": "Y no va de tener muchos amigos. Va de contar con alguien.",
+"imagen": "2027-01-17-corto-5-7866"
+},
+{
+"voz": "06c7523e22077c7a",
+"texto": "Hoy es domingo. Un mensaje corto basta: me he acordado de ti.",
+"imagen": "2027-01-17-corto-6-f8d4"
+}
+]
+},
+{
 "id": "2027-01-04-largo",
 "titulo": "Dejarlo para mañana no es pereza",
 "miniatura": "No es pereza",
