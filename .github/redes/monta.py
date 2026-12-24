@@ -1,4 +1,4 @@
-"""Monta los vídeos de las redes a partir de guiones.json: imágenes 3D con cámara que se mueve en profundidad, voz, textos y música.
+"""Monta los vídeos de las redes a partir de guiones.json: planos de animación 3D en los que se mueve todo (movimiento/anima.py), voz, textos y música.
 Verticales (1080×1920, 30 fps, subtítulos encima), rápidos de TikTok («formato»: «rapido»; cortes cada segundo y medio y palabras grandes) y largos de YouTube («formato»: «largo»; 1920×1080, 24 fps, capítulos, miniatura y subtítulos en .srt).
 python monta.py <guiones.json> <id|todos> <carpeta de imágenes> <carpeta de voces> <carpeta de música> <salida>
 Sale <id>.mp4, <id>.jpg (portada) y <id>.json (texto, etiquetas y fuente para publicar). Nada de fundidos: cortes limpios, siempre nítido."""
@@ -19,6 +19,31 @@ def fondo(im):
     a = cv2.resize(im, (322, 588) if H > W else (588, 322)).astype(np.float32) / 255; a = ((a - [.485, .456, .406]) / [.229, .224, .225]).transpose(2, 0, 1)[None].astype(np.float32)
     d = RED.run(None, {RED.get_inputs()[0].name: a})[0].squeeze(); lo, hi = np.percentile(d, (1, 99)); d = np.clip((d - lo) / (hi - lo + 1e-6), 0, 1)
     d = cv2.resize(d, (W, H), interpolation=cv2.INTER_CUBIC); d = cv2.dilate(d, np.ones((13, 13))); return cv2.GaussianBlur(d, (0, 0), 14).astype(np.float32)
+class Rollo:
+    """Un plano animado (<imagen>.mp4): se lee entero y se proyecta sin saltos a lo que dure la escena. Si la escena es más larga, va algo más despacio (hasta 1,6 veces) y los fotogramas de en medio los calcula RIFE; nunca se repite ni se congela."""
+    red = None
+    def __init__(s, f):
+        w = cv2.VideoCapture(f); s.F, s.fps, s.m = [], w.get(cv2.CAP_PROP_FPS), {}
+        while True:
+            ok, x = w.read()
+            if not ok: break
+            s.F.append(x)
+    def dura(s): return (len(s.F) - 1) / s.fps
+    def medio(s, a, b, t):
+        if Rollo.red is None: o = ort.SessionOptions(); o.intra_op_num_threads = int(os.environ.get('HILOS') or os.cpu_count()); Rollo.red = ort.InferenceSession(os.environ.get('RIFE', f'{AQUI}/rife.onnx'), o)
+        h, w = a.shape[:2]; H2, W2 = -(-h // 64) * 64, -(-w // 64) * 64; z = lambda x: (cv2.copyMakeBorder(x, 0, H2 - h, 0, W2 - w, cv2.BORDER_REPLICATE)[..., ::-1].astype(np.float32) / 255).transpose(2, 0, 1)[None]
+        q = {i.name: v for i, v in zip(Rollo.red.get_inputs(), (z(a), z(b), np.float32([t]) if len(Rollo.red.get_inputs()[2].shape) == 1 else np.full((1, 1, H2, W2), t, np.float32)))}
+        return np.clip(Rollo.red.run(None, q)[0][0].transpose(1, 2, 0)[:h, :w, ::-1] * 255, 0, 255).round().astype(np.uint8)
+    def en(s, seg, total):
+        """El fotograma que toca a los «seg» segundos de una escena de «total»."""
+        r = min(1., max(s.dura() / max(total, .1), 1 / 1.6)); x = min(seg * r * s.fps, len(s.F) - 1.001); j = int(x); t = round((x - j) * 4) / 4      # cuartos de fotograma: no se distinguen y se calcula menos
+        if t in (0, 1): return s.F[j + int(t)]
+        if (j, t) not in s.m: s.m = {(j, t): s.medio(s.F[j], s.F[j + 1], t)}
+        return s.m[j, t]
+def llena(im, zoom=1., px=0., py=0.):
+    """El plano a pantalla completa (o más de cerca), nítido."""
+    r = max(W / im.shape[1], H / im.shape[0]) * zoom; an, al = W / r, H / r; x = (im.shape[1] - an) * (.5 + px); y = (im.shape[0] - al) * (.5 + py)
+    x = cv2.warpAffine(im, np.float32([[r, 0, -x * r], [0, r, -y * r]]), (W, H), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT); return cv2.addWeighted(x, 1.5, cv2.GaussianBlur(x, (0, 0), 1.8), -.5, 0)
 # Movimientos de cámara: (acercarse, a un lado, arriba o abajo); cada escena usa uno distinto de la anterior
 CAMARA = [(1, 0, 0), (0, 1, .25), (-1, 0, 0), (0, -1, -.25), (.8, 0, 1), (.6, -.8, 0), (-.7, .7, 0)]
 def plano(g, d, k, u, f=1., zoom=1.):
@@ -145,11 +170,16 @@ def hace(g, IM, VO, MU, SAL):
         t = i / FPS
         while k + 1 < len(esc) and t >= esc[k]['b']: k += 1
         e = esc[k]
-        if listo != k:
-            im = cv2.imread(f"{IM}/{e['im']}.webp"); r = max(W / im.shape[1], H / im.shape[0]); im = cv2.resize(im, None, fx=r, fy=r, interpolation=cv2.INTER_LANCZOS4); y, x = (im.shape[0] - H) // 2, (im.shape[1] - W) // 2; im = im[y:y + H, x:x + W]
+        if listo != k and os.path.exists(f"{IM}/{e['im']}.mp4"):
+            ro = Rollo(f"{IM}/{e['im']}.mp4"); listo = k; assert ro.dura() * 1.6 >= e['b'] - e['a'] - .2, ('plano corto', e['im'], ro.dura(), e['b'] - e['a'])
+            if LG and k == g.get('portada', 0): miniatura(llena(ro.F[0]), g['miniatura'], f'{d}.jpg')
+        elif listo != k:
+            assert os.environ.get('FIJAS'), ('sin plano animado', e['im']); ro = None; im = cv2.imread(f"{IM}/{e['im']}.webp"); r = max(W / im.shape[1], H / im.shape[0]); im = cv2.resize(im, None, fx=r, fy=r, interpolation=cv2.INTER_LANCZOS4); y, x = (im.shape[0] - H) // 2, (im.shape[1] - W) // 2; im = im[y:y + H, x:x + W]
             im = cv2.addWeighted(im, 1.35, cv2.GaussianBlur(im, (0, 0), 1.6), -.35, 0); pr = fondo(cv2.cvtColor(im, cv2.COLOR_BGR2RGB)); listo = k
             if LG and k == g.get('portada', 0): miniatura(im, g['miniatura'], f'{d}.jpg')
-        if RP:
+        if ro:                                                                                      # en TikTok, además, un corte de encuadre cada segundo y medio
+            z = (1., 1.28, 1.1, 1.4)[sum(t >= c for c in e['cortes']) % 4] if RP else 1.; x = llena(ro.en(t - e['a'], e['b'] - e['a']), z, 0, .1 if z > 1 else 0)
+        elif RP:
             j = sum(t >= c for c in e['cortes']); c = [e['a'], *e['cortes'], e['b']]; x = plano(im, pr, k + j, (t - c[j]) / max(c[j + 1] - c[j], .1), 1.7, (1., 1.3, 1.12, 1.42)[j % 4])
         else: x = plano(im, pr, k, (t - e['a']) / (e['b'] - e['a']))
         if e['efecto'] == 'lluvia': llueve = llueve or Lluvia(); x = llueve(x, t)
@@ -176,7 +206,7 @@ if __name__ == '__main__':
     G, cual, IM, VO, MU, SAL = sys.argv[1:7]; os.makedirs(SAL, exist_ok=True)
     pide = False
     for g in json.load(open(G)):
-        f = [f"{IM}/{e['imagen']}.webp" for e in g['escenas']] + [f"{VO}/{g['quien']}/{e['voz']}.ogg" for e in g['escenas']]; no = [x for x in f if not os.path.exists(x)]
+        f = [f"{IM}/{e['imagen']}.{'webp' if os.environ.get('FIJAS') else 'mp4'}" for e in g['escenas']] + [f"{VO}/{g['quien']}/{e['voz']}.ogg" for e in g['escenas']]; no = [x for x in f if not os.path.exists(x)]
         if cual not in ('todos', g['id']) or os.path.exists(f"{SAL}/{g['id']}.mp4"): continue
         if no: print(g['id'], 'faltan', len(no), no[:2]); pide = pide or cual == g['id']; continue
         hace(g, IM, VO, MU, SAL)

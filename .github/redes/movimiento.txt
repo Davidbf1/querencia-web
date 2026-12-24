@@ -1,0 +1,87 @@
+# Qué se mueve en cada lámina de las redes: nombre | orden en inglés. Un gesto claro y físico, sin cámara. Lo que no está aquí usa la descripción de la lámina.
+tk-golpes-0-52fd | Two white feathers float slowly down through the air. The red boxing glove slides off the plump blue cushion, which springs back and becomes round again.
+tk-golpes-1-e424 | A strong jet of white steam shoots up from the valve of the small red pressure cooker, the lid rattles and shakes, steam curls and spreads through the dark kitchen.
+tk-golpes-2-3575 | A wooden toy car rolls forward on the floor and stops softly against a big white pillow, which sinks in gently and rocks the car back a little.
+tk-golpes-3-6bd9 | The candle flame sways and flickers, its warm light breathing over the grey stone, while the leaves of the small fern move softly.
+tk-golpes-4-757d | The yellow balloon slowly lets out its air on the lawn, getting smaller and softer, while the grass blades sway in the breeze.
+tk-golpes-5-3ad2 | Many small bubbles rise quickly through the orange soda inside the closed glass bottle, light sparkles through the glass and leaf shadows move over the picnic table.
+tk-suspira-0-9ee3 | The empty wooden swing sways gently back and forth on its ropes, long shadows move over the grass and golden light flickers through the leaves.
+tk-suspira-1-cd5d | The striped hot air balloon lying on the meadow slowly fills with air, swelling and rising bit by bit, its fabric rippling, while the grass waves.
+tk-suspira-2-8a2f | The round striped hot air balloon lifts off the meadow and rises slowly into the sunrise sky, its basket swinging a little, while the grass waves below.
+tk-suspira-3-2c3f | A long ribbon of white mist flows slowly down the green mountain valley like a quiet river, curling around the slopes and the trees.
+tk-suspira-4-cfcb | The sun rises slowly behind the field of yellow tulips, the light grows warmer and the tulips sway together in the breeze.
+tk-suspira-5-9c82 | White curtains billow softly inward at the open balcony and fall back again, while small waves glitter on the blue sea behind them.
+2027-01-05-corto-0-7230 | White feathers float slowly down through the air around the plump red cushion, and the deep dent in its middle slowly fills out again.
+2027-01-05-corto-1-ba98 | Soft daylight glides over the glass dome, bright reflections slide along the curved glass and tiny specks of dust float in the sunbeam around the small red cushion.
+2027-01-05-corto-2-61e3 | Specks of golden dust drift slowly up through the tall round library, the warm lamps glow and swing very slightly on their chains.
+2027-01-05-corto-3-08b9 | The copper kettle boils over on the stove, its lid rattles, thick white steam pours out and rolls through the kitchen, and the tall flame dances underneath.
+2027-01-05-corto-4-622e | A thin thread of steam rises slowly from the cup of tea and curls in the evening light, while the copper kettle rests quietly beside it.
+2027-01-05-corto-5-6df6 | The ring of tiny blue flames on the stove burner trembles gently and becomes lower and calmer, its blue glow moving on the metal.
+2027-01-05-corto-6-d8da | Seeds come loose from the dandelion head one by one and drift slowly away on the breeze in the warm light, while the grass of the meadow sways.
+2027-01-06-corto-0-b45c | Thin curtains billow inward with the breeze at the open window and fall back again, while the sea ripples and glitters in the morning light.
+2027-01-06-corto-1-af68 | The small round translucent buds at the tips of the branches swell and glow, then shrink softly, all together, as if the whole tree were breathing slowly.
+2027-01-06-corto-2-527c | The round paper lantern floats up and down very slowly over the lake, its light glowing brighter and softer, its reflection rippling on the water.
+2027-01-06-corto-3-83bd | A thin stream of golden sand falls without stopping inside the hourglass and builds a small hill, while the sea glitters behind the balcony.
+2027-01-06-corto-4-584a | The clouds part slowly over the green hills, sunbeams sweep across the field and the yellow flowers sway in the wind.
+2027-01-06-corto-5-9416 | The seagull glides slowly across the sky with calm wing beats over the sea, small waves moving and shining in the sunrise.
+2027-01-06-corto-6-72b9 | A gentle wave arrives on the golden sand, its white foam spreads out, stops and slides back to the sea, again and again.
+t01-para-cuando-0-522b | The small bright red parrot turns its head from side to side, blinks and ruffles its feathers on the back of the chair. The candle flames flicker and the pine branches tremble a little.
+t01-para-cuando-1-42b9 | The candle flame sways beside the small closed wooden chest and its warm light dances on the brass lock and the wood.
+t01-para-cuando-2-bcec | The low white garden gate stays closed while the flowers around it nod in the breeze, a few petals float past and the evening light flickers through the leaves.
+t01-para-cuando-3-5855 | Big waves roll in and break at the foot of the white lighthouse, white foam splashes up the rock and slides back, clouds drift across the dusk sky.
+t01-para-cuando-4-17cb | The small yellow flower sways softly behind the low stone wall, bowing in the wind and straightening again, while the grass moves.
+t01-para-cuando-5-4bcc | The candle flame flickers beside the small oval mirror, and its reflection and warm light move on the glass.
+t01-para-cuando-6-aca4 | The small red parrot sleeps on its perch, its chest rising and falling slowly as it breathes, while the candle light flickers.
+2027-01-10-corto-0-a7f1 | A sunbeam glides slowly over the golden trophy, bright glints travel along its curves and golden dust floats in the sunny air.
+2027-01-10-corto-1-0688 | Dust floats slowly down through the soft grey light onto the empty pedestal, and the light from the window moves slowly across the room.
+2027-01-10-corto-2-3643 | Steam rises and curls from the mug, raindrops run down the window glass and the soft light moves over the knitted blanket.
+2027-01-10-corto-3-dafd | The river water flows and splashes around the calm stack of round stones, which stands completely steady, ripples and sunlight moving on the water.
+2027-01-10-corto-4-526c | The two small sailing boats glide side by side over the golden sea, rocking gently, their sails filling with the breeze, the sun glittering on the ripples.
+2027-01-10-corto-5-7d99 | Low mist drifts slowly across the green meadow and the two crossing paths, the leaves of the single tree tremble and the dawn light grows.
+2027-01-10-corto-6-e3c2 | The wild flower in the glass sways softly in the breeze, its reflection moves in the small round mirror and the evening light warms slowly.
+2027-01-04-largo-00-91e0 | The red alarm clock starts ringing and trembles on the table, its little hammer beating between the bells, and the pile of envelopes shakes and slides a little.
+2027-01-04-largo-01-fbe4 | Morning mist drifts slowly past the mountain of brown parcels, one small parcel on top slides down and settles, and the lamp by the door glows.
+2027-01-04-largo-02-1bbd | Sunbeams move slowly across the old wooden desk and the small closed box, golden dust floating through the light.
+2027-01-04-largo-03-020d | Sunlight moves slowly along the shelf of notebooks and a ribbon bookmark swings softly in the breeze.
+2027-01-04-largo-04-1867 | Above the first pot tiny rain falls, above the second fog swirls, above the third the wind spins, and above the fourth a small grey cloud drifts. Everything moves at once.
+2027-01-04-largo-05-83f5 | The wooden seesaw tips slowly from one side to the other and back, the stone and the soft pillow going up and down, grass waving.
+2027-01-04-largo-06-420d | The door at the end of the dark corridor moves slowly, the thin line of warm light grows wider and then narrower, dust floating in it.
+2027-01-04-largo-07-8116 | A warm reflection slides slowly across the polished brass button, which sinks into the wall as if it were being pressed and comes back out.
+2027-01-04-largo-08-79f6 | Big snowflakes fall slowly over the courtyard and the bicycles, and the warm windows glow and flicker in the dusk.
+2027-01-04-largo-09-9690 | Steam rises from the cup on the sill of the only lit window, snowflakes fall slowly in the dark in front of the building.
+2027-01-04-largo-10-8182 | Light glides over the row of brass weights and the smallest one wobbles on the table until it comes to rest.
+2027-01-04-largo-11-7eb2 | The beam of the lighthouse turns slowly through the drifting fog and lights up one part of the coast after another, waves moving below.
+2027-01-04-largo-12-0b11 | The big wooden water wheel turns steadily beside the stone mill, water pouring from its paddles and splashing into the stream.
+2027-01-04-largo-13-4abf | The four hats rock very softly one after another on the shelf, as if a breeze went past, their shadows moving on the pale wall.
+2027-01-04-largo-14-641b | The potter's table turns slowly with the crooked clay mug on it, light and shadow moving over its bumps.
+2027-01-04-largo-15-3672 | The small red boat rocks gently on the lake, its lantern swinging and glowing, while the big bank of fog rolls slowly towards it.
+2027-01-04-largo-16-3aab | The wardrobe door swings slowly open and light spreads over the blue folder on the shelf.
+2027-01-04-largo-17-6dd0 | The dial of the old radio glows and its speaker cloth vibrates softly, while sunlight and leaf shadows move over the folded towels.
+2027-01-04-largo-18-8ec5 | The orange cat sits upright on the sunny windowsill, slowly blinks, turns its head and flicks the tip of its tail.
+2027-01-04-largo-19-8d91 | The plants on the balcony sway in the evening breeze, the wicker chair rocks very slightly and the city lights twinkle far behind.
+2027-01-04-largo-20-e49a | Golden afternoon light moves slowly across the ordered glass jars, bright glints travelling from one jar to the next, dust floating.
+2027-01-04-largo-21-fc52 | The small blue light inside the glass jar pulses slowly, brighter and softer, and its glow moves over the jars of rice.
+2027-01-04-largo-22-39a0 | Sunlight and leaf shadows move over the kitchen table, and the pencil rolls slowly beside the envelope and stops.
+2027-01-04-largo-23-7fd3 | The light curtain billows at the open window and the top pages of the stack lift and flutter in the breeze.
+2027-01-04-largo-24-dcc5 | The old steam locomotive puffs in the small station at night, big white clouds of steam pour out and roll along the platform, its lamp glowing.
+2027-01-04-largo-25-b05d | Dark clouds roll fast across the dramatic evening sky while the big boulder rocks very slightly against the smaller one, small pebbles rolling down.
+2027-01-04-largo-26-fcdb | The low candle flame flickers and a drop of wax runs down, while the first light of dawn slowly grows in the dark blue window.
+2027-01-04-largo-27-a81a | Steam rises from the two cups of tea, the corner of the sheet of paper lifts and flutters under the pebble, and leaf shadows dance on the tablecloth.
+2027-01-04-largo-28-9669 | The garden gate swings slowly wide open, flowers and grass along the winding path sway in the bright morning breeze.
+2027-01-04-largo-24-3199 | The wide wooden door swings a little further open, sunlight spreads over the floor and dust floats in the sunny room.
+2027-01-04-largo-25-a4d2 | The hare hops along the garden path and looks back, while the tortoise rolls forward smoothly on its roller skates.
+2027-01-04-largo-26-3d7e | Tree branches sway in the blurred garden behind the window and their soft shadows move over the clean desk and the empty chair.
+2027-01-04-largo-27-1fde | The small wooden drawer slides slowly open and the coloured glass marble rolls inside it, throwing coloured light on the wood.
+2027-01-04-largo-28-92e1 | A sunbeam travels slowly along the curved line of white pebbles, one after another, until it reaches the single pebble in front.
+2027-01-04-largo-29-6a21 | A thin stream of golden sand falls without stopping inside the hourglass, while the sun goes down slowly behind the window.
+2027-01-04-largo-30-7619 | The loose end of the string on the small parcel flutters in the breeze and leaf shadows move over the sunny doorstep.
+2027-01-04-largo-31-7c5c | Bright glints and coloured light dance over the shiny empty bottles while the awning of the market stall flaps gently.
+2027-01-04-largo-32-5396 | The small green plant grows slowly upward along its wooden support, a new leaf unfolding, while its leaves sway in the breeze.
+2027-01-04-largo-33-cea3 | Drops of water fall from the open umbrellas onto the hallway floor and the umbrellas sway and turn very slightly.
+2027-01-04-largo-34-2605 | Sunlight moves slowly along the row of seven coloured pebbles, making them shine one after another; the pebbles do not move.
+2027-01-04-largo-35-5571 | The small green garden gate swings gently, dewy grass sways and sparkles, and light flickers through the leaves onto the path.
+2027-01-04-largo-36-5b7c | The small lamp glows warmer and the edge of the painted map lifts and falls softly in the night breeze.
+2027-01-04-largo-37-8e8b | Snowflakes fall slowly over the garden and the ends of the warm scarf flutter around the small snowman.
+2027-01-04-largo-38-08e8 | Raindrops run down the window of the quiet room, the leaves of the plant move softly and the light changes over the two armchairs.
+2027-01-04-largo-39-7e00 | The old rotary telephone rings and trembles softly on the small table, and the flower in the glass shakes with it in the morning light.
+2027-01-04-largo-40-ba38 | The person walks away down the bright street with light steps, seen from behind, while the leaves of the trees sway and light comes in through the open door.
