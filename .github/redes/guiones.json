@@ -3353,5 +3353,811 @@
 }
 ],
 "ambiente": "lluvia-cabana"
+},
+{
+"id": "2027-01-11-largo",
+"titulo": "Por qué vuelve lo que creías superado",
+"miniatura": "¿Otra vez aquí?",
+"portada": 8,
+"musica": "musica-claridad",
+"fuente": "Bouton, 2014 · doi.org/10.1016/j.ypmed.2014.06.010",
+"texto": "Creías que ya estaba, y un martes vuelve. No significa que no hayas cambiado.\n\nEstudio:\n· Bouton (2014), Preventive Medicine: https://doi.org/10.1016/j.ypmed.2014.06.010\n\nEste vídeo es divulgación y no sustituye a un profesional. Animación y voz creadas con IA; guion y fuentes revisados.",
+"etiquetas": [
+"habitos",
+"psicologia",
+"cambio",
+"aprendizaje",
+"bienestar"
+],
+"formato": "largo",
+"quien": "2misterio",
+"escenas": [
+{
+"voz": "0608488ecdd11678",
+"texto": "Llevabas meses sin mirar el móvil en la cama. O sin morderte las uñas. O sin ponerte fatal antes de hablar en público. Y un martes, sin avisar, ahí está otra vez.",
+"imagen": "2027-01-11-largo-00-b90d",
+"capitulo": "Un martes cualquiera"
+},
+{
+"voz": "1f7a3fb32d7ee3f2",
+"texto": "Y detrás llega la frase de siempre: entonces no había cambiado nada.",
+"imagen": "2027-01-11-largo-01-c3f7"
+},
+{
+"voz": "3718fdc0f8313f10",
+"texto": "Esa frase parece lógica. Y es falsa. Hoy te cuento por qué, con un perro, dos habitaciones y un sendero.",
+"imagen": "2027-01-11-largo-02-3a38",
+"clave": "No es volver a empezar"
+},
+{
+"voz": "9f01ae9518464523",
+"texto": "Seguro que te suena el perro de Pávlov. Oía una señal, llegaba la comida, y al cabo de unos días se le hacía la boca agua solo con la señal.",
+"imagen": "2027-01-11-largo-03-8be0",
+"capitulo": "El perro que descansó"
+},
+{
+"voz": "154a7f17be80d637",
+"texto": "Esa es la parte famosa. La buena viene después. Pávlov siguió dando la señal, pero sin comida. Una vez, y otra, y otra. Y la saliva se fue apagando.",
+"imagen": "2027-01-11-largo-04-06a0"
+},
+{
+"voz": "e9acc7da1e0d8e6c",
+"texto": "Hasta aquí, normal. Si algo deja de anunciar cosas, dejas de esperarlas. En psicología se llama extinción.",
+"imagen": "2027-01-11-largo-05-d1c6",
+"clave": "Extinción"
+},
+{
+"voz": "a3e7afcf50b96487",
+"texto": "Entonces dejó descansar al perro. Volvió a dar la señal. Y la saliva regresó.",
+"imagen": "2027-01-11-largo-06-ae67",
+"pausa": 2
+},
+{
+"voz": "d4dc786d3af81171",
+"texto": "Nadie le había vuelto a enseñar nada. Así que la pregunta es muy buena. ¿Dónde había estado escondida?",
+"imagen": "2027-01-11-largo-07-45bd"
+},
+{
+"voz": "597bf472eaf48f1f",
+"texto": "Lo primero que se nos ocurre es que cambiar es borrar. Aprendí a hacer una cosa, la desaprendí, y la pizarra queda limpia.",
+"imagen": "2027-01-11-largo-08-aaef",
+"capitulo": "La goma de borrar"
+},
+{
+"voz": "6b8ee0e2f5ba32cf",
+"texto": "Pero si estuviera borrada, no podría volver sola. Y vuelve.",
+"imagen": "2027-01-11-largo-09-fee7"
+},
+{
+"voz": "6db882902e364c6c",
+"texto": "Mark Bouton, un psicólogo de la Universidad de Vermont, lleva décadas estudiando justo esto. Su respuesta se resume en pocas palabras: lo antiguo sigue ahí. Lo nuevo le pone un freno.",
+"imagen": "2027-01-11-largo-10-c04c",
+"clave": "Bouton, 2014"
+},
+{
+"voz": "4bf111d002d97c7f",
+"texto": "Es decir, no has quitado una regla. Has aprendido otra encima. Y ahora tu cabeza tiene dos respuestas para la misma señal.",
+"imagen": "2027-01-11-largo-11-ec73"
+},
+{
+"voz": "747d418bd0565631",
+"texto": "Como la palabra banco. Puede ser un sitio con dinero o un sitio con palomas. ¿Cómo sabes cuál toca? Por el resto de la frase.",
+"imagen": "2027-01-11-largo-12-0857"
+},
+{
+"voz": "33c0b7b3cc304179",
+"texto": "Vamos al laboratorio. Un animal aprende, en una habitación, que un tono anuncia algo molesto. Llamémosla habitación A.",
+"imagen": "2027-01-11-largo-13-f1b0",
+"capitulo": "Dos habitaciones"
+},
+{
+"voz": "d18821a2ba956928",
+"texto": "Después lo llevan a la habitación B. Otro olor, otra luz, otro suelo. Allí suena el tono muchas veces y no pasa nada. Hasta que deja de asustarse.",
+"imagen": "2027-01-11-largo-14-e7f8"
+},
+{
+"voz": "ee33909d69f04930",
+"texto": "Parece resuelto. Pero lo devuelven a la habitación A, suena el tono, y el susto está esperándole en la puerta.",
+"imagen": "2027-01-11-largo-15-f322",
+"pausa": 2
+},
+{
+"voz": "b8ea66fefefa70c6",
+"texto": "El freno lo había aprendido en la B. Y se quedó en la B, como un paraguas olvidado.",
+"imagen": "2027-01-11-largo-16-2fb2",
+"clave": "El freno depende del lugar"
+},
+{
+"voz": "1827409d96b2180d",
+"texto": "Y hay algo más raro. Si lo llevan a una tercera habitación, una que no ha visto nunca, el susto también puede volver.",
+"imagen": "2027-01-11-largo-17-d946"
+},
+{
+"voz": "2303906c5ccbedf5",
+"texto": "Así que lo primero que aprendiste viaja contigo casi a cualquier parte. Lo segundo, lo que tanto te costó, viaja peor.",
+"imagen": "2027-01-11-largo-18-369b"
+},
+{
+"voz": "96eee76e5512f726",
+"texto": "Ahora sal del laboratorio. Una habitación no siempre tiene paredes.",
+"imagen": "2027-01-11-largo-19-f317",
+"capitulo": "Tus habitaciones"
+},
+{
+"voz": "f505f9919fb3ba29",
+"texto": "Puede ser una hora del día. Un estado de ánimo. El hambre. La casa de tus padres en Navidad.",
+"imagen": "2027-01-11-largo-20-3b43"
+},
+{
+"voz": "15957e5571a2af8d",
+"texto": "Por eso hay personas adultas, tranquilas y razonables que cruzan una puerta el día veinticinco y, a los diez minutos, discuten como si tuvieran quince años.",
+"imagen": "2027-01-11-largo-21-79a8"
+},
+{
+"voz": "09e4000cdadb9823",
+"texto": "No han perdido nada por el camino. Han vuelto a la habitación A.",
+"imagen": "2027-01-11-largo-22-df5a"
+},
+{
+"voz": "a6266f1b196533e4",
+"texto": "Y le pasa a quien llevaba meses leyendo antes de dormir, se va una semana de vacaciones y, la segunda noche, ya está otra vez con la pantalla en la cara.",
+"imagen": "2027-01-11-largo-23-ab0b"
+},
+{
+"voz": "08206e1833889613",
+"texto": "Su costumbre nueva vivía en un dormitorio concreto, con una lámpara concreta y un libro concreto. Y el libro se quedó en casa.",
+"imagen": "2027-01-11-largo-24-105d"
+},
+{
+"voz": "8b5b1fc034c8158c",
+"texto": "Si te vas a quedar con una sola imagen, que sea esta. Un prado con un sendero muy pisado, que lleva a un sitio al que ya no quieres ir.",
+"imagen": "2027-01-11-largo-25-bd51",
+"capitulo": "El sendero"
+},
+{
+"voz": "e6a517af8ad97db1",
+"texto": "Un día abres otro camino. Al principio la hierba te llega por la rodilla y tardas el doble. Con las semanas, se marca.",
+"imagen": "2027-01-11-largo-26-5c45"
+},
+{
+"voz": "66dbfcfe636a4852",
+"texto": "¿Y el viejo? Se va cubriendo de hierba. Pero debajo, la tierra sigue apretada.",
+"imagen": "2027-01-11-largo-27-ba70",
+"clave": "Debajo, la tierra sigue apretada"
+},
+{
+"voz": "b2c197bab009a6cb",
+"texto": "Una noche de niebla, tus pies pueden encontrarlo solos. Eso es todo lo que ha pasado ese martes. Niebla.",
+"imagen": "2027-01-11-largo-28-47ac",
+"pausa": 2
+},
+{
+"voz": "34f746722a6738f4",
+"texto": "El camino nuevo sigue en su sitio. No hay que volver a abrirlo. Hay que volver a él.",
+"imagen": "2027-01-11-largo-29-c3ed"
+},
+{
+"voz": "7fc618f91012a580",
+"texto": "¿Y por qué nos sienta tan mal? Porque llevamos la cuenta. Ciento veinte días seguidos y, de golpe, un cero. Como si el cero se comiera los otros.",
+"imagen": "2027-01-11-largo-30-0f4b"
+},
+{
+"voz": "fa5d3072bc376040",
+"texto": "Pero lo que has aprendido no lleva contador. Aquellos ciento veinte días están hechos. Los llevas en las piernas.",
+"imagen": "2027-01-11-largo-31-1534",
+"clave": "Lo aprendido no lleva contador"
+},
+{
+"voz": "f98fdc1159251cd4",
+"texto": "Si el freno depende del lugar, la consecuencia es muy práctica. Lo nuevo hay que ensayarlo en más de un sitio.",
+"imagen": "2027-01-11-largo-32-2ded",
+"capitulo": "Qué puedes hacer"
+},
+{
+"voz": "5699397a60816f0c",
+"texto": "¿Te sale hablar en público delante de dos amigas? Estupendo. Eso es la habitación B. Ahora prueba en la cena, en la reunión pequeña, por teléfono.",
+"imagen": "2027-01-11-largo-33-0c83",
+"clave": "Ensaya en más de un sitio"
+},
+{
+"voz": "455474521f1c38be",
+"texto": "Segundo: llévate una pista. En los experimentos, una luz que estaba presente al aprender lo nuevo ayudaba a que no volviera lo viejo.",
+"imagen": "2027-01-11-largo-34-7065"
+},
+{
+"voz": "8c925cc3c999e83e",
+"texto": "Para ti puede ser el libro en la maleta, una canción, una piedra en el bolsillo. Algo que le diga a tu cabeza cuál de las dos reglas toca hoy.",
+"imagen": "2027-01-11-largo-35-c7cc",
+"clave": "Lleva una pista contigo"
+},
+{
+"voz": "6a82ec4e0847cb7b",
+"texto": "No es magia, y no funciona siempre. Pero pesa poco.",
+"imagen": "2027-01-11-largo-36-8006"
+},
+{
+"voz": "2016f50745db7cf4",
+"texto": "Tercero: haz el plan del día siguiente antes de que haga falta. No qué haré para no fallar nunca. Qué haré la mañana después de fallar.",
+"imagen": "2027-01-11-largo-37-cc2c",
+"clave": "Un plan para la mañana siguiente"
+},
+{
+"voz": "45ec5537f4b6ba97",
+"texto": "Vamos a probarlo. Piensa en algo que estés cambiando. Una sola cosa.",
+"imagen": "2027-01-11-largo-38-b310",
+"capitulo": "Un minuto de mapa",
+"pausa": 5
+},
+{
+"voz": "50e17aa66282d821",
+"texto": "¿Dónde te sale bien? ¿Con quién? ¿A qué hora?",
+"imagen": "2027-01-11-largo-39-5fce",
+"pausa": 7
+},
+{
+"voz": "36ba08845b776ae6",
+"texto": "¿Y dónde vuelve lo de antes? Con quién. Con qué ánimo. Después de qué.",
+"imagen": "2027-01-11-largo-40-7bc8",
+"pausa": 8
+},
+{
+"voz": "e6d372f2ca3c5358",
+"texto": "Quédate con uno de esos sitios difíciles, el más pequeño, y piensa qué harías allí esta semana. Algo que quepa en cinco minutos.",
+"imagen": "2027-01-11-largo-41-6846",
+"pausa": 7
+},
+{
+"voz": "dc02aa5802c3c2f1",
+"texto": "Ese es tu sitio de prácticas. No para salir victorioso. Para que lo nuevo conozca esa habitación.",
+"imagen": "2027-01-11-largo-42-e384"
+},
+{
+"voz": "56b351997ea9c49a",
+"texto": "Dos avisos. Muchos de estos experimentos se han hecho con animales, y el propio Bouton pide que se estudie más con personas en su vida normal.",
+"imagen": "2027-01-11-largo-43-a0bf",
+"capitulo": "Letra pequeña"
+},
+{
+"voz": "7ee339f9623aeb41",
+"texto": "Y si lo que vuelve te hace sufrir, o te está recortando la vida, no lo lleves a solas. Hay profesionales que trabajan justo con esto.",
+"imagen": "2027-01-11-largo-44-5f8e"
+},
+{
+"voz": "bda9694eb5216de1",
+"texto": "Para lo demás, quédate con el prado. Un tropiezo no te devuelve al principio. Te enseña dónde hay niebla.",
+"imagen": "2027-01-11-largo-45-33a6",
+"clave": "Un tropiezo no es el principio"
+},
+{
+"voz": "3a1c49793fd88c68",
+"texto": "Cuéntame en los comentarios cuál es tu habitación A. La mía, si la tuviera, sería una cocina en Navidad.",
+"imagen": "2027-01-11-largo-46-74da"
+},
+{
+"voz": "a1a0477b4895fa89",
+"texto": "Hasta la próxima.",
+"imagen": "2027-01-11-largo-47-7cde"
+}
+]
+},
+{
+"id": "2027-01-12-largo",
+"titulo": "¿Naces o te haces? Lo que dicen millones de gemelos",
+"miniatura": "¿Naces o te haces?",
+"portada": 0,
+"musica": "musica-claridad",
+"fuente": "Polderman y colaboradores, 2015 · doi.org/10.1038/ng.3285",
+"texto": "Cincuenta años de estudios con gemelos y una respuesta que no contenta a nadie: empate.\n\nEstudios:\n· Polderman y colaboradores (2015), Nature Genetics: https://doi.org/10.1038/ng.3285\n· Heijmans y colaboradores (2008), PNAS: https://doi.org/10.1073/pnas.0806560105\n\nEste vídeo es divulgación y no sustituye a un profesional. Animación y voz creadas con IA; guion y fuentes revisados.",
+"etiquetas": [
+"genetica",
+"psicologia",
+"epigenetica",
+"gemelos",
+"ciencia"
+],
+"formato": "largo",
+"quien": "2misterio",
+"escenas": [
+{
+"voz": "e4ffa22a33710526",
+"texto": "Tienes el carácter de tu abuela. O la paciencia de tu padre, que es ninguna. Y alguien suelta la frase en la sobremesa: es que eso se lleva en la sangre.",
+"imagen": "2027-01-12-largo-00-8cc4",
+"capitulo": "La pregunta de la sobremesa"
+},
+{
+"voz": "2eb21e3b4cb138e4",
+"texto": "Y otra persona contesta: qué va, eso es la educación. Y ya hay tema hasta la cena.",
+"imagen": "2027-01-12-largo-01-50b9"
+},
+{
+"voz": "945a6af5517671ff",
+"texto": "Las dos tienen razón, y las dos se equivocan en lo mismo. Vamos a verlo con gemelos, una orquídea y un invierno muy malo.",
+"imagen": "2027-01-12-largo-02-1d02",
+"clave": "Las dos tienen razón"
+},
+{
+"voz": "a4e86702d358fb39",
+"texto": "¿Cómo se separa lo que traes de lo que te pasa? Parece imposible. Todo te ocurre a la vez.",
+"imagen": "2027-01-12-largo-03-b59c",
+"capitulo": "El truco de los gemelos"
+},
+{
+"voz": "453beb8f888e97b7",
+"texto": "Pero la naturaleza hizo un experimento por su cuenta. Los gemelos idénticos comparten prácticamente todos sus genes. Los mellizos, más o menos la mitad de los que varían entre personas.",
+"imagen": "2027-01-12-largo-04-47f7"
+},
+{
+"voz": "a79f1a75c9a964cb",
+"texto": "Y tanto unos como otros suelen crecer en la misma casa, con la misma sopa.",
+"imagen": "2027-01-12-largo-05-0da8"
+},
+{
+"voz": "30732c96282f62bd",
+"texto": "Así que si los idénticos se parecen bastante más entre sí que los mellizos, en algo se tienen que notar los genes.",
+"imagen": "2027-01-12-largo-06-c638",
+"clave": "Comparar para separar"
+},
+{
+"voz": "ae4a46346f044411",
+"texto": "En dos mil quince, Tinca Polderman y su equipo hicieron algo enorme. Reunieron casi todos los estudios de gemelos publicados en cincuenta años.",
+"imagen": "2027-01-12-largo-07-91c8",
+"capitulo": "Casi todos los estudios a la vez",
+"clave": "Polderman, 2015"
+},
+{
+"voz": "1be8194e30a5e26e",
+"texto": "Más de dos mil setecientos trabajos. Más de catorce millones de parejas, algunas contadas varias veces. La altura, el sueño, la memoria, el ánimo, casi todo lo que se te ocurra medir.",
+"imagen": "2027-01-12-largo-08-c501"
+},
+{
+"voz": "05ceeb91ba4ac105",
+"texto": "¿Y cuánto pesaban los genes, de media, contándolo todo junto?",
+"imagen": "2027-01-12-largo-09-79a0",
+"pausa": 3
+},
+{
+"voz": "ac45f6bb07453dfd",
+"texto": "Un cuarenta y nueve por ciento. Casi la mitad exacta.",
+"imagen": "2027-01-12-largo-10-4c31",
+"clave": "Cuarenta y nueve por ciento",
+"pausa": 2
+},
+{
+"voz": "79a1808b69ca789e",
+"texto": "Es como si, después de cincuenta años de discusión, el árbitro hubiera pitado empate.",
+"imagen": "2027-01-12-largo-11-5d6c"
+},
+{
+"voz": "101a5555944cdf2d",
+"texto": "Cuidado, porque aquí se equivoca casi todo el mundo. No significa que la mitad de tu carácter venga de fábrica.",
+"imagen": "2027-01-12-largo-12-75df",
+"capitulo": "Lo que ese número no dice"
+},
+{
+"voz": "d8bc6781fad3fdca",
+"texto": "Habla de las diferencias entre las personas de un grupo. No de ti. No se puede coger a alguien y decir: este trozo es de su madre y este, de su barrio.",
+"imagen": "2027-01-12-largo-13-a953",
+"clave": "Habla de grupos, no de ti"
+},
+{
+"voz": "d503b082fdfe687b",
+"texto": "Sería como preguntar qué parte de un rectángulo es culpa del ancho y qué parte del alto. Sin los dos, no hay rectángulo.",
+"imagen": "2027-01-12-largo-14-ba8e"
+},
+{
+"voz": "2741067df63a23ab",
+"texto": "Y otra cosa. Ese número cambia según dónde lo midas. Si todas las macetas tienen la misma tierra y la misma agua, las diferencias las pondrá la semilla.",
+"imagen": "2027-01-12-largo-15-78dc"
+},
+{
+"voz": "b7567c0b759bd725",
+"texto": "Si unas están al sol y otras en un armario, manda el armario.",
+"imagen": "2027-01-12-largo-16-7176",
+"pausa": 2
+},
+{
+"voz": "cf9fb6254d603bb3",
+"texto": "Queda la otra mitad. Y ahí viene una sorpresa para cualquiera que tenga hermanos.",
+"imagen": "2027-01-12-largo-17-3560",
+"capitulo": "La misma casa, otra casa"
+},
+{
+"voz": "7acda483e38668c9",
+"texto": "Lo que comparten por vivir bajo el mismo techo, el barrio, las normas, la biblioteca del salón, pesaba de media bastante menos que los genes.",
+"imagen": "2027-01-12-largo-18-77c6"
+},
+{
+"voz": "0475b7cd0e43b2b7",
+"texto": "Buena parte de lo que nos hace distintos es lo que cada uno vive por su cuenta. Un profesor. Una amiga. Una operación a los nueve años. Un verano.",
+"imagen": "2027-01-12-largo-19-1e55",
+"clave": "Lo que vives por tu cuenta"
+},
+{
+"voz": "fd092018475bb070",
+"texto": "Además, dos hermanos nunca crecen en la misma casa. La mayor tuvo unos padres novatos y asustados. El pequeño, unos padres que ya no esterilizaban nada.",
+"imagen": "2027-01-12-largo-20-4110"
+},
+{
+"voz": "69cdb6a847a5b79a",
+"texto": "Así que, si te preguntas cómo podéis ser tan diferentes habiendo salido del mismo sitio, la respuesta es que no era el mismo sitio.",
+"imagen": "2027-01-12-largo-21-53f1"
+},
+{
+"voz": "0b98ff15d1884617",
+"texto": "Y si te preocupa haber hecho algo mal porque tus hijos no se parecen en nada, respira. Es lo más normal del mundo.",
+"imagen": "2027-01-12-largo-22-8a93"
+},
+{
+"voz": "c588e2d5e109117c",
+"texto": "Piensa en dos plantas. Un diente de león sale en una grieta de la acera y ni se queja.",
+"imagen": "2027-01-12-largo-23-9b45",
+"capitulo": "La orquídea y el diente de león"
+},
+{
+"voz": "b2874d4f39e6dba1",
+"texto": "Una orquídea, en esa misma grieta, no dura una semana. Pero dale su rincón, su luz y su humedad, y hará algo que el diente de león no puede hacer.",
+"imagen": "2027-01-12-largo-24-d31b"
+},
+{
+"voz": "83e623205003f707",
+"texto": "Con las personas se ha propuesto algo parecido: que a algunas el ambiente les afecta más, para lo malo y también para lo bueno. Es una idea con datos a favor y mucha discusión todavía.",
+"imagen": "2027-01-12-largo-25-1347"
+},
+{
+"voz": "66cc0a76c1683a21",
+"texto": "Lo que sí está claro es que los genes no trabajan solos. Y que además escogen compañía.",
+"imagen": "2027-01-12-largo-26-aa6f"
+},
+{
+"voz": "d6837edde4e20ba1",
+"texto": "Una niña a la que le gustan los cuentos pide cuentos. Le dan más cuentos. Lee mejor. Le gustan más todavía. ¿Eso es genética o ambiente? Sí.",
+"imagen": "2027-01-12-largo-27-245d",
+"clave": "Los genes buscan su ambiente"
+},
+{
+"voz": "a03e68f16854d648",
+"texto": "Y ahora, la parte que parece de novela. Países Bajos, final de la Segunda Guerra Mundial. Un bloqueo y un invierno durísimo dejaron a millones de personas casi sin comida.",
+"imagen": "2027-01-12-largo-28-bc53",
+"capitulo": "El invierno del hambre"
+},
+{
+"voz": "717e87688a8be503",
+"texto": "Entre ellas, mujeres embarazadas.",
+"imagen": "2027-01-12-largo-29-9f40",
+"pausa": 2
+},
+{
+"voz": "e05ba32352d4d539",
+"texto": "Sesenta años después, un equipo buscó a quienes estaban en aquellas barrigas y los comparó con sus propios hermanos, nacidos antes o después del hambre.",
+"imagen": "2027-01-12-largo-30-2536",
+"clave": "Heijmans, 2008"
+},
+{
+"voz": "ca77ca300d976b85",
+"texto": "Tenían los mismos padres. Pero en un gen relacionado con el crecimiento, las marcas eran un poco distintas.",
+"imagen": "2027-01-12-largo-31-c4f1"
+},
+{
+"voz": "1f74bcbf6877130b",
+"texto": "Las letras del gen eran las mismas. Lo que cambiaba eran las marcas de encima, como notas a lápiz en un libro de cocina.",
+"imagen": "2027-01-12-largo-32-a6e3"
+},
+{
+"voz": "9a8988b05a18bdb4",
+"texto": "A eso se le llama epigenética. Marcas que ayudan a decidir qué recetas se usan más y cuáles se quedan cerradas.",
+"imagen": "2027-01-12-largo-33-d846",
+"clave": "Epigenética: notas a lápiz"
+},
+{
+"voz": "1f63e9251276562a",
+"texto": "Aquí toca bajar la voz, porque con esto se vende mucho humo.",
+"imagen": "2027-01-12-largo-34-e23f",
+"capitulo": "Sin exagerar"
+},
+{
+"voz": "42664ca5fd8650f0",
+"texto": "La diferencia que encontraron era pequeña. No demuestra que aquellas marcas causaran nada concreto en su vida.",
+"imagen": "2027-01-12-largo-35-2f85"
+},
+{
+"voz": "7db8e9af5890b834",
+"texto": "Y no, nadie ha demostrado que puedas reprogramar tus genes pensando en positivo, ni que heredes la tristeza de un tatarabuelo como quien hereda un reloj.",
+"imagen": "2027-01-12-largo-36-fbe4",
+"clave": "Ni destino, ni magia"
+},
+{
+"voz": "5700f89d66cab85a",
+"texto": "Lo que sí enseña es más bonito, porque es verdad: tu cuerpo toma nota de lo que vive.",
+"imagen": "2027-01-12-largo-37-38c8"
+},
+{
+"voz": "911ff9866823909c",
+"texto": "Primero, afloja. Si algo te cuesta más que a los demás, puede que tu tierra y tu semilla sean otras. No es pereza ni es falta de carácter.",
+"imagen": "2027-01-12-largo-38-e08a",
+"capitulo": "Entonces, ¿qué hago con esto?"
+},
+{
+"voz": "31a8d7d0184bdc62",
+"texto": "Segundo, no uses la sangre de excusa. Que algo tenga peso genético no lo hace imposible de mover. La miopía viene mucho de familia, y las gafas funcionan igual de bien.",
+"imagen": "2027-01-12-largo-39-610e",
+"clave": "Heredado no es inmutable"
+},
+{
+"voz": "073b0e4f2d2d59b2",
+"texto": "Tercero, y es lo más útil: tú también eres ambiente. El de tus hijos, el de tu pareja, el de quien se sienta a tu lado en el trabajo.",
+"imagen": "2027-01-12-largo-40-7fc0",
+"clave": "Tú también eres ambiente"
+},
+{
+"voz": "1ab4b93865227e6c",
+"texto": "Tu tono de voz es el clima de alguien.",
+"imagen": "2027-01-12-largo-41-0b44",
+"pausa": 3
+},
+{
+"voz": "79db62d5b7f8f880",
+"texto": "Y también eres el tuyo. No eliges la semilla. Pero algunas veces, no siempre, puedes mover la maceta un metro hacia la ventana.",
+"imagen": "2027-01-12-largo-42-4f1d",
+"pausa": 2
+},
+{
+"voz": "39dd8bb1216a29cb",
+"texto": "Así que la próxima vez que salga el tema en la mesa, puedes decir: mitad y mitad, pero no de ti, sino de todos. Y luego pedir el postre.",
+"imagen": "2027-01-12-largo-43-5faf",
+"capitulo": "Para terminar"
+},
+{
+"voz": "da1ecb72ae3e6b15",
+"texto": "Si llevas mal algo que viene de familia y te pesa, contarlo a un profesional también es mover la maceta.",
+"imagen": "2027-01-12-largo-44-513b"
+},
+{
+"voz": "e90ba85d8076cbc8",
+"texto": "Y dime una cosa en los comentarios. ¿Qué has heredado que te guste? Que siempre preguntamos por lo otro.",
+"imagen": "2027-01-12-largo-45-a813"
+},
+{
+"voz": "a1a0477b4895fa89",
+"texto": "Hasta la próxima.",
+"imagen": "2027-01-12-largo-46-430e"
+}
+]
+},
+{
+"id": "2027-01-13-largo",
+"titulo": "Cuando estás sin batería · Meditación guiada para el cansancio",
+"miniatura": "Hoy no puedo",
+"portada": 0,
+"musica": "musica-meditacion",
+"fuente": "=Meditación original de Querencia",
+"texto": "Una meditación para los días en que no queda nada en el depósito. Se puede hacer en la cama, y también vale quedarse dormido.\n\nSi el cansancio dura semanas, consúltalo con tu médico. Este vídeo no sustituye a un profesional.\n\nAnimación y voz creadas con IA; guion revisado.",
+"etiquetas": [
+"meditacion",
+"cansancio",
+"descanso",
+"meditacionguiada",
+"bienestar"
+],
+"formato": "largo",
+"quien": "1luna",
+"escenas": [
+{
+"voz": "2976a65f24e615ea",
+"texto": "Hola. Si hoy vienes con las pilas en cero, has llegado bien. Esto no te va a pedir nada que no tengas.",
+"imagen": "2027-01-13-largo-00-90ef",
+"capitulo": "Deja la bolsa",
+"pausa": 5
+},
+{
+"voz": "984c6350e86000ce",
+"texto": "Tumbarte está permitido. Dormirte, también. Si te pierdes la mitad, no te has perdido nada.",
+"imagen": "2027-01-13-largo-01-a1d3",
+"pausa": 7
+},
+{
+"voz": "2bf30f167ac14e13",
+"texto": "Imagina que traes una bolsa. Dentro va lo de hoy: lo que hiciste, lo que no te dio tiempo, lo que alguien espera de ti.",
+"imagen": "2027-01-13-largo-02-e2c3",
+"pausa": 8
+},
+{
+"voz": "f9abe813c9cfb838",
+"texto": "No la vacíes. No la ordenes. Solo déjala en el suelo, a tu lado. Estará ahí luego.",
+"imagen": "2027-01-13-largo-03-5ec9",
+"pausa": 9
+},
+{
+"voz": "bf39b0a8a1a704e9",
+"texto": "Y ahora nota las manos, sin la bolsa.",
+"imagen": "2027-01-13-largo-04-4ade",
+"pausa": 11
+},
+{
+"voz": "c32a8b1d1452568e",
+"texto": "Hay un esfuerzo que haces sin darte cuenta: sujetarte. Vamos a devolverlo poco a poco.",
+"imagen": "2027-01-13-largo-05-6cf8",
+"capitulo": "El suelo hace su parte",
+"pausa": 7
+},
+{
+"voz": "e4909f08149cb462",
+"texto": "La cabeza pesa. Mucho, para lo que es. Deja que otra cosa la sostenga.",
+"imagen": "2027-01-13-largo-06-bae0",
+"pausa": 10
+},
+{
+"voz": "c9d7d63882982997",
+"texto": "Los hombros. Si han subido, no los regañes. Suelta el aire y mira si bajan un dedo.",
+"imagen": "2027-01-13-largo-07-6fae",
+"pausa": 11
+},
+{
+"voz": "7558ee8db7612bce",
+"texto": "La mandíbula. La lengua. El hueco entre las cejas.",
+"imagen": "2027-01-13-largo-08-17f1",
+"pausa": 12
+},
+{
+"voz": "ea77e01573bd6bfb",
+"texto": "La espalda entera, apoyada. Las piernas, como dos troncos caídos en la hierba.",
+"imagen": "2027-01-13-largo-09-54a9",
+"pausa": 12
+},
+{
+"voz": "9360a8e0ed738cd8",
+"texto": "Y los pies, que han hecho hoy todo el camino. Dales las gracias. Va en serio.",
+"imagen": "2027-01-13-largo-10-ea21",
+"pausa": 12
+},
+{
+"voz": "e4bc0bb725756a1a",
+"texto": "Aquí no hay que respirar bien. Solo respirar.",
+"imagen": "2027-01-13-largo-11-9566",
+"capitulo": "Respirar sin mérito",
+"pausa": 8
+},
+{
+"voz": "0fb1b634ba608a54",
+"texto": "Cuando entre el aire, piensa: entra. Cuando salga, piensa: sale. No hace falta más.",
+"imagen": "2027-01-13-largo-12-e5a1",
+"pausa": 16
+},
+{
+"voz": "207a47a045395d6f",
+"texto": "Si puedes, deja que el aire de salida sea un poco más largo. Como cuando dejas una silla y suspiras.",
+"imagen": "2027-01-13-largo-13-4cd7",
+"pausa": 16
+},
+{
+"voz": "b1f8c2be838b897f",
+"texto": "Y si la cabeza se va a la lista de mañana, es normal. Las cabezas cansadas hacen listas. Vuelve cuando la pilles.",
+"imagen": "2027-01-13-largo-14-2ea7",
+"pausa": 15
+},
+{
+"voz": "5a80efa7204d1704",
+"texto": "Entra. Sale.",
+"imagen": "2027-01-13-largo-15-6963",
+"pausa": 20
+},
+{
+"voz": "d8075328009102ff",
+"texto": "En este jardín hay un pozo. Lleva muchos días dando agua, y hoy el cubo ha subido casi vacío.",
+"imagen": "2027-01-13-largo-16-0d68",
+"capitulo": "El pozo",
+"pausa": 7
+},
+{
+"voz": "421fcb0af470f16f",
+"texto": "Nadie se enfada con un pozo. Nadie le dice: ayer podías. Se le pone la tapa y se le deja estar.",
+"imagen": "2027-01-13-largo-17-9bec",
+"pausa": 10
+},
+{
+"voz": "ef11b3f0104b7c36",
+"texto": "Y abajo, donde no se ve, el agua vuelve. Gota a gota, sin que nadie empuje.",
+"imagen": "2027-01-13-largo-18-04b2",
+"pausa": 14
+},
+{
+"voz": "3bbad9851c9b98a7",
+"texto": "Tú también tienes agua que vuelve sola. No ahora mismo. No de golpe. Pero vuelve mejor con la tapa puesta.",
+"imagen": "2027-01-13-largo-19-53f5",
+"pausa": 16
+},
+{
+"voz": "d89b5f32da771c70",
+"texto": "Quédate un rato así. Con la tapa puesta.",
+"imagen": "2027-01-13-largo-20-e38c",
+"pausa": 26
+},
+{
+"voz": "bd59c8e7f6d28172",
+"texto": "Ahora, si te apetece, pon una mano en el pecho o en la barriga. Donde caiga.",
+"imagen": "2027-01-13-largo-21-aea5",
+"capitulo": "Unas palabras amables",
+"pausa": 9
+},
+{
+"voz": "b31cdf28b26c6082",
+"texto": "Piensa en alguien a quien quieres, llegando a casa tan cansado como tú. ¿Qué le dirías en la puerta?",
+"imagen": "2027-01-13-largo-22-ee1f",
+"pausa": 13
+},
+{
+"voz": "30cade1d21e0f884",
+"texto": "Seguramente no le pedirías explicaciones. Le dirías: ven, siéntate. Ya está.",
+"imagen": "2027-01-13-largo-23-d0eb",
+"pausa": 11
+},
+{
+"voz": "f14610512d943af9",
+"texto": "Dítelo a ti, con la misma voz. Ven. Siéntate. Ya está.",
+"imagen": "2027-01-13-largo-24-3a4b",
+"pausa": 15
+},
+{
+"voz": "b10ea8b65bb45390",
+"texto": "Descansar no es el premio por terminarlo todo. Es lo que hace posible seguir otro día.",
+"imagen": "2027-01-13-largo-25-0c31",
+"pausa": 14
+},
+{
+"voz": "1c98566af5304dec",
+"texto": "Antes de irnos, vuelve a mirar la bolsa. Sin abrirla del todo.",
+"imagen": "2027-01-13-largo-26-d1e9",
+"capitulo": "Una sola cosa menos",
+"pausa": 7
+},
+{
+"voz": "de8aad7c115d3429",
+"texto": "Pregúntale una cosa: de todo esto, ¿qué puede esperar a mañana? O a nunca.",
+"imagen": "2027-01-13-largo-27-aaa7",
+"pausa": 14
+},
+{
+"voz": "b4f104cf1768429b",
+"texto": "Sácalo y déjalo aquí, debajo del almendro. El jardín te lo guarda.",
+"imagen": "2027-01-13-largo-28-27f5",
+"pausa": 12
+},
+{
+"voz": "f5fe0196f9e37ce6",
+"texto": "Lo que quede en la bolsa pesará un poco menos.",
+"imagen": "2027-01-13-largo-29-ae2e",
+"pausa": 10
+},
+{
+"voz": "7bf090e8378fbc41",
+"texto": "Si es de noche y puedes, quédate aquí. No hace falta que vuelvas. Deja que la música te acompañe.",
+"imagen": "2027-01-13-largo-30-2f1c",
+"capitulo": "Volver, o no",
+"pausa": 14
+},
+{
+"voz": "0e4c98fa0743f222",
+"texto": "Si tienes que seguir, mueve primero los dedos. Luego las muñecas. Estírate como un gato, sin prisa.",
+"imagen": "2027-01-13-largo-31-1d1a",
+"pausa": 13
+},
+{
+"voz": "fe4068c38c247144",
+"texto": "Abre los ojos cuando quieras. Lo siguiente que hagas, hazlo a media velocidad.",
+"imagen": "2027-01-13-largo-32-a4b1",
+"pausa": 9
+},
+{
+"voz": "defae663760ff965",
+"texto": "Y una cosa importante. Si el cansancio lleva semanas y no se va ni durmiendo, cuéntaselo a tu médico o a un profesional. No todo se arregla parando un rato.",
+"imagen": "2027-01-13-largo-33-f7bb",
+"pausa": 8
+},
+{
+"voz": "b1593d39ed91e0fc",
+"texto": "Gracias por darte este rato. Hasta pronto.",
+"imagen": "2027-01-13-largo-34-315a",
+"pausa": 14
+}
+]
 }
 ]
