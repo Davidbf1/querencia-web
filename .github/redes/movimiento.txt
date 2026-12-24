@@ -676,3 +676,123 @@ tk-lunes-5-2bdc | The tram passes slowly along the sunny street and the trees mo
 2027-01-11-largo-45-33a6 | The mist lifts slowly between the green hills while the sun rises over the wide valley.
 2027-01-11-largo-46-74da | The small warm lights twinkle softly and a little flour dust floats in the air above the counter.
 2027-01-11-largo-47-7cde | The window of the small white house glows warmly and the grass sways along the trail at dusk.
+2027-01-14-largo-00-0bdc | The red curtains of the small theatre sway very softly and the single warm light glows on the empty stage.
+2027-01-14-largo-01-6baa | Warm lamp light slides slowly inside the glass marble and its bright reflection turns on the wooden table.
+2027-01-14-largo-02-85d5 | Warm light glides slowly along the brass candle snuffer and over the dark wood.
+2027-01-14-largo-03-d899 | Golden sand runs down in a thin steady stream inside the hourglass on the dark blue velvet.
+2027-01-14-largo-04-7cc5 | The red curtains sway slowly and the warm golden light between them grows softly.
+2027-01-14-largo-05-11c7 | The two candle flames sway softly without going out and the small snail glides very slowly along the table.
+2027-01-14-largo-06-8b5a | The candle flame sways softly without going out and the small snail glides very slowly along the stone windowsill.
+2027-01-14-largo-07-3e75 | The three candle flames sway softly side by side without going out and the small snail glides very slowly on the table.
+2027-01-14-largo-08-9683 | The two candle flames sway softly without going out and the small snail glides very slowly over the blue cloth.
+2027-01-14-largo-09-a482 | The thin line of grey smoke curls slowly upwards from the black wick of the white candle.
+2027-01-14-largo-10-2699 | Warm side light moves slowly over the smooth round pebbles in the wooden bowl, one glint after another.
+2027-01-14-largo-11-43e7 | Soft light slides along the wet snail trail, which shines silver on the dark wooden table.
+2027-01-14-largo-12-7bd9 | The small snail stretches its two feelers slowly and glides forward, candle light shining on its shell.
+2027-01-14-largo-13-0933 | The proud rooster walks slowly on the green grass, moving its head, its tail feathers shining at sunrise.
+2027-01-14-largo-14-5fce | A thin line of daylight slides slowly from the door over the cream envelope on the doormat.
+2027-01-14-largo-15-25b7 | Soft light glides slowly over the ceramic snail figurine and the two plain books.
+2027-01-14-largo-16-e85a | The small garden snail stretches its feelers slowly on top of the pumpkin and the sun moves over its shell.
+2027-01-14-largo-17-35f3 | Soft window light slides slowly over the orange basketball and the polished wooden court.
+2027-01-14-largo-18-03b4 | Soft daylight moves slowly over the fur of the big gorilla plush toy, which stays seated on the bench.
+2027-01-14-largo-19-0ca2 | The light on one of the theatre seats grows and fades softly while the other stays in shadow.
+2027-01-14-largo-20-1db5 | The round spotlight glows softly on the empty stage and the small red ball trembles at its edge.
+2027-01-14-largo-21-3b67 | The lantern of the watchtower glows brighter and dimmer and the grass sways on the hill at dusk.
+2027-01-14-largo-22-a144 | The white light panel glows softly brighter and dimmer on the wall of the quiet dark office.
+2027-01-14-largo-23-dc8c | Small waves slide slowly over the tiny white pebbles around the huge round boulder.
+2027-01-14-largo-24-71fb | The small lamp glows softly and its light moves over the empty wooden desks.
+2027-01-14-largo-25-f39f | Dust floats slowly through the round white beam of the flashlight in the dark room.
+2027-01-14-largo-26-f158 | Soft daylight and leaf shadows move slowly over the faded floral wallpaper and the small chair.
+2027-01-14-largo-27-cc09 | The meadow grass and flowers sway around the tripod and a glint slides over the lens of the old camera.
+2027-01-14-largo-28-816e | Many fireflies drift slowly in the dark garden, their lights turning on and off around the cosy door.
+2027-01-14-largo-29-46f5 | Soft light slides slowly along the big old iron key on the red velvet cushion.
+2027-01-14-largo-30-5921 | The small snail glides very slowly over the stone doorstep, its feelers moving, in the soft night light.
+2027-01-14-largo-31-a020 | The strings of warm lights sway softly over the empty colourful chairs at dusk.
+2027-01-14-largo-32-4bcf | A light breeze moves the red umbrella a little on the bench and wet leaves tremble on the ground.
+2027-01-14-largo-33-c544 | The four small candles stand still on the wall while the green hills and clouds move softly behind in the daylight.
+2027-01-14-largo-34-1be8 | The leaves of the green plant sway softly and their shadow moves on the empty shelf.
+2027-01-14-largo-35-d581 | Soft light slides slowly over the white porcelain vase and the tall white candles.
+2027-01-14-largo-36-6db6 | The new tulips sway together in the breeze behind the low white fence.
+2027-01-14-largo-37-991a | Shiny drops fall from the big wet leaves and the garden plants nod softly after the rain.
+2027-01-14-largo-38-de42 | Daylight moves slowly over the green sofa and a soft reflection slides across the dark phone.
+2027-01-14-largo-39-a48a | Leaf shadows move slowly over the quiet old street and the red bicycle, its bell glinting.
+2027-01-14-largo-40-fc47 | The leaves of the tall tree sway and thin dawn mist moves slowly over the country road.
+2027-01-14-largo-41-2f72 | The evening light moves over the plates and the small plants on the windowsill sway gently.
+2027-01-14-largo-42-5620 | A thin thread of steam escapes from under the small saucer on the cup and curls in the morning light.
+2027-01-14-largo-43-ae7e | The leaves of the tall plant sway softly and sunlight moves over the three empty chairs.
+2027-01-14-largo-44-33a0 | The trees sway behind the big window and their soft shadows move along the empty meeting table.
+2027-01-14-largo-46-4957 | The soft shadows of the leaves sway slowly on the plain light wall.
+2027-01-14-largo-48-af56 | The golden dust floats and turns slowly inside the sunbeam above the wooden stool.
+2027-01-14-largo-49-880d | The tall grass sways along the sunny path and the straw hat trembles on the fence post.
+2027-01-14-largo-50-84c4 | The geraniums sway in the breeze on the old balcony and their shadows move on the wall.
+2027-01-14-largo-51-54c7 | The warm light of the bakery window glows softly over the golden bread and fine rain falls in the grey street.
+2027-01-14-largo-52-9e5d | The morning sun slides slowly over the two empty cups and the comb on the kitchen table.
+2027-01-14-largo-45-0e51 | Sunlight and leaf shadows move slowly over the three smooth stones on the wooden bench.
+2027-01-14-largo-46-d4e1 | The window light slides slowly over the single white cup and its shadow moves on the clean table.
+2027-01-14-largo-47-f03d | Sunlight turns slowly inside the blue marble and the amber marble, throwing coloured light on the table.
+2027-01-14-largo-48-5b63 | White clouds drift slowly over the green mountains behind the big window and light moves over the two armchairs.
+2027-01-14-largo-49-8bd6 | The stage curtains close slowly together and the soft purple light fades a little.
+2027-01-14-largo-50-a05a | Soft daylight slides slowly across the table, over the blue cup, the green pear and the old key.
+2027-01-14-largo-51-1b4b | Leaf shadows sway over the open blank notebook and a corner of the page lifts in the breeze.
+2027-01-14-largo-52-6b9b | The small snail glides very slowly away along the garden wall in the warm sunset light.
+2027-01-14-largo-53-9ae4 | The last warm light of the theatre glows softly dimmer over the rows of red seats.
+2027-01-16-largo-00-4dd8 | The soft stage light moves slowly over the black top hat and the blue velvet cloth.
+2027-01-16-largo-01-676d | The morning light slides slowly through the woven basket and its lace of shadows moves on the table.
+2027-01-16-largo-02-dd96 | A warm glint slides slowly around the small brass bell on the wooden counter.
+2027-01-16-largo-03-5345 | The thin curtain breathes in the breeze and its light moves over the white linen of the bed.
+2027-01-16-largo-04-98f1 | The empty hammock sways slowly between the two trees and spots of sun dance on the grass.
+2027-01-16-largo-05-2616 | Leaf shadows move slowly over the folded thick wool blanket on the bench.
+2027-01-16-largo-06-25f5 | The window light moves slowly over the big soft white pillow and the curtain sways.
+2027-01-16-largo-07-26ab | Thin clouds pass slowly in front of the full moon and the lights of the calm village twinkle.
+2027-01-16-largo-08-8c33 | The kitchen door swings very slowly a little more open and the warm light grows on the floor.
+2027-01-16-largo-09-f970 | The sunlight moves slowly over the yellow tiles and the bowl of lemons, dust floating in the air.
+2027-01-16-largo-10-8b64 | Soft light moves slowly over the green landscape on the easel and the brushes in the jar.
+2027-01-16-largo-11-b6ce | Steam rises slowly from the clay pot and its lid trembles a little on the old stove.
+2027-01-16-largo-12-15a0 | Warm light slides slowly over the potato, the bay leaves and the clove of garlic.
+2027-01-16-largo-13-93ab | Thin steam curls up from the golden soup and tiny glints move on its surface.
+2027-01-16-largo-14-4dac | Sunlight moves slowly over the blue chair and the yellow chair at the small table.
+2027-01-16-largo-15-2dbd | A soft light passes slowly over the red box, the white box and the blue box on the dark table.
+2027-01-16-largo-16-0cef | The white feather trembles and turns a little on the dark blue cloth.
+2027-01-16-largo-17-3282 | Sunlight moves over the small toy boat and the curtain beside it sways like a sail.
+2027-01-16-largo-18-d0b6 | The moon reflection shimmers slowly on the calm dark lake.
+2027-01-16-largo-19-6299 | The warm light inside the empty drawer glows softly brighter and dimmer.
+2027-01-16-largo-20-698b | The tall sunflowers sway together in the breeze while the sun rises slowly.
+2027-01-16-largo-21-bb61 | Steam rises from the two cups of tea and the garden leaves sway around the empty chairs.
+2027-01-16-largo-22-1ffa | The green lamp glows softly and its light moves over the pile of plain notebooks.
+2027-01-16-largo-23-47bf | A light breeze moves a little fine sand inside the ring of smooth white stones.
+2027-01-16-largo-24-783f | The blank paper cards tremble lightly in the draught along the wooden table.
+2027-01-16-largo-25-1220 | The old brass key turns very slowly in the keyhole and a glint slides along it.
+2027-01-16-largo-26-27a9 | Bright glints travel slowly along the points of the small golden crown.
+2027-01-16-largo-27-3b9e | The spider web sways gently and its dew drops sparkle one after another at dawn.
+2027-01-16-largo-28-4a35 | The morning light moves slowly over the open suitcase and the folded clothes.
+2027-01-16-largo-29-9fe6 | Warm light slides slowly over the metal film reel and the bowl of popcorn.
+2027-01-16-largo-30-5e9c | Drops of water slide slowly down the shiny yellow rain boots by the cabin door.
+2027-01-16-largo-31-87cf | Leaf shadows move slowly over the stone wall and the one warm coloured stone.
+2027-01-16-largo-32-409b | The small wooden rocking horse rocks very slowly back and forth in the attic light.
+2027-01-16-largo-33-fcc8 | The warm lamp glows softly behind the window and the garden leaves sway in front of it at dusk.
+2027-01-16-largo-34-2b39 | The old weather vane turns slowly in the wind and clouds drift behind it at sunset.
+2027-01-16-largo-35-c34b | The blue fabric and the orange fabric of the deck chairs flutter softly and the sea shimmers in front.
+2027-01-16-largo-36-0428 | Leaf shadows and morning light move slowly over the green front door and its brass lock.
+2027-01-16-largo-37-0e5b | Daylight moves slowly along the white wall and the shadow of the empty brass hook grows longer.
+2027-01-16-largo-38-0eeb | Drops of water slide down the wet umbrella and fall slowly onto the floor by the door.
+2027-01-16-largo-39-9a7a | Blue light ripples slowly behind the large seashell like moving water.
+2027-01-16-largo-40-49c4 | The striped beach umbrella flutters softly in the breeze and small waves slide over the sand.
+2027-01-16-largo-41-9fc1 | A few grains of yellow sand slide slowly down the pile around the red stapler.
+2027-01-16-largo-42-f0cb | Sunlight and leaf shadows move slowly over the tomato sandwich on the balcony table.
+2027-01-16-largo-43-06d5 | A soft light passes slowly over the red cup, the white cup and the blue cup, which stay still.
+2027-01-16-largo-44-b14a | The golden cylinder of the music box turns slowly and its little metal teeth tremble.
+2027-01-16-largo-45-1654 | The wheat field sways in long golden waves beside the small old car at sunset.
+2027-01-16-largo-46-0ca5 | The soft beam of the old projector flickers and dust floats slowly through it.
+2027-01-16-largo-47-f683 | The feather shaped cloud floats very slowly over the sunny countryside.
+2027-01-16-largo-48-e34a | The evening light moves slowly over the old guitar and the leaves sway beside the porch.
+2027-01-16-largo-49-5dbe | The mint leaves tremble in the breeze and the cut orange shines in the moving sunlight.
+2027-01-16-largo-50-3a6c | A thin wave slides over the wet sand around the two sea shells and draws back slowly.
+2027-01-16-largo-51-c2c4 | Soft daylight slides slowly over the green toy car and the yellow toy car.
+2027-01-16-largo-45-91bf | The bedside light glows softly over the open blank diary and the fountain pen.
+2027-01-16-largo-46-d0b8 | The street lamp glows softly and a page of the notebook lifts a little in the night breeze.
+2027-01-16-largo-47-a4fd | Daylight moves slowly over the big round table and the mismatched chairs around it.
+2027-01-16-largo-48-c4d7 | The grass sways around the picnic blanket and leaf shadows move over the old camera and the cake.
+2027-01-16-largo-49-f12c | The sunlight from the three windows moves slowly along the floor of the empty corridor.
+2027-01-16-largo-50-be45 | The candle flames sway softly along the set dinner table and the empty chair.
+2027-01-16-largo-51-ec07 | The small paper boat floats and turns slowly on the calm pond, small ripples around it.
+2027-01-16-largo-52-42a8 | The stars twinkle, the grass sways softly and the one warm window glows in the quiet night.
