@@ -1675,8 +1675,8 @@
 "miniatura": "Cambia la canción",
 "portada": 0,
 "musica": "musica-calma",
-"fuente": "Killingsworth y Gilbert, 2010 · Bratman y colaboradores, 2015 · Spinhoven y colaboradores, 2018",
-"texto": "Esa conversación que repites, ese error que no se va. En este vídeo vemos en qué se diferencia resolver de rumiar, por qué de noche todo parece peor y un ejercicio (un poco ridículo) para cambiar de canción.\n\nEstudios:\n· Killingsworth y Gilbert (2010), Science: https://doi.org/10.1126/science.1192439\n· Bratman y col. (2015), PNAS: https://doi.org/10.1073/pnas.1510459112\n· Spinhoven y col. (2018), Behaviour Research and Therapy: https://doi.org/10.1016/j.brat.2018.04.002\n\nSi lo estás pasando mal, no te quedes a solas con ello: en España, el 024 atiende gratis a cualquier hora, y el 112 en una emergencia. En otros países, busca la línea de ayuda del tuyo.\n\nEste vídeo es divulgación y no sustituye a un profesional. Animación y voz creadas con IA; guion y fuentes revisados.",
+"fuente": "Killingsworth y Gilbert, 2010 · Wegner y colaboradores, 1987 · Bratman y colaboradores, 2015 · Spinhoven y colaboradores, 2018",
+"texto": "Esa conversación que repites, ese error que no se va. En este vídeo vemos en qué se diferencia resolver de rumiar, por qué de noche todo parece peor y un ejercicio (un poco ridículo) para cambiar de canción.\n\nEstudios:\n· Killingsworth y Gilbert (2010), Science: https://doi.org/10.1126/science.1192439\n· Wegner y col. (1987), Journal of Personality and Social Psychology: https://doi.org/10.1037/0022-3514.53.1.5\n· Bratman y col. (2015), PNAS: https://doi.org/10.1073/pnas.1510459112\n· Spinhoven y col. (2018), Behaviour Research and Therapy: https://doi.org/10.1016/j.brat.2018.04.002\n\nSi lo estás pasando mal, no te quedes a solas con ello: en España, el 024 atiende gratis a cualquier hora, y el 112 en una emergencia. En otros países, busca la línea de ayuda del tuyo.\n\nEste vídeo es divulgación y no sustituye a un profesional. Animación y voz creadas con IA; guion y fuentes revisados.",
 "etiquetas": [
 "rumiar",
 "ansiedad",
@@ -1755,123 +1755,151 @@
 "imagen": "2027-01-09-largo-11-c6ec"
 },
 {
+"voz": "bf9d868b56fddd89",
+"texto": "¿Y si te ordenas no pensarlo? Haz la prueba. Durante los próximos segundos, piensa en lo que quieras, menos en un oso blanco.",
+"imagen": "2027-01-09-largo-12-6b03",
+"capitulo": "El oso blanco",
+"pausa": 3
+},
+{
+"voz": "1caee984235aafbc",
+"texto": "Ahí está, ¿verdad? En mil novecientos ochenta y siete lo probaron en un laboratorio. La gente tenía que decir en voz alta todo lo que le pasaba por la cabeza y tocar una campanilla cada vez que apareciera el oso.",
+"imagen": "2027-01-09-largo-13-87f1"
+},
+{
+"voz": "35a88eed70dcc5c8",
+"texto": "Sonó muchas veces. Y cuando después les dejaron pensar en él, el oso salió más que en quienes habían podido hacerlo desde el principio. Empujar un pensamiento le da cuerda.",
+"imagen": "2027-01-09-largo-14-2481",
+"clave": "Empujarlo le da cuerda"
+},
+{
+"voz": "f18e9549f3f55725",
+"texto": "Una segunda prueba encontró un truco. A algunas personas les dieron otra cosa concreta en la que pensar, y a esas el oso les volvió bastante menos.",
+"imagen": "2027-01-09-largo-15-8f21"
+},
+{
+"voz": "d10ab550ae3b0ea8",
+"texto": "Así que no se trata de echar al oso. Se trata de tener a mano algo más interesante que mirar.",
+"imagen": "2027-01-09-largo-16-4c29"
+},
+{
 "voz": "2e89873f8cead606",
 "texto": "En Estados Unidos hicieron una prueba con personas sanas. Unas pasearon noventa minutos por una zona verde. Otras, el mismo tiempo, por la ciudad. Antes y después les preguntaron cuánto le daban vueltas a sus cosas.",
-"imagen": "2027-01-09-largo-12-ab17",
+"imagen": "2027-01-09-largo-17-ab17",
 "capitulo": "Hora y media entre árboles"
 },
 {
 "voz": "3bcdea2fcca3b311",
 "texto": "Quienes fueron entre árboles rumiaban algo menos al volver. Además, estaba menos activa una zona del cerebro relacionada con esa forma de pensar en uno mismo. A quienes pasearon por la ciudad no les pasó.",
-"imagen": "2027-01-09-largo-13-e7fe"
+"imagen": "2027-01-09-largo-18-e7fe"
 },
 {
 "voz": "0eb156117aab09fd",
 "texto": "Es un solo estudio, y con gente que se encontraba bien, así que no es ninguna receta. Pero mirar árboles tiene pocos efectos secundarios. Barro, como mucho.",
-"imagen": "2027-01-09-largo-14-26c5"
+"imagen": "2027-01-09-largo-19-26c5"
 },
 {
 "voz": "ff03488f7ba3c731",
 "texto": "Te presento a Nuria, que me acabo de inventar. En una reunión se quedó en blanco. Fueron unos seis segundos. Lleva cuatro días escuchándolos, y en su cabeza ya duran un minuto entero.",
-"imagen": "2027-01-09-largo-15-6de1",
+"imagen": "2027-01-09-largo-20-6de1",
 "capitulo": "Nuria y la reunión"
 },
 {
 "voz": "e8a061d03b92e7ed",
 "texto": "Primero intentó no pensarlo. Mala idea: cuanto más empujaba, más alto sonaba. Luego intentó entenderlo del todo. ¿Por qué me quedé en blanco? ¿Por qué siempre yo? Salió con quince teorías y dolor de cabeza.",
-"imagen": "2027-01-09-largo-16-aa76"
+"imagen": "2027-01-09-largo-21-aa76"
 },
 {
 "voz": "492d164d1efcbd98",
 "texto": "Al final se hizo otra pregunta, más humilde: ¿qué haría falta para cerrar esto? Y apareció algo pequeño. Escribir a su jefa los dos datos que no le salieron. Tardó cuatro minutos.",
-"imagen": "2027-01-09-largo-17-b170",
+"imagen": "2027-01-09-largo-22-b170",
 "clave": "¿Qué haría falta para cerrar esto?"
 },
 {
 "voz": "30b303908db697b2",
 "texto": "¿Volvió la canción? Claro, el jueves, en el autobús. Pero ya tenía respuesta: esto está mandado. Y miró por la ventana.",
-"imagen": "2027-01-09-largo-18-f297"
+"imagen": "2027-01-09-largo-23-f297"
 },
 {
 "voz": "071147940e02aa1c",
 "texto": "Quizá no eres tú, sino alguien a quien quieres, y te lo cuenta por décima vez. Lo primero que sale es decir: no le des más vueltas. Si eso funcionara, ya habría parado solo.",
-"imagen": "2027-01-09-largo-19-1082",
+"imagen": "2027-01-09-largo-24-1082",
 "capitulo": "Si la canción es de otra persona"
 },
 {
 "voz": "a960029a615d66e5",
 "texto": "Tampoco ayuda subirse al carro y añadir motivos, porque entonces la canción suena a dúo. Prueba con dos frases. La primera: entiendo que te duela. La segunda: ¿qué necesitas ahora, que lo pensemos o que lo dejemos descansar?",
-"imagen": "2027-01-09-largo-20-67cc",
+"imagen": "2027-01-09-largo-25-67cc",
 "clave": "¿Lo pensamos o lo dejamos descansar?"
 },
 {
 "voz": "68095b22427c9752",
 "texto": "La respuesta te dirá qué toca. A veces, papel y lápiz. A veces, una película mala y palomitas.",
-"imagen": "2027-01-09-largo-21-8abd"
+"imagen": "2027-01-09-largo-26-8abd"
 },
 {
 "voz": "142bba8787d15a9d",
 "texto": "A veces haces esa pregunta y no sale nada. Porque ya no depende de ti, porque esa persona no está, porque lo que pasó, pasó. Ahí no hay nada que resolver.",
-"imagen": "2027-01-09-largo-22-bcf4",
+"imagen": "2027-01-09-largo-27-bcf4",
 "capitulo": "Lo que no se puede cerrar"
 },
 {
 "voz": "4c9e6b599ccc761c",
 "texto": "Entonces el trabajo es otro. No es cerrarlo, es llevarlo. Hay cosas que se llevan como una piedra en el bolsillo: al principio solo notas la piedra. Con el tiempo, vuelves a notar el camino.",
-"imagen": "2027-01-09-largo-23-1105",
+"imagen": "2027-01-09-largo-28-1105",
 "clave": "Algunas cosas no se cierran: se llevan"
 },
 {
 "voz": "2d5fd94176058aa3",
 "texto": "Probamos. Elige una frase de las que se te repiten. Una mediana, no la que más duele. ¿La tienes? Dila por dentro, tal cual suena siempre.",
-"imagen": "2027-01-09-largo-24-0aa2",
+"imagen": "2027-01-09-largo-29-0aa2",
 "capitulo": "Vamos a cambiar de canción",
 "pausa": 5
 },
 {
 "voz": "281fb1873e23b087",
 "texto": "Ahora dila mucho más despacio. Como si la leyera un locutor de radio con muchísimo sueño.",
-"imagen": "2027-01-09-largo-25-d22d",
+"imagen": "2027-01-09-largo-30-d22d",
 "pausa": 8
 },
 {
 "voz": "a88a94a549737915",
 "texto": "Y ahora, cántala. Por dentro, con la música de cumpleaños feliz. Sí, lo sé. Hazlo igual.",
-"imagen": "2027-01-09-largo-26-ba3e",
+"imagen": "2027-01-09-largo-31-ba3e",
 "pausa": 9
 },
 {
 "voz": "2b25b096e3f1f84c",
 "texto": "La frase es la misma, y no me estoy riendo de lo que te pasa. Lo que cambia es la distancia: hace un minuto vivías dentro de ella, y ahora la estás oyendo.",
-"imagen": "2027-01-09-largo-27-516c",
+"imagen": "2027-01-09-largo-32-516c",
 "clave": "Oírla, no vivir dentro"
 },
 {
 "voz": "d248ebdc4c210c65",
 "texto": "Para terminar, dale trabajo a las manos. Algo que ocupe lo justo: pelar una mandarina, doblar calcetines, regar. Y pon toda la atención en cómo huele, en cómo pesa. Cuando la canción vuelva, vuelve tú a las manos.",
-"imagen": "2027-01-09-largo-28-a275",
+"imagen": "2027-01-09-largo-33-a275",
 "pausa": 4
 },
 {
 "voz": "ebcc71ecd19ac12c",
 "texto": "Si la canción suena casi todo el día, si te quita el sueño semana tras semana o si lo que dice se vuelve muy oscuro, no esperes a que se gaste. Hablar con un profesional ayuda, y no hace falta tocar fondo para pedirlo.",
-"imagen": "2027-01-09-largo-29-025b",
+"imagen": "2027-01-09-largo-34-025b",
 "capitulo": "Si no deja de sonar"
 },
 {
 "voz": "c13c2b91f5d8b947",
 "texto": "Hay tratamientos que trabajan justo esto. Un análisis reunió treinta y seis ensayos con personas con depresión, o que la habían tenido. Los que iban directos a ese darle vueltas consiguieron los mejores resultados.",
-"imagen": "2027-01-09-largo-30-87e6"
+"imagen": "2027-01-09-largo-35-87e6"
 },
 {
 "voz": "674ddb50b7cb5815",
 "texto": "Recuerda la tienda cerrada, la pregunta de Nuria y la canción de cumpleaños. No vas a dejar la mente en silencio, ni falta que hace. Solo vas a elegir disco un poco más a menudo.",
-"imagen": "2027-01-09-largo-31-028e"
+"imagen": "2027-01-09-largo-36-028e"
 },
 {
 "voz": "16dcb00e2c4b1444",
 "texto": "Cuéntame en los comentarios a qué hora suena la tuya. Vas a ver que no eres la única persona despierta.",
-"imagen": "2027-01-09-largo-32-5d93"
+"imagen": "2027-01-09-largo-37-5d93"
 }
 ]
 },

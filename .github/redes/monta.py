@@ -5,13 +5,14 @@ Sale <id>.mp4, <id>.jpg (portada) y <id>.json (texto, etiquetas y fuente para pu
 import json, os, re, subprocess, sys, cv2, numpy as np, onnxruntime as ort
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 AQUI = os.path.dirname(os.path.abspath(__file__)); SR = 48000
+MINIMO = 496   # segundos de un vídeo largo
 def lienzo(largo):
     """Tamaño, ritmo y rejilla de cada formato. INI, PAUSA, CAP y FIN: segundos antes de la voz, entre páginas, de más entre capítulos y de despedida."""
     global W, H, FPS, INI, PAUSA, CAP, FIN, YY, XX, CX, CY
     W, H, FPS, INI, PAUSA, CAP, FIN = (1920, 1080, 24, .5, .5, .9, 14) if largo else (1080, 1920, 30, .15, .42, 0, 2.6)
     YY, XX = np.mgrid[0:H, 0:W].astype(np.float32); CX, CY = W / 2, H / 2
 fu = lambda n, t: ImageFont.truetype(f'{AQUI}/fuentes/{n}.ttf', t)
-def audio(f, sr=SR): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'], capture_output=True, check=True).stdout, np.float32)
+def audio(f, sr=SR, ritmo=1.): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, *(['-af', f'atempo={ritmo:.3f}'] if ritmo != 1 else []), '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'], capture_output=True, check=True).stdout, np.float32)
 RED = ort.InferenceSession(os.environ.get('PROF', f'{AQUI}/prof.onnx'))
 def fondo(im):
     """Profundidad de 0 (lejos) a 1 (cerca), con los bordes de lo cercano un poco ensanchados para que la cámara no los rompa."""
@@ -88,11 +89,16 @@ class Lluvia:
         return np.clip(o, 0, 255).astype(np.uint8)
 def hace(g, IM, VO, MU, SAL):
     LG = g.get('formato') == 'largo'; lienzo(LG); voz, t0, esc = [np.zeros(int(INI * SR), np.float32)], INI, []
+    global PAUSA; ritmo = 1.
+    if LG:                                                                                          # en YouTube, nunca menos de 8 minutos: primero la voz va un poco más serena (hasta un 6 %) y lo que falte se reparte en silencios entre páginas
+        n = len(g['escenas']); habla = sum(len(audio(f"{VO}/{g['quien']}/{e['voz']}.ogg")) for e in g['escenas']) / SR; fijo = INI + FIN + n * PAUSA + CAP * sum('capitulo' in e for e in g['escenas'][1:]) + sum(e.get('pausa', 0) for e in g['escenas'])
+        if habla + fijo < MINIMO: ritmo = max(.94, habla / (MINIMO - fijo)); PAUSA += max(0, MINIMO - fijo - habla / ritmo) / n; assert PAUSA < 1.7, ('guion corto', g['id'], habla + fijo)
     for e in g['escenas']:
         if e.get('capitulo') and esc: voz.append(np.zeros(int(CAP * SR), np.float32)); t0 += CAP
-        w = audio(f"{VO}/{g['quien']}/{e['voz']}.ogg"); T = trozos(e['texto']); q = tiempos(w, T); esc.append(dict(a=t0 if esc else 0., subs=[(t0 + x, t0 + y, s) for x, y, s in zip(q, q[1:], T)], im=e['imagen'], cap=e.get('capitulo'), clave=e.get('clave'), efecto=e.get('efecto'), voz=t0)); calla = PAUSA + e.get('pausa', 0); voz += [w, np.zeros(int(calla * SR), np.float32)]; t0 += len(w) / SR + calla
+        w = audio(f"{VO}/{g['quien']}/{e['voz']}.ogg", ritmo=ritmo); T = trozos(e['texto']); q = tiempos(w, T); esc.append(dict(a=t0 if esc else 0., subs=[(t0 + x, t0 + y, s) for x, y, s in zip(q, q[1:], T)], im=e['imagen'], cap=e.get('capitulo'), clave=e.get('clave'), efecto=e.get('efecto'), voz=t0)); calla = PAUSA + e.get('pausa', 0); voz += [w, np.zeros(int(calla * SR), np.float32)]; t0 += len(w) / SR + calla
     fin = t0 - PAUSA + .35; dur = fin + FIN; voz.append(np.zeros(int((dur - t0 + .2) * SR), np.float32)); voz = np.concatenate(voz)[:int(dur * SR)]
     for a, b in zip(esc, esc[1:]): a['b'] = b['a'] = b['a'] - PAUSA * .5 - (CAP * .6 if b['cap'] else 0)                                          # el corte, en medio del silencio
+    assert not LG or 480 < dur < 1800, (g['id'], dur)
     esc[-1]['b'] = dur; N = round(dur * FPS); d = f"{SAL}/{g['id']}"
     sub, gan, mar, pie = fu('inter', 62), fu('fraunces', 104), fu('fraunces', 132), fu('inter', 40); fue = g['fuente'][1:] if g['fuente'][0] == '=' else 'Fuente: ' + re.sub(r' · doi\S+', '', g['fuente']).replace(' · ', '; ')
     if LG:                                                                                          # abajo a la izquierda: el título al empezar, el de cada capítulo y las frases clave
