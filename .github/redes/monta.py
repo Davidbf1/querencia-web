@@ -214,7 +214,7 @@ if __name__ == '__main__':
     for g in json.load(open(G)):
         fijas = [not os.path.exists(f"{IM}/{e['imagen']}.mp4") for e in g['escenas']]                    # casi todo es vídeo: como mucho una lámina fija de cada cuatro planos, nunca dos seguidas ni la primera
         if cual in ('todos', g['id']) and not os.environ.get('FIJAS') and (sum(fijas) > len(fijas) / 4 or fijas[0] or any(a and b for a, b in zip(fijas, fijas[1:]))): print(g['id'], 'faltan planos animados:', sum(fijas), 'de', len(fijas)); pide = pide or cual == g['id']; continue
-        f = [f"{IM}/{e['imagen']}.webp" for e in g['escenas']] + [f"{VO}/{g['quien']}/{e['voz']}.ogg" for e in g['escenas'] + [g['marca']] * ('marca' in g)]; no = [x for x in f if not os.path.exists(x)]
+        f = [f"{IM}/{e['imagen']}.webp" for e in g['escenas']] + [f"{VO}/{g['quien']}/{e['voz']}.ogg" for e in g['escenas'] + [y for y in [g.get('marca')] if y]]; no = [x for x in f if not os.path.exists(x)]
         if cual not in ('todos', g['id']) or os.path.exists(f"{SAL}/{g['id']}.mp4"): continue
         if no: print(g['id'], 'faltan', len(no), no[:2]); pide = pide or cual == g['id']; continue
         hace(g, IM, VO, MU, SAL)

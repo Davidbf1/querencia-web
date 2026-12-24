@@ -1,123 +1,251 @@
 [
 {
-"voz": "2misterio",
-"texto": "Para un segundo. ¿Qué nota te ha puesto hoy el reloj por dormir?"
+"voz": "psico-m",
+"texto": "En Querencia tienes un diario para todo lo que no dijiste en la cena."
 },
 {
-"voz": "2misterio",
-"texto": "Hay gente que persigue tanto el sueño perfecto que lo pierde."
+"voz": "4cuento",
+"texto": "El diario de Querencia también guarda los borradores que aún no te atreves a mandar."
 },
 {
-"voz": "2misterio",
-"texto": "Tiene nombre: ortosomnia."
-},
-{
-"voz": "2misterio",
-"texto": "En una encuesta, medirlo iba con más ansiedad solo en gente muy perfeccionista."
-},
-{
-"voz": "2misterio",
-"texto": "Prueba esto: una semana sin mirar la nota."
-},
-{
-"voz": "2misterio",
-"texto": "¿Te atreves? Te leo en comentarios. Y sígueme, que hay más."
-},
-{
-"voz": "gimnasio-h",
-"texto": "Ojo con esto. Cinco señales de que tienes déficit de atención. ¿Las cumples todas?"
-},
-{
-"voz": "gimnasio-h",
-"texto": "Normal. Perder las llaves le pasa a todo el mundo."
-},
-{
-"voz": "gimnasio-h",
-"texto": "Un equipo de psiquiatras miró los cien vídeos más vistos sobre esto."
-},
-{
-"voz": "gimnasio-h",
-"texto": "Cincuenta y dos eran engañosos."
-},
-{
-"voz": "gimnasio-h",
-"texto": "¿Te reconoces? Entonces no te quedes en el vídeo. Llévalo a una consulta."
-},
-{
-"voz": "gimnasio-h",
-"texto": "Mándaselo a quien le venga bien oírlo. Nos vemos en el próximo."
-},
-{
-"voz": "gimnasio-m",
-"texto": "A ver si te suena: examen mañana y tú, despierto a las tres."
-},
-{
-"voz": "gimnasio-m",
-"texto": "Mal negocio. Sin dormir, lo nuevo entra peor."
-},
-{
-"voz": "gimnasio-m",
-"texto": "Y lo que ya habías estudiado también se escapa un poco."
-},
-{
-"voz": "gimnasio-m",
-"texto": "Lo dicen cincuenta años de estudios."
-},
-{
-"voz": "gimnasio-m",
-"texto": "Mientras duermes, el cerebro repasa por ti."
-},
-{
-"voz": "gimnasio-m",
-"texto": "Repaso corto y a la cama. Guárdalo para tu próximo examen. Y sígueme, que hay más."
+"voz": "0noche",
+"texto": "En Querencia están los teléfonos de ayuda de tu país, siempre a la vista."
 },
 {
 "voz": "cerebro-h",
-"texto": "Te hago una pregunta: ¿eres evitativo o ansioso? Trampa."
+"texto": "Y cuando vuelvas al móvil, que sea para algo que te siente bien. Por eso existe Querencia."
+},
+{
+"voz": "2misterio",
+"texto": "Querencia acompaña un rato. Las personas, mucho más."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Y escríbelo en Querencia, para volver a leerlo el día que se tuerza."
+},
+{
+"voz": "2misterio",
+"texto": "En Querencia puedes dejarlas escritas y cerrar la tienda."
+},
+{
+"voz": "cerebro-m2",
+"texto": "En Querencia hay lecciones de psicología para entender, no para etiquetarte."
+},
+{
+"voz": "psico-m",
+"texto": "En Querencia puedes conocerte mejor, sin ponerle nota a nadie."
+},
+{
+"voz": "cerebro-m",
+"texto": "Y si quieres compañía para dormir, Querencia tiene sonidos. Ninguno te puntúa."
+},
+{
+"voz": "cerebro-m2",
+"texto": "En Querencia escribes sin público."
+},
+{
+"voz": "2misterio",
+"texto": "En Querencia hay un asistente para desahogarte, y un botón de ayuda que lleva a personas."
+},
+{
+"voz": "2misterio",
+"texto": "En Querencia apuntas tu ánimo cada día. Ninguno viene triste de fábrica."
+},
+{
+"voz": "1luna",
+"texto": "Si prefieres hacerlo en compañía, en Querencia respiras con una guía, a tu ritmo."
+},
+{
+"voz": "1luna",
+"texto": "En Querencia puedes seguir respirando con nosotros. Hay sitio."
+},
+{
+"voz": "cerebro-m",
+"texto": "Y si te cuesta dormirte, en Querencia está lloviendo."
+},
+{
+"voz": "gimnasio-h",
+"texto": "En Querencia hay yoga y ejercicio suave. El primer paso también cuenta."
+},
+{
+"voz": "1luna",
+"texto": "En Querencia hay clases cortas, para los días que no dan para más."
+},
+{
+"voz": "1luna",
+"texto": "En Querencia hay meditaciones para practicar esa voz amable."
 },
 {
 "voz": "cerebro-h",
-"texto": "Los datos no encuentran cajas. Encuentran una escala."
+"texto": "Para esos diez minutos, en Querencia puedes poner el sonido del mar."
+},
+{
+"voz": "psico-m",
+"texto": "Querencia puede ser un primer paso. El siguiente, con un profesional."
+},
+{
+"voz": "yoga-h",
+"texto": "Si quieres practicar la vuelta, en Querencia te acompañamos."
+},
+{
+"voz": "psico-m",
+"texto": "En Querencia anotas cada día cómo estás. La palabra la eliges tú."
+},
+{
+"voz": "cerebro-m2",
+"texto": "Querencia puede esperar en la otra habitación. De verdad."
+},
+{
+"voz": "1luna",
+"texto": "Quédate medio minuto. Solo mira esta llama."
+},
+{
+"voz": "1luna",
+"texto": "Cuando quieras otro medio minuto, Querencia lo tiene."
+},
+{
+"voz": "cuento-h",
+"texto": "Querencia es un sitio tranquilo. Pero hoy, primero, llama."
+},
+{
+"voz": "cerebro-m2",
+"texto": "¿Tú explotas o te lo callas? Cuéntamelo abajo."
+},
+{
+"voz": "cerebro-m2",
+"texto": "Y para soltar el aire con alguien, Querencia: respira contigo y no te riñe."
+},
+{
+"voz": "yoga-h",
+"texto": "Si te mareas, respira normal. Si no, otra vez. Y guárdatelo."
+},
+{
+"voz": "yoga-h",
+"texto": "En Querencia te esperan más respiraciones. Tú pones los pulmones."
+},
+{
+"voz": "gimnasio-m",
+"texto": "¿Vuelves con ganas de desahogarte? El diario de Querencia no pregunta para cuándo."
+},
+{
+"voz": "cerebro-m",
+"texto": "¿No sabes qué poner? Escríbelo primero en Querencia, que ahí solo lo lees tú."
+},
+{
+"voz": "cuento-h",
+"texto": "Y si no puedes con ello, pide ayuda. Te mando un abrazo."
+},
+{
+"voz": "cuento-h",
+"texto": "Querencia te acompaña un rato, si hoy pesa. Y te dice a quién llamar."
+},
+{
+"voz": "2misterio",
+"texto": "¿Qué frase te repites tú? Déjala aquí y vete sin ella."
+},
+{
+"voz": "2misterio",
+"texto": "En Querencia hay meditaciones para tratarte mejor. Sin jefes."
+},
+{
+"voz": "psico-m",
+"texto": "Y si necesitas ordenar lo que sientes, Querencia te hace hueco."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Escribe aquí el tuyo, y le damos la vuelta."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Apúntalo en Querencia y hazlo crecer paso a paso."
+},
+{
+"voz": "cerebro-m",
+"texto": "Sí, te lo digo desde un móvil. Por eso Querencia no tiene anuncios que te enganchen."
+},
+{
+"voz": "cerebro-m2",
+"texto": "En Querencia hay clases de cinco minutos. Se te acaban las excusas."
+},
+{
+"voz": "psico-m",
+"texto": "¿Y tú, qué hora le pones?"
+},
+{
+"voz": "psico-m",
+"texto": "Y para las tres de la mañana, Querencia tiene lluvia y mar."
+},
+{
+"voz": "gimnasio-h",
+"texto": "¿Qué harías si nadie mirara? Pues eso."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Lo que escribes en Querencia tampoco lo mira nadie. Se queda en tu móvil."
+},
+{
+"voz": "cerebro-m",
+"texto": "En Querencia hay ejercicio para hacer en casa. Y ahí nadie te cuenta los pasos."
+},
+{
+"voz": "2misterio",
+"texto": "Dime la verdad: ¿qué nota te ha puesto hoy el reloj por dormir?"
+},
+{
+"voz": "2misterio",
+"texto": "¿Te atreves? Vuelve y me lo cuentas."
+},
+{
+"voz": "2misterio",
+"texto": "En Querencia, dormir no se examina. Se escucha llover."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Cinco señales de que tienes déficit de atención. ¿Las cumples todas? Cuidado."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Mándaselo a quien le venga bien oírlo."
+},
+{
+"voz": "gimnasio-h",
+"texto": "En Querencia hay cuestionarios que orientan. El diagnóstico lo pone un profesional."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Examen mañana. Son las tres de la madrugada. Y ahí sigues."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Repaso corto y a la cama. Guárdalo para tu próximo examen."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Y si el sueño no llega, Querencia te pone el mar de fondo."
 },
 {
 "voz": "cerebro-h",
-"texto": "Un poco más de miedo a perder a alguien. Un poco más de ganas de salir corriendo."
+"texto": "¿Eres evitativo o ansioso? Era una trampa."
 },
 {
 "voz": "cerebro-h",
-"texto": "Y cambia según con quién estés."
+"texto": "Empiezo yo: necesito que contestes. ¿Y tú?"
 },
 {
 "voz": "cerebro-h",
-"texto": "Así que menos «qué eres» y más «qué necesitas»."
-},
-{
-"voz": "cerebro-h",
-"texto": "¿Tú qué necesitas? Te leo en comentarios. Nos vemos en el próximo."
+"texto": "En Querencia escribes sin etiquetas. Es tu diario, no tu expediente."
 },
 {
 "voz": "gimnasio-m",
-"texto": "Quédate hasta el final, si puedes. ¿Qué más estás haciendo ahora mismo?"
+"texto": "Te pillé. ¿Qué más estás haciendo ahora mismo?"
 },
 {
 "voz": "gimnasio-m",
-"texto": "Tu cerebro no hace dos cosas a la vez. Salta."
+"texto": "¿Has llegado hasta aquí sin mirar otra cosa? Medalla."
 },
 {
 "voz": "gimnasio-m",
-"texto": "Y cada salto se paga con tiempo."
-},
-{
-"voz": "gimnasio-m",
-"texto": "Cuanto más difícil es la tarea, más caro sale."
-},
-{
-"voz": "gimnasio-m",
-"texto": "Hoy prueba: una sola cosa, diez minutos."
-},
-{
-"voz": "gimnasio-m",
-"texto": "¿Has llegado hasta aquí sin mirar otra cosa? Dímelo en comentarios. Y sígueme, que hay más."
+"texto": "En Querencia hay juegos tranquilos para eso: una cosa cada vez."
 },
 {
 "voz": "cerebro-m2",
@@ -141,11 +269,15 @@
 },
 {
 "voz": "cerebro-m2",
-"texto": "Mándaselo a quien siempre dice «ya se me pasará». Nos vemos en el próximo."
+"texto": "Mándaselo a quien siempre dice «ya se me pasará»."
+},
+{
+"voz": "cerebro-m2",
+"texto": "Querencia te acompaña entre consulta y consulta. No la sustituye."
 },
 {
 "voz": "1luna",
-"texto": "No deslices todavía. ¿En qué estabas pensando justo ahora?"
+"texto": "¿En qué estabas pensando justo ahora? En esto, seguro que no."
 },
 {
 "voz": "1luna",
@@ -165,11 +297,15 @@
 },
 {
 "voz": "1luna",
-"texto": "Ya has vuelto. Guárdalo para luego. Nos vemos en el próximo."
+"texto": "Ya has vuelto. Qué gusto verte."
+},
+{
+"voz": "1luna",
+"texto": "Para volver más veces, Querencia tiene mindfulness en ratos cortos."
 },
 {
 "voz": "cerebro-m",
-"texto": "Te cuento una cosa: hay quien le dice a una máquina lo que no le dice a nadie."
+"texto": "Hay quien le cuenta a una máquina lo que no le cuenta a nadie."
 },
 {
 "voz": "cerebro-m",
@@ -189,11 +325,15 @@
 },
 {
 "voz": "cerebro-m",
-"texto": "¿A quién se lo contarías tú? Te leo. Nos vemos en el próximo."
+"texto": "¿A quién se lo contarías tú?"
+},
+{
+"voz": "cerebro-m",
+"texto": "Querencia también tiene un asistente. Y te dirá lo mismo: busca a alguien."
 },
 {
 "voz": "yoga-h",
-"texto": "Te lo digo con cariño: «estoy mal» no basta."
+"texto": "¿Qué tal estás? Si has dicho «mal», no me basta."
 },
 {
 "voz": "yoga-h",
@@ -213,11 +353,15 @@
 },
 {
 "voz": "yoga-h",
-"texto": "Una palabra. ¿Cuál es la tuya hoy? Te leo en comentarios. Y sígueme, que hay más."
+"texto": "Una palabra. ¿Cuál es la tuya hoy?"
+},
+{
+"voz": "yoga-h",
+"texto": "En Querencia anotas cómo estás cada día y ves cómo cambia."
 },
 {
 "voz": "gimnasio-h",
-"texto": "¿Sabías esto? Dicen que tu móvil te distrae aunque esté apagado."
+"texto": "Dicen que tu móvil te distrae hasta apagado. ¿Verdad o cuento?"
 },
 {
 "voz": "gimnasio-h",
@@ -237,7 +381,11 @@
 },
 {
 "voz": "gimnasio-h",
-"texto": "¿Qué has notado? Te leo en comentarios. Nos vemos en el próximo."
+"texto": "Haz la prueba y vuelve a contármelo."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Querencia te espera a la vuelta. Sin anuncios y sin prisa."
 },
 {
 "voz": "6hondo",
@@ -253,19 +401,19 @@
 },
 {
 "voz": "6hondo",
-"texto": "Suelta el aire muy despacio."
-},
-{
-"voz": "6hondo",
 "texto": "Ya está. Has meditado."
 },
 {
 "voz": "6hondo",
-"texto": "¿Lo has conseguido? Dímelo en comentarios. Y sígueme, que mañana hay más."
+"texto": "¿Lo has conseguido? Contesta sí, no o casi."
+},
+{
+"voz": "6hondo",
+"texto": "Lo siguiente son cinco minutos. En Querencia te guiamos."
 },
 {
 "voz": "psico-m",
-"texto": "Quédate un segundo. Si mañana todo sale mal, ¿a quién llamas?"
+"texto": "Si mañana todo sale mal, ¿a quién llamas?"
 },
 {
 "voz": "psico-m",
@@ -285,7 +433,11 @@
 },
 {
 "voz": "psico-m",
-"texto": "Etiqueta a tu persona. Nos vemos en el próximo."
+"texto": "Etiqueta a tu persona."
+},
+{
+"voz": "psico-m",
+"texto": "Y si hoy no te sale ningún nombre, en Querencia están los teléfonos de ayuda."
 },
 {
 "voz": "gimnasio-h",
@@ -309,6 +461,58 @@
 },
 {
 "voz": "gimnasio-h",
-"texto": "Mándaselo a quien hoy lo vaya a compartir. Y sígueme, que hay más."
+"texto": "Mándaselo a quien hoy lo vaya a compartir."
+},
+{
+"voz": "gimnasio-h",
+"texto": "En Querencia apuntas cómo estás tú, no cómo dice un anuncio."
+},
+{
+"voz": "2misterio",
+"texto": "Si quieres empezar hoy, en la app Querencia puedes apuntar un hábito pequeño y verlo crecer."
+},
+{
+"voz": "psico-m",
+"texto": "En la app Querencia puedes guardar esas dos frases y volver a leerlas el día que se tuerza."
+},
+{
+"voz": "cerebro-h",
+"texto": "Y si te has quedado con curiosidad, en la app Querencia hay un cerebro en tres dimensiones. Lo giras con el dedo."
+},
+{
+"voz": "1luna",
+"texto": "Si te ha hecho bien este lago, en la app Querencia hay más sitios donde parar."
+},
+{
+"voz": "2misterio",
+"texto": "Y cuando vuelva a sonar, en la app Querencia puedes escribirla y dejarla allí hasta mañana."
+},
+{
+"voz": "2misterio",
+"texto": "Hoy no te voy a contar un experimento. Te lo voy a hacer."
+},
+{
+"voz": "2misterio",
+"texto": "Y si te gusta que te pongan a prueba, en la app Querencia hay juegos para la cabeza. Sin caracoles."
+},
+{
+"voz": "2misterio",
+"texto": "Por cierto: que Querencia es una app de bienestar es verdad. Eso puedes comprobarlo."
+},
+{
+"voz": "psico-m",
+"texto": "Si quieres pisar el sendero nuevo, en la app Querencia puedes apuntar cada vez que pasas por él."
+},
+{
+"voz": "2misterio",
+"texto": "En la app Querencia hay más vídeos sobre tu cerebro. Hayas salido a tu abuela o no."
+},
+{
+"voz": "0noche",
+"texto": "Si hoy vienes con las pilas en cero, has llegado bien. Esto no te va a pedir nada que no tengas."
+},
+{
+"voz": "0noche",
+"texto": "Cuando vuelvas a quedarte sin pilas, en la app Querencia hay más descansos como este."
 }
 ]
