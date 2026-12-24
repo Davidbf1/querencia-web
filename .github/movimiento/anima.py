@@ -30,6 +30,12 @@ def lee(i): return (vae.encode(torch.from_numpy(np.asarray(i).copy()).permute(2,
 for t in T: t['z'] = lee(foto(t))
 di('láminas leídas', tuple(T[0]['z'].shape)); grande = any(t.get('vae') for t in T); vae.decoder = vae.decoder if grande else None
 red = carga(WanTransformer3DModel, 'transformer', torch.bfloat16); F = torch.load(frases); chico = TAEHV(f'{AQUI}/taew2_2.pth').eval()
+def tono(o, ref):
+    """El modelo oscurece poco a poco el plano y le cambia el color: cada fotograma vuelve al tono de la lámina, con un tope para no borrar los cambios de luz de verdad."""
+    q = o[:, ::6, ::6].reshape(len(o), -1, 3).astype(np.float32); r = ref[::6, ::6].reshape(-1, 3).astype(np.float32); M, S = q.mean(1), q.std(1) + 1e-3
+    K = np.hanning(11)[1:-1]; K /= K.sum(); liso = lambda x: np.stack([np.convolve(np.pad(x[:, c], 4, 'edge'), K, 'valid') for c in range(3)], 1)
+    e = np.clip(liso((r.std(0) + 1e-3) / S), .85, 1.18); d = np.clip(liso(r.mean(0) - M), -14, 14)
+    return np.stack([np.clip((f - m) * k + m + x, 0, 255).round().astype(np.uint8) for f, m, k, x in zip(o.astype(np.float32), M, e, d)])
 def graba(o, f):
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f"{o.shape[2]}x{o.shape[1]}", '-r', '24', '-i', '-', '-c:v', 'libx264', '-crf', '12', '-preset', 'slow', '-pix_fmt', 'yuv420p', f'{f}.tmp.mp4'], input=o.tobytes(), check=True)
     q = np.linspace(0, len(o) - 1, 8).round().astype(int); h = 640; w = round(h * o.shape[2] / o.shape[1]); H = Image.new('RGB', (w * (8 if w < h else 4), h * (1 if w < h else 2)))
@@ -47,9 +53,9 @@ def plano(t, z, cuadros, g):
         for i, a in enumerate(S): v = paso(x, a * 1000); limpio = x - a * v; x = limpio if i == 3 else (1 - S[i + 1]) * limpio + S[i + 1] * ruido(); di(t['n'], 'paso', i + 1)
     return (1 - M) * z + M * x
 for t in T:
-    g = torch.Generator().manual_seed(t.get('semilla', 1)); z, O = t['z'], []
+    g = torch.Generator().manual_seed(t.get('semilla', 1)); z, O = t['z'], []; ref = np.asarray(foto(t))
     for c in t['cuadros'] if isinstance(t['cuadros'], list) else [t['cuadros']]:
-        x = plano(t, z, c, g); o = (chico.decode_video(x.transpose(1, 2), parallel=False, show_progress_bar=False)[0].permute(0, 2, 3, 1) * 255).round().byte().numpy(); O.append(o[1:] if O else o); di(t['n'], 'trozo', o.shape)
+        x = plano(t, z, c, g); o = (chico.decode_video(x.transpose(1, 2), parallel=False, show_progress_bar=False)[0].permute(0, 2, 3, 1) * 255).round().byte().numpy(); o = tono(o, ref); O.append(o[1:] if O else o); di(t['n'], 'trozo', o.shape)
         if t.get('vae'): o = ((vae.decode(x * d + m).sample[0].permute(1, 2, 3, 0).clamp(-1, 1) + 1) * 127.5).round().byte().numpy(); graba(o, f"{sal}/{t['n']}-grande"); di(t['n'], 'revelado grande', o.shape)
         z = lee(O[-1][-1])
     o = np.concatenate(O); graba(o, f"{sal}/{t['n']}"); di(t['n'], 'hecho', o.shape)
