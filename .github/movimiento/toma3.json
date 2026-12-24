@@ -1,0 +1,93 @@
+[
+{
+"n": "m1_awa-pecho-1",
+"pasos": 16,
+"tam": 480,
+"guia": 5,
+"shift": 3,
+"cuadros": 81,
+"orden": "pecho",
+"recorte": "254,392,512",
+"ini": "m1_awa_sentado.webp",
+"fin": "m1_awa_pecho.webp",
+"semilla": 1
+},
+{
+"n": "m1_awa-rezo-1",
+"pasos": 16,
+"tam": 480,
+"guia": 5,
+"shift": 3,
+"cuadros": 81,
+"orden": "rezo",
+"recorte": "254,392,512",
+"ini": "m1_awa_sentado.webp",
+"fin": "m1_awa_rezo.webp",
+"semilla": 1
+},
+{
+"n": "m2_hugo-pecho-1",
+"pasos": 16,
+"tam": 480,
+"guia": 5,
+"shift": 3,
+"cuadros": 81,
+"orden": "pecho",
+"recorte": "254,392,512",
+"ini": "m2_hugo_sentado.webp",
+"fin": "m2_hugo_pecho.webp",
+"semilla": 1
+},
+{
+"n": "m2_hugo-rezo-1",
+"pasos": 16,
+"tam": 480,
+"guia": 5,
+"shift": 3,
+"cuadros": 81,
+"orden": "rezo",
+"recorte": "254,392,512",
+"ini": "m2_hugo_sentado.webp",
+"fin": "m2_hugo_rezo.webp",
+"semilla": 1
+},
+{
+"n": "m2_hugo-vientre-1",
+"pasos": 16,
+"tam": 480,
+"guia": 5,
+"shift": 3,
+"cuadros": 81,
+"orden": "vientre",
+"recorte": "254,392,512",
+"ini": "m2_hugo_sentado.webp",
+"fin": "m2_hugo_vientre.webp",
+"semilla": 1
+},
+{
+"n": "m2_wei-vientre-1",
+"pasos": 16,
+"tam": 480,
+"guia": 5,
+"shift": 3,
+"cuadros": 81,
+"orden": "vientre",
+"recorte": "254,392,512",
+"ini": "m2_wei_sentado.webp",
+"fin": "m2_wei_vientre.webp",
+"semilla": 1
+},
+{
+"n": "m2_wei-rezo-1",
+"pasos": 16,
+"tam": 480,
+"guia": 5,
+"shift": 3,
+"cuadros": 81,
+"orden": "rezo",
+"recorte": "254,392,512",
+"ini": "m2_wei_sentado.webp",
+"fin": "m2_wei_rezo.webp",
+"semilla": 1
+}
+]
