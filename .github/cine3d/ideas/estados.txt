@@ -1,10 +1,10 @@
 ## estados
-a day long corridor where each room has another light, desk, bed, dance floor and hill
-a monk, a dancer and a shaman around the same small fire on a plateau
-a head as a city where one district turns its lights off and another on
-a poet and a physicist on the same bench looking at a string of light
-four small baskets with a shoe, a drum, a brush and a pair of hands
-an open door with a railing and a helper on the other side
+a round window showing the same garden with sunrise light on one side and starry night on the other side
+a ring of small oil lamps around a wooden drum on the sand at night, soft stars above
+a glowing glass brain on a wooden table with one part softly dimmed and the other part brightly lit
+a crystal prism on a dark table splitting a ray of white light into a rainbow
+a wooden path entering a tall ancient forest with sunbeams falling between the huge trees
+a big lighthouse shining over a calm sea at night, a warm lit house beside it
 ## estado-flujo
 a violin maker absorbed while the seasons pass through the window
 a slackline at just the right height between two trees
@@ -125,11 +125,11 @@ an explorer with a boat entering the cave of a sleeping giant's ear
 an aurora made of brain waves over a village
 a book with the last chapter still white in a windy field
 ## chakras
-seven colored spinning wheels hanging in an Indian courtyard with silk
-an old palm leaf manuscript tied with string on a wooden table, seven colored stones beside it
-a thick knot of rope, a small open birdcage and a lump of clay on a wooden table
-seven little boxes with a stone, a stretch, a note and a bell
-an anatomist closing his atlas and a woman breathing calmly beside him
+seven colored glass spheres in a vertical row, red at the bottom, then orange, yellow, green, blue, indigo and violet at the top, floating in soft light
+an old palm leaf manuscript tied with a string on a wooden table beside a small oil lamp
+a thick knot of rope lying on a warm wooden table, one end already loose
+seven small smooth stones in rainbow colors in a row on a folded white cloth, soft daylight
+an open window with a white curtain moved gently by the breeze, soft morning light
 ## chakra-1
 roots coming out of the base of a stone tower in red earth
 a red flower with four petals on cracked clay
