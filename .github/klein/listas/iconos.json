@@ -2038,5 +2038,37 @@
 "h": 640,
 "sem": 653822,
 "cal": 93
+},
+{
+"n": "s-ranas",
+"texto": "3D animated feature film still, one small green frog sitting on a big round lily pad in a dark pond at night, whole body visible, soft moonlight. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 657203,
+"cal": 93
+},
+{
+"n": "s-puerto",
+"texto": "3D animated feature film still, one small red wooden fishing boat moored at a stone harbour at dusk, calm golden water, seen from the side. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 929190,
+"cal": 93
+},
+{
+"n": "s-tren",
+"texto": "3D animated feature film still, one old steam locomotive with a round front and a plume of white steam, on straight rails through a green valley, seen from the side. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 938962,
+"cal": 93
+},
+{
+"n": "s-ronroneo",
+"texto": "3D animated feature film still, one orange tabby cat curled up asleep on a soft grey wool blanket, eyes closed, whole body visible. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 146764,
+"cal": 93
 }
 ]
