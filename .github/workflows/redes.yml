@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       cual: { description: 'Lista JSON de identificadores (un vídeo por máquina)', required: true, default: '["todos"]' }
+      rehacer: { description: 'si: vuelve a montar aunque ya esté (el vídeo anterior sigue disponible hasta que llega el nuevo)', required: false, default: '' }
 permissions: { contents: write }
 jobs:
   montar:
@@ -25,6 +26,8 @@ jobs:
           P
           git fetch -q --depth 1 --filter=blob:none origin voces-frases; git ls-tree -r --name-only FETCH_HEAD | grep -Fxf quiero.txt > hay.txt || true; wc -l quiero.txt hay.txt; [ -s hay.txt ] && xargs git archive FETCH_HEAD < hay.txt | tar x -C vo
           git fetch -q --depth 1 --filter=blob:none origin redes-listo 2>/dev/null && git ls-tree --name-only FETCH_HEAD | grep mp4 | while read f; do touch "sal/$f"; done || true
+          [ "$REHACER" != si ] || rm -f "sal/$CUAL.mp4"
+        env: { CUAL: '${{ matrix.cual }}', REHACER: '${{ inputs.rehacer }}' }
       - run: |
           python .github/redes/monta.py .github/redes/guiones.json "$CUAL" im vo sonidos sal; find sal -size 0 -delete; ls -la sal
           bash .github/cine3d/sube.sh sal "$U" redes-listo
