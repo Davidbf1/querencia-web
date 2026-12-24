@@ -2058,6 +2058,633 @@
 "formato": "rapido"
 },
 {
+"id": "tk-perfecto",
+"gancho": "Dormir perfecto te quita el sueño",
+"titulo": "Dormir perfecto te quita el sueño",
+"musica": "musica-noche",
+"fuente": "Green y colaboradores, 2026 · doi.org/10.1016/j.sleh.2026.11.007",
+"texto": "Tu cuerpo ya sabía dormir antes de que le pusieran nota.\n\n¿Te atreves con una semana sin mirarla?",
+"etiquetas": [
+"sueño",
+"dormir",
+"ansiedad",
+"psicologia"
+],
+"quien": "2misterio",
+"escenas": [
+{
+"voz": "1609c9bd42d36ebb",
+"texto": "Para un segundo. ¿Qué nota te ha puesto hoy el reloj por dormir?",
+"imagen": "tk-perfecto-0-ea1f"
+},
+{
+"voz": "d94dc8ccf98eb1c4",
+"texto": "Hay gente que persigue tanto el sueño perfecto que lo pierde.",
+"imagen": "tk-perfecto-1-4457"
+},
+{
+"voz": "0267e9420c9c9e6b",
+"texto": "Tiene nombre: ortosomnia.",
+"imagen": "tk-perfecto-2-b028"
+},
+{
+"voz": "cdbe7b5aa165b6b8",
+"texto": "En una encuesta, medirlo iba con más ansiedad solo en gente muy perfeccionista.",
+"imagen": "tk-perfecto-3-e4df"
+},
+{
+"voz": "3852bb96967cff15",
+"texto": "Prueba esto: una semana sin mirar la nota.",
+"imagen": "tk-perfecto-4-9f6d"
+},
+{
+"voz": "d1820c1e0c81e62f",
+"texto": "¿Te atreves? Te leo en comentarios. Y sígueme, que hay más.",
+"imagen": "tk-perfecto-5-743c"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-senales",
+"gancho": "«5 señales de que tienes…»",
+"titulo": "Cinco señales de que… para",
+"musica": "musica-claridad",
+"fuente": "Yeung y colaboradores, 2022 · doi.org/10.1177/07067437221082854",
+"texto": "Un vídeo puede abrir la puerta. No puede ponerte nombre.\n\n¿Cuántas «señales» has cumplido tú?",
+"etiquetas": [
+"tdah",
+"psicologia",
+"mitos",
+"aprendeentiktok"
+],
+"quien": "gimnasio-h",
+"escenas": [
+{
+"voz": "9cbb53ab2a42f279",
+"texto": "Ojo con esto. Cinco señales de que tienes déficit de atención. ¿Las cumples todas?",
+"imagen": "tk-senales-0-9d65"
+},
+{
+"voz": "6153a243899de253",
+"texto": "Normal. Perder las llaves le pasa a todo el mundo.",
+"imagen": "tk-senales-1-165e"
+},
+{
+"voz": "8a37a54a1d9ef9c0",
+"texto": "Un equipo de psiquiatras miró los cien vídeos más vistos sobre esto.",
+"imagen": "tk-senales-2-efc6"
+},
+{
+"voz": "04237c04b57a74e6",
+"texto": "Cincuenta y dos eran engañosos.",
+"imagen": "tk-senales-3-ae34"
+},
+{
+"voz": "f23da2a98776ebfe",
+"texto": "¿Te reconoces? Entonces no te quedes en el vídeo. Llévalo a una consulta.",
+"imagen": "tk-senales-4-75d3"
+},
+{
+"voz": "7add48b6e81bf351",
+"texto": "Mándaselo a quien le venga bien oírlo. Nos vemos en el próximo.",
+"imagen": "tk-senales-5-3047"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-examen",
+"gancho": "¿Repasar o dormir?",
+"titulo": "¿Repasar toda la noche o dormir?",
+"musica": "musica-claridad",
+"fuente": "Newbury y colaboradores, 2021 · doi.org/10.1037/bul0000348",
+"texto": "Dormir también es estudiar.\n\n¿Tú eres de repasar hasta las tres?",
+"etiquetas": [
+"estudiar",
+"examenes",
+"memoria",
+"psicologia"
+],
+"quien": "gimnasio-m",
+"escenas": [
+{
+"voz": "02331be877edc65a",
+"texto": "A ver si te suena: examen mañana y tú, despierto a las tres.",
+"imagen": "tk-examen-0-81d9"
+},
+{
+"voz": "51c9a8a8fbb7f34b",
+"texto": "Mal negocio. Sin dormir, lo nuevo entra peor.",
+"imagen": "tk-examen-1-c6f4"
+},
+{
+"voz": "34127b15b845ffe0",
+"texto": "Y lo que ya habías estudiado también se escapa un poco.",
+"imagen": "tk-examen-2-6450"
+},
+{
+"voz": "683ec8d08ed14087",
+"texto": "Lo dicen cincuenta años de estudios.",
+"imagen": "tk-examen-3-7238"
+},
+{
+"voz": "ab93158d685aaab8",
+"texto": "Mientras duermes, el cerebro repasa por ti.",
+"imagen": "tk-examen-4-3ee9"
+},
+{
+"voz": "c49328b495e9c228",
+"texto": "Repaso corto y a la cama. Guárdalo para tu próximo examen. Y sígueme, que hay más.",
+"imagen": "tk-examen-5-9762"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-apego",
+"gancho": "No eres «evitativo»",
+"titulo": "No eres una etiqueta de apego",
+"musica": "musica-calma",
+"fuente": "Fraley y colaboradores, 2015 · doi.org/10.1037/pspp0000027",
+"texto": "El apego se parece más a un volumen que a una caja.\n\n¿Qué necesitas tú cuando te asustas?",
+"etiquetas": [
+"apego",
+"pareja",
+"relaciones",
+"psicologia"
+],
+"quien": "cerebro-h",
+"escenas": [
+{
+"voz": "391c3ba327cadbe2",
+"texto": "Te hago una pregunta: ¿eres evitativo o ansioso? Trampa.",
+"imagen": "tk-apego-0-a1a7"
+},
+{
+"voz": "470be46f708fb227",
+"texto": "Los datos no encuentran cajas. Encuentran una escala.",
+"imagen": "tk-apego-1-1049"
+},
+{
+"voz": "899d2098c5ab8db0",
+"texto": "Un poco más de miedo a perder a alguien. Un poco más de ganas de salir corriendo.",
+"imagen": "tk-apego-2-d5b7"
+},
+{
+"voz": "be93c8c77281bea4",
+"texto": "Y cambia según con quién estés.",
+"imagen": "tk-apego-3-7444"
+},
+{
+"voz": "8c617229fef352df",
+"texto": "Así que menos «qué eres» y más «qué necesitas».",
+"imagen": "tk-apego-4-2161"
+},
+{
+"voz": "0092ddd17d9b7c79",
+"texto": "¿Tú qué necesitas? Te leo en comentarios. Nos vemos en el próximo.",
+"imagen": "tk-apego-5-5d27"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-multitarea",
+"gancho": "No haces dos cosas a la vez",
+"titulo": "No haces dos cosas a la vez",
+"musica": "musica-claridad",
+"fuente": "Rubinstein y colaboradores, 2001 · doi.org/10.1037/0096-1523.27.4.763",
+"texto": "Una cosa. Diez minutos. Luego, la otra.\n\n¿Has llegado al final sin mirar nada más?",
+"etiquetas": [
+"multitarea",
+"concentracion",
+"productividad",
+"psicologia"
+],
+"quien": "gimnasio-m",
+"escenas": [
+{
+"voz": "475cc7b74ac971ce",
+"texto": "Quédate hasta el final, si puedes. ¿Qué más estás haciendo ahora mismo?",
+"imagen": "tk-multitarea-0-0e57"
+},
+{
+"voz": "e7b78f4c2fe5914f",
+"texto": "Tu cerebro no hace dos cosas a la vez. Salta.",
+"imagen": "tk-multitarea-1-3abc"
+},
+{
+"voz": "518ff98fe203c595",
+"texto": "Y cada salto se paga con tiempo.",
+"imagen": "tk-multitarea-2-a2be"
+},
+{
+"voz": "34709225848ed018",
+"texto": "Cuanto más difícil es la tarea, más caro sale.",
+"imagen": "tk-multitarea-3-d0ac"
+},
+{
+"voz": "d2154efaf631f69a",
+"texto": "Hoy prueba: una sola cosa, diez minutos.",
+"imagen": "tk-multitarea-4-741c"
+},
+{
+"voz": "418de00d08986c02",
+"texto": "¿Has llegado hasta aquí sin mirar otra cosa? Dímelo en comentarios. Y sígueme, que hay más.",
+"imagen": "tk-multitarea-5-422a"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-psicologo",
+"gancho": "«No estoy tan mal para ir»",
+"titulo": "No estoy tan mal como para ir",
+"musica": "musica-calma",
+"fuente": "Reins y colaboradores, 2021 · doi.org/10.1159/000507819",
+"texto": "Nadie espera a no poder masticar para ir al dentista.\n\n¿Quién de tu entorno dice «ya se me pasará»?",
+"etiquetas": [
+"psicologo",
+"terapia",
+"saludmental",
+"psicologia"
+],
+"quien": "cerebro-m2",
+"escenas": [
+{
+"voz": "b9805e9d82f235c1",
+"texto": "Seguro que lo has dicho: «no estoy tan mal como para ir al psicólogo».",
+"imagen": "tk-psicologo-0-7650"
+},
+{
+"voz": "ccfdb85b1067cc2e",
+"texto": "¿Y esperas a que se te caiga la casa para arreglar la gotera?",
+"imagen": "tk-psicologo-1-c5f1"
+},
+{
+"voz": "f9888f9fe6e9d22d",
+"texto": "En siete estudios con síntomas leves, unos recibieron ayuda pronto y otros siguieron igual.",
+"imagen": "tk-psicologo-2-6f6c"
+},
+{
+"voz": "f7327c11ee5b75af",
+"texto": "Al año había menos depresión en el primer grupo: diecinueve de cada cien, frente a veintiséis.",
+"imagen": "tk-psicologo-3-3d09"
+},
+{
+"voz": "4300b8dd8d14b508",
+"texto": "No es magia. Pero llegar pronto cuenta.",
+"imagen": "tk-psicologo-4-2bf0"
+},
+{
+"voz": "b217ee1013daa7c9",
+"texto": "Mándaselo a quien siempre dice «ya se me pasará». Nos vemos en el próximo.",
+"imagen": "tk-psicologo-5-a684"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-mente",
+"gancho": "Tu cabeza no está aquí",
+"titulo": "Tu cabeza no está aquí",
+"musica": "musica-calma",
+"fuente": "Killingsworth y Gilbert, 2010 · doi.org/10.1126/science.1192439",
+"texto": "Casi la mitad del día la cabeza está en otra parte. El truco es darse cuenta.\n\n¿Dónde estaba la tuya?",
+"etiquetas": [
+"mindfulness",
+"atencion",
+"calma",
+"psicologia"
+],
+"quien": "1luna",
+"escenas": [
+{
+"voz": "0ed46c14261e7cbb",
+"texto": "No deslices todavía. ¿En qué estabas pensando justo ahora?",
+"imagen": "tk-mente-0-7bf9"
+},
+{
+"voz": "ff3a74925e7fc879",
+"texto": "En esto, seguramente no.",
+"imagen": "tk-mente-1-323d"
+},
+{
+"voz": "f08b71d257d7633f",
+"texto": "Preguntaron a miles de personas en cualquier momento del día. Casi la mitad de las veces, la mente estaba en otro sitio.",
+"imagen": "tk-mente-2-9dc0"
+},
+{
+"voz": "d2a561a759218dbc",
+"texto": "Y, de media, estaban peor cuando se iba.",
+"imagen": "tk-mente-3-c17d"
+},
+{
+"voz": "9654003738c90b78",
+"texto": "No te riñas. Vuelve. Pies en el suelo. Aire.",
+"imagen": "tk-mente-4-6706"
+},
+{
+"voz": "f33f9eb75795a9e5",
+"texto": "Ya has vuelto. Guárdalo para luego. Nos vemos en el próximo.",
+"imagen": "tk-mente-5-0de7"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-maquina",
+"gancho": "¿Se lo cuentas a una IA?",
+"titulo": "¿Se lo cuentas a una IA?",
+"musica": "musica-calma",
+"fuente": "Li y colaboradores, 2023 · doi.org/10.1038/s41746-023-00979-5",
+"texto": "Una máquina contesta a las tres de la madrugada. Conocerte de verdad es otra cosa.\n\nSi estás en peligro: 112. En España, 024. En otro país, su teléfono de ayuda.",
+"etiquetas": [
+"ia",
+"saludmental",
+"terapia",
+"psicologia"
+],
+"quien": "cerebro-m",
+"escenas": [
+{
+"voz": "69fe3a16361ca7b8",
+"texto": "Te cuento una cosa: hay quien le dice a una máquina lo que no le dice a nadie.",
+"imagen": "tk-maquina-0-f43c"
+},
+{
+"voz": "c041f3c27a2ff8ed",
+"texto": "¿Sirve? En quince estudios bajaron los síntomas de depresión.",
+"imagen": "tk-maquina-1-1545"
+},
+{
+"voz": "fa5e9cd7337abbf0",
+"texto": "Pero el bienestar no subió claramente. Y falta ver qué pasa a la larga.",
+"imagen": "tk-maquina-2-81b4"
+},
+{
+"voz": "2d025f57c03917bd",
+"texto": "Para ordenar ideas, vale. Para lo que duele, una persona.",
+"imagen": "tk-maquina-3-1880"
+},
+{
+"voz": "e39c914765bee0a7",
+"texto": "Y si hay peligro, no escribas a un chat: llama a emergencias.",
+"imagen": "tk-maquina-4-1221"
+},
+{
+"voz": "085dbe1d51a0990a",
+"texto": "¿A quién se lo contarías tú? Te leo. Nos vemos en el próximo.",
+"imagen": "tk-maquina-5-5813"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-emocion",
+"gancho": "«Estoy mal» no basta",
+"titulo": "«Estoy mal» no basta",
+"musica": "musica-calma",
+"fuente": "Kircanski y colaboradores, 2012 · doi.org/10.1177/0956797612443830",
+"texto": "¿Triste, cansada, decepcionada, sola? Busca la palabra justa.\n\nEscribe la tuya de hoy.",
+"etiquetas": [
+"emociones",
+"miedo",
+"inteligenciaemocional",
+"psicologia"
+],
+"quien": "yoga-h",
+"escenas": [
+{
+"voz": "49e990acb77a6da0",
+"texto": "Te lo digo con cariño: «estoy mal» no basta.",
+"imagen": "tk-emocion-0-f741"
+},
+{
+"voz": "cee3901ec06d8401",
+"texto": "Mal, ¿cómo? ¿Triste? ¿Con miedo? ¿Con rabia?",
+"imagen": "tk-emocion-1-9629"
+},
+{
+"voz": "4dd2d8af9aa6e933",
+"texto": "En un estudio pusieron a gente con miedo delante de una araña. Unos decían lo que sentían.",
+"imagen": "tk-emocion-2-4438"
+},
+{
+"voz": "d357e2313764ee85",
+"texto": "Una semana después, su cuerpo se alteraba menos.",
+"imagen": "tk-emocion-3-83ef"
+},
+{
+"voz": "1e4a4e4f01ddecde",
+"texto": "Es un estudio pequeño. Pero la prueba es gratis: ponle nombre.",
+"imagen": "tk-emocion-4-f94b"
+},
+{
+"voz": "238ee239152626b4",
+"texto": "Una palabra. ¿Cuál es la tuya hoy? Te leo en comentarios. Y sígueme, que hay más.",
+"imagen": "tk-emocion-5-740d"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-mesa",
+"gancho": "Tu móvil molesta hasta apagado",
+"titulo": "¿Tu móvil molesta hasta apagado?",
+"musica": "musica-claridad",
+"fuente": "Böttger y colaboradores, 2023 · doi.org/10.3390/bs13090751",
+"texto": "La ciencia aún lo está midiendo. Tú puedes probarlo hoy.\n\nUna hora sin móvil al lado: ¿qué notas?",
+"etiquetas": [
+"movil",
+"concentracion",
+"mitos",
+"psicologia"
+],
+"quien": "gimnasio-h",
+"escenas": [
+{
+"voz": "bee064b90ee61cf0",
+"texto": "¿Sabías esto? Dicen que tu móvil te distrae aunque esté apagado.",
+"imagen": "tk-mesa-0-7ee6"
+},
+{
+"voz": "7d88eb03ced234eb",
+"texto": "¿Verdad? Pues depende.",
+"imagen": "tk-mesa-1-6d87"
+},
+{
+"voz": "8862aa83bc8c6081",
+"texto": "Un estudio dijo que sí. Otros lo repitieron, y no a todos les salió.",
+"imagen": "tk-mesa-2-7868"
+},
+{
+"voz": "ef3b51c55da965b4",
+"texto": "Al juntar veintidós, algo hay, pero cambia mucho según la tarea.",
+"imagen": "tk-mesa-3-328c"
+},
+{
+"voz": "6694727f96077854",
+"texto": "Así que haz tu propio experimento: una hora con el móvil en otra habitación.",
+"imagen": "tk-mesa-4-8ef6"
+},
+{
+"voz": "362a74c4a4130615",
+"texto": "¿Qué has notado? Te leo en comentarios. Nos vemos en el próximo.",
+"imagen": "tk-mesa-5-a0c6"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-llama",
+"gancho": "15 segundos sin deslizar",
+"titulo": "Quince segundos sin deslizar",
+"musica": "musica-meditacion",
+"fuente": "Lutz y colaboradores, 2008 · doi.org/10.1016/j.tics.2008.01.005",
+"texto": "Irse y volver: eso es meditar.\n\n¿Has aguantado los quince segundos?",
+"etiquetas": [
+"meditacion",
+"reto",
+"calma",
+"mindfulness"
+],
+"quien": "6hondo",
+"escenas": [
+{
+"voz": "f27307383dd67456",
+"texto": "Un reto: no deslices en quince segundos.",
+"imagen": "tk-llama-0-a028"
+},
+{
+"voz": "91f68484c4efd1af",
+"texto": "Mira la llama.",
+"imagen": "tk-llama-1-8612",
+"pausa": 2.2
+},
+{
+"voz": "5f0290e580cc35f7",
+"texto": "¿Se te ha ido la cabeza? Bien. Vuelve.",
+"imagen": "tk-llama-2-6dd1",
+"pausa": 1.6
+},
+{
+"voz": "d5989653b91848df",
+"texto": "Suelta el aire muy despacio.",
+"imagen": "tk-llama-3-834c",
+"pausa": 3.0
+},
+{
+"voz": "8e0531333923b006",
+"texto": "Ya está. Has meditado.",
+"imagen": "tk-llama-4-8ed0"
+},
+{
+"voz": "eed23383fde521d6",
+"texto": "¿Lo has conseguido? Dímelo en comentarios. Y sígueme, que mañana hay más.",
+"imagen": "tk-llama-5-099c"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-escribele",
+"gancho": "¿A quién llamarías?",
+"titulo": "¿A quién llamarías?",
+"musica": "musica-calma",
+"fuente": "Holt-Lunstad y colaboradores, 2010 · doi.org/10.1371/journal.pmed.1000316",
+"texto": "No va de tener muchos. Va de saber a quién llamarías.\n\nEtiqueta a tu persona.\n\nSi hoy no tienes a quién llamar: 024 en España o 112. En otro país, su teléfono de ayuda.",
+"etiquetas": [
+"amistad",
+"soledad",
+"vinculos",
+"psicologia"
+],
+"quien": "psico-m",
+"escenas": [
+{
+"voz": "cd5d02084eaaff32",
+"texto": "Quédate un segundo. Si mañana todo sale mal, ¿a quién llamas?",
+"imagen": "tk-escribele-0-694d"
+},
+{
+"voz": "c0ce79676d6af145",
+"texto": "¿Has pensado en alguien? Eso vale mucho.",
+"imagen": "tk-escribele-1-aa74"
+},
+{
+"voz": "64e852dc43bc1d3f",
+"texto": "En ciento cuarenta y ocho estudios, la gente con vínculos fuertes vivía más.",
+"imagen": "tk-escribele-2-395a"
+},
+{
+"voz": "c601b90d72fee9ea",
+"texto": "No prueba que una cosa cause la otra. Pero no es un detalle.",
+"imagen": "tk-escribele-3-e1bb"
+},
+{
+"voz": "3ee2c714af0a4dd7",
+"texto": "Y no va de tener muchos amigos. Va de contar con uno.",
+"imagen": "tk-escribele-4-7d22"
+},
+{
+"voz": "2de2bb66b5339099",
+"texto": "Etiqueta a tu persona. Nos vemos en el próximo.",
+"imagen": "tk-escribele-5-064e"
+}
+],
+"formato": "rapido"
+},
+{
+"id": "tk-lunes",
+"gancho": "El Blue Monday es un anuncio",
+"titulo": "El Blue Monday es un anuncio",
+"musica": "musica-claridad",
+"fuente": "Kerr y colaboradores, 2013 · doi.org/10.1016/j.jad.2013.07.019",
+"texto": "El día más triste del año salió de un anuncio.\n\n¿Lo sabías?\n\nSi aparecen ideas de hacerte daño: 024 en España o 112 si hay peligro. En otro país, su teléfono de ayuda.",
+"etiquetas": [
+"bluemonday",
+"mitos",
+"tristeza",
+"psicologia"
+],
+"quien": "gimnasio-h",
+"escenas": [
+{
+"voz": "f7ba537e5bf0c261",
+"texto": "Para, que te la están colando: hoy no es el día más triste del año.",
+"imagen": "tk-lunes-0-d97e"
+},
+{
+"voz": "d8d179dad91c8c95",
+"texto": "Eso lo inventó una empresa de viajes para vender.",
+"imagen": "tk-lunes-1-3bfe"
+},
+{
+"voz": "fb875737c22c79e5",
+"texto": "Cuando se midió el ánimo durante años, en invierno bajaba un poco. Un poco.",
+"imagen": "tk-lunes-2-45e6"
+},
+{
+"voz": "eb0ddb68c3e4293c",
+"texto": "Tu tristeza no necesita fecha para ser de verdad.",
+"imagen": "tk-lunes-3-e014"
+},
+{
+"voz": "6fb058a515a0f91d",
+"texto": "Si dura dos semanas o te frena, cuéntaselo a alguien.",
+"imagen": "tk-lunes-4-3ee6"
+},
+{
+"voz": "907b1517b7e1723c",
+"texto": "Mándaselo a quien hoy lo vaya a compartir. Y sígueme, que hay más.",
+"imagen": "tk-lunes-5-2bdc"
+}
+],
+"formato": "rapido"
+},
+{
 "id": "2027-01-04-largo",
 "titulo": "Dejarlo para mañana no es pereza",
 "miniatura": "No es pereza",

@@ -1,106 +1,314 @@
 [
 {
-"voz": "cerebro-m2",
-"texto": "Para un segundo. ¿Pegarle a un cojín te quita el enfado? No."
-},
-{
-"voz": "cerebro-m2",
-"texto": "¿Tú explotas o te lo callas? Te leo en comentarios. Y sígueme, que hay más."
-},
-{
-"voz": "yoga-h",
-"texto": "No deslices todavía. Haz esto conmigo."
-},
-{
-"voz": "yoga-h",
-"texto": "Si te mareas, respira normal. Si no, otra vez. Guárdalo para luego, y nos vemos en el próximo."
-},
-{
-"voz": "gimnasio-m",
-"texto": "A ver si te suena: ¿y el novio, para cuándo? ¿Y los hijos? ¿Y el piso?"
-},
-{
-"voz": "gimnasio-m",
-"texto": "Mándaselo a quien lo vaya a necesitar estas fiestas. Y sígueme, que hay más."
-},
-{
-"voz": "cerebro-m",
-"texto": "Si te ha salido este vídeo, piensa en alguien. Esa persona. Esa."
-},
-{
-"voz": "cerebro-m",
-"texto": "Ya. Mándalo. Te espero aquí. Y sígueme, que hay más."
-},
-{
-"voz": "cuento-h",
-"texto": "Quédate un momento conmigo. Falta alguien en la mesa. Y aun así te has reído."
-},
-{
-"voz": "cuento-h",
-"texto": "Y si no puedes con ello, pide ayuda. Te mando un abrazo. Nos vemos en el próximo."
+"voz": "2misterio",
+"texto": "Para un segundo. ¿Qué nota te ha puesto hoy el reloj por dormir?"
 },
 {
 "voz": "2misterio",
-"texto": "Te hago una pregunta. «Qué desastre»: ¿a quién le has dicho eso hoy?"
+"texto": "Hay gente que persigue tanto el sueño perfecto que lo pierde."
 },
 {
 "voz": "2misterio",
-"texto": "¿Qué frase te repites tú? Te leo en comentarios. Nos vemos en el próximo."
+"texto": "Tiene nombre: ortosomnia."
 },
 {
-"voz": "psico-m",
-"texto": "Quédate, que esto le pasa a mucha gente. Veinte personas en la cena. Y tú, con una soledad enorme."
+"voz": "2misterio",
+"texto": "En una encuesta, medirlo iba con más ansiedad solo en gente muy perfeccionista."
 },
 {
-"voz": "psico-m",
-"texto": "Hoy, una llamada de cinco minutos. ¿A quién? Te leo. Nos vemos en el próximo."
+"voz": "2misterio",
+"texto": "Prueba esto: una semana sin mirar la nota."
+},
+{
+"voz": "2misterio",
+"texto": "¿Te atreves? Te leo en comentarios. Y sígueme, que hay más."
 },
 {
 "voz": "gimnasio-h",
-"texto": "Ojo con esto: tu propósito de año nuevo está mal escrito. Vamos a arreglarlo."
+"texto": "Ojo con esto. Cinco señales de que tienes déficit de atención. ¿Las cumples todas?"
 },
 {
 "voz": "gimnasio-h",
-"texto": "Escribe el tuyo en comentarios y dale la vuelta. Y sígueme, que hay más."
+"texto": "Normal. Perder las llaves le pasa a todo el mundo."
 },
 {
-"voz": "cerebro-m",
-"texto": "Quédate hasta el final. Le quitaron internet al móvil durante dos semanas."
+"voz": "gimnasio-h",
+"texto": "Un equipo de psiquiatras miró los cien vídeos más vistos sobre esto."
 },
 {
-"voz": "cerebro-m",
-"texto": "¿Aguantas tú una tarde? Di la verdad. Te leo en comentarios. Nos vemos en el próximo."
+"voz": "gimnasio-h",
+"texto": "Cincuenta y dos eran engañosos."
+},
+{
+"voz": "gimnasio-h",
+"texto": "¿Te reconoces? Entonces no te quedes en el vídeo. Llévalo a una consulta."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Mándaselo a quien le venga bien oírlo. Nos vemos en el próximo."
+},
+{
+"voz": "gimnasio-m",
+"texto": "A ver si te suena: examen mañana y tú, despierto a las tres."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Mal negocio. Sin dormir, lo nuevo entra peor."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Y lo que ya habías estudiado también se escapa un poco."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Lo dicen cincuenta años de estudios."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Mientras duermes, el cerebro repasa por ti."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Repaso corto y a la cama. Guárdalo para tu próximo examen. Y sígueme, que hay más."
+},
+{
+"voz": "cerebro-h",
+"texto": "Te hago una pregunta: ¿eres evitativo o ansioso? Trampa."
+},
+{
+"voz": "cerebro-h",
+"texto": "Los datos no encuentran cajas. Encuentran una escala."
+},
+{
+"voz": "cerebro-h",
+"texto": "Un poco más de miedo a perder a alguien. Un poco más de ganas de salir corriendo."
+},
+{
+"voz": "cerebro-h",
+"texto": "Y cambia según con quién estés."
+},
+{
+"voz": "cerebro-h",
+"texto": "Así que menos «qué eres» y más «qué necesitas»."
+},
+{
+"voz": "cerebro-h",
+"texto": "¿Tú qué necesitas? Te leo en comentarios. Nos vemos en el próximo."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Quédate hasta el final, si puedes. ¿Qué más estás haciendo ahora mismo?"
+},
+{
+"voz": "gimnasio-m",
+"texto": "Tu cerebro no hace dos cosas a la vez. Salta."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Y cada salto se paga con tiempo."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Cuanto más difícil es la tarea, más caro sale."
+},
+{
+"voz": "gimnasio-m",
+"texto": "Hoy prueba: una sola cosa, diez minutos."
+},
+{
+"voz": "gimnasio-m",
+"texto": "¿Has llegado hasta aquí sin mirar otra cosa? Dímelo en comentarios. Y sígueme, que hay más."
 },
 {
 "voz": "cerebro-m2",
-"texto": "Te lo digo con cariño: no vas a ir una hora al gimnasio. Y lo sabes."
+"texto": "Seguro que lo has dicho: «no estoy tan mal como para ir al psicólogo»."
 },
 {
 "voz": "cerebro-m2",
-"texto": "¿Cuál es la tuya? Cuanto más ridícula, mejor. Te leo. Y sígueme, que hay más."
+"texto": "¿Y esperas a que se te caiga la casa para arreglar la gotera?"
 },
 {
-"voz": "psico-m",
-"texto": "¿Te ha pasado? Tres de la mañana. Y tu cabeza, repasando el correo del lunes."
+"voz": "cerebro-m2",
+"texto": "En siete estudios con síntomas leves, unos recibieron ayuda pronto y otros siguieron igual."
 },
 {
-"voz": "psico-m",
-"texto": "¿Qué hora le pones? Te leo en comentarios. Nos vemos en el próximo."
+"voz": "cerebro-m2",
+"texto": "Al año había menos depresión en el primer grupo: diecinueve de cada cien, frente a veintiséis."
 },
 {
-"voz": "gimnasio-h",
-"texto": "Te cuento una cosa. Te has tropezado. ¿Quién lo ha visto? Casi nadie."
+"voz": "cerebro-m2",
+"texto": "No es magia. Pero llegar pronto cuenta."
 },
 {
-"voz": "gimnasio-h",
-"texto": "¿Qué harías si nadie mirara? Te leo en comentarios. Y sígueme, que hay más."
+"voz": "cerebro-m2",
+"texto": "Mándaselo a quien siempre dice «ya se me pasará». Nos vemos en el próximo."
+},
+{
+"voz": "1luna",
+"texto": "No deslices todavía. ¿En qué estabas pensando justo ahora?"
+},
+{
+"voz": "1luna",
+"texto": "En esto, seguramente no."
+},
+{
+"voz": "1luna",
+"texto": "Preguntaron a miles de personas en cualquier momento del día. Casi la mitad de las veces, la mente estaba en otro sitio."
+},
+{
+"voz": "1luna",
+"texto": "Y, de media, estaban peor cuando se iba."
+},
+{
+"voz": "1luna",
+"texto": "No te riñas. Vuelve. Pies en el suelo. Aire."
+},
+{
+"voz": "1luna",
+"texto": "Ya has vuelto. Guárdalo para luego. Nos vemos en el próximo."
 },
 {
 "voz": "cerebro-m",
-"texto": "¿Sabías esto? Los diez mil pasos no los puso un médico. Salieron de un anuncio."
+"texto": "Te cuento una cosa: hay quien le dice a una máquina lo que no le dice a nadie."
 },
 {
 "voz": "cerebro-m",
-"texto": "¿Cuántos llevas hoy? Sin mentir. Te leo en comentarios. Y sígueme, que hay más."
+"texto": "¿Sirve? En quince estudios bajaron los síntomas de depresión."
+},
+{
+"voz": "cerebro-m",
+"texto": "Pero el bienestar no subió claramente. Y falta ver qué pasa a la larga."
+},
+{
+"voz": "cerebro-m",
+"texto": "Para ordenar ideas, vale. Para lo que duele, una persona."
+},
+{
+"voz": "cerebro-m",
+"texto": "Y si hay peligro, no escribas a un chat: llama a emergencias."
+},
+{
+"voz": "cerebro-m",
+"texto": "¿A quién se lo contarías tú? Te leo. Nos vemos en el próximo."
+},
+{
+"voz": "yoga-h",
+"texto": "Te lo digo con cariño: «estoy mal» no basta."
+},
+{
+"voz": "yoga-h",
+"texto": "Mal, ¿cómo? ¿Triste? ¿Con miedo? ¿Con rabia?"
+},
+{
+"voz": "yoga-h",
+"texto": "En un estudio pusieron a gente con miedo delante de una araña. Unos decían lo que sentían."
+},
+{
+"voz": "yoga-h",
+"texto": "Una semana después, su cuerpo se alteraba menos."
+},
+{
+"voz": "yoga-h",
+"texto": "Es un estudio pequeño. Pero la prueba es gratis: ponle nombre."
+},
+{
+"voz": "yoga-h",
+"texto": "Una palabra. ¿Cuál es la tuya hoy? Te leo en comentarios. Y sígueme, que hay más."
+},
+{
+"voz": "gimnasio-h",
+"texto": "¿Sabías esto? Dicen que tu móvil te distrae aunque esté apagado."
+},
+{
+"voz": "gimnasio-h",
+"texto": "¿Verdad? Pues depende."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Un estudio dijo que sí. Otros lo repitieron, y no a todos les salió."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Al juntar veintidós, algo hay, pero cambia mucho según la tarea."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Así que haz tu propio experimento: una hora con el móvil en otra habitación."
+},
+{
+"voz": "gimnasio-h",
+"texto": "¿Qué has notado? Te leo en comentarios. Nos vemos en el próximo."
+},
+{
+"voz": "6hondo",
+"texto": "Un reto: no deslices en quince segundos."
+},
+{
+"voz": "6hondo",
+"texto": "Mira la llama."
+},
+{
+"voz": "6hondo",
+"texto": "¿Se te ha ido la cabeza? Bien. Vuelve."
+},
+{
+"voz": "6hondo",
+"texto": "Suelta el aire muy despacio."
+},
+{
+"voz": "6hondo",
+"texto": "Ya está. Has meditado."
+},
+{
+"voz": "6hondo",
+"texto": "¿Lo has conseguido? Dímelo en comentarios. Y sígueme, que mañana hay más."
+},
+{
+"voz": "psico-m",
+"texto": "Quédate un segundo. Si mañana todo sale mal, ¿a quién llamas?"
+},
+{
+"voz": "psico-m",
+"texto": "¿Has pensado en alguien? Eso vale mucho."
+},
+{
+"voz": "psico-m",
+"texto": "En ciento cuarenta y ocho estudios, la gente con vínculos fuertes vivía más."
+},
+{
+"voz": "psico-m",
+"texto": "No prueba que una cosa cause la otra. Pero no es un detalle."
+},
+{
+"voz": "psico-m",
+"texto": "Y no va de tener muchos amigos. Va de contar con uno."
+},
+{
+"voz": "psico-m",
+"texto": "Etiqueta a tu persona. Nos vemos en el próximo."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Para, que te la están colando: hoy no es el día más triste del año."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Eso lo inventó una empresa de viajes para vender."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Cuando se midió el ánimo durante años, en invierno bajaba un poco. Un poco."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Tu tristeza no necesita fecha para ser de verdad."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Si dura dos semanas o te frena, cuéntaselo a alguien."
+},
+{
+"voz": "gimnasio-h",
+"texto": "Mándaselo a quien hoy lo vaya a compartir. Y sígueme, que hay más."
 }
 ]
