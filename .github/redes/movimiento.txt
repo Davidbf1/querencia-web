@@ -368,3 +368,81 @@ tk-propositos-3-b6a1 | The small lamp glows warmer and one page of the open book
 2027-01-09-largo-35-87e6 | The flames of the candles flicker along the spiral, and the warm light breathes over the dark floor.
 2027-01-09-largo-36-028e | The record spins on the player, and the curtains and plants move in the breeze of the bright morning room.
 2027-01-09-largo-37-5d93 | The warm windows of the houses flicker softly and one more light turns on, while light rain shines on the night street.
+tk-perfecto-0-ea1f | Moonlight slides slowly over the white pillow and the smartwatch, whose edge glows softly like breathing.
+tk-perfecto-1-4457 | The fluffy white sheep jumps in a slow high arc over the wooden fence and lands on the grass on the other side.
+tk-perfecto-2-b028 | The silver trophy cup rolls slowly on the messy bed and stops, moonlight sliding over the metal.
+tk-perfecto-3-e4df | The crooked pillow slowly tips over and falls softly, while the others stay in line.
+tk-perfecto-4-9f6d | The wooden drawer slides slowly closed over the watch and the light moves on the dark cloth.
+tk-perfecto-5-743c | One little window light goes off in the sleeping village while thin clouds drift slowly across the full moon.
+tk-senales-0-9d65 | The five little red flags flutter quickly in the wind and the grass waves.
+tk-senales-1-165e | A cushion sinks and slides a little, and the old keys slip down and shine on the sofa.
+tk-senales-2-efc6 | The brass magnifying glass slides slowly over the plain cards, light bending through its lens.
+tk-senales-3-ae34 | The reflection in the wavy mirror stretches and bends slowly while the street lamp light flickers.
+tk-senales-4-75d3 | The warm lamp glows a little brighter and the leaves of the plant move softly between the two armchairs.
+tk-senales-5-3047 | The blank paper label turns and flutters on its string and the leaves of the branch shake in the wind.
+tk-examen-0-81d9 | The tall wobbly tower of books sways from side to side beside the flickering desk lamp.
+tk-examen-1-c6f4 | Water drops fall fast on the full sponge and spill over it, running down the sink.
+tk-examen-2-6450 | The colourful butterflies fly out of the open book one after another, flapping their wings.
+tk-examen-3-7238 | Golden dust floats through the ray of sun that moves slowly along the shelf of old books.
+tk-examen-4-3ee9 | The small toy train goes round the track while the sleeping cat breathes slowly.
+tk-examen-5-9762 | The school backpack swings softly on its hook and thin clouds pass in front of the moon.
+tk-apego-0-a1a7 | The two cardboard boxes shake a little and their lids slowly open, showing that they are empty.
+tk-apego-1-1049 | The round metal knob turns slowly from left to right, light sliding over the metal.
+tk-apego-2-d5b7 | The kite pulls hard and swings in the strong wind, its tail waving over the green hill.
+tk-apego-3-7444 | The chameleon slowly changes colour from green to orange and blue, moving one eye.
+tk-apego-4-2161 | Steam rises from the cup of tea and the edge of the blanket moves in the breeze of the garden.
+tk-apego-5-5d27 | The two paper lanterns float slowly together on the calm lake, their reflections trembling.
+tk-multitarea-0-0e57 | The television light flickers fast, the lamp blinks and the radio shakes on the crowded table.
+tk-multitarea-1-3abc | The green frog jumps from the water lily leaf into the pond with a splash, ripples spreading.
+tk-multitarea-2-a2be | Gold coins fall one by one into the glass jar and bounce on the pile.
+tk-multitarea-3-d0ac | The small steel ball rolls through the corridors of the wooden maze as it tilts slowly.
+tk-multitarea-4-741c | The round kitchen timer turns slowly back and the light moves over the green apple.
+tk-multitarea-5-422a | The finish line ribbon flutters in the wind as the sun rises over the running track.
+tk-psicologo-0-7650 | The crack in the white wall slowly grows a little longer and tiny dust falls, while the hanging plant sways.
+tk-psicologo-1-c5f1 | Water drops fall one after another into the metal bucket, splashing and making rings.
+tk-psicologo-2-6f6c | The wind bends one young tree strongly, while the tree tied to its stake only moves its leaves.
+tk-psicologo-3-3d09 | The small sprout rises and opens its leaves as the snow around it melts in the sun.
+tk-psicologo-4-2bf0 | The bus arrives slowly at the empty stop with its lights on and stops, at dawn.
+tk-psicologo-5-a684 | The door opens slowly a little more and the warm light spreads over the blue evening street.
+tk-mente-0-7bf9 | The red balloon pulls on its string and floats slowly toward the open window, the curtain moving.
+tk-mente-1-323d | The dreamy cloud floats slowly up and down above the sofa, changing its shape softly.
+tk-mente-2-9dc0 | Rain runs down one half of the window while sunlight moves over the green garden on the other half.
+tk-mente-3-c17d | The little boat drifts slowly away on the grey lake, turning a little, ripples behind it.
+tk-mente-4-6706 | A line of soft foam slides up over the wet sand and goes back, shining in the morning light.
+tk-mente-5-0de7 | The white bird lands softly on the wooden post, folds its wings and looks at the sea.
+tk-maquina-0-f43c | The small friendly round robot tilts its head and its two round eyes blink with soft light.
+tk-maquina-1-1545 | The pan with the grey stone slowly goes up on the brass scale, light sliding over the metal.
+tk-maquina-2-81b4 | The morning fog drifts slowly across the long road, hiding and showing it.
+tk-maquina-3-1880 | Steam rises from the two mugs of hot chocolate and the fire flickers behind them.
+tk-maquina-4-1221 | The warm light above the red telephone pulses softly on the white wall.
+tk-maquina-5-5813 | The garden gate opens slowly and the warm windows of the house glow brighter at dusk.
+tk-emocion-0-f741 | The knot of grey wool loosens slowly, one thread sliding out over the wooden table.
+tk-emocion-1-9629 | Sunlight passes through the three coloured bottles and their coloured shadows move over the windowsill.
+tk-emocion-2-4438 | The spider web trembles in the breeze and the dew drops sparkle, the small spider moving its legs slowly.
+tk-emocion-3-83ef | One small soft wave rises, rolls and disappears in the calm sea at sunset.
+tk-emocion-4-f94b | The grass of the green valley waves and the shadow of a cloud passes over the blank wooden sign.
+tk-emocion-5-740d | One coloured pencil rolls slowly out of the box over the sunny desk.
+tk-mesa-0-7ee6 | The candle flame flickers and its reflection dances on the back of the phone lying on the table.
+tk-mesa-1-6d87 | The metal rooster turns quickly from side to side on the roof as the wind changes.
+tk-mesa-2-7868 | The small green sprouts rise and open in some of the glass jars, while the others stay still.
+tk-mesa-3-328c | The clouds move fast over the hill and the radio antenna trembles in the wind.
+tk-mesa-4-8ef6 | Bubbles rise and burst in the blue liquid of the glass flask and a little steam comes out.
+tk-mesa-5-a0c6 | The sunlight and the leaf shadows move slowly over the empty wooden table and the plant.
+tk-llama-0-a028 | A small flame appears on the wick of the white candle and grows, lighting the dark stone.
+tk-llama-1-8612 | The candle flame sways slowly and softly in the dark, warm light breathing around it.
+tk-llama-2-6dd1 | The firefly flies slowly over the dark grass, its light turning on and off.
+tk-llama-3-834c | The thin incense smoke rises and curls slowly in the ray of light.
+tk-llama-4-8ed0 | Soft light moves slowly over the round stone and the perfect circles of the raked sand.
+tk-llama-5-099c | The tiny floating candles drift slowly on the dark lake, their reflections trembling.
+tk-escribele-0-694d | Snowflakes fall slowly around the telephone booth and its warm light flickers softly.
+tk-escribele-1-aa74 | The lid of the small treasure chest opens slowly and golden light spreads over the sand, waves behind.
+tk-escribele-2-395a | The wind moves all the leaves of the big old oak tree while its trunk stays firm, grass waving.
+tk-escribele-3-e1bb | The clear river flows under the stone bridge, light glittering on the water.
+tk-escribele-4-7d22 | The two small wooden boats rock together on the water, the rope between them getting tight and loose.
+tk-escribele-5-064e | The two swallows fly together across the golden sky, turning in a wide circle.
+tk-lunes-0-d97e | The cotton rain cloud swings on its string over the small stage as the spotlight grows.
+tk-lunes-1-3bfe | The blank price tag flaps in the wind on the blue suitcase while small waves arrive on the beach.
+tk-lunes-2-45e6 | Snowflakes fall slowly and the small blue flower sways in the snowy garden.
+tk-lunes-3-e014 | Raindrops slide down the window and the candle flame flickers warmly inside.
+tk-lunes-4-3ee6 | The porch lamp glows brighter and small moths fly around it over the wooden bench.
+tk-lunes-5-2bdc | The tram passes slowly along the sunny street and the trees move in the breeze.
