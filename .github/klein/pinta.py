@@ -10,7 +10,7 @@ ESTILO = '3D animated feature film still, {}. Cinematic soft lighting, rich harm
 GENTE = re.compile(r'\b(man|men|woman|women|person|people|child|children|boy|girl|baby|friends?|family|couple|doctor|teacher|scientist|student|hands?|mother|father|grand\w+|patient|therapist|character|runner|\w*player|musician|worker|nurse|crowd|someone)\b')
 BICHO = re.compile(r'\b(dogs?|cats?|horses?|birds?|fish|bears?|cows?|foxe?s?|owls?|rabbits?|mouse|mice|elephants?|lions?|deer|sheep|goats?|turtles?|frogs?|bees?|butterfl\w+|ducks?|ducklings?|chicks?|snails?|puppy|kitten|animals?|squirrels?|monkeys?|gulls?|swans?|whales?|dolphins?|parrots?|ants?|hamster|octopus|penguins?|wolf|wolves|hedgehog|crab|donkey|zebra)\b')
 def quien(i): a, b = GENTE.search(i), BICHO.search(i); return ', anatomically correct people and animals' if a and b else ', anatomically correct people' if a else ', the animal has a natural anatomy' if b else ''
-ORDEN = [('sonido', 'fondo'), ('mini', 'portada', 'cerebroimg'), ('zona', 'larga-cerebro', 'neuro')]               # lo que antes se puede publicar, primero
+ORDEN = [('tema',), ('zona', 'larga-cerebro', 'neuro'), ('psico',), ('sonido', 'fondo'), ('mini', 'portada', 'cerebroimg')]               # lo que antes se puede publicar, primero
 def trabajos(que, fil):
     """Una lista de trabajos (listas/*.json) o las ideas de las láminas (../cine3d/ideas/*.txt), con el mismo nombre que ya tenían."""
     if que != 'laminas': return [j for j in json.load(open(que if os.path.isfile(que) else f'{D}/listas/{que}.json')) if re.search(fil, j['n'])]
@@ -18,7 +18,7 @@ def trabajos(que, fil):
     for v, _, idea, n in ideas():
         if idea[0] == '@' or v.startswith('plato-') or not re.search(fil, n): continue                              # los platos salen de su receta: listas/platos.json
         w, h = TAM.get(v.split('-')[0], (720, 1280)); out.append(dict(n=n, texto=ESTILO.format(idea.rstrip('.'), quien(idea.lower())), w=w, h=h, sem=int(hashlib.sha1(n.encode()).hexdigest()[:8], 16) % 10 ** 6, cal=84))
-    return sorted(out, key=lambda j: (antes.get(j['n'].rsplit('-', 1)[0], 10 ** 6), next((i for i, z in enumerate(ORDEN) if j['n'].startswith(z)), 5)))
+    return sorted(out, key=lambda j: (antes.get(j['n'].rsplit('-', 1)[0], 10 ** 6), next((i for i, z in enumerate(ORDEN) if j['n'].startswith(z)), 9)))
 def baja(sub):
     if not glob.glob(f'{M}/{sub}/*'):
         from huggingface_hub import snapshot_download
