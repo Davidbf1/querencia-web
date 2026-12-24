@@ -27,7 +27,7 @@ jobs:
       - if: steps.p.outputs.n != '0'
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu; pip install -q transformers==5.27.1 accelerate==1.16.0 safetensors numpy sentencepiece
-          python3 -c "import json,os;q=os.environ['Q'].split();json.dump({t['n']:t['orden'] for t in json.load(open('.github/redes/$LISTA.json')) if t['n'] in q},open('frases.json','w'))"; python .github/movimiento/texto.py frases.json frases.pt | tail -1 | cut -c1-300
+          python3 -c "import json,os;q=os.environ['Q'].split();T=[t for t in json.load(open('.github/redes/$LISTA.json')) if t['n'] in q];json.dump({t['n']:t['orden'] for t in T}|{t['lejos']:t['lejos'] for t in T if t.get('lejos')},open('frases.json','w'))"; python .github/movimiento/texto.py frases.json frases.pt | tail -1 | cut -c1-300
         env: { Q: '${{ steps.p.outputs.nombres }}' }
       - if: steps.p.outputs.n != '0'
         uses: actions/upload-artifact@v4

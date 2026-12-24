@@ -1,6 +1,6 @@
 """Convierte una lámina en un plano de vídeo de verdad: se mueve lo que hay dentro, no la cámara (Wan2.2 TI2V 5B Turbo, cuatro pasos, Apache 2.0).
 python anima.py <lista.json> <nombre[,nombre…]> <frases.pt> <salida>
-Trabajo: {n, im: "rama/archivo.webp", orden (en inglés, qué se mueve), w, h, cuadros (4k+1, a 24 por segundo; o una lista, [121, 121]: cada trozo sigue desde el último fotograma del anterior), semilla, modo: "salto" (como se entrenó) o "unipc", vae: 1 para revelar también con el revelador grande}.
+Trabajo: {n, im: "rama/archivo.webp", orden (en inglés, qué se mueve), w, h, cuadros (4k+1, a 24 por segundo; o una lista, [121, 121]: cada trozo sigue desde el último fotograma del anterior), semilla, modo: "salto" (como se entrenó) o "unipc", vae: 1 para revelar también con el revelador grande, fin: lámina en la que debe acabar, lejos: de qué debe alejarse (manos que nadie ha pedido, objetos nuevos), fuerza: [2] cuánto en cada uno de los primeros pasos}.
 La primera imagen del plano es la lámina tal cual. Sale <n>.mp4 (casi sin pérdida) y <n>.jpg (tira para revisar)."""
 import io, json, os, subprocess, sys, time, urllib.request, numpy as np, torch
 from accelerate import init_empty_weights
@@ -45,14 +45,16 @@ def plano(t, z, cuadros, g, zf=None):
     k = (cuadros - 1) // 4 + 1; forma = (1, z.shape[1], k, *z.shape[3:]); ruido = lambda: torch.randn(forma, generator=g)
     M = torch.ones(1, 1, k, *z.shape[3:]); M[:, :, 0] = 0; x = ruido(); z = z.expand(-1, -1, k, -1, -1).clone()
     if zf is not None: M[:, :, -1] = 0; z[:, :, -1:] = zf
-    e = torch.nn.functional.pad(F[t['n']], (0, 0, 0, 512 - len(F[t['n']])))[None]
-    def paso(x, tt): return red(((1 - M) * z + M * x).to(torch.bfloat16), timestep=(M[0, 0][:, ::2, ::2] * tt).flatten()[None], encoder_hidden_states=e, return_dict=False)[0].float()
+    rel = lambda f: torch.nn.functional.pad(f, (0, 0, 0, 512 - len(f)))[None]; e = rel(F[t['n']]); no = rel(F[t['lejos']]) if t.get('lejos') else None; Z = t.get('fuerza', [2]) if no is not None else []
+    def paso(x, tt, i=9):
+        v = una(x, tt, e); return v + Z[i] * (v - una(x, tt, no)) if i < len(Z) else v
+    def una(x, tt, e): return red(((1 - M) * z + M * x).to(torch.bfloat16), timestep=(M[0, 0][:, ::2, ::2] * tt).flatten()[None], encoder_hidden_states=e, return_dict=False)[0].float()
     if t.get('modo') == 'unipc':
         s = UniPCMultistepScheduler.from_config(UniPCMultistepScheduler.load_config(D, subfolder='scheduler'), flow_shift=5.); s.set_timesteps(4)
         for i, tt in enumerate(s.timesteps): x = s.step(paso(x, float(tt)), tt, x, return_dict=False)[0]; di(t['n'], 'paso', i + 1)
     else:                                                    # se limpia del todo y se vuelve a ensuciar un poco menos, como en su entrenamiento
         S = [5 * a / (1 + 4 * a) for a in (1., .75, .5, .25)]
-        for i, a in enumerate(S): v = paso(x, a * 1000); limpio = x - a * v; x = limpio if i == 3 else (1 - S[i + 1]) * limpio + S[i + 1] * ruido(); di(t['n'], 'paso', i + 1)
+        for i, a in enumerate(S): v = paso(x, a * 1000, i); limpio = x - a * v; x = limpio if i == 3 else (1 - S[i + 1]) * limpio + S[i + 1] * ruido(); di(t['n'], 'paso', i + 1)
     return (1 - M) * z + M * x
 for t in T:
     g = torch.Generator().manual_seed(t.get('semilla', 1)); z, O = t['z'], []; ref = np.asarray(foto(t))
