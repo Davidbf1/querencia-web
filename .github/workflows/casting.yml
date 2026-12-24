@@ -1,0 +1,38 @@
+name: Audición de voces
+on:
+  workflow_dispatch:
+    inputs:
+      motores: { description: 'lista JSON', default: '["vox","qwen"]' }
+      papeles: { description: 'lista JSON', default: '[0,1,2,3,4,5]' }
+      tomas: { default: '3' }
+permissions: { contents: write }
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix: { motor: '${{ fromJSON(inputs.motores) }}', papel: '${{ fromJSON(inputs.papeles) }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: '.github/voces', sparse-checkout-cone-mode: true }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Instalar
+        run: |
+          lscpu | grep 'Model name'; sudo apt-get install -y -q sox ffmpeg >/dev/null 2>&1 || true
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q ${{ matrix.motor == 'vox' && 'voxcpm' || 'qwen-tts' }} faster-whisper librosa soundfile
+      - name: Grabar
+        env: { TOMAS: '${{ inputs.tomas }}' }
+        run: python .github/voces/casting.py ${{ matrix.motor }} ${{ matrix.papel }}
+      - name: Subir
+        if: always()
+        run: |
+          [ -d casting ] || exit 0
+          U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git init -q -b casting r && cd r && git config user.name "querencia-bot" && git config user.email "bot@users.noreply.github.com"
+          for i in $(seq 1 12); do
+            git fetch -q --depth 1 "$U" casting 2>/dev/null && git reset -q --hard FETCH_HEAD || true
+            cp -r ../casting/. . && git add -A && { git commit -qm "Audición ${{ matrix.motor }} ${{ matrix.papel }}" || true; }
+            git push -q "$U" HEAD:casting && exit 0; sleep $((RANDOM % 9 + 2)); done; exit 1
