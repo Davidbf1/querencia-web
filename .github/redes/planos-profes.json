@@ -1,65 +1,58 @@
 [
 {
-"n": "pro-lia-libre",
-"im": "pro_m1_lia.webp",
-"orden": "The young woman sits cross-legged and very slowly lifts both hands from the knees, brings them together in front of the chest and joins the open palms with straight fingers in a calm prayer gesture, then holds still. The legs, the body and the background stay still. Locked camera, animated film, natural smooth motion, detailed hands with five fingers.",
-"w": 960,
-"h": 960,
-"cuadros": 81,
-"semilla": 1,
-"modo": "salto"
-},
-{
-"n": "pro-lia-fin",
+"n": "pro-lia-fin2",
 "im": "pro_m1_lia.webp",
 "fin": "pro_m1_lia_rezo.webp",
 "orden": "The young woman sits cross-legged and very slowly lifts both hands from the knees, brings them together in front of the chest and joins the open palms with straight fingers in a calm prayer gesture, then holds still. The legs, the body and the background stay still. Locked camera, animated film, natural smooth motion, detailed hands with five fingers.",
 "w": 960,
 "h": 960,
-"cuadros": 81,
+"cuadros": [
+73
+],
 "semilla": 1,
-"modo": "salto"
+"modo": "salto",
+"lejos": "A closed fist, clenched hands, missing fingers, fused fingers, extra fingers, a deformed hand, an extra arm, blurry smeared hands, a ring, a bracelet, another person. The camera moves."
 },
 {
-"n": "pro-kofi-libre",
-"im": "pro_m1_kofi.webp",
-"orden": "The man sits cross-legged and very slowly lifts both hands from the knees, brings them together in front of the chest and joins the open palms with straight fingers in a calm prayer gesture, then holds still. The legs, the body and the background stay still. Locked camera, animated film, natural smooth motion, detailed hands with five fingers.",
-"w": 960,
-"h": 960,
-"cuadros": 81,
-"semilla": 1,
-"modo": "salto"
-},
-{
-"n": "pro-kofi-fin",
+"n": "pro-kofi-fin2",
 "im": "pro_m1_kofi.webp",
 "fin": "pro_m1_kofi_rezo.webp",
 "orden": "The man sits cross-legged and very slowly lifts both hands from the knees, brings them together in front of the chest and joins the open palms with straight fingers in a calm prayer gesture, then holds still. The legs, the body and the background stay still. Locked camera, animated film, natural smooth motion, detailed hands with five fingers.",
 "w": 960,
 "h": 960,
-"cuadros": 81,
+"cuadros": [
+73
+],
 "semilla": 1,
-"modo": "salto"
+"modo": "salto",
+"lejos": "A closed fist, clenched hands, missing fingers, fused fingers, extra fingers, a deformed hand, an extra arm, blurry smeared hands, a ring, a bracelet, another person. The camera moves."
 },
 {
-"n": "pro-wei-libre",
-"im": "pro_m1_wei.webp",
-"orden": "The man sits cross-legged and very slowly lifts both hands from the knees, brings them together in front of the chest and joins the open palms with straight fingers in a calm prayer gesture, then holds still. The legs, the body and the background stay still. Locked camera, animated film, natural smooth motion, detailed hands with five fingers.",
-"w": 960,
-"h": 960,
-"cuadros": 81,
-"semilla": 1,
-"modo": "salto"
-},
-{
-"n": "pro-wei-fin",
+"n": "pro-wei-fin2",
 "im": "pro_m1_wei.webp",
 "fin": "pro_m1_wei_rezo.webp",
 "orden": "The man sits cross-legged and very slowly lifts both hands from the knees, brings them together in front of the chest and joins the open palms with straight fingers in a calm prayer gesture, then holds still. The legs, the body and the background stay still. Locked camera, animated film, natural smooth motion, detailed hands with five fingers.",
 "w": 960,
 "h": 960,
-"cuadros": 81,
+"cuadros": [
+73
+],
 "semilla": 1,
-"modo": "salto"
+"modo": "salto",
+"lejos": "A closed fist, clenched hands, missing fingers, fused fingers, extra fingers, a deformed hand, an extra arm, blurry smeared hands, a ring, a bracelet, another person. The camera moves."
+},
+{
+"n": "pro-lia-fin3",
+"im": "pro_m1_lia.webp",
+"fin": "pro_m1_lia_rezo.webp",
+"orden": "The young woman sits cross-legged and very slowly lifts both hands from the knees, brings them together in front of the chest and joins the open palms with straight fingers in a calm prayer gesture, then holds still. The legs, the body and the background stay still. Locked camera, animated film, natural smooth motion, detailed hands with five fingers.",
+"w": 960,
+"h": 960,
+"cuadros": [
+73
+],
+"semilla": 21,
+"modo": "salto",
+"lejos": "A closed fist, clenched hands, missing fingers, fused fingers, extra fingers, a deformed hand, an extra arm, blurry smeared hands, a ring, a bracelet, another person. The camera moves."
 }
 ]
