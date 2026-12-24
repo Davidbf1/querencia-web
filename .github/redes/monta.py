@@ -135,7 +135,7 @@ def hace(g, IM, VO, MU, SAL):
     else: capas = [[(a, b, letras(equilibra(s.rstrip(',;:'), sub, 860), sub, 1392, 78)) for a, b, s in e['subs']] for e in esc]; gl = equilibra(g['gancho'], gan, 900); hg = letras(gl, gan, 470 - (len(gl) - 1) * 58, 116)
     if RP:                                                                                          # TikTok: el gancho en coral arriba, las palabras en crema, y un corte de encuadre cada segundo y medio
         tinta, crema, coral = (52, 26, 48), (253, 247, 236), (232, 92, 74); fp = fu('inter-negra', 92); fg = fu('fraunces', 108)
-        capas = [[(a, b, Placa(equilibra(x.rstrip(',;:'), fp, 830), fp, 1240, tinta, crema)) for a, b, x in e['subs']] for e in esc]; hg = Placa(equilibra(g['gancho'], fg, 820), fg, 520, (255, 255, 255), coral)
+        capas = [[(a, b, Placa(equilibra(x.rstrip(',;:'), fp, 830), fp, 1400, tinta, crema)) for a, b, x in e['subs']] for e in esc]; hg = Placa(equilibra(g['gancho'], fg, 820), fg, 520, (255, 255, 255), coral)
         for e in esc: n = max(1, round((e['b'] - e['a']) / 1.6)); e['cortes'] = [e['a'] + (e['b'] - e['a']) * i / n for i in range(1, n)]
     if not LG: cierre = [letras(['Querencia'], mar, 800, 0), letras(['Bienestar y calma, en español.', 'Gratis en Google Play.'], fu('inter', 50), 935, 70), letras(equilibra(fue, pie, 860), pie, 1360 if RP else 1660, 54, .85)]
     peso = ['-crf', '18'] if not LG else ['-crf', '19', '-maxrate', f'{int(90e3 * 8 / dur - 200)}k', '-bufsize', f'{int(180e3 * 8 / dur)}k']      # los largos, por debajo de 95 MB
@@ -157,7 +157,7 @@ def hace(g, IM, VO, MU, SAL):
         elif RP:
             for a, b, c in capas[k]:
                 if a <= t < b: c.pon(x, t - a)
-            if t < 1.9: hg.pon(x, t + .2, min(1, (1.9 - t) / .15))
+            if t < 2.3: hg.pon(x, t + .2, min(1, (2.3 - t) / .15))
         else:
             for a, b, c in capas[k]:
                 if a <= t < b: pon(x, c, min(1, (t - a) / .5, (b - t) / .4) if LG else min(1, (t - a) / .1 + .35))
