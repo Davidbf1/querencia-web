@@ -5,34 +5,62 @@ on:
     inputs:
       lista: { description: 'listas/<nombre>.json o redes:<id>:<voz>', required: true }
       rama: { description: 'Rama de salida', default: 'voces-frases' }
-      maquinas: { description: 'Lista JSON de trozos', default: '[0]' }
+      trozos: { description: 'En cuántos trozos se reparte', default: '1' }
+      maquinas: { description: 'Máquinas a la vez', default: '8' }
 permissions: { contents: write }
+# Las máquinas sin bf16 tardan varias veces más: se apartan en segundos y otra coge el trozo (refs/narra/<ejecución>/<trozo>), igual que en mueve.yml.
 jobs:
+  reparte:
+    runs-on: ubuntu-latest
+    outputs: { puestos: '${{ steps.p.outputs.puestos }}' }
+    steps:
+      - id: p
+        run: python3 -c "print('puestos='+str(list(range(min(250,${{ inputs.trozos }}*8)))))" >> "$GITHUB_OUTPUT"
   grabar:
+    needs: reparte
     runs-on: ubuntu-latest
     timeout-minutes: 350
-    strategy: { fail-fast: false, matrix: { trozo: '${{ fromJSON(inputs.maquinas) }}' } }
-    env: { LISTA: '${{ inputs.lista }}', RAMA: '${{ inputs.rama }}', K: '${{ matrix.trozo }}', N: '${{ strategy.job-total }}' }
+    strategy: { fail-fast: false, max-parallel: '${{ fromJSON(inputs.maquinas) }}', matrix: { puesto: '${{ fromJSON(needs.reparte.outputs.puestos) }}' } }
+    env: { LISTA: '${{ inputs.lista }}', RAMA: '${{ inputs.rama }}', N: '${{ inputs.trozos }}', U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
     steps:
-      - uses: actions/checkout@v4
+      - id: m
+        run: |
+          grep -m1 'model name' /proc/cpuinfo; grep -qE 'avx512_bf16|amx_bf16' /proc/cpuinfo || { echo "máquina lenta, se aparta"; exit 0; }
+          git init -q c && cd c && git config user.name querencia-bot && git config user.email bot@users.noreply.github.com
+          H=$(git ls-remote "$U" "refs/narra/$GITHUB_RUN_ID/*" | sed 's#.*/##' | sort); T=$(git hash-object -w -t tree /dev/null)
+          for k in $(seq 0 $((N - 1))); do
+            grep -qx "$k" <<< "$H" && continue
+            git push -q --force-with-lease="refs/narra/$GITHUB_RUN_ID/$k:" "$U" "$(git commit-tree $T -m "puesto ${{ matrix.puesto }}")":refs/narra/$GITHUB_RUN_ID/$k 2>/dev/null && { echo "trozo=$k" >> "$GITHUB_OUTPUT"; echo "K=$k" >> "$GITHUB_ENV"; echo "cojo el trozo $k"; break; }
+          done
+      - if: steps.m.outputs.trozo
+        uses: actions/checkout@v4
         with: { sparse-checkout: ".github/voces\n.github/redes", sparse-checkout-cone-mode: true }
-      - uses: actions/setup-python@v5
+      - if: steps.m.outputs.trozo
+        uses: actions/setup-python@v5
         with: { python-version: '3.11' }
-      - name: Instalar
+      - if: steps.m.outputs.trozo
+        name: Instalar
         run: |
           lscpu | grep 'Model name'; sudo apt-get install -y -q sox ffmpeg >/dev/null 2>&1 || true
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q qwen-tts faster-whisper librosa soundfile num2words
           git fetch -q --depth 1 --filter=blob:none origin "$RAMA" 2>/dev/null && git ls-tree -r --name-only FETCH_HEAD | grep '\.ogg$' | sed 's/\.ogg//' > hechos.txt || true; touch hechos.txt
-      - run: python .github/voces/narra.py "$LISTA" "$K" "$N" res
+      - if: steps.m.outputs.trozo
+        run: python .github/voces/narra.py "$LISTA" "$K" "$N" res
       - name: Subir
-        if: always()
+        if: always() && steps.m.outputs.trozo
         run: |
           [ -d res ] || exit 0
-          U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
           git init -q -b "$RAMA" r && cd r && git config user.name "querencia-bot" && git config user.email "bot@users.noreply.github.com"
           for i in $(seq 1 15); do
             git fetch -q --depth 1 --filter=blob:none "$U" "$RAMA" 2>/dev/null && git reset -q --soft FETCH_HEAD && git read-tree FETCH_HEAD || true
             (cd ../res && find . -type f | sed 's#^\./##') | while read f; do git update-index --add --cacheinfo "100644,$(git hash-object -w "../res/$f"),$f"; done
             git diff --cached --quiet FETCH_HEAD 2>/dev/null || git commit -qm "Narraciones $LISTA"
             git push -q "$U" HEAD:"$RAMA" && exit 0; sleep $((RANDOM % 9 + 2)); done; exit 1
+  limpia:
+    needs: grabar
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - run: git init -q; git ls-remote "$U" "refs/narra/$GITHUB_RUN_ID/*" | cut -f2 | sed 's/^/:/' | xargs -r git push -q "$U" || true
+        env: { U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }

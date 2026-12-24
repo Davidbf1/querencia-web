@@ -1,0 +1,5526 @@
+[
+{
+"voz": "0noche",
+"texto": "Hoy vamos a sentarnos un rato con algo que pesa. Elige una emoción de tamaño medio, que puedas mirar sin que te arrastre."
+},
+{
+"voz": "0noche",
+"texto": "Trae a la memoria la situación que la despierta. Solo lo justo para que el cuerpo la reconozca."
+},
+{
+"voz": "0noche",
+"texto": "El primer paso es reconocer. ¿Qué hay aquí? Prueba con una palabra: tristeza, miedo, vergüenza, rabia. Si no encuentras la exacta, sirve una que se le acerque."
+},
+{
+"voz": "0noche",
+"texto": "Dila por dentro, despacio, como quien saluda a alguien que ya estaba en la habitación."
+},
+{
+"voz": "0noche",
+"texto": "El segundo paso es permitir. Durante un par de minutos, esta emoción puede estar. No hace falta que te guste."
+},
+{
+"voz": "0noche",
+"texto": "Quizá notes ganas de apartarla o de distraerte. Es lógico. Prueba a dejarle un hueco, igual que harías sitio en un banco."
+},
+{
+"voz": "0noche",
+"texto": "El tercer paso es investigar, con mucha suavidad. ¿En qué parte del cuerpo vive? ¿Tiene temperatura, borde, peso?"
+},
+{
+"voz": "0noche",
+"texto": "Acércate con la atención a ese lugar y quédate en la orilla. Si es demasiado, vuelve a tus pies y descansa ahí."
+},
+{
+"voz": "0noche",
+"texto": "Ahora hazle una pregunta: ¿qué necesitas? Espera sin buscar la respuesta. A veces es descanso. A veces, que alguien lo sepa."
+},
+{
+"voz": "0noche",
+"texto": "El último paso es cuidar. Lleva una mano al sitio donde más se note y deja que te llegue su calor."
+},
+{
+"voz": "0noche",
+"texto": "Con esa mano ahí, dite lo que le dirías a una buena amiga que sintiera esto mismo."
+},
+{
+"voz": "0noche",
+"texto": "Fíjate en que hay una emoción, y hay alguien que la está mirando con cariño. Las dos cosas caben en ti."
+},
+{
+"voz": "0noche",
+"texto": "Deja la mano caer. Observa si el peso ha cambiado de forma, o si sigue igual y simplemente lo llevas con más compañía."
+},
+{
+"voz": "0noche",
+"texto": "Cuando salgas de aquí, piensa si hay un gesto pequeño que puedas hacer hoy por lo que has descubierto."
+},
+{
+"voz": "0noche",
+"texto": "Siéntate de forma que la espalda suba desde la cadera con cierta dignidad, sin rigidez."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en una montaña que conozcas, o inventa una. Déjala aparecer entera, desde lejos."
+},
+{
+"voz": "0noche",
+"texto": "Mira lo ancha que es por abajo. Lleva siglos apoyada en el mismo sitio y no le cuesta ningún esfuerzo."
+},
+{
+"voz": "0noche",
+"texto": "Nota ahora tu propia base: las piernas, la cadera, el contacto con lo que te sostiene. Ahí empieza tu montaña."
+},
+{
+"voz": "0noche",
+"texto": "El tronco es la ladera. La cabeza, una cumbre tranquila con mucho aire alrededor."
+},
+{
+"voz": "0noche",
+"texto": "Amanece sobre ella. La luz baja poco a poco por las rocas, y la montaña no hace nada para que ocurra."
+},
+{
+"voz": "0noche",
+"texto": "Después llegan las nubes. Truena. Cae una lluvia fuerte que corre por los barrancos."
+},
+{
+"voz": "0noche",
+"texto": "Por dentro, en la piedra, hay silencio."
+},
+{
+"voz": "0noche",
+"texto": "Puede que hoy también haga mal tiempo en tu vida. Mira ese tiempo desde la roca."
+},
+{
+"voz": "0noche",
+"texto": "Una ráfaga trae un pensamiento, otra trae un nervio. Pasan por la ladera y siguen su camino."
+},
+{
+"voz": "0noche",
+"texto": "Llega la noche, y luego otra mañana. Cambia todo lo que rodea a la montaña, y ella continúa ahí."
+},
+{
+"voz": "0noche",
+"texto": "Respira con esa misma anchura. Un rato más de piedra, de altura, de calma."
+},
+{
+"voz": "0noche",
+"texto": "Antes de levantarte, guarda la sensación de la base. Hoy, si algo te sacude, puedes buscarla en tus pies."
+},
+{
+"voz": "0noche",
+"texto": "Deja que las manos descansen una sobre otra, con las palmas hacia arriba, formando un cuenco."
+},
+{
+"voz": "0noche",
+"texto": "En ese cuenco vamos a poner un lago. Hazlo del tamaño que quieras, con las orillas que más te gusten."
+},
+{
+"voz": "0noche",
+"texto": "Hoy sopla viento y el agua está revuelta. Se parece a cómo a veces llega la cabeza al final de un día largo."
+},
+{
+"voz": "0noche",
+"texto": "El fondo se ha removido y no se ve nada. Nadie puede aclarar un lago con las manos. Solo se puede esperar."
+},
+{
+"voz": "0noche",
+"texto": "Así que esperamos."
+},
+{
+"voz": "0noche",
+"texto": "El viento afloja un poco. Una ola llega a la orilla, y la siguiente ya viene más baja."
+},
+{
+"voz": "0noche",
+"texto": "La arena del fondo empieza a posarse, grano a grano, sin que nadie la empuje."
+},
+{
+"voz": "0noche",
+"texto": "Si cae una piedra, si te llega una preocupación, mira los círculos que hace en la superficie. Se abren, se abren, y desaparecen."
+},
+{
+"voz": "0noche",
+"texto": "Ahora el agua va quedando lisa. En ella se refleja un trozo de cielo."
+},
+{
+"voz": "0noche",
+"texto": "Baja con la mirada hacia lo hondo. Allí abajo, incluso cuando había viento, el agua estaba quieta."
+},
+{
+"voz": "0noche",
+"texto": "Descansa en esa profundidad. No tienes nada que sujetar."
+},
+{
+"voz": "0noche",
+"texto": "Una brisa suave riza de nuevo la superficie. Es la vida, que sigue, y el lago la deja pasar."
+},
+{
+"voz": "0noche",
+"texto": "Abre despacio las manos y siente el aire en las palmas. El fondo tranquilo se viene contigo."
+},
+{
+"voz": "0noche",
+"texto": "Planta los pies en el suelo y empuja un poco, como si quisieras dejar tu huella."
+},
+{
+"voz": "0noche",
+"texto": "Si el corazón va rápido, tiene su motivo: el cuerpo ha oído una alarma y se ha puesto en marcha para cuidarte."
+},
+{
+"voz": "0noche",
+"texto": "Vamos a darle una señal distinta. Deja salir el aire por la boca, largo y fino, como si empañaras un cristal."
+},
+{
+"voz": "0noche",
+"texto": "Otra vez, sin llenar demasiado el pecho. Lo importante es la salida."
+},
+{
+"voz": "0noche",
+"texto": "Una más, y deja que los hombros bajen con ella."
+},
+{
+"voz": "0noche",
+"texto": "Gira la cabeza despacio y mira el lugar en el que estás. Busca la puerta, una ventana, algo de color azul."
+},
+{
+"voz": "0noche",
+"texto": "Toca algo que tengas cerca. ¿Es liso o rugoso? ¿Está frío? Cuéntatelo con detalle."
+},
+{
+"voz": "0noche",
+"texto": "Ahora dile al miedo: te he oído. Gracias por avisar. Voy a mirar yo qué hay."
+},
+{
+"voz": "0noche",
+"texto": "Pregúntate si el peligro está en esta habitación, o en algo que todavía no ha ocurrido."
+},
+{
+"voz": "0noche",
+"texto": "Si es algo que aún no ha ocurrido, el cuerpo puede aflojar un poco mientras tanto. Suelta la lengua. Suelta el vientre."
+},
+{
+"voz": "0noche",
+"texto": "El miedo suele venir en forma de ola. Quizá sientas que baja, que vuelve a subir y que baja otra vez. Sigue exhalando largo."
+},
+{
+"voz": "0noche",
+"texto": "Has pasado por otras olas como esta. Recuerda una, y recuerda también que terminó."
+},
+{
+"voz": "0noche",
+"texto": "Mira de nuevo a tu alrededor. Aquí estás, con miedo o con menos miedo, y con los pies en el suelo."
+},
+{
+"voz": "0noche",
+"texto": "Elige ahora una cosa muy pequeña para el próximo minuto: beber agua, abrir la ventana, escribir a alguien."
+},
+{
+"voz": "0noche",
+"texto": "El día ya está hecho. Deja que la almohada reciba el peso de la cabeza."
+},
+{
+"voz": "0noche",
+"texto": "Vamos a recorrerlo como si pasaras las páginas de un álbum, sin corregir ninguna foto."
+},
+{
+"voz": "0noche",
+"texto": "Empieza por la mañana. ¿Qué fue lo primero que viste al abrir los ojos?"
+},
+{
+"voz": "0noche",
+"texto": "Sigue hacia el mediodía. Busca un sabor, una luz, un rato en el que respiraste mejor."
+},
+{
+"voz": "0noche",
+"texto": "Cuando encuentres algo agradable, detente ahí. Míralo un poco más de lo que lo miraste entonces."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en alguien que hoy te lo puso un poco más fácil. Tal vez alguien que te sujetó una puerta, o que te preguntó cómo ibas."
+},
+{
+"voz": "0noche",
+"texto": "Dale las gracias en silencio, con sus gestos en la memoria."
+},
+{
+"voz": "0noche",
+"texto": "Quizá también hubo un momento feo. Está en el álbum, y no ocupa todas las páginas."
+},
+{
+"voz": "0noche",
+"texto": "Busca ahora algo que hiciste tú. Algo que nadie vio, o que nadie te agradeció."
+},
+{
+"voz": "0noche",
+"texto": "Agradécetelo. Lo hiciste con las fuerzas que tenías."
+},
+{
+"voz": "0noche",
+"texto": "Cierra el álbum y déjalo en la mesilla. Mañana habrá páginas nuevas."
+},
+{
+"voz": "0noche",
+"texto": "Si te apetece, quédate con una sola imagen, la más amable de todas, y deja que se vaya borrando a la vez que te duermes."
+},
+{
+"voz": "0noche",
+"texto": "Buenas noches. Que descanses."
+},
+{
+"voz": "0noche",
+"texto": "No tienes que ponerte en ninguna postura especial. Quédate donde el cansancio te ha dejado."
+},
+{
+"voz": "0noche",
+"texto": "Por unos minutos nadie espera nada de ti. Yo tampoco."
+},
+{
+"voz": "0noche",
+"texto": "Deja que los párpados bajen lo que quieran bajar."
+},
+{
+"voz": "0noche",
+"texto": "Hay cansancios de cuerpo, de cabeza y de corazón. ¿Cuál es el de hoy? Puede que sean varios."
+},
+{
+"voz": "0noche",
+"texto": "Sea cual sea, probablemente llevas tiempo sosteniendo algo. Mira si puedes dejarlo en el suelo, al alcance de la mano, solo durante este rato."
+},
+{
+"voz": "0noche",
+"texto": "Nota el sitio donde más pesa el cuerpo. Entrégale ahí un poco más de peso."
+},
+{
+"voz": "0noche",
+"texto": "La frente trabaja mucho sin que nos demos cuenta. Déjala lisa."
+},
+{
+"voz": "0noche",
+"texto": "La mandíbula también. Permite que se separen un poco los dientes."
+},
+{
+"voz": "0noche",
+"texto": "No hace falta respirar mejor. El aire ya sabe el camino."
+},
+{
+"voz": "0noche",
+"texto": "Quizá aparezca una voz que diga que deberías estar haciendo algo. Agradécele el interés y deja que hable en la habitación de al lado."
+},
+{
+"voz": "0noche",
+"texto": "Parar también es hacer algo por lo que te importa. La tierra se deja en barbecho para que vuelva a dar."
+},
+{
+"voz": "0noche",
+"texto": "Quédate un poco más en este barbecho."
+},
+{
+"voz": "0noche",
+"texto": "Si después puedes, date un descanso de verdad: una siesta, una cena sencilla, una noche temprana."
+},
+{
+"voz": "0noche",
+"texto": "Y si este cansancio dura semanas, cuéntaselo a tu médico. Mereces que alguien lo mire contigo."
+},
+{
+"voz": "0noche",
+"texto": "La rabia trae mucha energía, así que esta práctica se hace moviéndose. Puedes ponerte de pie si te lo pide el cuerpo."
+},
+{
+"voz": "0noche",
+"texto": "Sacude las manos, como si acabaras de lavártelas y no hubiera toalla. Fuerte."
+},
+{
+"voz": "0noche",
+"texto": "Sigue con los brazos enteros. Deja que se note."
+},
+{
+"voz": "0noche",
+"texto": "Ahora aprieta los puños, los brazos, la cara. Todo lo que puedas. Aguanta un momento."
+},
+{
+"voz": "0noche",
+"texto": "Y suelta de golpe, con un soplido."
+},
+{
+"voz": "0noche",
+"texto": "Una segunda vez: aprieta, aprieta."
+},
+{
+"voz": "0noche",
+"texto": "Suelta. Nota el calor que queda en las manos."
+},
+{
+"voz": "0noche",
+"texto": "Empuja una pared con las palmas, o empuja una mano contra la otra. Pon ahí todo el empuje, en esa fuerza que no le hace daño a nadie."
+},
+{
+"voz": "0noche",
+"texto": "Descansa los brazos. El corazón irá deprisa. Déjalo que vaya bajando a su paso."
+},
+{
+"voz": "0noche",
+"texto": "Lleva una mano a la mandíbula y masajéala con las yemas de los dedos, haciendo círculos lentos."
+},
+{
+"voz": "0noche",
+"texto": "Debajo de esta fuerza suele haber algo que te importa. Un límite que alguien cruzó, algo injusto, un cansancio viejo. ¿Qué es lo que estás defendiendo?"
+},
+{
+"voz": "0noche",
+"texto": "Eso que defiendes merece palabras bien elegidas. Puedes buscarlas cuando el cuerpo se haya enfriado."
+},
+{
+"voz": "0noche",
+"texto": "Suelta el aire con un suspiro sonoro, de los que se oyen desde el pasillo."
+},
+{
+"voz": "0noche",
+"texto": "Ve a por un vaso de agua, camina unos pasos, y deja la conversación importante para dentro de un rato."
+},
+{
+"voz": "0noche",
+"texto": "Esta práctica es opcional de principio a fin. Si en algún momento no te sienta bien, puedes quedarte solo con tu respiración."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en alguien con quien tengas un roce. Alguien que te molesta un poco. A quien te haya hecho verdadero daño lo dejamos hoy fuera."
+},
+{
+"voz": "0noche",
+"texto": "Antes que nada, cuídate tú. Nota qué ocurre en tu cuerpo al pensar en esa persona, y respira con eso."
+},
+{
+"voz": "0noche",
+"texto": "Es normal que aparezca tensión. Tienes derecho a que te moleste."
+},
+{
+"voz": "0noche",
+"texto": "Ahora imagina a esa persona lejos, al otro lado de una calle ancha. No te ve."
+},
+{
+"voz": "0noche",
+"texto": "Va cargada con dos bolsas. Dentro hay cosas que no sabes: un dolor, una prisa, un miedo que quizá nunca ha contado."
+},
+{
+"voz": "0noche",
+"texto": "Entender que lleva peso no le da permiso para descargarlo sobre ti. Las dos cosas son verdad a la vez."
+},
+{
+"voz": "0noche",
+"texto": "Desde tu acera, sin cruzar, prueba a desearle algo sencillo: que encuentres algo de paz."
+},
+{
+"voz": "0noche",
+"texto": "Si se te atraganta, no la fuerces. Dale ese deseo a tu propio pecho: que yo encuentre algo de paz."
+},
+{
+"voz": "0noche",
+"texto": "Mira cómo sigue su camino y dobla la esquina."
+},
+{
+"voz": "0noche",
+"texto": "Se ha llevado sus bolsas. ¿Llevabas tú alguna que era suya? Puedes dejarla en la acera."
+},
+{
+"voz": "0noche",
+"texto": "Quédate un momento con las manos libres."
+},
+{
+"voz": "0noche",
+"texto": "Nada de esto te obliga a llamar, ni a perdonar, ni a volver. Solo has descansado de la pelea unos minutos."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve la atención a ti, a tu casa, a la gente con la que es fácil."
+},
+{
+"voz": "0noche",
+"texto": "Mantén los ojos abiertos. Hoy la puerta hacia el presente está en lo que tienes delante."
+},
+{
+"voz": "0noche",
+"texto": "Mira una esquina de la habitación, o del lugar donde estés, y deja que la vista se pasee desde ahí."
+},
+{
+"voz": "0noche",
+"texto": "Busca algo que tenga curvas. Algo que brille. Algo que esté gastado por el uso."
+},
+{
+"voz": "0noche",
+"texto": "Quédate con lo que más te llame y míralo como lo miraría alguien que va a dibujarlo."
+},
+{
+"voz": "0noche",
+"texto": "Pasa ahora a la piel. ¿Dónde hace más frío, en las manos o en la cara?"
+},
+{
+"voz": "0noche",
+"texto": "Siente la ropa en los hombros. Llevaba ahí todo el día sin que la notaras."
+},
+{
+"voz": "0noche",
+"texto": "Junta las yemas de los dedos y muévelas apenas. Hay cientos de matices en ese roce."
+},
+{
+"voz": "0noche",
+"texto": "Es el turno del oído. Encuentra el sonido más lejano que puedas alcanzar."
+},
+{
+"voz": "0noche",
+"texto": "Trae el oído hacia aquí. Quizá un aparato que zumba, o tu ropa al moverte."
+},
+{
+"voz": "0noche",
+"texto": "Y uno todavía más cercano: el aire que entra por tu nariz."
+},
+{
+"voz": "0noche",
+"texto": "Aprovecha ese aire para oler. ¿A qué huele el lugar en el que estás? Puede que a casi nada, y ese casi nada también tiene su olor."
+},
+{
+"voz": "0noche",
+"texto": "Por último, la boca. Pasa la lengua por los dientes y descubre qué sabor queda."
+},
+{
+"voz": "0noche",
+"texto": "Ahora abre todos los sentidos a la vez, como quien abre las ventanas de una casa."
+},
+{
+"voz": "0noche",
+"texto": "Lo que te preocupaba sigue existiendo, y este momento también. Has estado viviendo en él unos minutos."
+},
+{
+"voz": "0noche",
+"texto": "La próxima vez que la cabeza salga corriendo, empieza por una esquina, algo que brille, algo gastado. Con eso basta para volver."
+},
+{
+"voz": "0noche",
+"texto": "Pon una mano en el vientre y la otra en el pecho, y mira cuál de las dos se mueve más."
+},
+{
+"voz": "0noche",
+"texto": "No corrijas nada todavía. Así respirabas hace un momento, sin que nadie mirara."
+},
+{
+"voz": "0noche",
+"texto": "Ahora invita al aire a bajar un poco más, hasta que sea la mano del vientre la que sube."
+},
+{
+"voz": "0noche",
+"texto": "Entra por la nariz, dos, tres, cuatro."
+},
+{
+"voz": "0noche",
+"texto": "Y sale, dos, tres, cuatro, cinco, seis."
+},
+{
+"voz": "0noche",
+"texto": "Entra, dos, tres, cuatro."
+},
+{
+"voz": "0noche",
+"texto": "Sale despacio, tres, cuatro, cinco, seis."
+},
+{
+"voz": "0noche",
+"texto": "Continúa con esa cuenta a tu aire. Si el seis se te hace largo, quédate en cinco."
+},
+{
+"voz": "0noche",
+"texto": "Cuando la salida es más larga que la entrada, el corazón recibe el mensaje de que puede ir más lento."
+},
+{
+"voz": "0noche",
+"texto": "Prueba a soltar el aire como si soplaras una vela sin querer apagarla, solo para ver moverse la llama."
+},
+{
+"voz": "0noche",
+"texto": "Si pierdes la cuenta, empieza por la próxima. Siempre hay una próxima."
+},
+{
+"voz": "0noche",
+"texto": "Deja ya los números. Que el cuerpo siga solo, con la inercia que lleva."
+},
+{
+"voz": "0noche",
+"texto": "Retira las manos y nota la huella tibia que han dejado."
+},
+{
+"voz": "0noche",
+"texto": "Llévate esta cuenta en el bolsillo: cuatro para entrar, seis para salir. Nadie nota que la estás usando."
+},
+{
+"voz": "0noche",
+"texto": "Túmbate si puedes, con los brazos un poco separados del cuerpo. Si te quedas en una silla, apoya bien la espalda."
+},
+{
+"voz": "0noche",
+"texto": "Vamos a visitar el cuerpo como quien recorre una casa al volver de un viaje, encendiendo la luz de cada cuarto."
+},
+{
+"voz": "0noche",
+"texto": "La primera habitación está abajo del todo: los dedos del pie izquierdo. Quizá los notes, quizá no sientas nada. Vale igual."
+},
+{
+"voz": "0noche",
+"texto": "Pasa a la planta, al talón, al tobillo. Y ahora al pie derecho, a ver qué encuentras allí."
+},
+{
+"voz": "0noche",
+"texto": "Sube por las pantorrillas y las rodillas, que llevan todo el día doblándose y estirándose por ti."
+},
+{
+"voz": "0noche",
+"texto": "Los muslos son grandes y pesados. Deja que se hundan un poco más."
+},
+{
+"voz": "0noche",
+"texto": "Llegas a la cadera, donde se guarda buena parte de las horas que pasamos sentados. Dale espacio."
+},
+{
+"voz": "0noche",
+"texto": "La zona baja de la espalda. Si hay una queja, escúchala sin intentar arreglarla."
+},
+{
+"voz": "0noche",
+"texto": "El vientre sube y baja. Aquí la luz ya estaba encendida."
+},
+{
+"voz": "0noche",
+"texto": "El pecho, las costillas que se abren como un abanico, y el corazón trabajando detrás."
+},
+{
+"voz": "0noche",
+"texto": "Baja por los brazos hasta las manos. Las palmas. El hueco entre los dedos."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve por los hombros. Mira si están más arriba de lo que necesitan, y deja que la gravedad haga su parte."
+},
+{
+"voz": "0noche",
+"texto": "El cuello, la garganta, la lengua que descansa."
+},
+{
+"voz": "0noche",
+"texto": "La cara entera: los labios, las mejillas, el espacio entre las cejas."
+},
+{
+"voz": "0noche",
+"texto": "Toda la casa está iluminada. Quédate en ella, de los pies a la coronilla."
+},
+{
+"voz": "0noche",
+"texto": "Apaga las luces una a una, sin prisa, y deja encendida solo la de la respiración."
+},
+{
+"voz": "0noche",
+"texto": "Cuando te levantes, hazlo por fases: primero un costado, después sentarte, después de pie."
+},
+{
+"voz": "0noche",
+"texto": "Cruza las manos sobre el pecho, una encima de la otra, y siente cómo suben y bajan."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en eso por lo que hoy te estás tratando con dureza. Una frase que dijiste, algo que no te salió."
+},
+{
+"voz": "0noche",
+"texto": "Escucha cómo te hablas cuando piensas en ello. El tono, sobre todo el tono."
+},
+{
+"voz": "0noche",
+"texto": "Imagina que quien te cuenta lo mismo es una persona a la que quieres mucho. Está sentada delante de ti y le tiembla un poco la voz."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué cara le pondrías? ¿Qué le dirías primero?"
+},
+{
+"voz": "0noche",
+"texto": "Seguramente no le harías una lista de sus fallos. Seguramente le acercarías un vaso de agua."
+},
+{
+"voz": "0noche",
+"texto": "Pues esa voz, la que usarías con ella, también sabe tu nombre."
+},
+{
+"voz": "0noche",
+"texto": "Deja que te diga algo breve. Lo primero que venga."
+},
+{
+"voz": "0noche",
+"texto": "Todo el mundo, en alguna cama, en algún autobús, está ahora mismo sintiendo que no llega. En esto tienes muchísima compañía."
+},
+{
+"voz": "0noche",
+"texto": "Tratarte bien no te quita ganas de mejorar. Se aprende más al lado de alguien amable."
+},
+{
+"voz": "0noche",
+"texto": "Aprieta un poco las manos contra el pecho, como un abrazo discreto."
+},
+{
+"voz": "0noche",
+"texto": "Cuando hoy vuelva la voz dura, que volverá, prueba a responderle con el tono de hace un momento."
+},
+{
+"voz": "0noche",
+"texto": "Ponte como si fueras a ver pasar trenes: un banco cómodo, ningún sitio al que ir."
+},
+{
+"voz": "0noche",
+"texto": "Estás en el andén. Los trenes son tus pensamientos. Ahora mismo quizá llega uno."
+},
+{
+"voz": "0noche",
+"texto": "Mira qué lleva escrito en el costado. Puede poner trabajo, familia, qué hago de cena."
+},
+{
+"voz": "0noche",
+"texto": "Se para, abre las puertas y espera a que subas. Tú te quedas en el banco."
+},
+{
+"voz": "0noche",
+"texto": "Las puertas se cierran y el tren se va haciendo pequeño."
+},
+{
+"voz": "0noche",
+"texto": "Alguna vez te darás cuenta de que ya vas dentro, tres estaciones más allá. Pasa muchísimo. Bájate y vuelve al andén."
+},
+{
+"voz": "0noche",
+"texto": "Ese instante en el que te das cuenta es el ejercicio completo. Lo demás es esperar trenes."
+},
+{
+"voz": "0noche",
+"texto": "Hay trenes ruidosos, que tocan la bocina y aseguran ser urgentes. Que algo suene fuerte no lo hace más cierto."
+},
+{
+"voz": "0noche",
+"texto": "Entre un tren y el siguiente hay un hueco. Escúchalo."
+},
+{
+"voz": "0noche",
+"texto": "Mira también las vías vacías, el aire, la luz sobre el andén."
+},
+{
+"voz": "0noche",
+"texto": "Quizá haya uno que quieras tomar luego, con calma. Apunta su horario y déjalo salir."
+},
+{
+"voz": "0noche",
+"texto": "Levántate del banco. La estación estará abierta siempre que la necesites."
+},
+{
+"voz": "0noche",
+"texto": "Ya no queda nada que hacer hoy. Deja la pantalla boca abajo y que solo quede mi voz."
+},
+{
+"voz": "0noche",
+"texto": "Busca la postura en la que sueles quedarte. Coloca la manta a tu gusto. Un último ajuste a la almohada, y ya está."
+},
+{
+"voz": "0noche",
+"texto": "Nota cómo el colchón te sostiene por debajo, desde los talones hasta la nuca."
+},
+{
+"voz": "0noche",
+"texto": "Si por la cabeza pasa alguna tarea pendiente, imagina que alguien la escribe por ti en un papel y lo guarda en un cajón. Mañana estará ahí."
+},
+{
+"voz": "0noche",
+"texto": "Afloja los dedos de los pies."
+},
+{
+"voz": "0noche",
+"texto": "Las piernas pesan, como ropa recién mojada."
+},
+{
+"voz": "0noche",
+"texto": "El vientre se ablanda. No necesita sujetar nada."
+},
+{
+"voz": "0noche",
+"texto": "Los brazos se hunden a los lados. Las manos quedan medio abiertas, como las de un niño que duerme."
+},
+{
+"voz": "0noche",
+"texto": "Deja que la lengua repose. Que los ojos descansen hacia dentro, en lo oscuro."
+},
+{
+"voz": "0noche",
+"texto": "Ahora imagina un camino de tierra al anochecer. Hace una temperatura perfecta. Caminas sin prisa."
+},
+{
+"voz": "0noche",
+"texto": "A los lados hay hierba alta que se mueve apenas. Huele a verano."
+},
+{
+"voz": "0noche",
+"texto": "A lo lejos se ve una casa con una luz encendida. Es tuya."
+},
+{
+"voz": "0noche",
+"texto": "Llegas. La puerta está abierta. Dentro huele a madera y a sábanas limpias."
+},
+{
+"voz": "0noche",
+"texto": "Hay una cama hecha junto a la ventana. Te tumbas en ella, y se parece mucho a la tuya."
+},
+{
+"voz": "0noche",
+"texto": "Se oye el campo, muy bajito."
+},
+{
+"voz": "0noche",
+"texto": "No hay que dormirse. Basta con estar aquí."
+},
+{
+"voz": "0noche",
+"texto": "Que descanses."
+},
+{
+"voz": "0noche",
+"texto": "Hoy vamos a buscar cosas pequeñas. Las grandes ya se hacen notar solas."
+},
+{
+"voz": "0noche",
+"texto": "Mira tus manos un momento, o piénsalas. ¿Qué han tocado hoy que te gustara? Agua caliente, pan, el lomo de un gato."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve a ese contacto. Trae el recuerdo con textura y con temperatura."
+},
+{
+"voz": "0noche",
+"texto": "Detrás de eso hay más gente de la que parece. Quien amasó el pan. Quien puso la tubería. Alguien madrugó."
+},
+{
+"voz": "0noche",
+"texto": "Manda un gracias a toda esa gente que no conoces."
+},
+{
+"voz": "0noche",
+"texto": "Ahora piensa en alguien que sí conoces y que te hizo la vida más ancha. Una maestra, un abuelo, quien te enseñó a montar en bici."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué se te quedó de esa persona? Quizá una manera de reír, o una frase."
+},
+{
+"voz": "0noche",
+"texto": "Tal vez nunca se lo dijiste. Díselo ahora por dentro, con las palabras que te salgan."
+},
+{
+"voz": "0noche",
+"texto": "Observa qué hace el cuerpo cuando agradece. En mucha gente, algo se ensancha detrás del esternón."
+},
+{
+"voz": "0noche",
+"texto": "Si hoy no aparece nada, no pasa nada. Hay días en los que la gratitud está lejos, y no se la puede obligar a venir."
+},
+{
+"voz": "0noche",
+"texto": "Si aún puedes hablar con quien te ha venido a la cabeza, quizá esta semana le alegre recibir un mensaje."
+},
+{
+"voz": "0noche",
+"texto": "Deja que la cara se suavice, como si estuvieras a punto de sonreír y no hiciera falta terminar la sonrisa."
+},
+{
+"voz": "0noche",
+"texto": "Vamos a mandar buenos deseos. Son como cartas: se escriben con cariño y se echan al buzón, sin saber qué pasará después."
+},
+{
+"voz": "0noche",
+"texto": "La primera es para ti. Que tengas salud. Que encuentres calma. Que te trates bien en los días torcidos."
+},
+{
+"voz": "0noche",
+"texto": "Repite la que más te llegue, a tu ritmo, y espera un poco entre una vez y otra."
+},
+{
+"voz": "0noche",
+"texto": "Puede sonar raro, o hueco. Escribir cartas cuesta al principio."
+},
+{
+"voz": "0noche",
+"texto": "La segunda es para alguien a quien quieres sin complicaciones. Un amigo, una nieta, un perro viejo. Mira su cara."
+},
+{
+"voz": "0noche",
+"texto": "Que nada te duela hoy. Que te rías de algo. Que sepas lo mucho que te quieren."
+},
+{
+"voz": "0noche",
+"texto": "La tercera va para alguien que apenas conoces. Quien te cobra en la tienda, quien cruza contigo el portal."
+},
+{
+"voz": "0noche",
+"texto": "Su vida es tan enorme como la tuya, y casi no sabes nada de ella. Que te vaya bien. Que llegues a casa y haya alguien."
+},
+{
+"voz": "0noche",
+"texto": "La última no lleva nombre. Va para la gente que hoy está en un hospital, para quien no puede dormir, para quien acaba de recibir una buena noticia."
+},
+{
+"voz": "0noche",
+"texto": "Que haya alivio. Que haya compañía. Que haya un rato bueno antes de que acabe el día."
+},
+{
+"voz": "0noche",
+"texto": "Imagina el buzón lleno y el cartero que se aleja en bicicleta."
+},
+{
+"voz": "0noche",
+"texto": "Queda una carta en tu bolsillo, y lleva tu dirección. Ábrela y léela otra vez."
+},
+{
+"voz": "0noche",
+"texto": "Despídete de la práctica con el deseo que haya sido más tuyo. Puedes repartirlo por la calle en silencio."
+},
+{
+"voz": "0noche",
+"texto": "Para esta práctica necesitas unos pasos de espacio. Un pasillo sirve. Un parque también."
+},
+{
+"voz": "0noche",
+"texto": "Quédate de pie un instante y siente cómo el cuerpo hace pequeños ajustes para no caerse."
+},
+{
+"voz": "0noche",
+"texto": "Echa a andar, más lento de lo que sueles."
+},
+{
+"voz": "0noche",
+"texto": "Un pie se despega del suelo. Viaja por el aire. Aterriza. El otro ya está empezando."
+},
+{
+"voz": "0noche",
+"texto": "Caminar es ir perdiendo el equilibrio y recuperándolo, una y otra vez. Llevas haciéndolo desde que eras muy pequeño, o muy pequeña."
+},
+{
+"voz": "0noche",
+"texto": "Escucha tus pasos. ¿Suenan los dos igual?"
+},
+{
+"voz": "0noche",
+"texto": "Mira cómo se balancean los brazos sin que nadie se lo pida."
+},
+{
+"voz": "0noche",
+"texto": "Levanta ahora la vista. Deja que las cosas vengan hacia ti y pasen por los lados."
+},
+{
+"voz": "0noche",
+"texto": "Encuentra tres verdes distintos. O tres grises, si vas por la ciudad."
+},
+{
+"voz": "0noche",
+"texto": "Si te sorprendes andando deprisa hacia una preocupación, vuelve al próximo paso. Solo al próximo."
+},
+{
+"voz": "0noche",
+"texto": "Camina el último tramo como si llegaras a un sitio donde te esperan con ganas."
+},
+{
+"voz": "0noche",
+"texto": "Párate. El cuerpo sigue moviéndose un poco por dentro. Disfruta de ese eco."
+},
+{
+"voz": "0noche",
+"texto": "Hoy volverás a caminar muchas veces, al menos hasta la cocina. Regálate la atención en uno de esos trayectos."
+},
+{
+"voz": "0noche",
+"texto": "Pon delante de ti algo pequeño de comer. Una uva, una almendra, un trozo de pan. Vamos a tardar mucho en comerlo."
+},
+{
+"voz": "0noche",
+"texto": "Tómalo entre los dedos y busca su lado más bonito."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en todo lo que ha hecho falta para que esté aquí: una lluvia, una cosecha, un camión de madrugada."
+},
+{
+"voz": "0noche",
+"texto": "Acércatelo a la nariz. Hay olores que solo se dejan notar a la segunda."
+},
+{
+"voz": "0noche",
+"texto": "Tócate los labios con él, sin abrir la boca. Es muy posible que ya estés salivando."
+},
+{
+"voz": "0noche",
+"texto": "Déjalo sobre la lengua, y nada más. Aguanta las ganas de morder."
+},
+{
+"voz": "0noche",
+"texto": "Muerde una vez. Una sola. ¿Qué ha pasado?"
+},
+{
+"voz": "0noche",
+"texto": "Mastica muy despacio. El sabor cambia de sitio y va cambiando también de carácter."
+},
+{
+"voz": "0noche",
+"texto": "Llega un momento en que el cuerpo quiere tragar. Reconoce esas ganas antes de seguirlas."
+},
+{
+"voz": "0noche",
+"texto": "Trágalo y síguele la pista hasta donde puedas."
+},
+{
+"voz": "0noche",
+"texto": "Todavía queda algo en la boca, como el final de una canción. Escúchalo hasta que se apague."
+},
+{
+"voz": "0noche",
+"texto": "¿Cuánto tiempo hacía que una cosa tan pequeña no te ocupaba tanto rato?"
+},
+{
+"voz": "0noche",
+"texto": "Puedes dedicarle a tu próxima comida un solo bocado así, el primero. El resto, como siempre."
+},
+{
+"voz": "0noche",
+"texto": "Aquí el truco es exagerar: vamos a tensar un músculo para que luego sepa soltarse. Si tienes una lesión en alguna zona, sáltatela."
+},
+{
+"voz": "0noche",
+"texto": "Empieza por los pies. Encoge los dedos como si quisieras agarrar la alfombra. Aprieta."
+},
+{
+"voz": "0noche",
+"texto": "Suelta. Deja que se abran solos."
+},
+{
+"voz": "0noche",
+"texto": "Lleva las puntas de los pies hacia ti, hasta notar tirantes las pantorrillas. Mantén."
+},
+{
+"voz": "0noche",
+"texto": "Y suelta. Fíjate en el calor que sube."
+},
+{
+"voz": "0noche",
+"texto": "Aprieta los muslos y los glúteos, como si no quisieras tocar la silla. Mantén."
+},
+{
+"voz": "0noche",
+"texto": "Déjalos caer con todo su peso."
+},
+{
+"voz": "0noche",
+"texto": "Mete el ombligo hacia dentro y endurece la barriga. Sostén un poco más."
+},
+{
+"voz": "0noche",
+"texto": "Afloja, y deja que el vientre salga a sus anchas."
+},
+{
+"voz": "0noche",
+"texto": "Cierra los puños y dobla los brazos, sacando músculo como en las fotos antiguas. Fuerte."
+},
+{
+"voz": "0noche",
+"texto": "Ábrelos. Las manos pesan como dos guantes de lana mojados."
+},
+{
+"voz": "0noche",
+"texto": "Sube los hombros hasta las orejas, con ganas, como quien dice yo qué sé."
+},
+{
+"voz": "0noche",
+"texto": "Y que caigan. Todavía pueden caer un poco más."
+},
+{
+"voz": "0noche",
+"texto": "Ahora arruga la cara entera: ojos, nariz, frente, boca. Pon la mueca más fea que tengas."
+},
+{
+"voz": "0noche",
+"texto": "Alísala. Que la piel se quede ancha sobre los huesos."
+},
+{
+"voz": "0noche",
+"texto": "Has pasado por todas partes. Busca si algún rincón sigue apretado, y repite allí a tu gusto."
+},
+{
+"voz": "0noche",
+"texto": "Ahora ya no hay que apretar nada. Compara este cuerpo con el que se sentó hace un rato."
+},
+{
+"voz": "0noche",
+"texto": "Déjate estar así, como arena que alguien ha vaciado de un cubo."
+},
+{
+"voz": "0noche",
+"texto": "Si vas a dormir, quédate donde estás. Si vas a seguir con el día, empieza a moverte por los dedos, muy poco a poco."
+},
+{
+"voz": "0noche",
+"texto": "Dibuja un cuadrado con la imaginación, o síguelo con el dedo sobre la pierna. Tiene cuatro lados iguales."
+},
+{
+"voz": "0noche",
+"texto": "Subimos por el primero tomando aire: uno, dos, tres, cuatro."
+},
+{
+"voz": "0noche",
+"texto": "Por el segundo, el aire se queda dentro, sin apretar: uno, dos, tres, cuatro."
+},
+{
+"voz": "0noche",
+"texto": "Bajamos soltando: uno, dos, tres, cuatro."
+},
+{
+"voz": "0noche",
+"texto": "Y por el último descansamos en vacío: uno, dos, tres, cuatro."
+},
+{
+"voz": "0noche",
+"texto": "Otra vuelta. Toma aire, tres, cuatro."
+},
+{
+"voz": "0noche",
+"texto": "Dentro, tres, cuatro."
+},
+{
+"voz": "0noche",
+"texto": "Suelta, tres, cuatro."
+},
+{
+"voz": "0noche",
+"texto": "Descansa, tres, cuatro."
+},
+{
+"voz": "0noche",
+"texto": "Sigue por tu cuenta, lado a lado. Si retener te incomoda, o si tienes algún problema de corazón, de pulmón o un embarazo, haz solo dos lados: entrar y salir."
+},
+{
+"voz": "0noche",
+"texto": "Las esquinas son lo interesante. Ahí el aire cambia de idea."
+},
+{
+"voz": "0noche",
+"texto": "Que la cuenta sea suave, como quien marca el compás con el pie bajo la mesa."
+},
+{
+"voz": "0noche",
+"texto": "Si te mareas, deja el cuadrado y respira normal. No hay premio por aguantar."
+},
+{
+"voz": "0noche",
+"texto": "Dos vueltas más y lo soltamos."
+},
+{
+"voz": "0noche",
+"texto": "Borra el dibujo y deja que la respiración haga garabatos, como más le guste."
+},
+{
+"voz": "0noche",
+"texto": "Con una sola vuelta puedes ordenar un poco la cabeza antes de una llamada o de una decisión. Cabe en un ascensor."
+},
+{
+"voz": "0noche",
+"texto": "Hay sitios que nos sientan bien nada más llegar. Hoy vas a ir a uno sin moverte."
+},
+{
+"voz": "0noche",
+"texto": "Puede ser un lugar de tu infancia, uno de un viaje, o uno que no existe en ningún mapa. No lo elijas con mucha cabeza. Quédate con el primero que se asome."
+},
+{
+"voz": "0noche",
+"texto": "Llegas por un camino, por una puerta, por una escalera. ¿Cómo se entra?"
+},
+{
+"voz": "0noche",
+"texto": "Da los primeros pasos y mira la luz. ¿Qué hora del día es allí?"
+},
+{
+"voz": "0noche",
+"texto": "Hay algo que siempre ha estado en este sitio. Un árbol, una silla, una piedra grande. Acércate y pon la mano encima."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué se oye? Quizá agua, quizá un silencio de siesta."
+},
+{
+"voz": "0noche",
+"texto": "Respira por la nariz. Los lugares queridos tienen un olor que casi se puede tocar."
+},
+{
+"voz": "0noche",
+"texto": "Elige dónde ponerte. Aquí se te permite tumbarte en el suelo, quitarte los zapatos, no hablar."
+},
+{
+"voz": "0noche",
+"texto": "Puedes invitar a alguien, a un animal, o dejar el sitio entero para ti."
+},
+{
+"voz": "0noche",
+"texto": "Coloca algo que te haga falta hoy. Una manta, una valla, una hoguera, un perro grande que duerme a tu lado."
+},
+{
+"voz": "0noche",
+"texto": "Ahora no hay que añadir nada más. Solo estar."
+},
+{
+"voz": "0noche",
+"texto": "Antes de irte, busca un detalle pequeño que puedas recordar: una concha, el color de una ventana."
+},
+{
+"voz": "0noche",
+"texto": "Ese detalle es la llave. Cuando lo pienses, el lugar se abrirá otra vez, esté como esté el día."
+},
+{
+"voz": "0noche",
+"texto": "Desanda el camino a tu paso y nota la silla o la cama en la que has estado todo este tiempo."
+},
+{
+"voz": "0noche",
+"texto": "Buenos días. Todavía no hay que hacer nada."
+},
+{
+"voz": "0noche",
+"texto": "Antes de mirar ningún mensaje, nota que ya estás respirando. El cuerpo ha empezado sin esperarte."
+},
+{
+"voz": "0noche",
+"texto": "Mueve los dedos de los pies bajo la sábana. Saluda a los tobillos con un par de círculos."
+},
+{
+"voz": "0noche",
+"texto": "Estira un brazo por encima de la cabeza, luego el otro. Bosteza, aunque sea fingido. El segundo bostezo suele ser de verdad."
+},
+{
+"voz": "0noche",
+"texto": "¿Cómo has amanecido? Ponle un color a tu ánimo de esta mañana."
+},
+{
+"voz": "0noche",
+"texto": "Si es un color apagado, está bien empezar así. El día no te va a examinar en la puerta."
+},
+{
+"voz": "0noche",
+"texto": "Escucha qué sonidos trae la calle, o la casa. Hay alguien preparando un café en alguna parte."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en un rato de hoy que te apetezca, por corto que sea. Si no hay ninguno, invéntate uno de cinco minutos."
+},
+{
+"voz": "0noche",
+"texto": "¿A qué hora será? Ponle sitio, como se guarda una mesa."
+},
+{
+"voz": "0noche",
+"texto": "Elige también con qué ánimo quieres abrir la puerta de casa. Curiosidad, paciencia, sentido del humor."
+},
+{
+"voz": "0noche",
+"texto": "Gira hacia un lado, apoya la mano y siéntate en el borde de la cama. Quédate ahí dos respiraciones."
+},
+{
+"voz": "0noche",
+"texto": "Pon los pies en el suelo. Ese es el primer paso del día, y ya lo has dado."
+},
+{
+"voz": "0noche",
+"texto": "Imagina que llegas a casa con los bolsillos llenos de papeles arrugados. Cada uno es una preocupación."
+},
+{
+"voz": "0noche",
+"texto": "Delante tienes una mesa grande y despejada. Vamos a vaciar los bolsillos."
+},
+{
+"voz": "0noche",
+"texto": "Saca el primer papel, alísalo con la mano y lee lo que pone. Déjalo sobre la mesa."
+},
+{
+"voz": "0noche",
+"texto": "Saca otro. Algunos son importantes. Otros llevan ahí meses y casi ni se leen."
+},
+{
+"voz": "0noche",
+"texto": "Sigue hasta que notes los bolsillos ligeros."
+},
+{
+"voz": "0noche",
+"texto": "Da un paso atrás y mira la mesa entera. Desde aquí parecen menos, o por lo menos parecen papeles."
+},
+{
+"voz": "0noche",
+"texto": "Aparta a la izquierda los que hoy no dependen de ti: lo que piensen los demás, lo que pasó, lo que quizá pase en primavera."
+},
+{
+"voz": "0noche",
+"texto": "Elige uno de los de la derecha, uno solo, el más sencillo. ¿Cuál sería el primer gesto, uno que te llevara diez minutos?"
+},
+{
+"voz": "0noche",
+"texto": "Escríbelo por detrás con un día y una hora. Un papel con fecha se queda mucho más tranquilo."
+},
+{
+"voz": "0noche",
+"texto": "Deja un plato encima del resto para que no vuelen. No se va a perder ninguno."
+},
+{
+"voz": "0noche",
+"texto": "Ahora sal de esa habitación y entorna la puerta."
+},
+{
+"voz": "0noche",
+"texto": "Nota las manos vacías, los bolsillos planos. ¿Cómo respira un cuerpo sin papeles?"
+},
+{
+"voz": "0noche",
+"texto": "Si esta noche alguno se cuela por debajo de la puerta, recuérdale que tiene su sitio en la mesa."
+},
+{
+"voz": "0noche",
+"texto": "Estoy aquí contigo. Vamos paso a paso."
+},
+{
+"voz": "0noche",
+"texto": "Empuja el suelo con los dos pies. Nota que el suelo te devuelve la fuerza."
+},
+{
+"voz": "0noche",
+"texto": "Suelta el aire por la boca, despacio, hasta el final."
+},
+{
+"voz": "0noche",
+"texto": "No llenes mucho. Deja que entre solo lo que quiera entrar."
+},
+{
+"voz": "0noche",
+"texto": "Suelta otra vez, largo."
+},
+{
+"voz": "0noche",
+"texto": "Lo que sientes es muy desagradable, y es una alarma del cuerpo. Las alarmas se cansan de sonar."
+},
+{
+"voz": "0noche",
+"texto": "Mira a tu alrededor y di en voz alta el nombre de tres cosas."
+},
+{
+"voz": "0noche",
+"texto": "Agarra algo con la mano. Aprieta. Suelta. ¿Está frío o templado?"
+},
+{
+"voz": "0noche",
+"texto": "Otra vez el aire, hacia fuera, como si empujaras un barquito de papel."
+},
+{
+"voz": "0noche",
+"texto": "Busca un sonido que venga de lejos y quédate con él."
+},
+{
+"voz": "0noche",
+"texto": "Si te hormiguean las manos o te mareas, respira más pequeño y más lento. Suele pasarse al hacerlo."
+},
+{
+"voz": "0noche",
+"texto": "Di dónde estás y qué día es hoy. Con eso el cuerpo se sitúa."
+},
+{
+"voz": "0noche",
+"texto": "La ola va perdiendo altura. No la empujes, ya baja."
+},
+{
+"voz": "0noche",
+"texto": "Sigue soltando el aire a tu ritmo. Yo me quedo un poco en silencio, y sigo aquí."
+},
+{
+"voz": "0noche",
+"texto": "Apoya la espalda en algún sitio. Deja que te sujete."
+},
+{
+"voz": "0noche",
+"texto": "Si es la primera vez que te pasa, si duele el pecho o si no se va, llama al médico o a emergencias. Y si necesitas hablar con alguien ahora, entra en Ayuda."
+},
+{
+"voz": "0noche",
+"texto": "Algo te ha encendido. Antes de decidir nada, vamos a bajar el fuego lo justo para ver la cocina."
+},
+{
+"voz": "0noche",
+"texto": "Abre la boca y suelta un aire caliente, como el vapor de una olla cuando se levanta la tapa."
+},
+{
+"voz": "0noche",
+"texto": "Otra vez, y deja que haga ruido."
+},
+{
+"voz": "0noche",
+"texto": "Pon nombre a lo que hierve: esto va contra alguien, contra mí, contra todo un poco."
+},
+{
+"voz": "0noche",
+"texto": "Tienes motivos. No hace falta que los defiendas aquí."
+},
+{
+"voz": "0noche",
+"texto": "Cuenta del veinte hacia atrás, sin correr, y a cada número suelta un poco de aire."
+},
+{
+"voz": "0noche",
+"texto": "Mira el fuego ahora. ¿Sigue igual de alto?"
+},
+{
+"voz": "0noche",
+"texto": "Imagina que esa escena la cuenta alguien que la vio desde la ventana de enfrente. ¿Qué diría que pasó?"
+},
+{
+"voz": "0noche",
+"texto": "Y la persona que tienes delante, si la hay, ¿qué estaba intentando conseguir? Quizá lo hizo muy mal."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué necesitas tú de verdad? Una disculpa, que te escuchen, que no vuelva a ocurrir."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en una frase corta que empiece por «necesito». Ensáyala con voz tranquila."
+},
+{
+"voz": "0noche",
+"texto": "Guárdala. Será mucho más útil dentro de una hora que ahora mismo."
+},
+{
+"voz": "0noche",
+"texto": "Si en algún momento temes hacer daño a alguien, o hacértelo, aléjate y pide ayuda. Hay gente preparada para ese minuto."
+},
+{
+"voz": "0noche",
+"texto": "Durante unos minutos vas a ser todo oídos. El resto del cuerpo puede descansar."
+},
+{
+"voz": "0noche",
+"texto": "No salgas a buscar los sonidos. Aquieta el cuerpo y deja que lleguen ellos, como pájaros a un tejado."
+},
+{
+"voz": "0noche",
+"texto": "¿Cuál ha llegado primero?"
+},
+{
+"voz": "0noche",
+"texto": "Alarga el oído hacia lo más lejano. Más allá de las paredes, más allá de la calle."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve poco a poco hacia aquí. Quizá una tubería, un frigorífico, una silla que cruje."
+},
+{
+"voz": "0noche",
+"texto": "Algunos sonidos son un hilo continuo. Otros, un punto. Otros se acercan y se van."
+},
+{
+"voz": "0noche",
+"texto": "La cabeza querrá ponerles etiqueta: moto, vecino, perro. Prueba a oírlos un segundo antes de la etiqueta."
+},
+{
+"voz": "0noche",
+"texto": "Si uno te molesta, escucha de qué está hecho. ¿Es grave, es áspero, tiene ritmo?"
+},
+{
+"voz": "0noche",
+"texto": "Ahora atiende a lo que hay entre medias. Ese fondo sobre el que suena todo."
+},
+{
+"voz": "0noche",
+"texto": "El sonido más íntimo es el del aire que entra y sale. Déjalo para el final, y escúchalo ahora."
+},
+{
+"voz": "0noche",
+"texto": "El mundo ha estado tocando esta música todo el rato. Hoy tenías entrada."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en un explorador que llega a un país desconocido. Ese país es el sitio donde estás."
+},
+{
+"voz": "0noche",
+"texto": "Lo primero que anota en su cuaderno son los colores. ¿Cuál manda aquí? ¿Cuál se esconde?"
+},
+{
+"voz": "0noche",
+"texto": "Después dibuja las sombras, que casi nadie mira. Encuentra dos."
+},
+{
+"voz": "0noche",
+"texto": "Se agacha y toca el terreno. Pasa los dedos por la tela, por la madera, por tu propio pelo."
+},
+{
+"voz": "0noche",
+"texto": "Apunta la temperatura del aire en las mejillas."
+},
+{
+"voz": "0noche",
+"texto": "Se queda callado para oír a los habitantes. ¿Qué hacen? ¿Qué máquinas usan?"
+},
+{
+"voz": "0noche",
+"texto": "Olfatea, como hacen los exploradores buenos. Escribe la palabra más precisa que encuentres."
+},
+{
+"voz": "0noche",
+"texto": "Prueba algo de la zona. Si no tienes nada a mano, el sabor del aire también cuenta."
+},
+{
+"voz": "0noche",
+"texto": "Ahora cierra el cuaderno y quédate un poco en ese país, sin apuntar."
+},
+{
+"voz": "0noche",
+"texto": "Es curioso: llevabas horas dentro y acabas de llegar."
+},
+{
+"voz": "0noche",
+"texto": "Mañana será otro lugar, con otra luz. Puedes volver a cruzar la frontera cuando quieras."
+},
+{
+"voz": "0noche",
+"texto": "Mira tu mano como si te la acabaran de prestar."
+},
+{
+"voz": "0noche",
+"texto": "Gírala despacio. La palma tiene líneas que ya estaban ahí el día que naciste."
+},
+{
+"voz": "0noche",
+"texto": "Hay cicatrices, manchas, un callo quizá. Cada marca tiene su historia. ¿Recuerdas alguna?"
+},
+{
+"voz": "0noche",
+"texto": "Cierra los ojos y siente la mano desde dentro. Un cosquilleo, un calor, algo que late."
+},
+{
+"voz": "0noche",
+"texto": "Empieza a doblar los dedos tan lento que casi no se note que se mueven."
+},
+{
+"voz": "0noche",
+"texto": "Cuando lleguen a formar un puño, espera. Ahora ábrelos igual de despacio, como una flor grabada a cámara lenta."
+},
+{
+"voz": "0noche",
+"texto": "Con la otra mano, recorre el contorno de los dedos. Al subir, entra aire. Al bajar, sale."
+},
+{
+"voz": "0noche",
+"texto": "Continúa hasta el meñique y vuelve."
+},
+{
+"voz": "0noche",
+"texto": "Esta mano ha sujetado otras manos. Ha dicho adiós, ha cocinado, ha secado lágrimas."
+},
+{
+"voz": "0noche",
+"texto": "Déjala abierta sobre la pierna, boca arriba, sin nada dentro."
+},
+{
+"voz": "0noche",
+"texto": "Los nervios suelen irse a las manos. Si los notas hoy, recorre los dedos otra vez. Vayas donde vayas, la llevas contigo."
+},
+{
+"voz": "0noche",
+"texto": "Colócate como si estuvieras en la hierba mirando hacia arriba."
+},
+{
+"voz": "0noche",
+"texto": "Pinta el cielo que te apetezca. Azul de junio, blanco de invierno, el que sea."
+},
+{
+"voz": "0noche",
+"texto": "Ya asoma una nube por un lado. Es lo primero en lo que estás pensando."
+},
+{
+"voz": "0noche",
+"texto": "Mira qué forma tiene. Hay nubes con forma de lista, de recuerdo, de discusión que no ha ocurrido."
+},
+{
+"voz": "0noche",
+"texto": "El aire la lleva. Tú no soplas."
+},
+{
+"voz": "0noche",
+"texto": "Llega otra, y otra. Hoy puede estar bastante nublado, y aun así sigue habiendo cielo."
+},
+{
+"voz": "0noche",
+"texto": "De vez en cuando una se pone encima y todo se oscurece. Por debajo parece que vaya a durar siempre."
+},
+{
+"voz": "0noche",
+"texto": "Los pilotos saben que, subiendo un poco más, el sol está donde estaba."
+},
+{
+"voz": "0noche",
+"texto": "Sube tú también un poco. Mira las nubes desde ahí, algodonosas, con su sombra moviéndose por los campos."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve a la hierba. Nota la espalda sobre la tierra firme."
+},
+{
+"voz": "0noche",
+"texto": "Tu parte más ancha es ese cielo. Las nubes seguirán pasando, y tienes sitio para ellas."
+},
+{
+"voz": "0noche",
+"texto": "Muchas veces decimos «estoy mal» y nos quedamos igual de perdidos. Vamos a afinar un poco."
+},
+{
+"voz": "0noche",
+"texto": "Pregúntate qué hay ahora dentro de ti, y espera como quien espera a que se revele una foto."
+},
+{
+"voz": "0noche",
+"texto": "¿Es algo que aprieta o algo que falta? ¿Va deprisa o va lento?"
+},
+{
+"voz": "0noche",
+"texto": "Prueba palabras, como quien se prueba abrigos. Inquietud. Desgana. Añoranza. Fastidio."
+},
+{
+"voz": "0noche",
+"texto": "Cuando una encaje, lo notarás. El cuerpo hace un pequeño gesto de sí."
+},
+{
+"voz": "0noche",
+"texto": "Dila con esta forma: ahora mismo hay tristeza. Ahora mismo hay ilusión. La palabra que sea la tuya."
+},
+{
+"voz": "0noche",
+"texto": "Ahora mismo. Hace unas horas quizá había otra cosa, y esta noche puede haber una distinta."
+},
+{
+"voz": "0noche",
+"texto": "Mira si detrás asoma alguna emoción más tímida. Van a menudo en pareja."
+},
+{
+"voz": "0noche",
+"texto": "Dale también su nombre. Puedes sentir dos cosas opuestas y que las dos sean ciertas."
+},
+{
+"voz": "0noche",
+"texto": "Las emociones traen información, como las cartas. Ya has leído el remite."
+},
+{
+"voz": "0noche",
+"texto": "Si te apetece, apunta la palabra en tu registro de ánimo. Dentro de un mes te contará cosas."
+},
+{
+"voz": "0noche",
+"texto": "El cuerpo suele enterarse antes que la cabeza. Vamos a preguntarle a él."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en algo que te haya removido estos días. Deja que la escena pase una vez, y quita la imagen."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué se ha quedado moviéndose dentro?"
+},
+{
+"voz": "0noche",
+"texto": "Busca el lugar con calma. A veces es un nudo en la garganta, a veces una mano que aprieta la boca del estómago."
+},
+{
+"voz": "0noche",
+"texto": "Cuando lo encuentres, dibuja su contorno por dentro. ¿Dónde empieza y dónde termina?"
+},
+{
+"voz": "0noche",
+"texto": "Si fuera un material, ¿cuál sería? Piedra, agua, alambre, lana."
+},
+{
+"voz": "0noche",
+"texto": "¿Se mueve o está quieto?"
+},
+{
+"voz": "0noche",
+"texto": "Respira alrededor de él, como el agua rodea una roca en el río."
+},
+{
+"voz": "0noche",
+"texto": "Pregúntale si tiene algo que decirte. Si contesta con una palabra, bien. Si se queda en silencio, bien también."
+},
+{
+"voz": "0noche",
+"texto": "Ahora busca un lugar de tu cuerpo que esté tranquilo. El lóbulo de una oreja, la punta de la nariz. Descansa la atención allí."
+},
+{
+"voz": "0noche",
+"texto": "Ve y vuelve entre los dos sitios, el que duele y el tranquilo, unas cuantas veces."
+},
+{
+"voz": "0noche",
+"texto": "Quédate en el tranquilo para terminar. También es tuyo, y estaba ahí desde el principio."
+},
+{
+"voz": "0noche",
+"texto": "Prepara la taza y quédate a su lado. Este rato es para la taza, para ti y para nadie más."
+},
+{
+"voz": "0noche",
+"texto": "Rodéala con las manos. Espera a que el calor pase a los dedos."
+},
+{
+"voz": "0noche",
+"texto": "Mira cómo sube el vapor. Nunca hace dos veces el mismo dibujo."
+},
+{
+"voz": "0noche",
+"texto": "Acerca la cara. Antes del sabor llega el olor, y con el olor a veces llega un recuerdo."
+},
+{
+"voz": "0noche",
+"texto": "Da el primer sorbo, pequeño, y deja que recorra toda la boca."
+},
+{
+"voz": "0noche",
+"texto": "¿Dónde lo notas más? En la punta de la lengua, a los lados, al fondo."
+},
+{
+"voz": "0noche",
+"texto": "Siente cómo baja templando el pecho."
+},
+{
+"voz": "0noche",
+"texto": "Apoya la taza y no la levantes todavía. Mira por la ventana, o mira la mesa."
+},
+{
+"voz": "0noche",
+"texto": "Otro sorbo. ¿Sabe igual que el primero?"
+},
+{
+"voz": "0noche",
+"texto": "Continúa a tu manera hasta que quede el fondo."
+},
+{
+"voz": "0noche",
+"texto": "Ese último trago casi frío también es parte del café."
+},
+{
+"voz": "0noche",
+"texto": "Enjuaga la taza con el mismo cariño con el que la llenaste."
+},
+{
+"voz": "0noche",
+"texto": "Deja el teléfono fuera del alcance del agua y sube un poco el volumen. Antes de abrir el grifo, escucha el silencio del baño."
+},
+{
+"voz": "0noche",
+"texto": "Abre. Pon la mano debajo y nota el momento exacto en que cambia de fría a templada."
+},
+{
+"voz": "0noche",
+"texto": "Entra despacio y deja que caiga sobre los hombros."
+},
+{
+"voz": "0noche",
+"texto": "El agua hace mil caminos por la espalda. Sigue uno hasta que se pierda."
+},
+{
+"voz": "0noche",
+"texto": "Escucha la diferencia entre el agua que te toca y la que cae al suelo."
+},
+{
+"voz": "0noche",
+"texto": "Acércate el jabón. Huélelo antes de usarlo."
+},
+{
+"voz": "0noche",
+"texto": "Lávate los brazos como si lavaras los de alguien a quien quieres."
+},
+{
+"voz": "0noche",
+"texto": "Con la espuma puede irse también algo del día: una frase, una mala cara, la prisa. Mira cómo se la lleva el desagüe."
+},
+{
+"voz": "0noche",
+"texto": "Quédate unos segundos sin hacer nada, bajo el chorro."
+},
+{
+"voz": "0noche",
+"texto": "Cierra el grifo y escucha las últimas gotas."
+},
+{
+"voz": "0noche",
+"texto": "Envuélvete en la toalla. Al apoyar los pies fuera, hazlo con cuidado, y sal de aquí con la piel despierta."
+},
+{
+"voz": "0noche",
+"texto": "Hay un montón de platos y ninguna prisa. Súbete las mangas."
+},
+{
+"voz": "0noche",
+"texto": "Deja correr el agua templada sobre las manos antes de tocar nada."
+},
+{
+"voz": "0noche",
+"texto": "Empieza por un vaso. Mira cómo cambia la luz cuando queda limpio."
+},
+{
+"voz": "0noche",
+"texto": "Sigue con un plato. Haz un círculo con la esponja, y otro. El dibujo se borra y aparece debajo la loza."
+},
+{
+"voz": "0noche",
+"texto": "Aquí ha comido alguien. Quizá tú, quizá gente a la que quieres."
+},
+{
+"voz": "0noche",
+"texto": "La cabeza querrá adelantarse a lo que viene después de fregar. Devuélvela a la espuma."
+},
+{
+"voz": "0noche",
+"texto": "Siente el peso de cada cosa, lo resbaladizo, el tintineo al dejarla en el escurridor."
+},
+{
+"voz": "0noche",
+"texto": "Hay algo bueno en las tareas que tienen final. Esta lo tiene."
+},
+{
+"voz": "0noche",
+"texto": "Enjuaga el último cubierto."
+},
+{
+"voz": "0noche",
+"texto": "Pasa el paño por la encimera, de un lado a otro, como quien cierra un libro."
+},
+{
+"voz": "0noche",
+"texto": "Sécate las manos dedo a dedo, y mira el fregadero vacío. Eso lo has hecho tú."
+},
+{
+"voz": "0noche",
+"texto": "Cada día cruzas decenas de puertas sin darte cuenta. Hoy las vamos a usar como campanas."
+},
+{
+"voz": "0noche",
+"texto": "Ponte frente a una cualquiera. Mírala. ¿De qué color es en realidad?"
+},
+{
+"voz": "0noche",
+"texto": "Apoya la mano en el pomo. Está frío, o guarda el calor de quien pasó antes."
+},
+{
+"voz": "0noche",
+"texto": "Quédate en el umbral un instante. No estás ni en un sitio ni en otro."
+},
+{
+"voz": "0noche",
+"texto": "Pregúntate qué quieres dejar en esta habitación. Una queja, una conversación, un asunto a medias."
+},
+{
+"voz": "0noche",
+"texto": "Y qué te gustaría llevar contigo al otro lado."
+},
+{
+"voz": "0noche",
+"texto": "Cruza con un paso consciente. Nota cómo cambian el aire y el sonido."
+},
+{
+"voz": "0noche",
+"texto": "Date la vuelta y hazlo en la otra dirección, fijándote en algo distinto."
+},
+{
+"voz": "0noche",
+"texto": "Ahora ve en busca de otra puerta. Mientras caminas hacia ella, no hay nada más que hacer."
+},
+{
+"voz": "0noche",
+"texto": "Elige una puerta que cruces todos los días, la de casa, la del trabajo. Será la tuya."
+},
+{
+"voz": "0noche",
+"texto": "Desde hoy, cuando la abras, suelta el aire antes de entrar. Con ese gesto ya sirve."
+},
+{
+"voz": "0noche",
+"texto": "Tienes una respuesta en la punta de la lengua, o en la punta de los dedos. Déjala ahí un momento."
+},
+{
+"voz": "0noche",
+"texto": "Rojo. Todo parado. Aparta las manos del teclado, cierra la boca, afloja los pies."
+},
+{
+"voz": "0noche",
+"texto": "En rojo solo hay que hacer una cosa: soltar el aire hasta el fondo."
+},
+{
+"voz": "0noche",
+"texto": "Hazlo tres veces más. El semáforo no tiene prisa."
+},
+{
+"voz": "0noche",
+"texto": "Ámbar. Ahora se mira. ¿Qué te ha dolido exactamente? Busca la palabra o el gesto concreto."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué te estás contando sobre lo que ha pasado? ¿Podría haber otra versión?"
+},
+{
+"voz": "0noche",
+"texto": "Imagina que respondes con lo primero que te ha salido. ¿Cómo sigue la película?"
+},
+{
+"voz": "0noche",
+"texto": "Imagina que respondes de otra manera, o que respondes mañana. ¿Y esa, cómo sigue?"
+},
+{
+"voz": "0noche",
+"texto": "Verde. Elige la que te deje dormir a gusto esta noche."
+},
+{
+"voz": "0noche",
+"texto": "Dila por dentro una vez, y escucha cómo suena. Cambia lo que haga falta."
+},
+{
+"voz": "0noche",
+"texto": "Si al ir a arrancar vuelves a notar el calor en la cara, es que sigue en rojo. Espera otra vuelta."
+},
+{
+"voz": "0noche",
+"texto": "Siempre decimos que respiran los pulmones. Hoy vamos a ver cuánta más gente trabaja en esto."
+},
+{
+"voz": "0noche",
+"texto": "Empieza por la puerta: los bordes de la nariz, el frescor del aire al entrar."
+},
+{
+"voz": "0noche",
+"texto": "Baja por la garganta y mira cómo se levanta el pecho, apenas unos milímetros."
+},
+{
+"voz": "0noche",
+"texto": "Las costillas se separan entre sí, como un acordeón que toma aire para sonar."
+},
+{
+"voz": "0noche",
+"texto": "Pon la atención en la espalda. También se ensancha, aunque nunca la miramos."
+},
+{
+"voz": "0noche",
+"texto": "El vientre empuja hacia fuera, y la cadera se mueve un poquito con él."
+},
+{
+"voz": "0noche",
+"texto": "Los hombros flotan. Los brazos se apartan un pelo del cuerpo y regresan."
+},
+{
+"voz": "0noche",
+"texto": "Con paciencia, puedes notar la respiración incluso en las manos."
+},
+{
+"voz": "0noche",
+"texto": "Amplía la mirada. Todo el cuerpo se hincha y se recoge a la vez, como una medusa en el agua."
+},
+{
+"voz": "0noche",
+"texto": "Déjate mecer por ese vaivén, que lleva contigo desde el primer día."
+},
+{
+"voz": "0noche",
+"texto": "Recoge la atención otra vez hasta la nariz, hasta ese frescor pequeño del principio."
+},
+{
+"voz": "0noche",
+"texto": "Y sigue con tu día, ahora que sabes que respiras hasta con los codos."
+},
+{
+"voz": "0noche",
+"texto": "Hoy no te voy a dar un punto en el que fijarte. Eso es lo difícil, y también lo bonito."
+},
+{
+"voz": "0noche",
+"texto": "Durante unas respiraciones, usa el aire como punto de partida."
+},
+{
+"voz": "0noche",
+"texto": "Ahora suelta también el aire. Deja la atención sin dueño, como una puerta abierta al campo."
+},
+{
+"voz": "0noche",
+"texto": "Algo entrará. Un ruido, un picor, una idea. No lo has llamado, y ya está aquí."
+},
+{
+"voz": "0noche",
+"texto": "Se queda lo que se queda. Se va sin despedirse."
+},
+{
+"voz": "0noche",
+"texto": "Lo siguiente ya ha ocupado su lugar. ¿Qué es?"
+},
+{
+"voz": "0noche",
+"texto": "Si te descubres persiguiendo algo por el campo, siéntate donde estés. No hace falta regresar corriendo."
+},
+{
+"voz": "0noche",
+"texto": "Puede aparecer aburrimiento. Es un visitante más, con su ropa gris. Mírale bien la cara."
+},
+{
+"voz": "0noche",
+"texto": "Observa también esa parte de ti que quiere saber si lo está haciendo bien."
+},
+{
+"voz": "0noche",
+"texto": "Todo esto ocurre en un espacio muy amplio, que no se cansa ni se llena."
+},
+{
+"voz": "0noche",
+"texto": "No añadas nada. No quites nada."
+},
+{
+"voz": "0noche",
+"texto": "Junta la atención como quien recoge el mantel por las cuatro puntas, con lo que haya dentro."
+},
+{
+"voz": "0noche",
+"texto": "Ábrela solo un momento en alguna espera de hoy, en una cola o en un semáforo. A ver qué entra."
+},
+{
+"voz": "0noche",
+"texto": "Hay algo que quieres hacer ahora mismo, y una parte de ti preferiría esperar. Vamos a darle tiempo a esa parte."
+},
+{
+"voz": "0noche",
+"texto": "Pon nombre a las ganas: ganas de picar, de mirar la pantalla, de fumar, de contestar."
+},
+{
+"voz": "0noche",
+"texto": "¿En qué parte del cuerpo tiran de ti? Suele haber un sitio exacto."
+},
+{
+"voz": "0noche",
+"texto": "Ahora súbete a una tabla de surf. Las ganas son la ola, y tú vas encima."
+},
+{
+"voz": "0noche",
+"texto": "Va creciendo. Nota cómo te levanta. No hay que frenarla, solo mantener el equilibrio con el aire que sueltas."
+},
+{
+"voz": "0noche",
+"texto": "Quizá parezca que va a crecer sin fin. Ninguna ola del mar lo ha hecho todavía."
+},
+{
+"voz": "0noche",
+"texto": "Estás en la cresta. Tiembla un poco la tabla. Sigue soltando el aire."
+},
+{
+"voz": "0noche",
+"texto": "Fíjate en si empieza a perder fuerza, aunque sea muy poco."
+},
+{
+"voz": "0noche",
+"texto": "Ya hay espuma alrededor. La orilla está cerca."
+},
+{
+"voz": "0noche",
+"texto": "Si viene otra ola, y suele venir, ya sabes cómo se monta."
+},
+{
+"voz": "0noche",
+"texto": "Ahora decide con los pies en la arena. Puedes hacerlo, puedes no hacerlo, o puedes esperar diez minutos más. Si este impulso te está complicando la vida, contárselo a un profesional ayuda mucho."
+},
+{
+"voz": "0noche",
+"texto": "Algo ha salido torcido. Antes de analizarlo, vamos a hacer lo que haríamos con una rodilla raspada: limpiar con cuidado."
+},
+{
+"voz": "0noche",
+"texto": "Reconoce que escuece. Di por dentro: ay, esto duele."
+},
+{
+"voz": "0noche",
+"texto": "Resistirse a que duela añade otra herida encima. Deja que haya solo una."
+},
+{
+"voz": "0noche",
+"texto": "Recuerda a alguien que admiras y piensa que también ha tenido días así, seguro. Días de meter la pata y querer desaparecer."
+},
+{
+"voz": "0noche",
+"texto": "Equivocarse es de las cosas más repartidas que existen. Hoy te ha tocado a ti."
+},
+{
+"voz": "0noche",
+"texto": "Lleva la mano al lugar del cuerpo que lo pida. La mejilla, el vientre, el corazón."
+},
+{
+"voz": "0noche",
+"texto": "El cuerpo entiende el tacto antes que las palabras. Dale un momento para que lo reciba."
+},
+{
+"voz": "0noche",
+"texto": "Ahora busca una frase de cuidado que te creas. Tal vez: estoy aprendiendo. Tal vez: hoy basta con llegar a la noche."
+},
+{
+"voz": "0noche",
+"texto": "Susúrratela, de verdad, moviendo los labios."
+},
+{
+"voz": "0noche",
+"texto": "Piensa qué necesitarías para que esto se cure mejor. ¿Pedir perdón, pedir ayuda, dormir?"
+},
+{
+"voz": "0noche",
+"texto": "Ya tiene su tirita. Mañana, con mejor luz, miraremos cómo va."
+},
+{
+"voz": "0noche",
+"texto": "Imagina que han pasado muchos años y se celebra una fiesta en tu honor. Hay velas y gente que te quiere."
+},
+{
+"voz": "0noche",
+"texto": "Alguien se levanta, golpea la copa con una cuchara y empieza a hablar de ti."
+},
+{
+"voz": "0noche",
+"texto": "No habla de tu trabajo ni de tu casa. Cuenta cómo era estar contigo. ¿Qué te gustaría que dijera?"
+},
+{
+"voz": "0noche",
+"texto": "Escucha las palabras que usa. Quédate con una."
+},
+{
+"voz": "0noche",
+"texto": "Se levanta otra persona, quizá alguien que hoy es muy joven. ¿Qué dice que aprendió de ti?"
+},
+{
+"voz": "0noche",
+"texto": "En esas frases está lo que te importa, sin adornos."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve a esta semana. ¿Dónde ha estado ya presente esa palabra tuya, aunque fuera un poquito?"
+},
+{
+"voz": "0noche",
+"texto": "Y ¿dónde la has echado de menos? Míralo sin reproche, como quien consulta un mapa."
+},
+{
+"voz": "0noche",
+"texto": "Busca un gesto de menos de una hora que apunte hacia allí. Una llamada, un no, un paseo con alguien."
+},
+{
+"voz": "0noche",
+"texto": "Ponle día. Los valores se ven en la agenda."
+},
+{
+"voz": "0noche",
+"texto": "Sopla las velas de la fiesta, y deja en el aire esa palabra. Es una buena brújula para hoy."
+},
+{
+"voz": "0noche",
+"texto": "Ya estás en la cama. Vamos a ir apagando el cuerpo planta por planta, como un edificio al acabar la jornada."
+},
+{
+"voz": "0noche",
+"texto": "En el sótano, los pies. Diles que pueden irse a casa."
+},
+{
+"voz": "0noche",
+"texto": "Primera planta: las piernas. Se quedan blandas y anchas sobre la sábana."
+},
+{
+"voz": "0noche",
+"texto": "Segunda planta: la cadera. Alguien baja las persianas despacio."
+},
+{
+"voz": "0noche",
+"texto": "En la tercera, la tripa. Aquí sigue encendida una máquina muy tranquila, que sube y baja. Esa la dejamos."
+},
+{
+"voz": "0noche",
+"texto": "Los brazos son dos pasillos largos. La luz se va hacia el fondo, hasta las puntas de los dedos."
+},
+{
+"voz": "0noche",
+"texto": "El pecho respira a oscuras."
+},
+{
+"voz": "0noche",
+"texto": "Los hombros cierran sus ventanas. Fuera hace una noche buena."
+},
+{
+"voz": "0noche",
+"texto": "La cara es el último piso. Se aflojan las mejillas, se separan los dientes, los ojos se hunden un poco en su almohada."
+},
+{
+"voz": "0noche",
+"texto": "Por la azotea pasa algún pensamiento, como un gato. No hay que perseguirlo."
+},
+{
+"voz": "0noche",
+"texto": "Todo el edificio está en calma."
+},
+{
+"voz": "0noche",
+"texto": "Solo queda el rumor de tu respiración, que hace la guardia por ti."
+},
+{
+"voz": "0noche",
+"texto": "Puedes soltarlo todo. Hasta mañana."
+},
+{
+"voz": "0noche",
+"texto": "Imagina que tu día ha sido una tienda pequeña y ha llegado la hora de cerrar."
+},
+{
+"voz": "0noche",
+"texto": "Entran las últimas luces por el escaparate. Echa un vistazo a cómo ha quedado todo."
+},
+{
+"voz": "0noche",
+"texto": "Recoge del mostrador lo mejor que ha pasado hoy. Puede ser diminuto. Guárdalo en la caja buena."
+},
+{
+"voz": "0noche",
+"texto": "Hay algo que se ha roto, o que no ha salido. Barre los trozos con calma, sin buscar culpables."
+},
+{
+"voz": "0noche",
+"texto": "Encima de una silla hay algo que no te dio tiempo a hacer. Ponle un papelito que diga «mañana»."
+},
+{
+"voz": "0noche",
+"texto": "¿Con quién has hablado hoy? Despídete de cada persona con un gesto de cabeza."
+},
+{
+"voz": "0noche",
+"texto": "Si le debes algo a alguien, una disculpa, unas gracias, apúntalo y no lo cargues esta noche."
+},
+{
+"voz": "0noche",
+"texto": "Baja la persiana. Suena ese ruido metálico y largo."
+},
+{
+"voz": "0noche",
+"texto": "Da la vuelta al cartel. Ahora pone «cerrado»."
+},
+{
+"voz": "0noche",
+"texto": "Camina hacia casa por una calle vacía, con las manos en los bolsillos."
+},
+{
+"voz": "0noche",
+"texto": "Hoy ya no se atiende a nadie más. Buen descanso."
+},
+{
+"voz": "0noche",
+"texto": "Has bajado a la playa cuando ya se ha ido casi todo el mundo. Quedan dos toallas a lo lejos y una sombrilla que alguien ha olvidado."
+},
+{
+"voz": "0noche",
+"texto": "Te quitas los zapatos. La arena de arriba está tibia, y la de debajo, fresca."
+},
+{
+"voz": "0noche",
+"texto": "Caminas hacia la orilla. Notas cómo la arena se vuelve dura y mojada."
+},
+{
+"voz": "0noche",
+"texto": "Llega una ola y te cubre los tobillos. Está más fría de lo que esperabas. A la tercera ya no."
+},
+{
+"voz": "0noche",
+"texto": "Mira cómo al retirarse te hunde un poco los talones."
+},
+{
+"voz": "0noche",
+"texto": "El sol está bajo y ha pintado un camino en el agua que llega justo hasta ti."
+},
+{
+"voz": "0noche",
+"texto": "Acompasa el aire con el mar. La ola viene. La ola se va."
+},
+{
+"voz": "0noche",
+"texto": "Te sientas en la arena seca y hundes las manos. Dejas que se escape entre los dedos."
+},
+{
+"voz": "0noche",
+"texto": "Una gaviota camina muy seria por la orilla y no te hace ningún caso."
+},
+{
+"voz": "0noche",
+"texto": "El cielo pasa de naranja a rosa, y de rosa a un violeta que no sabrías explicar."
+},
+{
+"voz": "0noche",
+"texto": "Has dejado ahí tus huellas, y el agua ya las está borrando. Qué alivio."
+},
+{
+"voz": "0noche",
+"texto": "Se levanta fresco. Te pones algo por encima y te quedas un rato más, con sal en la piel."
+},
+{
+"voz": "0noche",
+"texto": "El sendero empieza detrás de una valla de madera. La empujas y chirría un poco."
+},
+{
+"voz": "0noche",
+"texto": "Dentro la temperatura baja un par de grados. Lo notas en los brazos."
+},
+{
+"voz": "0noche",
+"texto": "El suelo está lleno de agujas de pino, y tus pasos casi no suenan."
+},
+{
+"voz": "0noche",
+"texto": "Entre las copas entran rayos de luz con polvo dorado flotando dentro."
+},
+{
+"voz": "0noche",
+"texto": "Huele a resina y a lluvia de ayer. Llénate de ese olor."
+},
+{
+"voz": "0noche",
+"texto": "Un pájaro carpintero trabaja en algún sitio. Se para. Sigue."
+},
+{
+"voz": "0noche",
+"texto": "Hay un árbol más viejo que los demás. Harían falta tres personas para abrazarlo. Pon la palma sobre la corteza."
+},
+{
+"voz": "0noche",
+"texto": "Este árbol ha visto sequías y tormentas, y cada primavera ha vuelto a sacar hojas pequeñas."
+},
+{
+"voz": "0noche",
+"texto": "Te sientas entre dos raíces, que parecen hechas a tu medida."
+},
+{
+"voz": "0noche",
+"texto": "Bajo la tierra, las raíces de unos y otros se tocan y se pasan alimento. Nadie crece del todo solo en un bosque."
+},
+{
+"voz": "0noche",
+"texto": "Quédate ahí, mirando hacia arriba, viendo cómo se mueven las copas."
+},
+{
+"voz": "0noche",
+"texto": "Una hoja baja dando vueltas y cae en tu regazo. Llévatela."
+},
+{
+"voz": "0noche",
+"texto": "El camino de vuelta siempre se hace más corto."
+},
+{
+"voz": "0noche",
+"texto": "Hay una piedra plana junto al río, calentada por el sol de toda la mañana. Es tu sitio."
+},
+{
+"voz": "0noche",
+"texto": "El agua baja clara y se ven los cantos del fondo, pulidos y redondos."
+},
+{
+"voz": "0noche",
+"texto": "Alguna vez tuvieron aristas. El río no tuvo prisa."
+},
+{
+"voz": "0noche",
+"texto": "Escucha las distintas voces del agua. Donde hay rocas habla mucho. En la poza apenas susurra."
+},
+{
+"voz": "0noche",
+"texto": "A tu lado se han juntado hojas de otoño, grandes, amarillas. Elige una."
+},
+{
+"voz": "0noche",
+"texto": "Pon encima algo que te pese. No hace falta que lo expliques bien, con ponerlo es suficiente."
+},
+{
+"voz": "0noche",
+"texto": "Acércala al agua y suelta los dedos."
+},
+{
+"voz": "0noche",
+"texto": "Da una vuelta sobre sí misma, duda un momento, y la corriente se la lleva."
+},
+{
+"voz": "0noche",
+"texto": "Hay hojas que se enganchan en una rama y se quedan a la vista un rato. Tampoco pasa nada. Ya se soltarán."
+},
+{
+"voz": "0noche",
+"texto": "Prueba con otra, si quieres. O deja las manos quietas y mira pasar el agua."
+},
+{
+"voz": "0noche",
+"texto": "Es siempre el mismo río y nunca es la misma agua."
+},
+{
+"voz": "0noche",
+"texto": "Mete los dedos en la corriente y nota cómo te rodea y sigue."
+},
+{
+"voz": "0noche",
+"texto": "Recoge del fondo un canto redondo, y siente su peso amable en la mano. Es tuyo."
+},
+{
+"voz": "0noche",
+"texto": "Estás en medio del campo, sobre una manta gruesa, y no hay una sola farola en muchos kilómetros."
+},
+{
+"voz": "0noche",
+"texto": "Al principio solo ves las cuatro o cinco estrellas más valientes."
+},
+{
+"voz": "0noche",
+"texto": "Espera. Los ojos tardan en aprender la oscuridad."
+},
+{
+"voz": "0noche",
+"texto": "Ahora hay cientos. Ahora hay tantas que cuesta encontrar el negro."
+},
+{
+"voz": "0noche",
+"texto": "Una franja lechosa cruza de lado a lado. Es nuestra casa, vista desde dentro."
+},
+{
+"voz": "0noche",
+"texto": "Algunas de esas luces salieron de allí antes de que nacieran tus abuelos. Han llegado justo esta noche, hasta ti."
+},
+{
+"voz": "0noche",
+"texto": "Los grillos marcan el paso. Uno se calla y el resto sigue."
+},
+{
+"voz": "0noche",
+"texto": "Debajo de la manta está la tierra, y la tierra también viaja, muy deprisa y sin hacer ruido. Tú vas en ella, y no tienes que conducir."
+},
+{
+"voz": "0noche",
+"texto": "Cae una estrella fugaz. Si te viene un deseo, bien. Si no, disfruta del trazo."
+},
+{
+"voz": "0noche",
+"texto": "Lo que hoy te ha preocupado sigue siendo tuyo, y desde aquí se ve de otro tamaño."
+},
+{
+"voz": "0noche",
+"texto": "Hueles la hierba. Notas la nariz fría y el resto del cuerpo caliente."
+},
+{
+"voz": "0noche",
+"texto": "Los párpados pesan, y por dentro sigue habiendo estrellas."
+},
+{
+"voz": "0noche",
+"texto": "Quédate toda la noche, si quieres."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en la luz de una lámpara vieja, la que alguien deja encendida para que no llegues a oscuras."
+},
+{
+"voz": "0noche",
+"texto": "Esa luz está ahora sobre tu cabeza, a un palmo. No deslumbra."
+},
+{
+"voz": "0noche",
+"texto": "Empieza a bajar, espesa y lenta, como la miel."
+},
+{
+"voz": "0noche",
+"texto": "Cubre el pelo, la frente, los ojos cerrados. Allí donde toca, la piel se ablanda."
+},
+{
+"voz": "0noche",
+"texto": "Resbala por el cuello y se detiene en los hombros, que hoy la necesitaban."
+},
+{
+"voz": "0noche",
+"texto": "Corre por los brazos hasta llenar las manos. Podrías alumbrar con ellas."
+},
+{
+"voz": "0noche",
+"texto": "En el pecho encuentra un hueco frío. No lo empuja. Se queda en el borde y lo va templando."
+},
+{
+"voz": "0noche",
+"texto": "Baja al vientre, a las piernas, y llega por fin a los pies."
+},
+{
+"voz": "0noche",
+"texto": "Ahora brillas un poco, por dentro, con el color de esa lámpara."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en alguien a quien le vendría bien, y deja que un poco de luz cruce hasta donde esté."
+},
+{
+"voz": "0noche",
+"texto": "No se gasta al darla. Mira tus manos: siguen igual de tibias."
+},
+{
+"voz": "0noche",
+"texto": "Que te acompañe el resto del día, encendida en algún rincón."
+},
+{
+"voz": "0noche",
+"texto": "Vas a construir un refugio, y no hay presupuesto ni normas. Puede flotar, puede estar en un árbol o en el fondo de un valle."
+},
+{
+"voz": "0noche",
+"texto": "Elige primero el sitio. ¿Qué quieres ver por la ventana?"
+},
+{
+"voz": "0noche",
+"texto": "Decide las paredes. Gruesas, de piedra, o ligeras, de tela. Las que hoy te den más tranquilidad."
+},
+{
+"voz": "0noche",
+"texto": "Hay una puerta, y solo se abre desde dentro. Tú decides quién entra."
+},
+{
+"voz": "0noche",
+"texto": "Mira el suelo. ¿Alfombra, madera, hierba? Písalo con los pies descalzos."
+},
+{
+"voz": "0noche",
+"texto": "Enciende algo que dé calor. Una estufa, una vela, el sol de la tarde."
+},
+{
+"voz": "0noche",
+"texto": "Pon un rincón para descansar, con todos los cojines que quieras."
+},
+{
+"voz": "0noche",
+"texto": "Trae tres cosas que te cuiden. Un libro, una voz, un animal que ronronea."
+},
+{
+"voz": "0noche",
+"texto": "Prueba a sentarte allí. Nota cómo se le pasa al cuerpo la costumbre de estar en guardia."
+},
+{
+"voz": "0noche",
+"texto": "Fuera puede llover, puede haber ruido. Dentro se oye amortiguado."
+},
+{
+"voz": "0noche",
+"texto": "Si algún detalle no te convence, cámbialo. El refugio aprende contigo."
+},
+{
+"voz": "0noche",
+"texto": "Ponle un nombre, corto, fácil de decir cuando haga falta."
+},
+{
+"voz": "0noche",
+"texto": "Di ese nombre una vez más y siente la llave en la mano."
+},
+{
+"voz": "0noche",
+"texto": "Busca en tu cabeza la preocupación que más ruido está haciendo hoy."
+},
+{
+"voz": "0noche",
+"texto": "Sóplala dentro de un globo. Con cada aire que sueltas, el globo crece y el ruido pasa dentro."
+},
+{
+"voz": "0noche",
+"texto": "Sigue soplando hasta que esté bien lleno."
+},
+{
+"voz": "0noche",
+"texto": "Hazle un nudo. Mira de qué color te ha salido."
+},
+{
+"voz": "0noche",
+"texto": "Átale un cordel y sujétalo. Tira un poco hacia arriba, ¿lo notas?"
+},
+{
+"voz": "0noche",
+"texto": "Puedes pasear con él un rato, si todavía no te apetece soltarlo. Hay preocupaciones a las que cuesta decir adiós."
+},
+{
+"voz": "0noche",
+"texto": "Cuando te parezca, abre los dedos."
+},
+{
+"voz": "0noche",
+"texto": "Sube torcido, como suben los globos. Pasa el tejado. Pasa los árboles."
+},
+{
+"voz": "0noche",
+"texto": "Ya es del tamaño de una moneda. Ahora, de una lenteja."
+},
+{
+"voz": "0noche",
+"texto": "Nota el brazo ligero, después de tanto tirar."
+},
+{
+"voz": "0noche",
+"texto": "Es posible que mañana encuentres otro igual atado a tu silla. Aflojar el cordel también se entrena."
+},
+{
+"voz": "0noche",
+"texto": "Mira una vez más el cielo despejado y sigue tu camino."
+},
+{
+"voz": "0noche",
+"texto": "Rodéate con los brazos y deja que cada mano encuentre su sitio en el hombro contrario."
+},
+{
+"voz": "0noche",
+"texto": "Aprieta un poco, hasta el punto en que diga «aquí estoy»."
+},
+{
+"voz": "0noche",
+"texto": "Baja la cabeza y deja que la barbilla se acerque al pecho."
+},
+{
+"voz": "0noche",
+"texto": "Empieza a mecerte de lado a lado, con un balanceo tan pequeño que solo lo sepas tú."
+},
+{
+"voz": "0noche",
+"texto": "Así se calma a los bebés en todos los rincones del mundo. El cuerpo no olvida ese idioma."
+},
+{
+"voz": "0noche",
+"texto": "Con los pulgares, acaricia la tela o la piel."
+},
+{
+"voz": "0noche",
+"texto": "Recuerda un abrazo bueno que te hayan dado. ¿Quién fue? ¿A qué olía?"
+},
+{
+"voz": "0noche",
+"texto": "Deja que aquel abrazo se sume a este."
+},
+{
+"voz": "0noche",
+"texto": "Si te entran ganas de llorar, hay sitio. Si te da la risa, también."
+},
+{
+"voz": "0noche",
+"texto": "Ve frenando el balanceo hasta quedarte en el centro."
+},
+{
+"voz": "0noche",
+"texto": "Desliza las manos por los brazos, desde los hombros hasta los dedos, como quien alisa un jersey."
+},
+{
+"voz": "0noche",
+"texto": "Si hoy tienes cerca a alguien de confianza, pídele uno. Los abrazos ajenos hacen mucho bien."
+},
+{
+"voz": "0noche",
+"texto": "Endereza la espalda como si alguien tirara de un hilo desde lo alto de tu cabeza."
+},
+{
+"voz": "0noche",
+"texto": "Frota las palmas con brío, hasta que casi quemen."
+},
+{
+"voz": "0noche",
+"texto": "Ponlas sobre los ojos cerrados y recoge ese calor."
+},
+{
+"voz": "0noche",
+"texto": "Date golpecitos con las yemas en la frente, en los pómulos, detrás de las orejas, como lluvia menuda."
+},
+{
+"voz": "0noche",
+"texto": "Baja por los brazos con palmadas suaves. Primero uno, luego el otro. Despierta, despierta."
+},
+{
+"voz": "0noche",
+"texto": "Sigue por los muslos y las rodillas."
+},
+{
+"voz": "0noche",
+"texto": "Abre los brazos todo lo que den, y bosteza con la boca grande de un león."
+},
+{
+"voz": "0noche",
+"texto": "Toma aire en tres sorbos seguidos por la nariz, y suéltalo de una vez por la boca."
+},
+{
+"voz": "0noche",
+"texto": "Repítelo unas cuantas veces. Si notas mareo, vuelve a tu respiración normal."
+},
+{
+"voz": "0noche",
+"texto": "Detén el movimiento un momento, y escucha el zumbido que recorre la piel."
+},
+{
+"voz": "0noche",
+"texto": "¿Dónde se ha despertado antes el cuerpo?"
+},
+{
+"voz": "0noche",
+"texto": "Piensa en lo próximo que vas a hacer, y hazlo mientras dura este cosquilleo."
+},
+{
+"voz": "0noche",
+"texto": "Arriba. Un vaso de agua y un poco de luz de la calle harán el resto."
+},
+{
+"voz": "0noche",
+"texto": "Si hoy todo pesa el doble, has hecho bien en venir. No vamos a fingir alegría."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué tiempo hace por dentro? Niebla, llovizna, un gris sin forma. Descríbelo como el parte meteorológico."
+},
+{
+"voz": "0noche",
+"texto": "Con niebla no se corre. Se camina despacio y se mira solo lo que hay a un metro."
+},
+{
+"voz": "0noche",
+"texto": "Mira tú qué hay a un metro. Quizá un vaso, una manta, tu propia mano."
+},
+{
+"voz": "0noche",
+"texto": "Recuerda un día reciente en el que, durante cinco minutos, la niebla se abrió. ¿Qué estabas haciendo? ¿Con quién?"
+},
+{
+"voz": "0noche",
+"texto": "Aunque ahora no lo sientas, eso ocurrió. Está en tu mapa."
+},
+{
+"voz": "0noche",
+"texto": "El desánimo suele contar la historia completa a partir de una mala página. Puedes escucharlo sin firmar debajo."
+},
+{
+"voz": "0noche",
+"texto": "Hay alguien que se alegraría de saber de ti hoy. Deja que te venga su cara."
+},
+{
+"voz": "0noche",
+"texto": "Elige un gesto del tamaño de un grano de arroz. Abrir la persiana. Lavarte la cara. Mandar un «hola»."
+},
+{
+"voz": "0noche",
+"texto": "Hazlo aunque las ganas no hayan llegado. A menudo vienen detrás, un poco más tarde."
+},
+{
+"voz": "0noche",
+"texto": "Si la niebla lleva semanas sin levantar, o si piensas en hacerte daño, no lo lleves a solas. En Ayuda hay personas que escuchan, a cualquier hora."
+},
+{
+"voz": "0noche",
+"texto": "Se acerca algo que te da respeto. El estómago ya lo sabe."
+},
+{
+"voz": "0noche",
+"texto": "Ponte de pie, si puedes, con los pies separados a la anchura de la cadera."
+},
+{
+"voz": "0noche",
+"texto": "Los nervios y la ilusión se parecen mucho en el cuerpo: el mismo corazón deprisa, las mismas manos frías."
+},
+{
+"voz": "0noche",
+"texto": "Prueba a decirte: mi cuerpo se está preparando."
+},
+{
+"voz": "0noche",
+"texto": "Hazte acompañar por alguien a quien consideres valiente. Una vecina, un personaje, una bisabuela. Se coloca detrás de ti, a la derecha."
+},
+{
+"voz": "0noche",
+"texto": "Te pone una mano entre los hombros. ¿Qué te dice al oído?"
+},
+{
+"voz": "0noche",
+"texto": "Piensa en una puerta que un día te pareció enorme, y que hoy cruzas sin mirarla."
+},
+{
+"voz": "0noche",
+"texto": "Ahora mira la de hoy. Imagina solo el primer minuto: cómo entras, dónde pones las manos, qué primera frase dices."
+},
+{
+"voz": "0noche",
+"texto": "Puede que te tiemble la voz. Una voz que tiembla también se entiende."
+},
+{
+"voz": "0noche",
+"texto": "Ensaya otra vez ese primer minuto, un poco más despacio."
+},
+{
+"voz": "0noche",
+"texto": "La valentía suele llevar al miedo de la mano. Que venga, y tú delante."
+},
+{
+"voz": "0noche",
+"texto": "Suelta el aire, levanta la vista, y ve."
+},
+{
+"voz": "0noche",
+"texto": "Hay cosas que cargamos tanto tiempo que ya parecen parte de la espalda. Hoy solo vamos a mirar una, y de las medianas."
+},
+{
+"voz": "0noche",
+"texto": "Si lo que te viene es muy grave, o sigue ocurriendo, déjalo para trabajarlo con alguien que te acompañe. Elige algo más pequeño."
+},
+{
+"voz": "0noche",
+"texto": "Imagina que esa carga es una mochila. Quítatela y ponla delante."
+},
+{
+"voz": "0noche",
+"texto": "Ábrela. ¿Qué hay arriba del todo? Tal vez rabia. Debajo suele haber pena."
+},
+{
+"voz": "0noche",
+"texto": "Tenías razón en que dolió. Eso no se borra."
+},
+{
+"voz": "0noche",
+"texto": "Mira ahora cuánto te cuesta llevarla cada día. En sueño, en ganas, en conversaciones que repites en la ducha."
+},
+{
+"voz": "0noche",
+"texto": "Perdonar, si algún día llega, no significa que aquello estuviera bien, ni obliga a volver. A veces consiste en dejar de esperar que el pasado sea otro."
+},
+{
+"voz": "0noche",
+"texto": "Saca de la mochila una sola piedra, la que menos te cueste."
+},
+{
+"voz": "0noche",
+"texto": "Sostenla un momento y déjala en el borde del camino."
+},
+{
+"voz": "0noche",
+"texto": "Si a quien no perdonas es a ti, piensa en lo que sabías entonces. Hoy sabes más, y lo aprendiste ahí."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve a cerrar la mochila. Pesa algo menos, o quizá pesa lo mismo y la conoces mejor."
+},
+{
+"voz": "0noche",
+"texto": "Ponte recta la espalda y prueba cómo se camina."
+},
+{
+"voz": "0noche",
+"texto": "Nadie te mete prisa. El camino es largo y hay muchos bordes."
+},
+{
+"voz": "0noche",
+"texto": "A tu cuerpo le has pedido muchas cosas y le has dicho muchas otras. Hoy le escribimos una carta de agradecimiento."
+},
+{
+"voz": "0noche",
+"texto": "Querido cuerpo. Empecemos por los pies, tan abajo y tan callados. Han sostenido cada uno de tus días."
+},
+{
+"voz": "0noche",
+"texto": "Gracias a las piernas por aquella vez que hubo que correr, y por todas las escaleras."
+},
+{
+"voz": "0noche",
+"texto": "Gracias a la tripa, que convierte una manzana en ganas de seguir."
+},
+{
+"voz": "0noche",
+"texto": "Gracias al corazón. Hoy ha latido unas cien mil veces y no ha pedido ni una."
+},
+{
+"voz": "0noche",
+"texto": "A las manos, por lo que saben hacer sin que se lo expliques."
+},
+{
+"voz": "0noche",
+"texto": "A la piel, que se repara sola mientras piensas en otra cosa."
+},
+{
+"voz": "0noche",
+"texto": "A los ojos y a los oídos, funcionen como funcionen, por traerte noticias del mundo."
+},
+{
+"voz": "0noche",
+"texto": "Quizá haya una parte con la que estás en guerra, por su forma o porque duele. No hace falta que la quieras hoy. Prueba con una tregua."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué le vendría bien a este cuerpo esta tarde? Agua, movimiento, una crema, que lo dejes en paz."
+},
+{
+"voz": "0noche",
+"texto": "Firma la carta con una caricia donde quieras."
+},
+{
+"voz": "0noche",
+"texto": "Y cumple algo de lo que le has prometido, aunque sea lo más sencillo."
+},
+{
+"voz": "0noche",
+"texto": "Has subido a un mirador cuando todavía era de noche. Tienes las manos en los bolsillos y el aliento hace vaho."
+},
+{
+"voz": "0noche",
+"texto": "Al este hay una raya más clara. Podrías pensar que te la estás inventando."
+},
+{
+"voz": "0noche",
+"texto": "Cantan los primeros pájaros, que siempre se enteran antes."
+},
+{
+"voz": "0noche",
+"texto": "La raya se vuelve gris perla, luego rosa, luego de un amarillo muy tímido."
+},
+{
+"voz": "0noche",
+"texto": "Los tejados del pueblo empiezan a tener bordes. Alguien enciende una cocina."
+},
+{
+"voz": "0noche",
+"texto": "Y de pronto asoma, un puntito de fuego entre dos montes."
+},
+{
+"voz": "0noche",
+"texto": "El primer rayo te da en la cara. Cierra los ojos y mira el color que atraviesa los párpados."
+},
+{
+"voz": "0noche",
+"texto": "Desde ahí arriba se ve tu día entero, todavía sin estrenar, como un campo con escarcha."
+},
+{
+"voz": "0noche",
+"texto": "¿Por dónde quieres empezar a pisarlo?"
+},
+{
+"voz": "0noche",
+"texto": "Ponle a esta mañana una palabra, como se bautiza un barco. Ligereza. Atención. Juego."
+},
+{
+"voz": "0noche",
+"texto": "Baja del mirador con esa palabra en el bolsillo y el sol en la espalda."
+},
+{
+"voz": "0noche",
+"texto": "La tarde se está recogiendo. Siéntate donde haya un poco de cielo, aunque sea imaginado."
+},
+{
+"voz": "0noche",
+"texto": "El sol ha perdido la fuerza y ya se deja mirar de reojo."
+},
+{
+"voz": "0noche",
+"texto": "Todo se alarga: las sombras, los árboles, el rato."
+},
+{
+"voz": "0noche",
+"texto": "Primero se van los blancos. Las paredes se vuelven doradas."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en lo que hoy has terminado, aunque quede mucho sin terminar. Eso va en el dorado."
+},
+{
+"voz": "0noche",
+"texto": "Llega el rojo. Ahí puedes poner lo que te ha encendido, una alegría o un disgusto."
+},
+{
+"voz": "0noche",
+"texto": "El rojo se enfría y se hace malva. Lo que dolió baja un tono."
+},
+{
+"voz": "0noche",
+"texto": "Las golondrinas dan sus últimas vueltas, gritando como niños a los que llaman a cenar."
+},
+{
+"voz": "0noche",
+"texto": "Asoma una estrella sola. Suele ser un planeta, y le da igual que la llamemos estrella."
+},
+{
+"voz": "0noche",
+"texto": "El azul se cierra desde arriba, con mucho cuidado de no hacer ruido."
+},
+{
+"voz": "0noche",
+"texto": "Al día no se le puede pedir más luz. Se le puede dar las buenas tardes."
+},
+{
+"voz": "0noche",
+"texto": "Enciende una lámpara pequeña, y que la noche empiece por ahí."
+},
+{
+"voz": "0noche",
+"texto": "Ha empezado a llover justo cuando ya estabas en casa. Qué suerte."
+},
+{
+"voz": "0noche",
+"texto": "Acércate a la ventana. El cristal está frío y se empaña cerca de tu boca."
+},
+{
+"voz": "0noche",
+"texto": "Las gotas bajan a trompicones. Se paran, se juntan con otra, echan a correr."
+},
+{
+"voz": "0noche",
+"texto": "Elige dos y mira cuál llega antes al marco."
+},
+{
+"voz": "0noche",
+"texto": "En el tejado suena como dedos que tamborilean. En el canalón, como alguien que se ríe."
+},
+{
+"voz": "0noche",
+"texto": "La calle huele a tierra. Alguien corre con un periódico sobre la cabeza."
+},
+{
+"voz": "0noche",
+"texto": "Tú no tienes que ir a ningún sitio. Hay una butaca y una manta de cuadros."
+},
+{
+"voz": "0noche",
+"texto": "Te sientas y recoges los pies debajo."
+},
+{
+"voz": "0noche",
+"texto": "Deja que la lluvia hable por ti un rato. No hace falta entenderla."
+},
+{
+"voz": "0noche",
+"texto": "Está regando huertos que no conoces, llenando pozos, limpiando los coches."
+},
+{
+"voz": "0noche",
+"texto": "Quizá dentro de ti también llueva algún día. Después, las plantas lo agradecen."
+},
+{
+"voz": "0noche",
+"texto": "Ahora cae más fina. Casi solo se la ve en los charcos."
+},
+{
+"voz": "0noche",
+"texto": "Que siga todo lo que quiera. Aquí se está bien."
+},
+{
+"voz": "0noche",
+"texto": "Ha nevado toda la noche y hoy no hay una nube. Sales a la puerta del refugio y entornas los ojos."
+},
+{
+"voz": "0noche",
+"texto": "El blanco lo cubre todo. Ha borrado los caminos, las vallas, las prisas."
+},
+{
+"voz": "0noche",
+"texto": "Da un paso. Cruje como un pan recién hecho."
+},
+{
+"voz": "0noche",
+"texto": "El aire es tan limpio que se nota al pasar por la nariz."
+},
+{
+"voz": "0noche",
+"texto": "Al soltarlo, sale una nube pequeña. Se deshace delante de ti."
+},
+{
+"voz": "0noche",
+"texto": "Escucha. La nieve se traga los ruidos, y lo que queda es un silencio con cuerpo."
+},
+{
+"voz": "0noche",
+"texto": "En una rama, un montoncito se vence y cae. Puf. El árbol se endereza."
+},
+{
+"voz": "0noche",
+"texto": "Quizá tú también lleves nieve en alguna rama. Sacúdela un poco."
+},
+{
+"voz": "0noche",
+"texto": "Mira hacia la cumbre, recortada contra el azul. No hay que subir. Con mirarla es bastante."
+},
+{
+"voz": "0noche",
+"texto": "Las huellas de un zorro cruzan la ladera en línea recta y se pierden detrás de una loma."
+},
+{
+"voz": "0noche",
+"texto": "Quédate un rato en este blanco sin escribir."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve al refugio, sacude las botas y acerca las manos a la estufa."
+},
+{
+"voz": "0noche",
+"texto": "Empuja la cancela de hierro. Detrás de esa tapia alta hay un jardín que casi nadie conoce."
+},
+{
+"voz": "0noche",
+"texto": "El suelo es de grava y avisa de que llegas."
+},
+{
+"voz": "0noche",
+"texto": "A la derecha crecen las lavandas, llenas de abejas ocupadísimas."
+},
+{
+"voz": "0noche",
+"texto": "Un poco más allá, tomateras. Frota una hoja entre los dedos y huélela."
+},
+{
+"voz": "0noche",
+"texto": "Alguien cuida de este sitio con paciencia. Se nota en los bordes, y en lo que ha dejado crecer a su antojo."
+},
+{
+"voz": "0noche",
+"texto": "Hay plantas que este año no han dado flor. El jardinero no se enfada con ellas. Mira la tierra, el agua, la luz."
+},
+{
+"voz": "0noche",
+"texto": "En el centro, una fuente con musgo. El chorro es fino como un lápiz."
+},
+{
+"voz": "0noche",
+"texto": "Al fondo hay un banco, y le da una sombra que se mueve. Siéntate."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué está creciendo en tu vida sin que nadie lo vea todavía?"
+},
+{
+"voz": "0noche",
+"texto": "No tires de los brotes para que suban. Riega y espera."
+},
+{
+"voz": "0noche",
+"texto": "Una mariquita camina por tu manga, llega al borde y despega."
+},
+{
+"voz": "0noche",
+"texto": "Al salir deja la cancela entornada, para poder volver sin hacer ruido."
+},
+{
+"voz": "0noche",
+"texto": "Es de noche en la costa y el mar golpea fuerte. Tú estás dentro del faro, en una habitación redonda."
+},
+{
+"voz": "0noche",
+"texto": "Pones la palma en la pared. Tiene más de un metro de grosor."
+},
+{
+"voz": "0noche",
+"texto": "Fuera rompe una ola enorme. Aquí apenas tiembla el café."
+},
+{
+"voz": "0noche",
+"texto": "Subes la escalera de caracol, peldaño a peldaño, con la mano en la barandilla."
+},
+{
+"voz": "0noche",
+"texto": "Arriba gira la lámpara. Un barrido lento sobre el agua, y después oscuridad, y después otra vez la luz."
+},
+{
+"voz": "0noche",
+"texto": "El farero no pelea con la tormenta ni sale corriendo a salvar todos los barcos. Mantiene la luz encendida."
+},
+{
+"voz": "0noche",
+"texto": "Respira con el giro. Luz al entrar el aire. Noche al soltarlo."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué mantiene encendida la tuya, cuando arrecia? Una persona, una costumbre, algo en lo que crees."
+},
+{
+"voz": "0noche",
+"texto": "Hoy quizá alumbres poco. Los barcos agradecen cualquier faro."
+},
+{
+"voz": "0noche",
+"texto": "Allí lejos, alguien ve tu luz y corrige el rumbo. Tal vez nunca te lo diga."
+},
+{
+"voz": "0noche",
+"texto": "El temporal irá cansándose hacia la madrugada."
+},
+{
+"voz": "0noche",
+"texto": "Baja a la habitación redonda y siente otra vez el grosor de la pared. Es así de gruesa la calma que llevas dentro."
+},
+{
+"voz": "0noche",
+"texto": "Todavía hay poca luz. En algún árbol, alguien muy pequeño ha decidido que ya es de día."
+},
+{
+"voz": "0noche",
+"texto": "Escucha a ese primer pájaro. Repite su frase como si acabara de inventarla."
+},
+{
+"voz": "0noche",
+"texto": "Le contesta otro, desde más lejos."
+},
+{
+"voz": "0noche",
+"texto": "Uno silba. Otro parece una puerta que necesita aceite. Otro, un puñado de cascabeles."
+},
+{
+"voz": "0noche",
+"texto": "No hay director y nadie espera su turno, y aun así suena bien."
+},
+{
+"voz": "0noche",
+"texto": "Sigue a uno solo entre todos, como quien sigue un hilo de color en un tapiz."
+},
+{
+"voz": "0noche",
+"texto": "Piérdelo, y encuentra otro."
+},
+{
+"voz": "0noche",
+"texto": "Estos cantos llevan ocurriendo todas las mañanas, también las de los días difíciles."
+},
+{
+"voz": "0noche",
+"texto": "Estira el cuello, sacude un poco los hombros. Quizá tengas plumas por ordenar."
+},
+{
+"voz": "0noche",
+"texto": "Tararea algo, lo que salga, aunque desafines. Ya formas parte."
+},
+{
+"voz": "0noche",
+"texto": "El sol está arriba y el coro se dispersa. Cada cual, a lo suyo. Tú también."
+},
+{
+"voz": "0noche",
+"texto": "La soledad puede aparecer en una casa vacía y también en una habitación llena. Si hoy está aquí, hazle un sitio en el sofá."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en una cocina que recuerdes con cariño. Quizá la de tu infancia, quizá la de un amigo."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué hay en el fuego? Deja que te llegue el olor."
+},
+{
+"voz": "0noche",
+"texto": "Alguien trastea con las cazuelas, de espaldas. Se gira y te ve. Mira cómo se le ilumina la cara."
+},
+{
+"voz": "0noche",
+"texto": "Te pone un plato sin preguntar si tienes hambre."
+},
+{
+"voz": "0noche",
+"texto": "Siéntate a esa mesa. Pasa la mano por el mantel."
+},
+{
+"voz": "0noche",
+"texto": "Esa bienvenida te la dieron de verdad alguna vez, en alguna mesa. Si no la recuerdas, invéntala: el cuerpo sabe reconocerla."
+},
+{
+"voz": "0noche",
+"texto": "Ahora mira tu casa de hoy con esos mismos ojos. ¿Qué rincón podría recibirte mejor? Una luz, un cojín, una planta."
+},
+{
+"voz": "0noche",
+"texto": "Imagina que eres tú quien está en la cocina, y que tú también llegas a la puerta. Sal a recibirte."
+},
+{
+"voz": "0noche",
+"texto": "Quédate un rato en ese abrazo del pasillo."
+},
+{
+"voz": "0noche",
+"texto": "Hay alguien, en algún sitio, que tampoco sabe a quién llamar esta tarde. ¿Quién te viene a la cabeza?"
+},
+{
+"voz": "0noche",
+"texto": "Pon agua a hervir, aunque sea para una sola taza. Una casa empieza por ahí."
+},
+{
+"voz": "0noche",
+"texto": "Vamos a reunir a tu gente. La de sangre, la que elegiste, la que ya no está. Tú decides la lista."
+},
+{
+"voz": "0noche",
+"texto": "Imagina una silla vacía delante de ti. Se sienta la primera persona que te quiere bien."
+},
+{
+"voz": "0noche",
+"texto": "Míralo todo: las manos, la manera de colocarse el pelo, los zapatos."
+},
+{
+"voz": "0noche",
+"texto": "Te mira como te mira siempre. Recibe esa mirada sin apartar los ojos."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué ve en ti que a veces tú no ves?"
+},
+{
+"voz": "0noche",
+"texto": "Se acerca otra persona, o un animal, y ocupa otra silla."
+},
+{
+"voz": "0noche",
+"texto": "Se van sentando a tu alrededor hasta cerrar un círculo. Puede ser de dos. Los círculos pequeños abrigan mucho."
+},
+{
+"voz": "0noche",
+"texto": "En este círculo se guardan recetas, chistes malos y teléfonos que uno se sabe de memoria."
+},
+{
+"voz": "0noche",
+"texto": "Si falta alguien y te duele, deja su silla puesta. El cariño no necesita que la persona esté delante."
+},
+{
+"voz": "0noche",
+"texto": "Dales las gracias, una por una, con la mirada."
+},
+{
+"voz": "0noche",
+"texto": "Las sillas se van quedando vacías, y el calor sigue ahí un buen rato."
+},
+{
+"voz": "0noche",
+"texto": "Elige a una de esas personas y dile hoy algo que normalmente das por sabido."
+},
+{
+"voz": "0noche",
+"texto": "Ya ha empezado a subir, ¿verdad? La atravesamos paso a paso, aquí me tienes."
+},
+{
+"voz": "0noche",
+"texto": "Primero, el suelo. Aprieta los dedos de los pies contra él."
+},
+{
+"voz": "0noche",
+"texto": "Di por dentro: esto es ansiedad. Conozco esta ola."
+},
+{
+"voz": "0noche",
+"texto": "El cuerpo ha pisado el acelerador. Late, suda, tiembla. Es muy molesto, y es su manera de protegerte."
+},
+{
+"voz": "0noche",
+"texto": "Tú solo tienes que ocuparte de la salida del aire. Sopla suave, como para enfriar una sopa."
+},
+{
+"voz": "0noche",
+"texto": "Sopla otra vez. Deja que el vientre vuelva a llenarse solo."
+},
+{
+"voz": "0noche",
+"texto": "La ola crece. Es la parte más fea, y tampoco dura siempre."
+},
+{
+"voz": "0noche",
+"texto": "No la empujes hacia abajo. Las olas empujadas salpican más."
+},
+{
+"voz": "0noche",
+"texto": "Pasa la mano por algo con textura y recórrelo entero, hasta el borde."
+},
+{
+"voz": "0noche",
+"texto": "¿En qué número del uno al diez está ahora? Míralo con curiosidad, como quien lee un termómetro."
+},
+{
+"voz": "0noche",
+"texto": "Quizá haya bajado medio punto. Medio punto ya es bajar."
+},
+{
+"voz": "0noche",
+"texto": "Afloja las rodillas. Afloja la mirada, que vea también lo que hay a los lados."
+},
+{
+"voz": "0noche",
+"texto": "Detrás de la ola el agua queda removida un rato. Es normal que haya cansancio. Trátate con cuidado."
+},
+{
+"voz": "0noche",
+"texto": "Si estas olas vienen a menudo, hay tratamientos que ayudan mucho. Pide cita y cuéntalo tal como te pasa."
+},
+{
+"voz": "0noche",
+"texto": "La tristeza camina lento. Vamos a su paso."
+},
+{
+"voz": "0noche",
+"texto": "Ha venido a sentarse contigo. No trae prisa ni maldad. Trae algo que contarte."
+},
+{
+"voz": "0noche",
+"texto": "¿Dónde se ha sentado? Detrás de los ojos, en el pecho, en las manos sin ganas."
+},
+{
+"voz": "0noche",
+"texto": "A menudo habla de algo que perdimos, o de algo que esperábamos y no llegó. ¿De qué habla la tuya?"
+},
+{
+"voz": "0noche",
+"texto": "Si lo sabes, díselo: te echo de menos. O: me habría gustado tanto."
+},
+{
+"voz": "0noche",
+"texto": "Si no lo sabes, dile que puede quedarse igualmente."
+},
+{
+"voz": "0noche",
+"texto": "Ponte una mano en la mejilla, como se la pondrías a un niño que llora sin saber por qué."
+},
+{
+"voz": "0noche",
+"texto": "Se está triste por lo que importa. Debajo de esta pena hay amor por algo."
+},
+{
+"voz": "0noche",
+"texto": "No hace falta sacarle ninguna enseñanza."
+},
+{
+"voz": "0noche",
+"texto": "Afuera, la vida sigue haciendo sus ruidos. Un autobús, una risa. Puedes oírlos desde aquí sin tener que sumarte."
+},
+{
+"voz": "0noche",
+"texto": "Pregúntale a tu tristeza qué le sentaría bien hoy. Suele pedir cosas sencillas: una sopa, un baño, que alguien le dé la mano."
+},
+{
+"voz": "0noche",
+"texto": "Dale una de esas cosas en cuanto puedas."
+},
+{
+"voz": "0noche",
+"texto": "Y si se queda mucho tiempo, o si te quita las ganas de vivir, busca a alguien con quien compartir el peso. En Ayuda hay personas que escuchan."
+},
+{
+"voz": "0noche",
+"texto": "Vamos a preparar la mesa de trabajo, empezando por la de dentro."
+},
+{
+"voz": "0noche",
+"texto": "Imagina que tu cabeza es un escritorio lleno de cosas. Apártalas con el brazo hacia un lado. No las tires, solo hazte hueco."
+},
+{
+"voz": "0noche",
+"texto": "Aleja también el teléfono de verdad, al menos hasta donde no llegue la mano."
+},
+{
+"voz": "0noche",
+"texto": "Planta los pies y alarga la espalda. El cuerpo también estudia."
+},
+{
+"voz": "0noche",
+"texto": "Mira un punto fijo de la pared durante un rato. Cuando la vista quiera irse, espérala."
+},
+{
+"voz": "0noche",
+"texto": "Ahora estrecha un poco más: solo ese punto."
+},
+{
+"voz": "0noche",
+"texto": "Bien. Ese músculo que acabas de usar es el que vas a necesitar."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en qué quieres saber hacer cuando te levantes de aquí. Algo concreto, que se pueda comprobar."
+},
+{
+"voz": "0noche",
+"texto": "¿Cuál es el primer movimiento? Abrir una página, escribir un título, leer un enunciado."
+},
+{
+"voz": "0noche",
+"texto": "Te distraerás, como todo el mundo. Cada vuelta a la página cuenta como una repetición en el gimnasio."
+},
+{
+"voz": "0noche",
+"texto": "Acuerda contigo cuándo vas a parar. Veinticinco minutos es un buen trato."
+},
+{
+"voz": "0noche",
+"texto": "La mesa está lista. Empieza por ese primer movimiento, antes de que se enfríe."
+},
+{
+"voz": "0noche",
+"texto": "Queda poco para entrar. Lo que sabes ya lo llevas dentro, no se cae por el camino."
+},
+{
+"voz": "0noche",
+"texto": "Apoya las plantas de los pies y siente las piernas largas."
+},
+{
+"voz": "0noche",
+"texto": "Saca el aire despacio, como si apagaras una a una las velas de una tarta. Son muchas velas."
+},
+{
+"voz": "0noche",
+"texto": "Otra tarta."
+},
+{
+"voz": "0noche",
+"texto": "Las manos frías y el estómago encogido son la forma que tiene el cuerpo de decir que esto te importa."
+},
+{
+"voz": "0noche",
+"texto": "Repasa solo una cosa, la que mejor te salga. Mírala en tu mente, clara y completa."
+},
+{
+"voz": "0noche",
+"texto": "Eso está ahí, y a su lado hay muchas más."
+},
+{
+"voz": "0noche",
+"texto": "Ahora imagina la sala. Te sientas, colocas el bolígrafo, lees la primera pregunta hasta el final."
+},
+{
+"voz": "0noche",
+"texto": "Si alguna te deja en blanco, imagina qué harás: respirar, pasar a la siguiente, volver luego. Tienes un plan."
+},
+{
+"voz": "0noche",
+"texto": "Pase lo que pase ahí dentro, esta tarde seguirás siendo la misma persona, con la misma gente esperándote."
+},
+{
+"voz": "0noche",
+"texto": "Mueve los hombros en círculo, hacia atrás."
+},
+{
+"voz": "0noche",
+"texto": "Venga. Con calma, con letra clara, y de una en una."
+},
+{
+"voz": "0noche",
+"texto": "Antes de moverte, haz una ronda de control, como los pilotos."
+},
+{
+"voz": "0noche",
+"texto": "¿Cuánta energía hay hoy en el depósito? Dale un número sincero."
+},
+{
+"voz": "0noche",
+"texto": "Revisa las articulaciones: tobillos, rodillas, caderas, hombros. ¿Alguna protesta?"
+},
+{
+"voz": "0noche",
+"texto": "Si algo duele de verdad, hoy toca ir más suave o cambiar de plan. Eso también es entrenar bien."
+},
+{
+"voz": "0noche",
+"texto": "Lleva el aire abajo, hacia las costillas, y suéltalo con un soplo firme."
+},
+{
+"voz": "0noche",
+"texto": "Imagina el primer ejercicio visto desde fuera. Mira cómo te colocas, cómo empieza el movimiento."
+},
+{
+"voz": "0noche",
+"texto": "Ahora míralo desde dentro. ¿Qué músculo arranca primero?"
+},
+{
+"voz": "0noche",
+"texto": "Hoy no compites con nadie, ni con quien eras hace cinco años."
+},
+{
+"voz": "0noche",
+"texto": "Escoge en qué te vas a fijar: el ritmo, la postura, pasarlo bien. Una sola cosa."
+},
+{
+"voz": "0noche",
+"texto": "Despierta los pies con unos saltitos, o con balanceos de talón a punta."
+},
+{
+"voz": "0noche",
+"texto": "Sacude los brazos. Nota la sangre llegar a las manos."
+},
+{
+"voz": "0noche",
+"texto": "Motores en marcha. Empieza calentando, y sube poco a poco."
+},
+{
+"voz": "0noche",
+"texto": "Ya está hecho. Deja que las manos descansen en la cadera, o túmbate directamente."
+},
+{
+"voz": "0noche",
+"texto": "Escucha el corazón. Se oye hasta en las orejas."
+},
+{
+"voz": "0noche",
+"texto": "No le pidas que frene. Mira cómo va bajando los escalones él solo."
+},
+{
+"voz": "0noche",
+"texto": "Nota el calor que sale de la piel, como el de una piedra al sol."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué parte ha trabajado más? Dale las gracias con un apretón suave de la mano."
+},
+{
+"voz": "0noche",
+"texto": "¿Y cuál ha pasado desapercibida, aguantando por detrás?"
+},
+{
+"voz": "0noche",
+"texto": "Estira donde tire, sin rebotes, dejando que el aire que sueltas haga el hueco."
+},
+{
+"voz": "0noche",
+"texto": "Cambia de lado."
+},
+{
+"voz": "0noche",
+"texto": "Compara tu cabeza con la que tenías al ponerte las zapatillas. ¿Se ha quedado algo por el camino?"
+},
+{
+"voz": "0noche",
+"texto": "Los músculos se hacen fuertes ahora, en el descanso, y esta noche, mientras duermes."
+},
+{
+"voz": "0noche",
+"texto": "Quédate un minuto así, sin mirar ningún número."
+},
+{
+"voz": "0noche",
+"texto": "Un vaso de agua, algo de abrigo y presume de ello, aunque sea en voz baja."
+},
+{
+"voz": "0noche",
+"texto": "Estás justo en la mitad del día, como en el rellano de una escalera. Es buen sitio para pararse."
+},
+{
+"voz": "0noche",
+"texto": "Mira hacia abajo. ¿Qué escalones has subido esta mañana?"
+},
+{
+"voz": "0noche",
+"texto": "Alguno lo subiste corriendo. Alguno, casi a gatas. Aquí estás."
+},
+{
+"voz": "0noche",
+"texto": "Descarga los hombros: súbelos, llévalos atrás y déjalos ir."
+},
+{
+"voz": "0noche",
+"texto": "Gira la cabeza hacia un lado, muy lento, como un búho con sueño. Ahora hacia el otro."
+},
+{
+"voz": "0noche",
+"texto": "¿Tienes sed? ¿Tienes hambre? ¿Hace cuánto que no vas al baño? El cuerpo lleva un rato levantando la mano."
+},
+{
+"voz": "0noche",
+"texto": "Descansa los ojos en lo más lejano que alcancen."
+},
+{
+"voz": "0noche",
+"texto": "Quédate en el rellano. Nadie te empuja."
+},
+{
+"voz": "0noche",
+"texto": "Mira ahora hacia arriba. No veas la escalera entera, solo el próximo tramo."
+},
+{
+"voz": "0noche",
+"texto": "De todo lo que queda, ¿qué se podría dejar para otro día sin que se hunda nada?"
+},
+{
+"voz": "0noche",
+"texto": "Agarra la barandilla. Sube el siguiente escalón a un ritmo que puedas mantener hasta la noche."
+},
+{
+"voz": "0noche",
+"texto": "Esto es para cuando te llevan. Si conduces tú, déjalo para la próxima parada."
+},
+{
+"voz": "0noche",
+"texto": "Mientras alguien o algo se ocupa de avanzar, a ti te toca lo más fácil."
+},
+{
+"voz": "0noche",
+"texto": "Siente la vibración que sube por el asiento, o por los pies si vas de pie."
+},
+{
+"voz": "0noche",
+"texto": "En las curvas, el cuerpo se inclina. Deja que lo haga, como un alga."
+},
+{
+"voz": "0noche",
+"texto": "Mira las caras de alrededor con disimulo. Cada una vuelve de algo o va hacia algo."
+},
+{
+"voz": "0noche",
+"texto": "Alguien estará nervioso. Alguien, recién enamorado. Deséales buen trayecto."
+},
+{
+"voz": "0noche",
+"texto": "Al otro lado del cristal pasan ventanas, árboles, carteles. No te subas a ninguno."
+},
+{
+"voz": "0noche",
+"texto": "Entre parada y parada hay un tiempo que no es de nadie. Quédatelo tú."
+},
+{
+"voz": "0noche",
+"texto": "Si vas tarde, ya vas tarde. Apretar los dientes no mueve el vehículo. Suéltalos."
+},
+{
+"voz": "0noche",
+"texto": "Escucha el sonido de las puertas al abrirse y al cerrarse."
+},
+{
+"voz": "0noche",
+"texto": "Se acerca tu parada. Recoge tus cosas, también la calma."
+},
+{
+"voz": "0noche",
+"texto": "Baja con el primer pie bien apoyado. Has llegado un poco antes de llegar."
+},
+{
+"voz": "0noche",
+"texto": "Deja que mi voz te acompañe y aparta la mirada de aquí. Pon la pantalla hacia abajo."
+},
+{
+"voz": "0noche",
+"texto": "Busca lo más lejano que se vea desde donde estás. Un tejado, una nube, el final del pasillo."
+},
+{
+"voz": "0noche",
+"texto": "Los ojos llevaban horas mirando a un palmo. Se están estirando, como un gato al levantarse."
+},
+{
+"voz": "0noche",
+"texto": "Parpadea unas cuantas veces, lento, y que cada párpado baje hasta abajo."
+},
+{
+"voz": "0noche",
+"texto": "Haz un cuenco con las manos y cubre los ojos sin apretarlos. Descansa en esa oscuridad."
+},
+{
+"voz": "0noche",
+"texto": "Retira las manos y deja que la luz vuelva a entrar."
+},
+{
+"voz": "0noche",
+"texto": "Lleva la barbilla un poco hacia atrás. El cuello recupera su sitio."
+},
+{
+"voz": "0noche",
+"texto": "Abre y cierra los dedos. Han tocado muchas letras y muy pocas cosas. Toca ahora algo de madera, de tela, una hoja."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué buscabas la última vez que miraste la pantalla sin pensar? ¿Lo encontraste?"
+},
+{
+"voz": "0noche",
+"texto": "Quizá era compañía, o un descanso. Mira si puedes conseguirlo hoy de otra manera."
+},
+{
+"voz": "0noche",
+"texto": "Ponte en pie y da tres pasos en cualquier dirección."
+},
+{
+"voz": "0noche",
+"texto": "La pantalla puede esperar otros cinco minutos. Lleva todo el día encendida y no se cansa."
+},
+{
+"voz": "0noche",
+"texto": "Son horas raras. Hay mucha gente despierta a la vez que tú."
+},
+{
+"voz": "0noche",
+"texto": "No mires el reloj. La hora no te va a servir de nada."
+},
+{
+"voz": "0noche",
+"texto": "De madrugada todo parece más grande y más negro. Es cosa de la hora. Por la mañana encoge."
+},
+{
+"voz": "0noche",
+"texto": "Dale la vuelta a la almohada y prueba el lado fresco."
+},
+{
+"voz": "0noche",
+"texto": "Nota el hueco tibio que has hecho en la cama. Es exactamente de tu forma."
+},
+{
+"voz": "0noche",
+"texto": "Vamos a pasear por una casa que conozcas bien, a oscuras. Empieza en la puerta de entrada."
+},
+{
+"voz": "0noche",
+"texto": "Toca la pared. Cuenta los pasos hasta la primera habitación."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué hay a la izquierda? Un mueble, un perchero, un cuadro torcido."
+},
+{
+"voz": "0noche",
+"texto": "Sigue despacio, habitación por habitación, sin encender la luz."
+},
+{
+"voz": "0noche",
+"texto": "Abre un cajón. Mira qué hay dentro, objeto por objeto."
+},
+{
+"voz": "0noche",
+"texto": "No importa si pierdes el hilo. Los paseos así se pierden solos."
+},
+{
+"voz": "0noche",
+"texto": "Aunque no duermas, el cuerpo está tumbado, caliente, a salvo. Eso también repara."
+},
+{
+"voz": "0noche",
+"texto": "Si pasa mucho rato, levántate, lee algo aburrido con poca luz, y vuelve cuando te pesen los ojos."
+},
+{
+"voz": "0noche",
+"texto": "Yo voy a ir bajando la voz. Sigue tú por el pasillo."
+},
+{
+"voz": "0noche",
+"texto": "No abras los ojos todavía. Quédate un momento en la orilla del sueño, con los pies en el agua."
+},
+{
+"voz": "0noche",
+"texto": "¿Queda algún trozo de lo que soñabas? Una imagen, una sensación. Míralo antes de que se deshaga."
+},
+{
+"voz": "0noche",
+"texto": "Escucha la habitación. Ha estado aquí toda la noche, cuidando de tus cosas."
+},
+{
+"voz": "0noche",
+"texto": "Encógete como un ovillo. Abraza las rodillas."
+},
+{
+"voz": "0noche",
+"texto": "Y ahora ábrete, largo, hasta tocar los bordes de la cama."
+},
+{
+"voz": "0noche",
+"texto": "Gira las muñecas. Arruga la nariz. Mueve la boca como si masticaras la mañana."
+},
+{
+"voz": "0noche",
+"texto": "Deja que la luz atraviese los párpados. Ábrelos un poco, como una persiana que se atasca."
+},
+{
+"voz": "0noche",
+"texto": "Lo primero que veas, salúdalo. Hola, lámpara. Hola, montón de ropa."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué ruido de fuera te cae simpático?"
+},
+{
+"voz": "0noche",
+"texto": "Hoy habrá cosas que hacer. Todas empiezan después de este minuto."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en algo que te haga una pizca de ilusión: el desayuno, una canción, ver a alguien."
+},
+{
+"voz": "0noche",
+"texto": "Destápate de una vez, con decisión, y a por esa pizca."
+},
+{
+"voz": "0noche",
+"texto": "Fuera hace un frío que muerde. Tú acabas de cerrar la puerta y has dejado las botas en la entrada."
+},
+{
+"voz": "0noche",
+"texto": "La chimenea ya está encendida. Alguien lo pensó antes de que llegaras."
+},
+{
+"voz": "0noche",
+"texto": "Acércate y pon las palmas frente al fuego. Pica un poco cuando entra el calor."
+},
+{
+"voz": "0noche",
+"texto": "Un tronco cruje y se abre. Suben unas chispas."
+},
+{
+"voz": "0noche",
+"texto": "Mira las llamas. No hay dos iguales, y aun así siempre parecen la misma."
+},
+{
+"voz": "0noche",
+"texto": "Hay un sillón hondo, de los que cuesta levantarse. Déjate caer."
+},
+{
+"voz": "0noche",
+"texto": "Te echas la manta por encima y te queda justo a la altura de la barbilla."
+},
+{
+"voz": "0noche",
+"texto": "Alguien ha dejado una taza en la mesita. Huele a chocolate, o a caldo, a lo que tú quieras."
+},
+{
+"voz": "0noche",
+"texto": "Pon en el fuego lo que hoy ya no te sirve. Un papel, una frase, un «debería». Mira cómo se curva por los bordes."
+},
+{
+"voz": "0noche",
+"texto": "Da un poco más de calor."
+},
+{
+"voz": "0noche",
+"texto": "Las llamas bajan y quedan las brasas, rojas, latiendo despacio."
+},
+{
+"voz": "0noche",
+"texto": "Este es el mejor momento del fuego. Ya no hay que echarle nada."
+},
+{
+"voz": "0noche",
+"texto": "Quédate hasta que te venza el sueño, o hasta que te apetezca volver."
+},
+{
+"voz": "0noche",
+"texto": "Apaga la lámpara. La habitación se queda azul, porque esta noche hay luna."
+},
+{
+"voz": "0noche",
+"texto": "Ha dibujado en el suelo la forma de la ventana, un poco inclinada."
+},
+{
+"voz": "0noche",
+"texto": "Ese cuadrado de luz se mueve, tan lento que nadie lo ha visto nunca moverse."
+},
+{
+"voz": "0noche",
+"texto": "Sube por la cama. Te toca los pies."
+},
+{
+"voz": "0noche",
+"texto": "La luna no alumbra con luz propia. Descansa, y deja que le llegue la de otro."
+},
+{
+"voz": "0noche",
+"texto": "Haz tú lo mismo. Que no salga nada de ti durante un rato."
+},
+{
+"voz": "0noche",
+"texto": "La luz ya va por las rodillas. Donde llega, el cuerpo se queda quieto."
+},
+{
+"voz": "0noche",
+"texto": "Tira de los mares desde tan lejos, y no hace ningún esfuerzo."
+},
+{
+"voz": "0noche",
+"texto": "Ahora te alcanza las manos, plateadas, como de estatua dormida."
+},
+{
+"voz": "0noche",
+"texto": "Ayer estaba menos llena, y mañana menguará. A ella no le preocupa."
+},
+{
+"voz": "0noche",
+"texto": "Te cubre la cara con su sábana fría y suave."
+},
+{
+"voz": "0noche",
+"texto": "Duerme. Ella se queda a vigilar."
+},
+{
+"voz": "0noche",
+"texto": "Hoy el colchón es una nube. Una de esas gordas, blancas, que parecen recién lavadas."
+},
+{
+"voz": "0noche",
+"texto": "Siéntate en el borde y balancea los pies. Abajo hay campos, pequeños como sellos."
+},
+{
+"voz": "0noche",
+"texto": "Echa la espalda hacia atrás. No hay ruido, no hay golpe. Te recibe."
+},
+{
+"voz": "0noche",
+"texto": "La nube se hunde donde pesas y sube donde hace falta. Sabe tu forma."
+},
+{
+"voz": "0noche",
+"texto": "Deja una pierna suelta. Se queda flotando."
+},
+{
+"voz": "0noche",
+"texto": "Deja la otra."
+},
+{
+"voz": "0noche",
+"texto": "Los brazos se separan solos, como los de alguien que hace el muerto en el mar."
+},
+{
+"voz": "0noche",
+"texto": "La cabeza pesa mucho, y aquí no pesa nada."
+},
+{
+"voz": "0noche",
+"texto": "Va subiendo una brisa templada que mueve la nube hacia el sur, muy poco a poco."
+},
+{
+"voz": "0noche",
+"texto": "Si tienes calor, cruzas una gotita fresca. Si tienes frío, asoma el sol."
+},
+{
+"voz": "0noche",
+"texto": "No hay sitio al que llegar. Las nubes viajan por viajar."
+},
+{
+"voz": "0noche",
+"texto": "Cuando quieras bajar, la nube se posará en tu habitación con tanto cuidado que ni lo notarás."
+},
+{
+"voz": "0noche",
+"texto": "Estás en la superficie, donde todo salpica y brilla. En este mar se puede respirar, así que no te preocupes."
+},
+{
+"voz": "0noche",
+"texto": "Deja que el cuerpo se haga un poco más pesado que el agua."
+},
+{
+"voz": "0noche",
+"texto": "Empiezas a bajar. A un metro, el ruido de las olas ya suena a otra habitación."
+},
+{
+"voz": "0noche",
+"texto": "El sol entra en cortinas que se mecen. Un banco de peces gira a la vez, como un solo pez."
+},
+{
+"voz": "0noche",
+"texto": "Más abajo el azul se espesa. La temperatura es la de tu piel."
+},
+{
+"voz": "0noche",
+"texto": "Pasa a tu lado una tortuga que debe de tener cien años. Mueve una aleta. Más tarde, la otra."
+},
+{
+"voz": "0noche",
+"texto": "Sigues cayendo, tan lento como una moneda que cae en sueños."
+},
+{
+"voz": "0noche",
+"texto": "Tocas el fondo con los pies y se levanta una nube de arena que vuelve a posarse."
+},
+{
+"voz": "0noche",
+"texto": "Aquí no llega ningún temporal. Arriba puede estar pasando de todo."
+},
+{
+"voz": "0noche",
+"texto": "Escucha. El silencio del fondo tiene un zumbido grave, casi una nota."
+},
+{
+"voz": "0noche",
+"texto": "Tú también tienes un fondo así, por debajo de los días movidos."
+},
+{
+"voz": "0noche",
+"texto": "Suelta una burbuja y mira cómo sube, temblando, hasta la luz."
+},
+{
+"voz": "0noche",
+"texto": "Síguela cuando quieras, sin prisa, y saca la cabeza al aire."
+},
+{
+"voz": "0noche",
+"texto": "En el centro del pecho, un poco a la izquierda de tus dudas, hay un punto que brilla."
+},
+{
+"voz": "0noche",
+"texto": "Al principio es como la punta de un alfiler. Acércate a mirarlo."
+},
+{
+"voz": "0noche",
+"texto": "Lleva ahí desde siempre. Estaba el día que aprendiste a leer, y el día que te rompieron el corazón."
+},
+{
+"voz": "0noche",
+"texto": "Tápalo con las dos manos, como se protege una cerilla del viento."
+},
+{
+"voz": "0noche",
+"texto": "Dale aire. Cada vez que respiras, gana un poco de color."
+},
+{
+"voz": "0noche",
+"texto": "Hay gente que te lo ha visto. Quizá te lo dijeron y pensaste que exageraban. ¿Quién fue?"
+},
+{
+"voz": "0noche",
+"texto": "Recuerda algo que hiciste bien, a tu manera, y de lo que casi no hablas."
+},
+{
+"voz": "0noche",
+"texto": "La luz se cuela ya entre los dedos."
+},
+{
+"voz": "0noche",
+"texto": "También alumbra lo que no te gusta de ti. Con esta luz se le ven los motivos."
+},
+{
+"voz": "0noche",
+"texto": "Separa las manos y deja que salga. Llega hasta las paredes."
+},
+{
+"voz": "0noche",
+"texto": "No hace falta que nadie aplauda para que siga encendida."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve a tus cosas con ella dentro. Se te va a notar un poco en los ojos."
+},
+{
+"voz": "0noche",
+"texto": "Tenemos un buen rato por delante, y una sola compañera: tu respiración."
+},
+{
+"voz": "0noche",
+"texto": "Afloja lo que apriete, un cinturón, un reloj, y deja que la espalda encuentre dónde apoyarse."
+},
+{
+"voz": "0noche",
+"texto": "Sigue el aire desde que asoma por la nariz hasta que se pierde de vista, allá dentro."
+},
+{
+"voz": "0noche",
+"texto": "Hay respiraciones largas y respiraciones cortas. Observa cuál toca ahora."
+},
+{
+"voz": "0noche",
+"texto": "Al final de cada salida hay un descanso pequeñito. Quédate en él lo que dure."
+},
+{
+"voz": "0noche",
+"texto": "Pon una mano sobre el ombligo y deja que se mueva como una barca amarrada."
+},
+{
+"voz": "0noche",
+"texto": "Cuenta solo las salidas. Una. Dos. Al llegar a diez, vuelve a empezar."
+},
+{
+"voz": "0noche",
+"texto": "Mira si las costillas se abren también por detrás, contra el respaldo o el colchón."
+},
+{
+"voz": "0noche",
+"texto": "El aire que sale va más templado que el que entra. Compruébalo en el labio de arriba."
+},
+{
+"voz": "0noche",
+"texto": "Durante unas cuantas vueltas, haz la salida un poquito más larga que la entrada."
+},
+{
+"voz": "0noche",
+"texto": "Quizá haya un suspiro esperando turno. Déjalo pasar."
+},
+{
+"voz": "0noche",
+"texto": "Escucha el sonido que hace el aire por dentro. Se parece al mar en una caracola."
+},
+{
+"voz": "0noche",
+"texto": "Si te aburres, busca algo de esta respiración que no tuviera la anterior."
+},
+{
+"voz": "0noche",
+"texto": "La mente se habrá ido unas cuantas veces de paseo. La respiración te ha guardado el sitio."
+},
+{
+"voz": "0noche",
+"texto": "Toma una bocanada generosa, de las que levantan los hombros, y suéltala con sonido."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve a la habitación a tu ritmo. El aire se queda contigo todo el día."
+},
+{
+"voz": "0noche",
+"texto": "Deja que salga el aire como sale el agua de una bañera, sin empujar."
+},
+{
+"voz": "0noche",
+"texto": "La próxima entrada de aire vendrá sola. No tienes que ir a buscarla."
+},
+{
+"voz": "0noche",
+"texto": "Si has llegado al dieciséis sin darte cuenta, sonríe un poco y vuelve al uno."
+},
+{
+"voz": "0noche",
+"texto": "Imagina que respiras a través de una tela muy fina. Así de suave."
+},
+{
+"voz": "0noche",
+"texto": "Y ahora olvida las cuentas. Que el cuerpo lleve el ritmo que le apetezca."
+},
+{
+"voz": "0noche",
+"texto": "Has respirado así mientras dormías, mientras reías, mientras pensabas en otra cosa."
+},
+{
+"voz": "0noche",
+"texto": "Nota cómo se mueve la tela de la ropa, apenas un roce, arriba y abajo."
+},
+{
+"voz": "0noche",
+"texto": "Entre tú y el aire de la habitación hay un ir y venir que no se ha parado nunca."
+},
+{
+"voz": "0noche",
+"texto": "Este es un viaje lento por un territorio que conoces menos de lo que parece: tu cuerpo."
+},
+{
+"voz": "0noche",
+"texto": "No hay que relajar nada a la fuerza. Vamos solo de visita, con la linterna encendida."
+},
+{
+"voz": "0noche",
+"texto": "Empieza por el dedo gordo de un pie. Después, el que está a su lado, que casi nunca recibe visitas."
+},
+{
+"voz": "0noche",
+"texto": "Los talones cargan contigo desde que aprendiste a andar. Déjales descansar su peso."
+},
+{
+"voz": "0noche",
+"texto": "Sube por las espinillas y busca la frontera donde empieza la rodilla."
+},
+{
+"voz": "0noche",
+"texto": "Los muslos se ensanchan sobre la superficie que los sostiene."
+},
+{
+"voz": "0noche",
+"texto": "En la cadera se junta todo lo que baja y todo lo que sube. Dale un poco más de tiempo."
+},
+{
+"voz": "0noche",
+"texto": "El vientre trabaja a oscuras, moliendo y repartiendo. Quizá puedas oírlo."
+},
+{
+"voz": "0noche",
+"texto": "Entre los omóplatos se queda a dormir mucha tensión. Mira si hoy hay alguien."
+},
+{
+"voz": "0noche",
+"texto": "El pecho se mueve. Debajo, el corazón va a lo suyo."
+},
+{
+"voz": "0noche",
+"texto": "Llega hasta las muñecas y las palmas, donde a veces se siente un hormigueo suave."
+},
+{
+"voz": "0noche",
+"texto": "La nuca sostiene una cabeza que pesa como una sandía mediana. Permite que la sujete otra cosa."
+},
+{
+"voz": "0noche",
+"texto": "Suelta la bisagra de la mandíbula, justo delante de las orejas."
+},
+{
+"voz": "0noche",
+"texto": "Si alguna zona se queja, ofrécele una respiración entera y sigue tu camino."
+},
+{
+"voz": "0noche",
+"texto": "Mira el mapa entero una última vez, con sus zonas dormidas y sus zonas despiertas."
+},
+{
+"voz": "0noche",
+"texto": "Dale al cuerpo el primer gesto que te pida, y tarda lo que haga falta en levantarte."
+},
+{
+"voz": "0noche",
+"texto": "Rodea los tobillos con la atención, como si les pusieras una venda tibia."
+},
+{
+"voz": "0noche",
+"texto": "La parte de atrás de las rodillas es blanda y discreta. Pasa por allí."
+},
+{
+"voz": "0noche",
+"texto": "Nota la curva de la zona baja de la espalda, aunque no toque ningún sitio."
+},
+{
+"voz": "0noche",
+"texto": "Sube por la espalda despacio, como quien sube una escalera contando los peldaños."
+},
+{
+"voz": "0noche",
+"texto": "Deja que los codos pesen. Nadie se acuerda nunca de los codos."
+},
+{
+"voz": "0noche",
+"texto": "Los hombros pueden bajar un centímetro más. Y quizá otro medio."
+},
+{
+"voz": "0noche",
+"texto": "Alisa por dentro la piel de la frente, de ceja a ceja."
+},
+{
+"voz": "0noche",
+"texto": "Ahora aleja la linterna, hasta que ilumine el cuerpo completo a la vez."
+},
+{
+"voz": "0noche",
+"texto": "La propuesta de hoy es muy simple, y nada fácil: enterarte de lo que pasa mientras pasa."
+},
+{
+"voz": "0noche",
+"texto": "Coloca la espalda como quien se sienta a ver algo interesante."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué es lo primero que notas al parar? Empieza por ahí."
+},
+{
+"voz": "0noche",
+"texto": "El peso del cuerpo está ocurriendo ahora mismo, sin que nadie lo organice."
+},
+{
+"voz": "0noche",
+"texto": "Siente la temperatura en tres lugares distintos de la piel."
+},
+{
+"voz": "0noche",
+"texto": "Cuando te vayas, no hace falta deshacer el camino. Aparece aquí otra vez, y listo."
+},
+{
+"voz": "0noche",
+"texto": "Mira la prisa de cerca, si ha venido. ¿Dónde empuja?"
+},
+{
+"voz": "0noche",
+"texto": "Hay sensaciones agradables, otras incómodas y otras tan neutras que casi se escapan. Busca una de esas."
+},
+{
+"voz": "0noche",
+"texto": "Percibe el espacio que hay detrás de ti."
+},
+{
+"voz": "0noche",
+"texto": "Un recuerdo es algo de ayer que ocurre hoy. Míralo llegar."
+},
+{
+"voz": "0noche",
+"texto": "Nota el instante en que una respiración se convierte en la siguiente."
+},
+{
+"voz": "0noche",
+"texto": "Es posible estar en silencio y con ruido dentro, las dos cosas juntas."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve a empezar. Se puede volver a empezar tantas veces como haga falta."
+},
+{
+"voz": "0noche",
+"texto": "Hay algo en ti que se da cuenta de todo esto. Descansa ahí un momento."
+},
+{
+"voz": "0noche",
+"texto": "Abre los ojos y elige un objeto cualquiera. Míralo como si te lo acabaran de regalar."
+},
+{
+"voz": "0noche",
+"texto": "Llévate esta forma de mirar a la próxima cosa que hagas, sea la que sea."
+},
+{
+"voz": "0noche",
+"texto": "Una parte de ti ya ha hecho planes para después. Salúdala y deja que espere en el pasillo."
+},
+{
+"voz": "0noche",
+"texto": "Suena algo. Deja de sonar. En medio, ha habido un trocito de vida."
+},
+{
+"voz": "0noche",
+"texto": "Este minuto no sirve para llegar al siguiente. Es un minuto entero."
+},
+{
+"voz": "0noche",
+"texto": "Quizá te preguntes si lo estás haciendo bien. Esa pregunta también está pasando ahora."
+},
+{
+"voz": "0noche",
+"texto": "Deja los hombros, las cejas y las opiniones un poco más sueltas."
+},
+{
+"voz": "0noche",
+"texto": "Si te pica algo, observa el picor antes de rascarte. Crece, se mueve, cambia de idea."
+},
+{
+"voz": "0noche",
+"texto": "Imagina que ves este lugar por primera vez, con los ojos cerrados."
+},
+{
+"voz": "0noche",
+"texto": "Ahora. Y ahora. Y ahora también."
+},
+{
+"voz": "0noche",
+"texto": "Este es un rato para practicar el cariño, que también se entrena, como el oído o las piernas."
+},
+{
+"voz": "0noche",
+"texto": "Si hoy las palabras amables te suenan lejanas, quédate con el tono. El tono ya hace mucho."
+},
+{
+"voz": "0noche",
+"texto": "Trae a tu lado a alguien que te hace sonreír sin proponérselo."
+},
+{
+"voz": "0noche",
+"texto": "Desea que hoy coma bien, que duerma bien, que alguien le pregunte cómo está."
+},
+{
+"voz": "0noche",
+"texto": "Esa persona, si pudiera, te desearía algo a ti. Escucha qué sería."
+},
+{
+"voz": "0noche",
+"texto": "Ponte en el centro de tus propios deseos: que yo encuentre descanso."
+},
+{
+"voz": "0noche",
+"texto": "Que pueda equivocarme sin perder el cariño que me tengo."
+},
+{
+"voz": "0noche",
+"texto": "Si algo dentro protesta, dile que cabe también en este deseo."
+},
+{
+"voz": "0noche",
+"texto": "Que su casa sea hoy un lugar tranquilo."
+},
+{
+"voz": "0noche",
+"texto": "Acuérdate de alguien con quien perdiste el contacto. Dondequiera que esté, que la vida le trate bien."
+},
+{
+"voz": "0noche",
+"texto": "Hay alguien celebrando algo. Alégrate un poco con esa persona."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve a ti y mira tu cara de cuando tenías siete años. ¿Qué le dirías hoy?"
+},
+{
+"voz": "0noche",
+"texto": "Que esa criatura sepa que alguien la cuida, y que ese alguien eres tú."
+},
+{
+"voz": "0noche",
+"texto": "Si no ha quedado calor, está bien. Sembrar y recoger no ocurren el mismo día."
+},
+{
+"voz": "0noche",
+"texto": "Guarda para ti la frase que más te haya gustado. Puede ser la única que necesites hoy."
+},
+{
+"voz": "0noche",
+"texto": "Sal al mundo con ella, y mira a quién se la regalas sin decir nada."
+},
+{
+"voz": "0noche",
+"texto": "Mira qué pasa en tu pecho cuando deseas algo bueno para otra persona."
+},
+{
+"voz": "0noche",
+"texto": "Recíbelo sin discutir, como se recibe un plato caliente."
+},
+{
+"voz": "0noche",
+"texto": "Que sepa pedir ayuda antes de no poder más."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en quien vive al otro lado de tu pared. También tiene días largos."
+},
+{
+"voz": "0noche",
+"texto": "Hay alguien ahora mismo en una sala de espera. Hazle compañía desde aquí."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en quienes trabajan mientras el resto duerme."
+},
+{
+"voz": "0noche",
+"texto": "Descansa de desear. Quédate solo con el calor que haya quedado."
+},
+{
+"voz": "0noche",
+"texto": "Un último deseo, muy amplio, para todo lo que respira."
+},
+{
+"voz": "0noche",
+"texto": "La noche ya ha hecho su parte, ha apagado las calles. Ahora te toca a ti ir bajando la luz."
+},
+{
+"voz": "0noche",
+"texto": "Colócate como más te guste. A partir de aquí, cualquier frase que no escuches estará bien perdida."
+},
+{
+"voz": "0noche",
+"texto": "Suelta el día como quien deja las llaves en la entrada."
+},
+{
+"voz": "0noche",
+"texto": "El colchón no se cansa. Dale todo el peso que tengas."
+},
+{
+"voz": "0noche",
+"texto": "Las rodillas se aflojan, y con ellas las piernas enteras."
+},
+{
+"voz": "0noche",
+"texto": "Deja las manos donde hayan caído."
+},
+{
+"voz": "0noche",
+"texto": "Hay una lentitud que baja desde la frente, como una manta que alguien te sube al revés."
+},
+{
+"voz": "0noche",
+"texto": "Una idea se acerca. Tiene tanto sueño como tú. Que se acueste a tu lado."
+},
+{
+"voz": "0noche",
+"texto": "Se mece. Se mece."
+},
+{
+"voz": "0noche",
+"texto": "Los hombros han dejado de sujetar el mundo. El mundo sigue en su sitio."
+},
+{
+"voz": "0noche",
+"texto": "Los dientes se separan. La lengua duerme."
+},
+{
+"voz": "0noche",
+"texto": "Cada vez hay menos palabras."
+},
+{
+"voz": "0noche",
+"texto": "No tienes que llegar a ninguna parte. El sueño sabe dónde vives."
+},
+{
+"voz": "0noche",
+"texto": "Más despacio todavía."
+},
+{
+"voz": "0noche",
+"texto": "La música sigue un poco más. Yo me retiro de puntillas."
+},
+{
+"voz": "0noche",
+"texto": "Que tengas una noche larga y buena."
+},
+{
+"voz": "0noche",
+"texto": "Los pies han llegado. Ya no van a ningún sitio."
+},
+{
+"voz": "0noche",
+"texto": "El aire entra un poco. El aire sale mucho."
+},
+{
+"voz": "0noche",
+"texto": "Detrás de los párpados está oscuro y es agradable."
+},
+{
+"voz": "0noche",
+"texto": "En algún puerto, una barca se mece atada a su cuerda."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en una lluvia lejana que cae sobre un tejado que no es el tuyo."
+},
+{
+"voz": "0noche",
+"texto": "Un tren cruza la noche, muy lejos, con todas las ventanas apagadas."
+},
+{
+"voz": "0noche",
+"texto": "Oscuro, tibio, tranquilo."
+},
+{
+"voz": "0noche",
+"texto": "Nieva sin ruido en algún lugar."
+},
+{
+"voz": "0noche",
+"texto": "Vamos a darle vacaciones a los ojos y a dejar que mande el oído."
+},
+{
+"voz": "0noche",
+"texto": "Imagina que tus orejas son dos ventanas, y ábrelas de par en par."
+},
+{
+"voz": "0noche",
+"texto": "Deja que el primer sonido te encuentre."
+},
+{
+"voz": "0noche",
+"texto": "¿Viene de la izquierda, de la derecha, de arriba?"
+},
+{
+"voz": "0noche",
+"texto": "Uno no cambia de sitio y otro se mueve. Acompaña al que se mueve."
+},
+{
+"voz": "0noche",
+"texto": "Ahora el más agudo, el que parece hecho de cristal."
+},
+{
+"voz": "0noche",
+"texto": "Fíjate en lo que ocurre cuando un sonido termina. ¿Termina de golpe o se deshace?"
+},
+{
+"voz": "0noche",
+"texto": "Escucha la música de fondo como si fuera un paisaje visto desde un tren."
+},
+{
+"voz": "0noche",
+"texto": "Hay un sonido que lleva rato ahí y que no habías oído. ¿Cuál es?"
+},
+{
+"voz": "0noche",
+"texto": "Si algo te sobresalta, siente el eco que deja en el cuerpo."
+},
+{
+"voz": "0noche",
+"texto": "Escucha con la piel de los brazos."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve a los sonidos de verdad, a los de ahora."
+},
+{
+"voz": "0noche",
+"texto": "Juntos forman una pieza que nadie volverá a tocar igual."
+},
+{
+"voz": "0noche",
+"texto": "Descansa entre dos sonidos, como un pájaro en un cable."
+},
+{
+"voz": "0noche",
+"texto": "Cierra un poco las ventanas, sin prisa, hasta dejarlas entornadas."
+},
+{
+"voz": "0noche",
+"texto": "Mueve los dedos y escucha hasta ese ruido mínimo. Ya puedes volver."
+},
+{
+"voz": "0noche",
+"texto": "Dibuja un mapa con los sonidos. Tú estás en el centro."
+},
+{
+"voz": "0noche",
+"texto": "Encuentra el sonido más grave de todos, el que casi se nota en la tripa."
+},
+{
+"voz": "0noche",
+"texto": "Tu cabeza quiere saber qué lo ha producido. Déjala con la curiosidad."
+},
+{
+"voz": "0noche",
+"texto": "Elige una sola nota y quédate en ella hasta que se apague."
+},
+{
+"voz": "0noche",
+"texto": "El silencio tiene varios pisos. Baja uno."
+},
+{
+"voz": "0noche",
+"texto": "Recuerda una voz que quieres mucho. Óyela decir tu nombre."
+},
+{
+"voz": "0noche",
+"texto": "También suenan tu respiración y el roce de tu ropa. Son tu parte en el concierto."
+},
+{
+"voz": "0noche",
+"texto": "Deja de escuchar nada en particular, y óyelo todo."
+},
+{
+"voz": "0noche",
+"texto": "Imagina que tienes una casa con muchas habitaciones, y que hoy hay visita."
+},
+{
+"voz": "0noche",
+"texto": "La visita es lo que sientes. Vamos a abrirle la puerta y a ofrecerle asiento."
+},
+{
+"voz": "0noche",
+"texto": "¿Quién ha llamado? Míralo por la mirilla antes de abrir."
+},
+{
+"voz": "0noche",
+"texto": "Puede que venga sin avisar y con los zapatos llenos de barro. Que pase."
+},
+{
+"voz": "0noche",
+"texto": "Pregúntale cómo se llama. Tal vez dé un nombre largo, como «ganas de que me entiendan»."
+},
+{
+"voz": "0noche",
+"texto": "Quédate cerca, a la distancia que te resulte cómoda. Puedes alejarte cuando quieras."
+},
+{
+"voz": "0noche",
+"texto": "Si te parece demasiado grande, mira solo una mano, solo un borde."
+},
+{
+"voz": "0noche",
+"texto": "¿Es una vieja conocida? ¿Cuándo vino por primera vez?"
+},
+{
+"voz": "0noche",
+"texto": "A veces detrás de una visita se esconde otra más pequeña. Mira si hay alguien más en el umbral."
+},
+{
+"voz": "0noche",
+"texto": "Prueba a estar en silencio con ella. Con mucha gente es la mejor conversación."
+},
+{
+"voz": "0noche",
+"texto": "Lo que sientes ocupa una habitación. Date una vuelta por las demás."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve al salón y mira si la visita sigue. Tal vez se haya quedado dormida."
+},
+{
+"voz": "0noche",
+"texto": "Dile algo amable. Gracias por venir a contármelo."
+},
+{
+"voz": "0noche",
+"texto": "Abre una ventana para que corra el aire por toda la casa."
+},
+{
+"voz": "0noche",
+"texto": "Acompaña a la puerta a quien quiera irse, y deja una manta a quien prefiera quedarse."
+},
+{
+"voz": "0noche",
+"texto": "Si alguna visita te pesa demasiado o no te deja vivir, cuéntaselo a alguien que pueda ayudarte a recibirla."
+},
+{
+"voz": "0noche",
+"texto": "¿Es una visita ruidosa o de las que se sientan en una esquina?"
+},
+{
+"voz": "0noche",
+"texto": "Busca en qué parte del cuerpo ha dejado el abrigo."
+},
+{
+"voz": "0noche",
+"texto": "Ofrécele aire. Una respiración, y otra."
+},
+{
+"voz": "0noche",
+"texto": "Quizá traiga un recado. Léelo sin prisa y sin obedecerlo todavía."
+},
+{
+"voz": "0noche",
+"texto": "Observa si ha cambiado de postura desde que entró."
+},
+{
+"voz": "0noche",
+"texto": "En alguna de ellas hay sol. Quédate un rato allí."
+},
+{
+"voz": "0noche",
+"texto": "Ninguna visita se ha quedado nunca para siempre."
+},
+{
+"voz": "0noche",
+"texto": "La casa eres tú, y es más grande de lo que parecía desde fuera."
+},
+{
+"voz": "0noche",
+"texto": "La atención es como un cachorro: curiosa, rápida y con ganas de jugar. Hoy la sacamos a pasear."
+},
+{
+"voz": "0noche",
+"texto": "Siéntate con la espalda despierta. Vamos a elegir un solo árbol del parque: el roce del aire en la nariz."
+},
+{
+"voz": "0noche",
+"texto": "Ponte en la entrada de la nariz, como un portero, y mira pasar cada respiración."
+},
+{
+"voz": "0noche",
+"texto": "Esta que entra, ¿entra más por un lado que por el otro?"
+},
+{
+"voz": "0noche",
+"texto": "Aquí otra vez. Bien."
+},
+{
+"voz": "0noche",
+"texto": "Encuentra el punto exacto donde el aire cambia de dirección."
+},
+{
+"voz": "0noche",
+"texto": "Sujeta la atención como sujetarías un huevo. Con firmeza, sin romperlo."
+},
+{
+"voz": "0noche",
+"texto": "Otras cinco. Esta vez, cuenta también lo que sientes en cada una."
+},
+{
+"voz": "0noche",
+"texto": "Cada vez que regresas, el camino de vuelta se hace un poco más corto."
+},
+{
+"voz": "0noche",
+"texto": "Afloja la frente. No se piensa mejor con el ceño fruncido."
+},
+{
+"voz": "0noche",
+"texto": "¿Hay prisa? Alarga la próxima salida del aire."
+},
+{
+"voz": "0noche",
+"texto": "Ese instante en el que te das cuenta de que te habías ido vale oro."
+},
+{
+"voz": "0noche",
+"texto": "Mira la siguiente respiración con lupa."
+},
+{
+"voz": "0noche",
+"texto": "Descansa un poco. Hasta el cachorro se tumba a la sombra."
+},
+{
+"voz": "0noche",
+"texto": "Suelta la correa y deja que la atención corra por donde quiera unos segundos."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en lo primero que vas a hacer ahora, solo en lo primero, y empieza por ahí."
+},
+{
+"voz": "0noche",
+"texto": "El cachorro ha visto una mariposa. Llámalo por su nombre, sin gritos."
+},
+{
+"voz": "0noche",
+"texto": "Sigue una respiración completa como si fuera la única que vas a tener hoy."
+},
+{
+"voz": "0noche",
+"texto": "Cuenta cinco respiraciones. Si te pierdes, vuelve al uno sin drama."
+},
+{
+"voz": "0noche",
+"texto": "La correa se ha estirado mucho. Recógela despacio."
+},
+{
+"voz": "0noche",
+"texto": "¿Hay sueño? Endereza la espalda y abre un poco los ojos."
+},
+{
+"voz": "0noche",
+"texto": "Durante un minuto, no te pierdas ni una. A ver hasta dónde llegas."
+},
+{
+"voz": "0noche",
+"texto": "El parque sigue lleno de cosas interesantes. Tú te quedas junto a tu árbol."
+},
+{
+"voz": "0noche",
+"texto": "Última ronda. Tres respiraciones con toda tu presencia."
+},
+{
+"voz": "0noche",
+"texto": "Vamos a pasear por tu vida como por un mercado al aire libre, sin comprar nada, solo mirando lo que ya es tuyo."
+},
+{
+"voz": "0noche",
+"texto": "Si hoy es un día gris, con encontrar un puesto abierto nos basta."
+},
+{
+"voz": "0noche",
+"texto": "En el primer puesto hay cosas de esta mañana. ¿Ves alguna que te gustara?"
+},
+{
+"voz": "0noche",
+"texto": "Tómala entre las manos y mírala por los dos lados."
+},
+{
+"voz": "0noche",
+"texto": "Alguien pasa y te saluda. Es una persona que un día te echó una mano."
+},
+{
+"voz": "0noche",
+"texto": "¿Cuánto tiempo hace que no piensas en ella?"
+},
+{
+"voz": "0noche",
+"texto": "Hay un puesto entero de cosas que dejaste de notar: el agua que sale caliente, una cerradura que funciona."
+},
+{
+"voz": "0noche",
+"texto": "Pasa por la calle de las canciones. ¿Cuál suena?"
+},
+{
+"voz": "0noche",
+"texto": "Alguien te enseñó a leer. Alguien te enseñó a atarte los zapatos."
+},
+{
+"voz": "0noche",
+"texto": "Quizá encuentres algo difícil que, con el tiempo, te trajo hasta aquí. Solo si te apetece mirarlo."
+},
+{
+"voz": "0noche",
+"texto": "Hay risas en el puesto de al lado. ¿De qué te reíste por última vez?"
+},
+{
+"voz": "0noche",
+"texto": "Nota si el pecho está un poco más ancho que al llegar."
+},
+{
+"voz": "0noche",
+"texto": "Hay puestos cerrados, y es normal. Pasa de largo sin forzar la puerta."
+},
+{
+"voz": "0noche",
+"texto": "Llena una cesta pequeña con lo que más te haya gustado."
+},
+{
+"voz": "0noche",
+"texto": "El mercado recoge, y tú te vuelves con la cesta en el brazo."
+},
+{
+"voz": "0noche",
+"texto": "Reparte algo de lo que llevas dentro. La gratitud pesa menos cuando se comparte."
+},
+{
+"voz": "0noche",
+"texto": "Más allá venden olores. Encuentra uno que te lleve a un sitio bueno."
+},
+{
+"voz": "0noche",
+"texto": "Recuerda qué hizo exactamente, con todos los detalles que puedas."
+},
+{
+"voz": "0noche",
+"texto": "Detente en lo que sabe hacer tu cuerpo sin que se lo pidas."
+},
+{
+"voz": "0noche",
+"texto": "En una esquina hay una silla. Siéntate a ver pasar a la gente que ha formado parte de tu vida."
+},
+{
+"voz": "0noche",
+"texto": "Prueba algo. ¿Qué comida te sabe a que todo está en orden?"
+},
+{
+"voz": "0noche",
+"texto": "Busca algo que hayas hecho tú y que a otra persona le sirviera."
+},
+{
+"voz": "0noche",
+"texto": "Mira el cielo del mercado. También es gratis, y nadie lo mira."
+},
+{
+"voz": "0noche",
+"texto": "Quédate un momento con ella en el regazo."
+},
+{
+"voz": "0noche",
+"texto": "Hay un autobús que te deja al borde del bosque y se marcha. Se hace el silencio."
+},
+{
+"voz": "0noche",
+"texto": "Tienes toda la tarde, agua fresca y unos zapatos cómodos."
+},
+{
+"voz": "0noche",
+"texto": "Los primeros árboles son jóvenes y finos. Pasas entre ellos de lado."
+},
+{
+"voz": "0noche",
+"texto": "El camino se estrecha. Los helechos te rozan las piernas."
+},
+{
+"voz": "0noche",
+"texto": "Es una ardilla. Te estudia un segundo y sube por el tronco en espiral."
+},
+{
+"voz": "0noche",
+"texto": "La luz es verde aquí dentro, como si caminaras por el fondo de una botella."
+},
+{
+"voz": "0noche",
+"texto": "Hay setas al pie de un haya, en fila, como si esperaran algo."
+},
+{
+"voz": "0noche",
+"texto": "Es un hilo que baja entre las piedras. Mójate la nuca."
+},
+{
+"voz": "0noche",
+"texto": "En la corteza hay un corazón grabado hace muchísimos años. El árbol lo ha ido estirando al crecer."
+},
+{
+"voz": "0noche",
+"texto": "Te tumbas en un colchón de musgo y miras arriba."
+},
+{
+"voz": "0noche",
+"texto": "Una gota que cayó ayer sobre la hoja más alta te llega ahora a la frente."
+},
+{
+"voz": "0noche",
+"texto": "Un cuco canta. Otro, desde muy lejos, le lleva la contraria."
+},
+{
+"voz": "0noche",
+"texto": "Huele a tierra que está fabricando más tierra."
+},
+{
+"voz": "0noche",
+"texto": "La tarde se vuelve de color miel y los troncos se encienden por un lado."
+},
+{
+"voz": "0noche",
+"texto": "Vuelves sobre tus pasos, y reconoces cada piedra como si llevaras años viniendo."
+},
+{
+"voz": "0noche",
+"texto": "El autobús espera con la luz encendida. Te sientas y todavía hueles a resina."
+},
+{
+"voz": "0noche",
+"texto": "Algo se mueve en la hojarasca. Se para a la vez que tú."
+},
+{
+"voz": "0noche",
+"texto": "Pisas una rama y el crujido viaja lejos."
+},
+{
+"voz": "0noche",
+"texto": "Oyes agua antes de verla."
+},
+{
+"voz": "0noche",
+"texto": "Un tronco caído hace de puente. Lo cruzas con los brazos abiertos."
+},
+{
+"voz": "0noche",
+"texto": "Las copas no llegan a tocarse. Dejan entre ellas ríos de cielo."
+},
+{
+"voz": "0noche",
+"texto": "Cierras los ojos y el bosque se acerca un poco."
+},
+{
+"voz": "0noche",
+"texto": "Te das cuenta de que hace rato que no piensas en la hora."
+},
+{
+"voz": "0noche",
+"texto": "Un ciervo levanta la cabeza en el claro. Te mira. Sigue comiendo."
+},
+{
+"voz": "0noche",
+"texto": "Has alquilado una casita blanca con una terraza que da al agua."
+},
+{
+"voz": "0noche",
+"texto": "Hay una hamaca, y nadie más en toda la bahía."
+},
+{
+"voz": "0noche",
+"texto": "Te balanceas empujando la pared con un pie."
+},
+{
+"voz": "0noche",
+"texto": "El mar está de un azul que cambia cada vez que lo miras."
+},
+{
+"voz": "0noche",
+"texto": "Las cuerdas de los barcos golpean los mástiles con un tintineo."
+},
+{
+"voz": "0noche",
+"texto": "Bajas los escalones de piedra hasta la orilla. Son siete."
+},
+{
+"voz": "0noche",
+"texto": "El agua te llega a las rodillas y ves tus pies, blancos y un poco torcidos por la luz."
+},
+{
+"voz": "0noche",
+"texto": "El agua te sube y te baja, como el pecho de un animal enorme que duerme."
+},
+{
+"voz": "0noche",
+"texto": "Sales y te sientas en una roca lisa. El sol te seca gota a gota."
+},
+{
+"voz": "0noche",
+"texto": "En un charco entre las piedras vive un cangrejo diminuto que se cree el dueño."
+},
+{
+"voz": "0noche",
+"texto": "Encuentras un cristal verde que el mar ha tardado años en suavizar."
+},
+{
+"voz": "0noche",
+"texto": "El aire refresca y trae una canción de algún barco."
+},
+{
+"voz": "0noche",
+"texto": "Vuelves a la hamaca con el pelo húmedo."
+},
+{
+"voz": "0noche",
+"texto": "Las olas siguen contando lo mismo desde hace millones de años, y aún no aburren a nadie."
+},
+{
+"voz": "0noche",
+"texto": "Entras en la casa y dejas abierta la ventana, para que el mar siga hablando."
+},
+{
+"voz": "0noche",
+"texto": "Donde estés ahora, prueba a respirar una vez más con ese ritmo."
+},
+{
+"voz": "0noche",
+"texto": "Una ola se levanta, se lo piensa y se tumba en la arena."
+},
+{
+"voz": "0noche",
+"texto": "Huele a sal y a madera caliente."
+},
+{
+"voz": "0noche",
+"texto": "Te dejas flotar. Los oídos se hunden y el mundo se queda en un murmullo."
+},
+{
+"voz": "0noche",
+"texto": "Por encima cruza una nube con mucha calma."
+},
+{
+"voz": "0noche",
+"texto": "Una vela blanca avanza por el horizonte sin que parezca moverse."
+},
+{
+"voz": "0noche",
+"texto": "Tus asperezas también se van redondeando, con sus mareas."
+},
+{
+"voz": "0noche",
+"texto": "La luz se tumba sobre el agua y todo se vuelve de cobre."
+},
+{
+"voz": "0noche",
+"texto": "Se encienden dos o tres luces al otro lado de la bahía."
+},
+{
+"voz": "0noche",
+"texto": "Siéntate como se sientan las montañas: con mucha base y ninguna prisa."
+},
+{
+"voz": "0noche",
+"texto": "Vas a acompañar a una durante un año entero."
+},
+{
+"voz": "0noche",
+"texto": "Es invierno y la nieve te llega hasta los hombros. Debajo, la roca está seca."
+},
+{
+"voz": "0noche",
+"texto": "El viento prueba todas las esquinas. No encuentra nada suelto."
+},
+{
+"voz": "0noche",
+"texto": "Un día la nieve empieza a gotear. Se forman arroyos que antes no estaban."
+},
+{
+"voz": "0noche",
+"texto": "Brota una flor en una grieta que parecía imposible."
+},
+{
+"voz": "0noche",
+"texto": "La niebla lo tapa todo durante días. La montaña no se pregunta si sigue ahí."
+},
+{
+"voz": "0noche",
+"texto": "En verano, la piedra guarda el calor y lo devuelve por la noche."
+},
+{
+"voz": "0noche",
+"texto": "Después, el aire queda lavado y se ve hasta muy lejos."
+},
+{
+"voz": "0noche",
+"texto": "Un águila aprovecha el aire que sube por tu costado."
+},
+{
+"voz": "0noche",
+"texto": "Se desprende una piedra y rueda hasta el valle. También la montaña cambia, muy poquito a poco."
+},
+{
+"voz": "0noche",
+"texto": "Vuelve a nevar. Ya conoces este silencio."
+},
+{
+"voz": "0noche",
+"texto": "Siente la altura en la coronilla y el peso en la cadera."
+},
+{
+"voz": "0noche",
+"texto": "Respira con todo ese volumen."
+},
+{
+"voz": "0noche",
+"texto": "El año ha dado la vuelta, y sigues en tu sitio."
+},
+{
+"voz": "0noche",
+"texto": "Cuando te levantes, hazlo con esa misma base debajo de los pies."
+},
+{
+"voz": "0noche",
+"texto": "Siente el contacto con el suelo, ancho y callado."
+},
+{
+"voz": "0noche",
+"texto": "Por tu ladera sube un rebaño, con sus campanas."
+},
+{
+"voz": "0noche",
+"texto": "Llega gente, se hace una foto y se marcha. Tú te quedas."
+},
+{
+"voz": "0noche",
+"texto": "Una tormenta descarga entera sobre la cumbre. Dura lo que dura."
+},
+{
+"voz": "0noche",
+"texto": "Las hojas de los bosques bajos se ponen rojas, todas a la vez."
+},
+{
+"voz": "0noche",
+"texto": "De noche, alguien en el pueblo mira tu silueta y se orienta."
+},
+{
+"voz": "0noche",
+"texto": "Lo que hoy te sacude es una estación. Mírala desde la roca."
+},
+{
+"voz": "0noche",
+"texto": "Nadie le pide a una montaña que sea otra cosa."
+},
+{
+"voz": "0noche",
+"texto": "Amanece dentro de ti, muy despacio, como en esas habitaciones que dan al este."
+},
+{
+"voz": "0noche",
+"texto": "Fíjate en el color de esta primera claridad. Es la de hoy, y no se parece a ninguna otra."
+},
+{
+"voz": "0noche",
+"texto": "Un hilo de luz entra por la rendija y te roza una mano."
+},
+{
+"voz": "0noche",
+"texto": "Sube por el brazo con la lentitud del sol en una pared."
+},
+{
+"voz": "0noche",
+"texto": "Hay polvo suspendido en el aire. Hasta el polvo parece contento."
+},
+{
+"voz": "0noche",
+"texto": "Se posa en el pecho como un gato que da dos vueltas antes de tumbarse."
+},
+{
+"voz": "0noche",
+"texto": "Ahí se queda, con un calor redondo."
+},
+{
+"voz": "0noche",
+"texto": "Las piernas se van encendiendo por dentro, como dos farolillos."
+},
+{
+"voz": "0noche",
+"texto": "La cara recibe la claridad y se le borran las prisas."
+},
+{
+"voz": "0noche",
+"texto": "Ahora la luz no viene de fuera. Está en todas partes a la vez."
+},
+{
+"voz": "0noche",
+"texto": "Suelta el aire y mira cómo se extiende por la habitación."
+},
+{
+"voz": "0noche",
+"texto": "Piensa en quién, y acércaselas."
+},
+{
+"voz": "0noche",
+"texto": "La luz recorre la calle, entra por ventanas que no conoces."
+},
+{
+"voz": "0noche",
+"texto": "Descansa en medio, como una fruta al sol."
+},
+{
+"voz": "0noche",
+"texto": "La luz se recoge hasta caber en un punto pequeño, detrás del esternón."
+},
+{
+"voz": "0noche",
+"texto": "Late ahí, bajita. Puedes soplarle un poco de aire siempre que se te enfríe el día."
+},
+{
+"voz": "0noche",
+"texto": "Al llegar al hombro, se derrama hacia la espalda."
+},
+{
+"voz": "0noche",
+"texto": "La claridad te alcanza la garganta y la deja más ancha."
+},
+{
+"voz": "0noche",
+"texto": "Un poco de esa luz baja al vientre y afloja sus nudos, uno detrás de otro."
+},
+{
+"voz": "0noche",
+"texto": "Si encuentras un rincón oscuro, deja al lado una vela. No hace falta más."
+},
+{
+"voz": "0noche",
+"texto": "Respira y mira cómo sube de intensidad, apenas."
+},
+{
+"voz": "0noche",
+"texto": "Tus manos abiertas podrían calentar a alguien."
+},
+{
+"voz": "0noche",
+"texto": "Regresa sin haberse gastado."
+},
+{
+"voz": "0noche",
+"texto": "Es mediodía dentro de ti. No hay sombras largas."
+},
+{
+"voz": "0noche",
+"texto": "Cuando las fuerzas andan bajas, lo primero es sentarse. Aquí tienes sitio."
+},
+{
+"voz": "0noche",
+"texto": "Nadie va a pedirte una sonrisa. Vamos a hacer fuego con lo que haya."
+},
+{
+"voz": "0noche",
+"texto": "Mira cuánta leña queda hoy. Aunque sean tres ramitas."
+},
+{
+"voz": "0noche",
+"texto": "Se empieza por lo más fino: una respiración, un trago de agua."
+},
+{
+"voz": "0noche",
+"texto": "Recuerda un sitio en el que te sentías a gusto en tu propia piel."
+},
+{
+"voz": "0noche",
+"texto": "Acerca las manos a ese recuerdo."
+},
+{
+"voz": "0noche",
+"texto": "Hay días en los que levantarse ya es mucho, y ese mérito no lo ve nadie. Hoy lo vemos."
+},
+{
+"voz": "0noche",
+"texto": "Alguien se ha beneficiado de eso alguna vez."
+},
+{
+"voz": "0noche",
+"texto": "La cabeza cansada cuenta las cosas en blanco y negro. Busca un color en la habitación."
+},
+{
+"voz": "0noche",
+"texto": "No hace falta creerse todo lo que se piensa con sueño, con hambre o con pena."
+},
+{
+"voz": "0noche",
+"texto": "¿Qué le contarías si supieras que no va a darte consejos?"
+},
+{
+"voz": "0noche",
+"texto": "Elige un cuidado pequeño para luego: ropa limpia, algo caliente, diez minutos de calle."
+},
+{
+"voz": "0noche",
+"texto": "Ponlo cerca, donde puedas alcanzarlo sin levantarte mucho."
+},
+{
+"voz": "0noche",
+"texto": "Has encendido este fuego en días peores."
+},
+{
+"voz": "0noche",
+"texto": "Deja el fuego protegido con unas piedras, para que siga ahí cuando vuelvas."
+},
+{
+"voz": "0noche",
+"texto": "Si llevas semanas con frío por dentro, díselo a alguien de confianza y a un profesional. Hay más leña de la que se ve."
+},
+{
+"voz": "0noche",
+"texto": "Sopla con cuidado. Las llamas pequeñas se apagan si se les exige mucho."
+},
+{
+"voz": "0noche",
+"texto": "¿Quién estaba allí? ¿Qué se oía?"
+},
+{
+"voz": "0noche",
+"texto": "Piensa en algo que se te da bien, aunque te parezca una tontería."
+},
+{
+"voz": "0noche",
+"texto": "Echa otra rama: una canción que te cambia la cara."
+},
+{
+"voz": "0noche",
+"texto": "Imagina que un amigo se sienta contigo junto al fuego y no dice nada."
+},
+{
+"voz": "0noche",
+"texto": "La brasa se ve más cuando se oscurece alrededor."
+},
+{
+"voz": "0noche",
+"texto": "Ya hay un poco de calor. Quizá no lo llena todo. Es un poco."
+},
+{
+"voz": "0noche",
+"texto": "Quédate mirando cómo se mueve."
+},
+{
+"voz": "0noche",
+"texto": "Estoy aquí y voy despacio. No tienes que seguirme a la perfección."
+},
+{
+"voz": "0noche",
+"texto": "Busca con los pies el suelo, y con la espalda, algo que la sostenga."
+},
+{
+"voz": "0noche",
+"texto": "El cuerpo ha encendido las luces de alarma. Vamos a ir apagándolas una a una."
+},
+{
+"voz": "0noche",
+"texto": "Primera luz: las manos. Ábrelas y apóyalas en algo firme."
+},
+{
+"voz": "0noche",
+"texto": "Deja que vuelva a entrar poco, solo lo necesario."
+},
+{
+"voz": "0noche",
+"texto": "Mira a tu alrededor y encuentra algo redondo. Ahora, algo cuadrado."
+},
+{
+"voz": "0noche",
+"texto": "Los pensamientos corren porque creen que hay fuego. Diles que lo estás comprobando."
+},
+{
+"voz": "0noche",
+"texto": "Suelta el aire contando hasta seis, a tu velocidad."
+},
+{
+"voz": "0noche",
+"texto": "Frota las palmas contra los muslos, de arriba abajo, y nota el calor."
+},
+{
+"voz": "0noche",
+"texto": "Di por dentro lo que ves, como si se lo contaras a alguien por teléfono."
+},
+{
+"voz": "0noche",
+"texto": "Cuarta luz: la tripa. No la metas. Déjala blanda."
+},
+{
+"voz": "0noche",
+"texto": "Pasa la yema de un dedo por los bordes de tu mano, muy despacio."
+},
+{
+"voz": "0noche",
+"texto": "Escucha la música y busca el instrumento más grave."
+},
+{
+"voz": "0noche",
+"texto": "Descansa en ese trocito. Desde ahí se va extendiendo."
+},
+{
+"voz": "0noche",
+"texto": "Mueve la cabeza hacia los lados y reconoce el lugar en el que estás."
+},
+{
+"voz": "0noche",
+"texto": "Si la ansiedad te visita a menudo o te quita cosas que te importan, pide ayuda profesional. Se trata, y se puede vivir mejor."
+},
+{
+"voz": "0noche",
+"texto": "Suelta el aire muy lento, como si no quisieras despertar a alguien."
+},
+{
+"voz": "0noche",
+"texto": "Segunda luz: los hombros. Llévalos hacia las orejas y déjalos caer."
+},
+{
+"voz": "0noche",
+"texto": "Tercera luz: la mandíbula. Mueve un poco la boca, como si saborearas algo."
+},
+{
+"voz": "0noche",
+"texto": "El corazón late deprisa y sabe hacerlo. Dale tiempo para cambiar de marcha."
+},
+{
+"voz": "0noche",
+"texto": "Esta sensación tiene un principio, un medio y un final. Ahora estás en algún punto de ese camino."
+},
+{
+"voz": "0noche",
+"texto": "Si la ola vuelve a subir, no has hecho nada mal. Las mareas hacen eso."
+},
+{
+"voz": "0noche",
+"texto": "Fíjate en si algún trocito de ti está un poco más en calma. Aunque sea un codo."
+},
+{
+"voz": "0noche",
+"texto": "Quedan una o dos luces encendidas, y con eso también se puede estar."
+}
+]
