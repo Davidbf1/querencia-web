@@ -145,10 +145,13 @@ def hace(g, IM, VO, MU, SAL):
     for e in g['escenas']:
         if e.get('capitulo') and esc: voz.append(np.zeros(int(CAP * SR), np.float32)); t0 += CAP
         w = audio(f"{VO}/{g['quien']}/{e['voz']}.ogg", ritmo=ritmo); T = (golpes if RP else trozos)(e['texto']); q = tiempos(w, T); esc.append(dict(a=t0 if esc else 0., subs=[(t0 + x, t0 + y, s) for x, y, s in zip(q, q[1:], T)], im=e['imagen'], cap=e.get('capitulo'), clave=e.get('clave'), efecto=e.get('efecto'), voz=t0)); calla = PAUSA + e.get('pausa', 0); voz += [w, np.zeros(int(calla * SR), np.float32)]; t0 += len(w) / SR + calla
-    fin = t0 - PAUSA + .35; dur = fin + FIN; voz.append(np.zeros(int((dur - t0 + .2) * SR), np.float32)); voz = np.concatenate(voz)[:int(dur * SR)]
+    fin = t0 - PAUSA + .35; dur = fin + FIN; tapa = dur; voz = np.concatenate(voz)
+    if g.get('marca'):                                                                              # la frase de la app, dicha sobre la tarjeta final
+        w = audio(f"{VO}/{g['quien']}/{g['marca']['voz']}.ogg", ritmo=ritmo); a = fin + (.9 if LG else .3); dur = max(dur, a + len(w) / SR + (.7 if RP else 1.1)); voz = np.concatenate([voz, np.zeros(max(0, int(a * SR) - len(voz)), np.float32)])[:int(a * SR)]; voz = np.concatenate([voz, w])
+    voz = np.concatenate([voz, np.zeros(int(dur * SR) + SR, np.float32)])[:int(dur * SR)]
     for a, b in zip(esc, esc[1:]): a['b'] = b['a'] = b['a'] - PAUSA * .5 - (CAP * .6 if b['cap'] else 0)                                          # el corte, en medio del silencio
     assert not LG or 600 < dur < 1800, (g['id'], dur)
-    esc[-1]['b'] = dur; N = round(dur * FPS); d = f"{SAL}/{g['id']}"
+    esc[-1]['b'] = tapa; N = round(dur * FPS); d = f"{SAL}/{g['id']}"
     sub, gan, mar, pie = fu('inter', 62), fu('fraunces', 104), fu('fraunces', 132), fu('inter', 40); fue = g['fuente'][1:] if g['fuente'][0] == '=' else 'Fuente: ' + re.sub(r' · doi\S+', '', g['fuente']).replace(' · ', '; ')
     if LG:                                                                                          # abajo a la izquierda: el título al empezar, el de cada capítulo y las frases clave
         tit, cap, cla = fu('fraunces', 100), fu('fraunces', 72), fu('fraunces', 60); capas, gl = [], equilibra(g['titulo'], tit, 1250); abajo = lambda t, f, i, an=1250: (lambda l: letras(l, f, 940 - (len(l) - 1) * i, i, 1., 110))(equilibra(t, f, an))
@@ -156,22 +159,23 @@ def hace(g, IM, VO, MU, SAL):
             c = [(1., 6., letras(gl, tit, 930 - (len(gl) - 1) * 112, 112, 1., 110))] if not k else [(e['a'] + .35, e['a'] + 4.4, abajo(e['cap'], cap, 84))] if e['cap'] else []
             if e['clave']: c.append((max(e['voz'] + 1., c[0][1] + .4 if c else 0), e['b'] - .3, abajo(e['clave'], cla, 72)))
             capas.append(c)
-        cierre = [letras(['Querencia'], fu('fraunces', 150), 330, 0, 1., 110), letras(['Bienestar y calma, en español.', 'Gratis en Google Play.'], fu('inter', 46), 470, 66, 1., 114), letras(equilibra(fue, pie, 760), pie, 700, 54, .85, 114)]
+        fm = fu('inter', 46); lm = equilibra(g['marca']['texto'], fm, 1000) if g.get('marca') else ['Bienestar y calma, en español.']
+        cierre = [letras(['Querencia'], fu('fraunces', 150), 330, 0, 1., 110), letras(lm + ['Gratis en Google Play'], fm, 470, 66, 1., 114), letras(equilibra(fue, pie, 760), pie, 700, 54, .85, 114)]
         open(f'{d}.srt', 'w').write('\n'.join(f"{i + 1}\n{reloj(a, 1)} --> {reloj(b, 1)}\n{x}\n" for i, (a, b, x) in enumerate(x for e in esc for x in e['subs'])))
-        g['texto'] += '\n\n' + '\n'.join(f"{reloj(e['a'] if k else 0)} {e['cap']}" for k, e in enumerate(esc) if e['cap'])
+        g['descripcion'] = g.get('descripcion', g['texto']).replace('{INDICE}', '\n'.join(f"{reloj(e['a'] if k else 0)} {e['cap']}" for k, e in enumerate(esc) if e['cap']))
     else: capas = [[(a, b, letras(equilibra(s.rstrip(',;:'), sub, 860), sub, 1392, 78)) for a, b, s in e['subs']] for e in esc]; gl = equilibra(g['gancho'], gan, 900); hg = letras(gl, gan, 470 - (len(gl) - 1) * 58, 116)
     if RP:                                                                                          # TikTok: el gancho en coral arriba, las palabras en crema, y un corte de encuadre cada segundo y medio
         tinta, crema, coral = (52, 26, 48), (253, 247, 236), (232, 92, 74); fp = fu('inter-negra', 92); fg = fu('fraunces', 108)
         capas = [[(a, b, Placa(equilibra(x.rstrip(',;:'), fp, 830), fp, 1400, tinta, crema)) for a, b, x in e['subs']] for e in esc]; hg = Placa(equilibra(g['gancho'], fg, 820), fg, 520, (255, 255, 255), coral)
         for e in esc: n = max(1, round((e['b'] - e['a']) / 1.6)); e['cortes'] = [e['a'] + (e['b'] - e['a']) * i / n for i in range(1, n)]
-    if not LG: cierre = [letras(['Querencia'], mar, 800, 0), letras(['Bienestar y calma, en español.', 'Gratis en Google Play.'], fu('inter', 50), 935, 70), letras(equilibra(fue, pie, 860), pie, 1360 if RP else 1660, 54, .85)]
+    if not LG: fm = fu('inter', 52); lm = equilibra(g['marca']['texto'], fm, 820) if g.get('marca') else ['Bienestar y calma, en español.']; cierre = [letras(['Querencia'], mar, 720, 0), letras(lm, fm, 860, 72), letras(['Gratis en Google Play'], fu('inter', 44), 860 + 72 * len(lm) + 40, 0, .85), letras(equilibra(fue, pie, 860), pie, 1360 if RP else 1660, 54, .85)]
     peso = ['-crf', '18'] if not LG else ['-crf', '19', '-maxrate', f'{int(90e3 * 8 / dur - 200)}k', '-bufsize', f'{int(180e3 * 8 / dur)}k']      # los largos, por debajo de 95 MB
     v = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', *peso, '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-vf', 'scale=out_color_matrix=bt709', f'{d}.v.mp4'], stdin=subprocess.PIPE)
     k, listo, llueve = 0, None, None
     for i in range(N):
         t = i / FPS
         while k + 1 < len(esc) and t >= esc[k]['b']: k += 1
-        e = esc[k]
+        e = esc[k]; s = t if t <= tapa else max(e['a'], 2 * tapa - t)                                    # bajo la tarjeta, el último plano vuelve despacio hacia atrás
         if listo != k and os.path.exists(f"{IM}/{e['im']}.mp4"):
             ro = Rollo(f"{IM}/{e['im']}.mp4"); listo = k; assert ro.dura() * 1.6 >= e['b'] - e['a'] - .2, ('plano corto', e['im'], ro.dura(), e['b'] - e['a'])
             if LG and k == g.get('portada', 0): miniatura(llena(ro.F[0]), g['miniatura'], f'{d}.jpg')
@@ -180,12 +184,12 @@ def hace(g, IM, VO, MU, SAL):
             im = cv2.addWeighted(im, 1.35, cv2.GaussianBlur(im, (0, 0), 1.6), -.35, 0); pr = fondo(cv2.cvtColor(im, cv2.COLOR_BGR2RGB)); listo = k
             if LG and k == g.get('portada', 0): miniatura(im, g['miniatura'], f'{d}.jpg')
         if ro:                                                                                      # en TikTok, además, un corte de encuadre cada segundo y medio
-            z = (1., 1.28, 1.1, 1.4)[sum(t >= c for c in e['cortes']) % 4] if RP else 1.; x = llena(ro.en(t - e['a'], e['b'] - e['a']), z, 0, .1 if z > 1 else 0)
+            z = (1., 1.28, 1.1, 1.4)[sum(t >= c for c in e['cortes']) % 4] if RP else 1.; x = llena(ro.en(s - e['a'], e['b'] - e['a']), z, 0, .1 if z > 1 else 0)
         elif RP:
-            j = sum(t >= c for c in e['cortes']); c = [e['a'], *e['cortes'], e['b']]; x = plano(im, pr, k + j, (t - c[j]) / max(c[j + 1] - c[j], .1), 1.7, (1., 1.3, 1.12, 1.42)[j % 4])
-        else: x = plano(im, pr, k, (t - e['a']) / (e['b'] - e['a']))
+            j = sum(t >= c for c in e['cortes']); c = [e['a'], *e['cortes'], e['b']]; x = plano(im, pr, k + j, min(1, (t - c[j]) / max(c[j + 1] - c[j], .1)), 1.7, (1., 1.3, 1.12, 1.42)[j % 4])
+        else: x = plano(im, pr, k, (s - e['a']) / (e['b'] - e['a']))
         if e['efecto'] == 'lluvia': llueve = llueve or Lluvia(); x = llueve(x, t)
-        if t >= fin - .3: q = min(1, (t - fin + .3) / .5); x = (x.astype(np.float32) * (1 - .5 * q) + np.float32([52, 30, 40]) * .5 * q).astype(np.uint8); [pon(x, c, q) for c in cierre]
+        if t >= fin - .3: q = min(1, (t - fin + .3) / .5); x = cv2.addWeighted(x, 1 - q, cv2.resize(cv2.GaussianBlur(cv2.resize(x, (W // 8, H // 8), interpolation=cv2.INTER_AREA), (0, 0), 3), (W, H), interpolation=cv2.INTER_CUBIC), q, 0); x = (x.astype(np.float32) * (1 - .5 * q) + np.float32([52, 30, 40]) * .5 * q).astype(np.uint8); [pon(x, c, q) for c in cierre]
         elif RP:
             for a, b, c in capas[k]:
                 if a <= t < b: c.pon(x, t - a)
@@ -203,14 +207,14 @@ def hace(g, IM, VO, MU, SAL):
         f"[1:a]highpass=f=70,acompressor=threshold=-20dB:ratio=2.2:attack=15:release=220,loudnorm=I=-16:TP=-2:LRA=9,aresample={SR},aformat=channel_layouts=stereo,asplit[v][s];[2:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:{dur:.2f},loudnorm=I={-33 if amb else -23 if RP else -26}:TP=-6,aresample={SR},afade=t=in:d=0.6,afade=t=out:st={dur - 1.6:.2f}:d=1.6[m];"
         f"[m][s]sidechaincompress=threshold=0.03:ratio=3:attack=40:release=500[n];" + (f"[3:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:{dur:.2f},loudnorm=I=-25:TP=-6,aresample={SR},afade=t=in:d=3,afade=t=out:st={dur - 5:.2f}:d=5[r];[v][n][r]amix=inputs=3" if amb else "[v][n]amix=inputs=2") + f":duration=first:normalize=0,alimiter=limit=0.9,atrim=0:{dur:.2f}[a]", '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', f'{d}.tmp.mp4'], check=True)
     os.replace(f'{d}.tmp.mp4', f'{d}.mp4'); [os.remove(f'{d}{x}') for x in ('.v.mp4', '.f32')]
-    json.dump({k: g[k] for k in ('id', 'formato', 'titulo', 'gancho', 'texto', 'etiquetas', 'fuente') if k in g} | dict(dur=round(dur, 1)), open(f'{d}.json', 'w'), ensure_ascii=False, indent=1); print(g['id'], round(dur, 1), 's', flush=True)
+    json.dump({k: g[k] for k in ('id', 'formato', 'titulo', 'gancho', 'texto', 'descripcion', 'etiquetas', 'fuente') if k in g} | dict(dur=round(dur, 1)), open(f'{d}.json', 'w'), ensure_ascii=False, indent=1); print(g['id'], round(dur, 1), 's', flush=True)
 if __name__ == '__main__':
     G, cual, IM, VO, MU, SAL = sys.argv[1:7]; os.makedirs(SAL, exist_ok=True)
     pide = False
     for g in json.load(open(G)):
         fijas = [not os.path.exists(f"{IM}/{e['imagen']}.mp4") for e in g['escenas']]                    # casi todo es vídeo: como mucho una lámina fija de cada cuatro planos, nunca dos seguidas ni la primera
         if cual in ('todos', g['id']) and not os.environ.get('FIJAS') and (sum(fijas) > len(fijas) / 4 or fijas[0] or any(a and b for a, b in zip(fijas, fijas[1:]))): print(g['id'], 'faltan planos animados:', sum(fijas), 'de', len(fijas)); pide = pide or cual == g['id']; continue
-        f = [f"{IM}/{e['imagen']}.webp" for e in g['escenas']] + [f"{VO}/{g['quien']}/{e['voz']}.ogg" for e in g['escenas']]; no = [x for x in f if not os.path.exists(x)]
+        f = [f"{IM}/{e['imagen']}.webp" for e in g['escenas']] + [f"{VO}/{g['quien']}/{e['voz']}.ogg" for e in g['escenas'] + [g['marca']] * ('marca' in g)]; no = [x for x in f if not os.path.exists(x)]
         if cual not in ('todos', g['id']) or os.path.exists(f"{SAL}/{g['id']}.mp4"): continue
         if no: print(g['id'], 'faltan', len(no), no[:2]); pide = pide or cual == g['id']; continue
         hace(g, IM, VO, MU, SAL)
