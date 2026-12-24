@@ -142,8 +142,10 @@ def hace(g, IM, VO, MU, SAL):
     json.dump({k: g[k] for k in ('id', 'formato', 'titulo', 'gancho', 'texto', 'etiquetas', 'fuente') if k in g} | dict(dur=round(dur, 1)), open(f'{d}.json', 'w'), ensure_ascii=False, indent=1); print(g['id'], round(dur, 1), 's', flush=True)
 if __name__ == '__main__':
     G, cual, IM, VO, MU, SAL = sys.argv[1:7]; os.makedirs(SAL, exist_ok=True)
+    pide = False
     for g in json.load(open(G)):
         f = [f"{IM}/{e['imagen']}.webp" for e in g['escenas']] + [f"{VO}/{g['quien']}/{e['voz']}.ogg" for e in g['escenas']]; no = [x for x in f if not os.path.exists(x)]
         if cual not in ('todos', g['id']) or os.path.exists(f"{SAL}/{g['id']}.mp4"): continue
-        if no: print(g['id'], 'faltan', len(no), no[:2]); continue
+        if no: print(g['id'], 'faltan', len(no), no[:2]); pide = pide or cual == g['id']; continue
         hace(g, IM, VO, MU, SAL)
+    if pide: sys.exit(f'{cual}: no se monta, faltan piezas')

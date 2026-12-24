@@ -117,7 +117,7 @@ class Oido:
         if sobra[0] >= 2: mal[-1] = (('(principio)', 'sobran ' + str(sobra[0]) + ' sonidos', 1.0))
         return mal, ''.join(oid)
 def pausas(w, sr=16000):
-    """Silencios de más de 0,9 s y cortes en seco (la voz pasa de golpe a silencio digital)."""
+    """Silencios de más de 0,9 s, cortes en seco (la voz pasa de golpe a silencio; los cierres de p, t y k duran menos de 0,12 s y son naturales) y finales comidos."""
     import librosa
     r = librosa.feature.rms(y=w, frame_length=400, hop_length=160)[0]; db = 20 * np.log10(np.maximum(r, 1e-6)); ref = np.percentile(db, 95); call = db < ref - 35; out = []; i = 0
     while i < len(call):
@@ -126,9 +126,12 @@ def pausas(w, sr=16000):
             while j < len(call) and call[j]: j += 1
             if i > 3 and j < len(call) - 3:
                 if (j - i) / 100 > .9: out.append((round(i / 100, 2), f'silencio de {(j - i) / 100:.1f} s'))
-                if db[i - 2] > ref - 14: out.append((round(i / 100, 2), 'corte en seco'))
+                if j - i > 12 and db[i - 2] > ref - 14 and db[i - 4] - db[i + 1] > 25: out.append((round(i / 100, 2), 'corte en seco'))
             i = j
         else: i += 1
+    # la grabación se acaba con la voz todavía sonando: a la última sílaba le falta su caída (lo natural son 0,1 s o más)
+    r = librosa.feature.rms(y=w, frame_length=320, hop_length=80)[0]; db = 20 * np.log10(np.maximum(r, 1e-6)); u = np.nonzero(db > np.percentile(db, 95) - 22)[0]
+    if len(u) and (len(db) - u[-1]) * 5 < 90: out.append((round(len(w) / sr, 2), 'final comido'))
     return out
 if __name__ == '__main__':
     import librosa; y, _ = librosa.load(sys.argv[1], sr=16000); o = Oido(); print(o.revisa(y, sys.argv[2])); print(pausas(y))

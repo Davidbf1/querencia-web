@@ -30,7 +30,7 @@ def nota(w16, t, dur):
     """Lo que está mal en una toma. Vacío: se puede publicar."""
     mal, _ = o.revisa(w16, t)
     if mal: mal = o.segunda(w16, t, mal, [(dicho(x.word), float(x.start), float(x.end)) for s in wm.transcribe(w16, language='es', word_timestamps=True)[0] for x in s.words])
-    c = len(t); mal = [list(x) for x in mal] + [['(pausa)', p[1], 1.] for p in pausas(w16) if 'silencio' in p[1] and float(re.search(r'[\d.]+', p[1])[0]) > 1.4]
+    c = len(t); mal = [list(x) for x in mal] + [['(pausa)', p[1], 1.] for p in pausas(w16) if 'silencio' not in p[1] or float(re.search(r'[\d.]+', p[1])[0]) > 1.4]
     if not c / 24 <= dur <= c / 7.5 + 1.5: mal.append(['(ritmo)', f'{c / dur:.0f} letras por segundo', 1.])
     return mal
 for x in L:
