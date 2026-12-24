@@ -134,7 +134,7 @@ def hace(g, IM, VO, MU, SAL):
         g['texto'] += '\n\n' + '\n'.join(f"{reloj(e['a'] if k else 0)} {e['cap']}" for k, e in enumerate(esc) if e['cap'])
     else: capas = [[(a, b, letras(equilibra(s.rstrip(',;:'), sub, 860), sub, 1392, 78)) for a, b, s in e['subs']] for e in esc]; gl = equilibra(g['gancho'], gan, 900); hg = letras(gl, gan, 470 - (len(gl) - 1) * 58, 116)
     if RP:                                                                                          # TikTok: el gancho en coral arriba, las palabras en crema, y un corte de encuadre cada segundo y medio
-        tinta, crema, coral = (52, 26, 48), (253, 247, 236), (232, 92, 74); fp = fu('inter', 92); fp.set_variation_by_axes([14, 800]) if len(fp.get_variation_axes()) == 2 else fp.set_variation_by_axes([800]); fg = fu('fraunces', 108)
+        tinta, crema, coral = (52, 26, 48), (253, 247, 236), (232, 92, 74); fp = fu('inter-negra', 92); fg = fu('fraunces', 108)
         capas = [[(a, b, Placa(equilibra(x.rstrip(',;:'), fp, 830), fp, 1240, tinta, crema)) for a, b, x in e['subs']] for e in esc]; hg = Placa(equilibra(g['gancho'], fg, 820), fg, 520, (255, 255, 255), coral)
         for e in esc: n = max(1, round((e['b'] - e['a']) / 1.6)); e['cortes'] = [e['a'] + (e['b'] - e['a']) * i / n for i in range(1, n)]
     if not LG: cierre = [letras(['Querencia'], mar, 800, 0), letras(['Bienestar y calma, en español.', 'Gratis en Google Play.'], fu('inter', 50), 935, 70), letras(equilibra(fue, pie, 860), pie, 1360 if RP else 1660, 54, .85)]
