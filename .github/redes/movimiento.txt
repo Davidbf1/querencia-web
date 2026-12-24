@@ -85,3 +85,167 @@ t01-para-cuando-6-aca4 | The small red parrot sleeps on its perch, its chest ris
 2027-01-04-largo-38-08e8 | Raindrops run down the window of the quiet room, the leaves of the plant move softly and the light changes over the two armchairs.
 2027-01-04-largo-39-7e00 | The old rotary telephone rings and trembles softly on the small table, and the flower in the glass shakes with it in the morning light.
 2027-01-04-largo-40-ba38 | The person walks away down the bright street with light steps, seen from behind, while the leaves of the trees sway and light comes in through the open door.
+t02-ese-mensaje-0-840c | Big snowflakes fall slowly outside the window and the blank sheet of paper lifts at one corner and settles again, soft light moving over the desk.
+t02-ese-mensaje-1-e9a5 | Snowflakes fall slowly over the garden, and a little snow slides off the top of the red mailbox and drops to the ground.
+t02-ese-mensaje-2-f5d9 | The brass scale sways slowly, the plate with the small envelope sinking and the empty plate rising, until it rests.
+t02-ese-mensaje-3-d729 | The white paper airplane lifts off the windowsill on a breeze and glides slowly out into the sun, the flowers nodding as it passes.
+t02-ese-mensaje-4-5042 | Snowflakes fall slowly on the small gift box, the ends of its ribbon flutter and the warm light under the door flickers.
+t02-ese-mensaje-5-e8be | The candle flame sways in the window and its warm glow breathes on the glass while snow falls slowly outside in the night.
+t02-ese-mensaje-6-801c | The lanterns between the two houses light up one after another and swing gently, snow falling slowly over the hills.
+t03-silla-vacia-0-0dff | The candle flame sways beside the empty chair and snowflakes fall slowly behind the window.
+t03-silla-vacia-1-4f4c | Snow falls slowly over the two paths and a little powder snow slides down from a branch, morning light growing between the trees.
+t03-silla-vacia-2-f493 | The empty wooden swing moves softly back and forth under the old tree while a few snowflakes fall.
+t03-silla-vacia-3-d857 | The first sunbeam moves slowly over the bench and warms the blanket, thin mist drifting over the frozen lake.
+t03-silla-vacia-4-0ea8 | Fine rain falls through the sunlight over the green valley, the soft rainbow glows brighter and the clouds drift apart.
+t03-silla-vacia-5-831b | The candle flame sways and flickers, its warm light breathing over the closed photo album.
+t03-silla-vacia-6-b6fc | The lantern swings softly beside the open door, its warm light moving over the snow while snowflakes fall.
+t04-sin-internet-0-055c | The wild flowers sway in the breeze, a petal falls on the table beside the phone and the morning light moves over the wood.
+t04-sin-internet-1-1e3e | Sunlight and leaf shadows move slowly over the old green telephone, its dial turning back slowly to its place.
+t04-sin-internet-2-be5f | Clouds drift slowly over the peaks and their mirror image drifts in the perfectly calm lake.
+t04-sin-internet-3-2a9b | The paper boats with candles drift slowly over the pond, their flames flickering and their reflections trembling on the water.
+t04-sin-internet-4-1313 | The river flows and glitters, leaves fall slowly from the big tree and the corner of the picnic blanket flutters.
+t04-sin-internet-5-910a | The small plant grows slowly up through the crack in the stone and opens a new leaf to the sun.
+t04-sin-internet-6-9ab1 | The wooden door swings slowly wide open, sunlight pours into the cozy room and the garden flowers sway outside.
+t05-soledad-0-5c78 | Smoke rises slowly from the chimney of the small cabin, its window glows and the stars twinkle over the snowy valley.
+t05-soledad-1-fab8 | Morning mist flows slowly through the gap in the old footbridge while the river runs underneath.
+t05-soledad-2-677d | Warm light glides over the old iron keys and stops on the small golden key, which shines.
+t05-soledad-3-e177 | The clear spot in the frosted window slowly grows as the ice melts, drops run down and the sunny garden sways behind.
+t05-soledad-4-4341 | The lamp light flickers and the huge shadow of the tiny toy dog grows and shrinks slowly on the wall; the toy does not move.
+t05-soledad-5-0e69 | Steam rises from the mug on the windowsill and curls next to the old telephone while snow falls outside.
+t05-soledad-6-bdee | The small lanterns light up one after another along the stone path towards the open door with warm light.
+t06-dejar-de-0-2209 | The sun rises slowly behind the wooden signpost, its light spreading over the snow, powder snow blowing across the crossroads.
+t06-dejar-de-1-c104 | The paper lanterns along the snowy road light up one after another into the distance while snow falls slowly.
+t06-dejar-de-2-67c3 | The small sailing boat moves forward over the waves towards the golden horizon, its white sail full of wind.
+t06-dejar-de-3-bc05 | Colourful marbles drop one by one into the fuller glass jar and roll into place, sparkling in the light.
+t06-dejar-de-4-1cb7 | Steam rises from the cup of tea beside the lit lamp and thin clouds pass slowly in front of the moon.
+t06-dejar-de-5-c277 | A breeze turns one blank page of the open notebook slowly and the pencil rolls a little, morning light moving.
+t06-dejar-de-6-8e8a | The snow melts slowly around the small green sprout, which straightens up and opens two leaves in the sun.
+t07-dar-cita-0-c5de | The lights of the tiny shop flicker warmly in the dark street, its sign swings softly and thin fog drifts past.
+t07-dar-cita-1-bd79 | The little brass bell above the small door swings and rings while the lantern sways.
+t07-dar-cita-2-6f70 | The folded papers settle one by one inside the small wooden box and its lid closes slowly.
+t07-dar-cita-3-6e0f | The row of small candles flickers in the dark and the flames go out softly one after another, leaving thin smoke.
+t07-dar-cita-4-91f4 | The tangled blue wool slowly unravels and its thread winds onto the neat round ball, which turns.
+t07-dar-cita-5-9961 | The owl turns its head slowly, blinks its big round eyes and ruffles its feathers in front of the full moon.
+t07-dar-cita-6-964f | Leaves fall slowly from the tree around the small closed box on the bench and the late light flickers.
+t08-cinco-senales-0-ad5a | The colourful threads swirl slowly inside the crystal ball and light slides over the glass.
+t08-cinco-senales-1-7acd | The glass marbles roll slowly under the magnifying glass, looking huge through the lens, light dancing in their colours.
+t08-cinco-senales-2-94ba | Sunlight glides over the shiny apples and one apple rolls slowly and comes to rest beside the hollow one.
+t08-cinco-senales-3-92a8 | One orange rolls softly in the bowl and uncovers the old keys, which slide and glint in the light.
+t08-cinco-senales-4-85a0 | The small swing moves back and forth under the big old tree, leaves rustle and light flickers over the thick roots.
+t08-cinco-senales-5-b734 | Sunlight moves slowly across the two armchairs and the leaves of the plant sway softly.
+t08-cinco-senales-6-1f8b | The half open door swings slowly wider and the warm light spreads along the quiet corridor.
+t09-apego-0-6b58 | The small stones inside the glass jars glow brighter and softer in turn, their light moving along the shelf.
+t09-apego-1-2c74 | The small blue bird flies up out of the open box beating its wings and rises into the sky, grass waving below.
+t09-apego-2-b981 | The big round dial of the old radio turns slowly and its warm light glows while the speaker cloth trembles.
+t09-apego-3-73f7 | The small boat drifts gently away and back at the end of its loose rope while small waves lap against the dock.
+t09-apego-4-b857 | The three table lamps glow in turn, one brighter and then the next, their coloured light moving over the wooden table.
+t09-apego-5-46d6 | The snail glides slowly forward along the stone path with the tiny envelope on its shell, its feelers moving.
+t09-apego-6-ad05 | Steam rises from the two cups of tea and the evening light moves slowly over the empty armchairs.
+t10-dormir-perfecto-0-5eea | The very tall pile of pillows and blankets wobbles on the narrow bed and one pillow slides down softly.
+t10-dormir-perfecto-1-8539 | The tired little owl blinks slowly, its head droops and lifts again, the full moon shining behind.
+t10-dormir-perfecto-2-aca2 | The glowing butterfly flies away beating its wings, leaving a soft trail of light over the dark grass.
+t10-dormir-perfecto-3-9b79 | Moonlight slides slowly over the wristwatch glass while the curtain shadow moves over the bedside table.
+t10-dormir-perfecto-4-55a2 | The crooked pencil rolls slowly out of the perfect row and stops, light moving over the colours.
+t10-dormir-perfecto-5-69c3 | Soft light and leaf shadows move slowly across the wall inside the empty wooden frame.
+t10-dormir-perfecto-6-431d | The grey cat sleeps curled up, its side rising and falling slowly as it breathes, one ear twitching.
+t11-efecto-foco-0-c22b | The street lamp flickers over the banana peel, moths circle in its light and a thin mist crosses the pavement.
+t11-efecto-foco-1-f31e | The bright orange t-shirt flaps and swings on the clothes line in the sunny wind.
+t11-efecto-foco-2-2206 | The soft beam of light moves slowly along the row of red seats and stops, dust floating in it.
+t11-efecto-foco-3-cf45 | The tiny wind-up toy duck waddles in small steps in the middle of the spotlight on the big empty stage.
+t11-efecto-foco-4-98c7 | The single firefly floats slowly through the dark clearing, its light glowing and fading, grass trembling.
+t11-efecto-foco-5-0d97 | Many fireflies float slowly over the dark meadow, their small lights glowing and fading each at its own rhythm.
+t11-efecto-foco-6-4086 | Drops fall into the puddle around the yellow rain boots, rings spread over the water and the reflections tremble.
+t12-contarselo-a-una-ia-0-f274 | The friendly tin robot on the bench tilts its head slowly, its round eyes blink with light, moths circling the street lamp.
+t12-contarselo-a-una-ia-1-5d35 | Rain falls on the small umbrella and drips from its edge while the flower under it sways dry and calm.
+t12-contarselo-a-una-ia-2-7d1e | Thick white fog rolls slowly over the green meadow and covers and uncovers the stone path.
+t12-contarselo-a-una-ia-3-fa7d | The small lantern glows brighter and softer on the bedside table, its light breathing on the dark blue wall.
+t12-contarselo-a-una-ia-4-b19c | The fire dances in the fireplace, sparks rise and warm light flickers over the empty armchair and the blanket.
+t12-contarselo-a-una-ia-5-ac8a | Steam rises from the two cups and curls together in the evening light by the window.
+t12-contarselo-a-una-ia-6-35d0 | The old red telephone rings, its receiver trembling, while the warm lamp glows.
+t13-lunes-triste-0-65e3 | Snowflakes fall slowly behind the blue wooden calendar block and light moves over the snowy windowsill.
+t13-lunes-triste-1-c80a | Small waves arrive behind the old suitcase, the palm leaves sway and their shadow moves over the sand.
+t13-lunes-triste-2-7977 | Light travels slowly along the jars of water and tiny ripples tremble inside each one, blue reflections dancing on the wall.
+t13-lunes-triste-3-3341 | Powder snow blows softly over the gentle hill while pale clouds drift slowly across the winter sky.
+t13-lunes-triste-4-da8f | Thin clouds pass slowly in front of the pale winter sun and mist drifts over the frozen lake.
+t13-lunes-triste-5-f92d | The rain drop runs slowly down the window glass, joining others, while the warm light far away glows.
+t13-lunes-triste-6-8c8d | Steam rises from the two cups on the snowy bench as the first rays of sun spread and the snow sparkles.
+2027-01-08-corto-0-8cff | Morning mist rolls slowly over the green hills, covering and uncovering the winding footpath, grass waving.
+2027-01-08-corto-1-b8f1 | Paper lanterns sway and glow behind the round pedometer and light slides over its polished metal.
+2027-01-08-corto-2-44ab | The huge flock of white birds flies together over the golden field, turning like a wave in the sunrise.
+2027-01-08-corto-3-1a04 | Flowers sway in the breeze at both sides of the wide stone steps and cloud shadows move over the meadow.
+2027-01-08-corto-4-7a79 | The branches of the big tree sway over the bench, leaves fall and the river glitters far below.
+2027-01-08-corto-5-dcac | The white hen tilts its head one way and the other looking at the egg, blinks and pecks once; the egg wobbles.
+2027-01-08-corto-6-53ef | Sunlight spreads slowly from the first stone step up to the next ones, leaves trembling around.
+2027-01-09-corto-0-4549 | The very tall pile of old suitcases wobbles slowly from side to side without falling, grass and flowers swaying.
+2027-01-09-corto-1-4ee6 | Morning sun moves slowly over the staircase of sugar cubes, grains sparkling, and its shadow slides over the table.
+2027-01-09-corto-2-5985 | The door swings a little further open, sunlight spreads over the running shoes and the garden sways outside.
+2027-01-09-corto-3-44d6 | A drop falls from the tap into the sink, sunlight moves over the cup and the garden sways behind the open door.
+2027-01-09-corto-4-d106 | The little wooden train with its wagons rolls forward along the track and passes through the small open gate.
+2027-01-09-corto-5-41c3 | Rain runs down the dark window while the tiny candle flame stays steady, glowing warmly.
+2027-01-09-corto-6-80ea | The acorn sprout grows slowly upward and unfolds a small leaf while light flickers through the oak behind.
+tk-para-cuando-0-2777 | The colourful speech balloons bob and float above the festive table, gently bumping each other, candle flames flickering.
+tk-para-cuando-1-0311 | The closed red velvet curtain ripples from side to side as if someone passed behind it, warm light moving on its folds.
+tk-para-cuando-2-3782 | Warm light slides over the small golden envelope and its red wax seal, golden dust floating down.
+tk-para-cuando-3-776f | The wooden stamp comes down on a blank card, presses it and lifts again.
+tk-para-cuando-4-228d | Steam rises from the warm bread in the basket and the pine branches tremble in the candle light.
+tk-para-cuando-5-e1ba | The paper boat with its tiny lantern floats slowly down the calm river at night, its light rippling on the water.
+tk-mensaje-0-6951 | Snow falls past the dark building and the only lit window glows warmer.
+tk-mensaje-1-ed87 | A line of light appears around the edge of the phone lying face down, fades and appears again, lamp glowing.
+tk-mensaje-2-1075 | Fresh flowers spill out of the wooden mailbox one after another and sway in the sun, petals falling.
+tk-mensaje-3-e32a | The red kite dances in the wide blue sky, its tail waving, while small waves arrive on the beach.
+tk-mensaje-4-0011 | The corners of the blank postcard lift in the breeze but the heart shaped pebble holds it in place, leaf shadows moving.
+tk-mensaje-5-3361 | The paper airplane flies away out of the open window into the sunrise, curtains blowing.
+tk-silla-0-9a22 | The ends of the red scarf move softly on the back of the empty chair and the candle flames sway.
+tk-silla-1-c92c | The small rowing boat rocks very gently on the calm water, rings spreading slowly, clouds drifting.
+tk-silla-2-b515 | A thin sheet of water slides back over the sand between the shells, leaving bubbling foam that fades.
+tk-silla-3-2c9e | The chain of the pocket watch slides softly on the blue cloth and warm light moves over its metal lid.
+tk-silla-4-553a | The flames of the candles sway at different rhythms on the windowsill while snow falls outside.
+tk-silla-5-48fb | The lanterns along the snowy path swing softly and the warm light at the cottage door grows brighter, snow falling.
+tk-amigo-0-4c87 | The spilled coffee spreads slowly over the kitchen floor around the broken mug, steam rising.
+tk-amigo-1-12ca | Leaves fall slowly on the two garden chairs and light flickers through the branches.
+tk-amigo-2-90eb | The little sailboat rides up and down over the waves, leaning and coming upright again every time.
+tk-amigo-3-d173 | The huge leather armchair turns slowly on its base behind the tiny desk.
+tk-amigo-4-ec43 | Steam rises from the hot coffee and the golden lines of the blue mug shine as the sunlight moves over them.
+tk-amigo-5-ddea | The cloud shaped cushion drops softly onto the wooden floor, squashes a little and puffs up again, dust sparkling.
+tk-soledad-0-6d79 | The small lamp at the far end of the long table flickers twice and lights up warmly.
+tk-soledad-1-0bf2 | The single red leaf turns slowly as it drifts over the wide calm lake, small rings spreading around it.
+tk-soledad-2-803e | The bare branch with the empty nest sways softly in the winter wind, a few snowflakes falling.
+tk-soledad-3-7989 | The small grey cloud drifts slowly through the living room and drops a little rain on the rug.
+tk-soledad-4-230d | The coat swings softly on its hanger and its big dark shadow moves on the wall, becoming smaller as the lamp brightens.
+tk-soledad-5-0af1 | Fireworks open far away over the city behind the window, their colours flashing on the old red telephone.
+tk-propositos-0-6eb8 | Colourful confetti falls slowly on the desk and the crumpled paper ball opens a little and rolls.
+tk-propositos-1-85ba | The lock of the chain snaps open and the links slide loosely onto the snow beside the iron ball, snowflakes falling.
+tk-propositos-2-207c | The red sled tips over the edge and starts sliding down the snowy hill towards the village, snow flying behind it.
+tk-propositos-3-b6a1 | The small lamp glows warmer and the cover of the book lifts slowly and opens a little.
+tk-propositos-4-1cd8 | Sunlight and leaf shadows move across the walking boots and the door swings further open.
+tk-propositos-5-3690 | A thin stream of golden sand falls inside the hourglass while the first sun rises over the snow.
+tk-sin-internet-0-d184 | The block of ice around the phone melts slowly, drops run down its sides and a puddle grows on the table.
+tk-sin-internet-1-cacc | The tulips open their petals slowly, all along the planter, turning towards the morning sun.
+tk-sin-internet-2-01c1 | A shooting star crosses the starry sky above the brass telescope and the stars twinkle.
+tk-sin-internet-3-d6c5 | One orange rolls out of the bicycle basket and the leaves behind the fence sway in the sun.
+tk-sin-internet-4-ea1a | A small flock of white doves takes off from the white chapel at the top of the steep street and flies across the sky.
+tk-sin-internet-5-2c78 | The lid of the wooden box closes slowly and the leaves of the green plant sway in the late sun.
+tk-ridicula-0-c070 | The cobwebs on the sports bag tremble in a draught and a tiny spider climbs down its thread.
+tk-ridicula-1-6c4d | The tiny dumbbell rolls from side to side on the white saucer and stops.
+tk-ridicula-2-c050 | The big desk lamp bends down slowly over the tiny open book and a page turns.
+tk-ridicula-3-8b5b | Steam rises from the coffee cup and the red ribbon tied to the running shoe pulls tight and flutters.
+tk-ridicula-4-734b | The wooden dominoes fall one after another in a fast wave until the last one touches the small golden bell.
+tk-ridicula-5-6df8 | The snail glides forward and crosses the small finish ribbon, which falls softly.
+tk-tres-am-0-39c6 | The desk lamp flickers over the pile of envelopes and one envelope slides down from the top.
+tk-tres-am-1-b4bf | The small brass bell is struck, its button goes down and up and it trembles, light flashing on its dome.
+tk-tres-am-2-bb82 | The paper note flutters under its red pin on the cork board.
+tk-tres-am-3-8f08 | The colourful spinning top turns more and more slowly on the table, wobbles and falls on its side.
+tk-tres-am-4-65ed | Snow falls slowly over the roof and the quiet chimney while clouds pass in front of the moon.
+tk-tres-am-5-3e58 | The blank sign on the tiny shop door swings and the sunrise light spreads over the wood.
+tk-foco-0-a810 | The untied lace of the red shoe moves in the breeze and the ray of sun slides over the cobbles.
+tk-foco-1-1cd3 | The pink t-shirt swings on its hanger from side to side as if it were dancing.
+tk-foco-2-0e4b | The spotlight narrows slowly around the tiny red button on the stage floor, dust floating in the beam.
+tk-foco-3-f8b9 | The street lamps light up one after another down the dark street, each over its own empty circle, mist drifting.
+tk-foco-4-b47a | The disco ball turns and its coloured lights travel fast over the walls of the empty room.
+tk-foco-5-0a26 | The red curtain sways at both sides of the empty stage and the spotlight reaches the microphone.
+tk-pasos-0-e5bd | The neon tubes of the big billboard flicker and light up in sequence over the quiet street.
+tk-pasos-1-1b8d | The paper lanterns swing softly and light up along the old street while petals float past.
+tk-pasos-2-b725 | Cloud shadows slide over the green hill and the grass waves around the white bench.
+tk-pasos-3-4b37 | The wind makes waves in the grass of the two green hills on both sides of the long path, clouds moving.
+tk-pasos-4-ce37 | The sunrise light spreads from the first stone to the next ones along the garden path, dew sparkling.
+tk-pasos-5-aa98 | Golden dust floats down around the dusty sneakers on the doormat and the sunset light moves over them.
