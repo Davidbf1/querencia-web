@@ -1,6 +1,7 @@
 """El movimiento real entre dos posturas, fotograma a fotograma (Wan2.1-Fun 1.3B, Apache 2.0): se le da la primera y la última imagen y calcula lo de en medio,
 solo en el recuadro de la persona.   python mueve.py <trabajos.json> <nombre[,nombre…]> <salida>
-Trabajo: {n, ini, fin, orden, recorte: "x0,y0,lado", tam, cuadros, pasos, guia, semilla, shift}. Sale <n>.mp4 (casi sin pérdida, para montar) y <n>.jpg (tira para revisar)."""
+Trabajo: {n, ini, fin, orden, recorte: "x0,y0,lado", tam, cuadros, pasos, guia, semilla, shift}. Con «de» (un vídeo suave hecho con alisa.py, en fotos/) y «fuerza» (0-1) no empieza de cero:
+repasa ese movimiento y devuelve la nitidez a las manos sin cambiar el ritmo. Sale <n>.mp4 (casi sin pérdida, para montar) y <n>.jpg (tira para revisar)."""
 import json, os, subprocess, sys, time, numpy as np, torch
 from accelerate import init_empty_weights
 from diffusers import AutoencoderKLWan, UniPCMultistepScheduler, WanImageToVideoPipeline, WanTransformer3DModel
@@ -24,9 +25,23 @@ for t in T:
 del ojos
 vae = carga(AutoencoderKLWan, 'vae', 'diffusion_pytorch_model.safetensors', torch.float32); red = carga(WanTransformer3DModel, 'transformer', 'diffusion_pytorch_model.safetensors', torch.bfloat16)
 F = torch.load(os.path.join(AQUI, 'frases.pt')); e = lambda c: torch.nn.functional.pad(F[c], (0, 0, 0, 512 - len(F[c])))[None]
+class Repaso(UniPCMultistepScheduler):
+    """Empieza en el punto de ruido que se le diga, no en el ruido total."""
+    desde = 0
+    def set_timesteps(s, *a, **k): super().set_timesteps(*a, **k); s.timesteps, s.sigmas = s.timesteps[s.desde:], s.sigmas[s.desde:]
+def partida(t, sch):
+    """El vídeo suave, pasado al espacio del modelo y con el ruido justo para que repinte el detalle y respete el gesto."""
+    if 'de' not in t: return None
+    b = subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.join(AQUI, 'fotos', t['de']), '-vf', f"scale={t['tam']}:{t['tam']}", '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout
+    v = torch.from_numpy(np.frombuffer(b, np.uint8).reshape(-1, t['tam'], t['tam'], 3).copy())[:t['cuadros']]; assert len(v) == t['cuadros'], len(v); v = (v.permute(3, 0, 1, 2)[None].float() / 127.5 - 1)
+    with torch.no_grad(): z = vae.encode(v).latent_dist.mode()
+    m, d = (torch.tensor(q).view(1, -1, 1, 1, 1) for q in (vae.config.latents_mean, vae.config.latents_std)); z = (z - m) / d
+    sch.set_timesteps(t['pasos']); sch.desde = int((sch.sigmas[:-1] - t['fuerza']).abs().argmin()); g = float(sch.sigmas[sch.desde]); di(t['n'], 'repasa desde', round(g, 3), 'pasos', t['pasos'] - sch.desde)
+    return z * (1 - g) + g * torch.randn(z.shape, generator=torch.Generator().manual_seed(t['semilla']))
 for t in T:
-    pipe = WanImageToVideoPipeline(tokenizer=None, text_encoder=None, vae=vae, scheduler=UniPCMultistepScheduler.from_pretrained(D, subfolder='scheduler', flow_shift=t.get('shift', 3)), image_processor=pr, image_encoder=None, transformer=red); pipe.encode_image = lambda *q, v=t['ve']: v
-    o = pipe(image=t['im'][0], last_image=t['im'][1], prompt_embeds=e(t['orden']), negative_prompt_embeds=e('no'), height=t['tam'], width=t['tam'], num_frames=t['cuadros'], num_inference_steps=t['pasos'], guidance_scale=float(t['guia']),
+    sch = Repaso.from_pretrained(D, subfolder='scheduler', flow_shift=t.get('shift', 3)); z0 = partida(t, sch)
+    pipe = WanImageToVideoPipeline(tokenizer=None, text_encoder=None, vae=vae, scheduler=sch, image_processor=pr, image_encoder=None, transformer=red); pipe.encode_image = lambda *q, v=t['ve']: v
+    o = pipe(image=t['im'][0], last_image=t['im'][1], prompt_embeds=e(t['orden']), negative_prompt_embeds=e('no'), height=t['tam'], width=t['tam'], num_frames=t['cuadros'], num_inference_steps=t['pasos'], latents=z0, guidance_scale=float(t['guia']),
              generator=torch.Generator().manual_seed(t['semilla']), output_type='np', callback_on_step_end=lambda p, i, s, q: (di(t['n'], 'paso', i + 1), q)[1]).frames[0]
     o = (o * 255).round().astype(np.uint8); f = f"{sal}/{t['n']}"
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f"{o.shape[2]}x{o.shape[1]}", '-r', '16', '-i', '-', '-c:v', 'libx264', '-crf', '8', '-preset', 'slow', '-pix_fmt', 'yuv444p', f'{f}.tmp.mp4'], input=o.tobytes(), check=True)
