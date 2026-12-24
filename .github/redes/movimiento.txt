@@ -451,3 +451,114 @@ tk-lunes-5-2bdc | The tram passes slowly along the sunny street and the trees mo
 2027-01-10-largo-19-4f7b | The candle flame sways softly and its warm light moves over the blue blanket, the stars twinkle in the dark round window.
 2027-01-14-largo-45-7d63 | A soft patch of daylight slides slowly across the white table, over the apple, the red mug and the ball of wool, and their shadows move a little.
 2027-01-14-largo-47-24d9 | The flowers in the big red vase sway very gently in the breeze and a petal trembles, soft light glides over the small blue teapot behind.
+2027-01-08-largo-00-9d91 | The big dark clouds roll very slowly over the valley, the leaves of the lone tree and the dry grass shiver in the first breeze.
+2027-01-08-largo-01-a45a | The sleepy brown dog breathes calmly, its side rising and falling, one ear twitches, the grey clouds drift slowly behind.
+2027-01-08-largo-02-2d27 | The tiny green sprout trembles in the breeze while the dark clouds move slowly across the sky behind it.
+2027-01-08-largo-03-3a5d | The golden oil glows and moves very slightly inside the glass bottle as soft light glides across the glass and the grey stones.
+2027-01-08-largo-04-b410 | Water drops land softly on the dry stone, dark wet spots spread and a thin golden mist rises slowly.
+2027-01-08-largo-05-b6df | The big raindrop swells slowly at the tip of the green leaf, light turning inside it, and the leaf nods gently.
+2027-01-08-largo-06-82cc | Rings spread slowly and evenly across the small puddle, one after another, and the reflections ripple.
+2027-01-08-largo-07-5ff6 | Raindrops tap the big fig leaf, which bounces softly, and water runs down its veins.
+2027-01-08-largo-08-036f | Steady rain splashes on the flat stones, tiny crowns of water jump up and the wet grass trembles.
+2027-01-08-largo-09-761c | Rain runs down the roof tiles in thin streams and pours along the copper gutter.
+2027-01-08-largo-10-806a | Rain slides down the window glass, the candle flame sways gently and its light moves over the cushions.
+2027-01-08-largo-11-3b58 | The small fire flickers inside the cave while steady rain falls outside over the green valley.
+2027-01-08-largo-12-f94d | Steam curls slowly up from the mug and raindrops slide down the glass behind it.
+2027-01-08-largo-13-0b02 | The two drops slide slowly down the glass, pause, join and keep running, the soft green light behind them shimmering.
+2027-01-08-largo-14-2b9e | Rain runs down the window and its soft moving shadows pass over the thick knitted blanket.
+2027-01-08-largo-15-a938 | Rain falls steadily on the old street, drops ring in the full tin bucket and the geranium leaves bob.
+2027-01-08-largo-16-128e | The thin stream of rainwater flows between the cobblestones, carrying little bubbles and moving reflections.
+2027-01-08-largo-17-4be4 | Rain falls softly on the rows of lettuces, their leaves bounce under the drops and shine.
+2027-01-08-largo-18-3067 | The snail glides very slowly forward along the wet path, its two feelers stretching and swaying.
+2027-01-08-largo-19-2760 | Tiny drops of water slide slowly down through the dark soil, following the tree roots.
+2027-01-08-largo-20-6c2c | Thousands of small rain rings open and fade all over the calm lake.
+2027-01-08-largo-21-f7ce | Raindrops slide sideways across the train window while the green fields pass smoothly by behind the glass.
+2027-01-08-largo-22-42a5 | The empty hammock sways very slowly under the porch while rain falls in the garden behind.
+2027-01-08-largo-23-8f84 | Shiny drops roll slowly on the lotus leaves, the leaves rock gently and small rings cross the pond.
+2027-01-08-largo-24-9e6c | Thin rain falls over the pine forest and the low mist drifts slowly between the trees.
+2027-01-08-largo-25-465f | The hanging water drops tremble at the tips of the leaves, one falls slowly, and the golden light behind shimmers.
+2027-01-08-largo-26-e650 | The reflected pink and blue sky ripples gently in the puddle and the clouds in it drift by.
+2027-01-08-largo-27-2bd1 | Drops slide down the window and their soft moving light passes over the open book and the blanket.
+2027-01-08-largo-28-2e23 | The small robin breathes, turns its head and shakes its feathers a little, while drops fall from the wet branch.
+2027-01-08-largo-29-e0c0 | The low mist moves slowly along the valley at dusk, the leaves of the tree tremble and the first star twinkles.
+2027-01-07-largo-00-c7d3 | The little lights of the Christmas tree glow softly brighter and dimmer and their reflections move over the new blue shoes.
+2027-01-07-largo-01-7a3a | A light breeze blows powdery snow across the field and the long shadows of the footprints move slowly with the light.
+2027-01-07-largo-02-3aae | The flames flicker gently inside the three lanterns and light snow falls through the blue air.
+2027-01-07-largo-03-e3cf | The candle flames sway and their warm light moves over the small paper boats, which tremble a little on the table.
+2027-01-07-largo-04-472b | Blue water ripples between the melting pieces of ice, which rock very slowly and shine in the sun.
+2027-01-07-largo-05-e22c | The small green blade of grass sways behind the magnifying glass and the snow sparkles in the moving sunlight.
+2027-01-07-largo-06-5909 | Steam rises slowly from the two mugs, the little lantern flame sways and a few snowflakes fall.
+2027-01-07-largo-07-8eb8 | A light wind lifts a little powdery snow over the long wooden ladder, sunlight sliding along it.
+2027-01-07-largo-08-3069 | Frost crystals sparkle on the window as the winter sun moves, its light sliding slowly over the pen and the blank paper.
+2027-01-07-largo-09-7e12 | Snow dust falls from the branches of the tall pine and the sun rays shimmer at the end of the path.
+2027-01-07-largo-10-679a | Smoke rises slowly from the cabin chimney, the warm windows glow and light snow falls over the path.
+2027-01-07-largo-11-1c58 | Thin steam rises from the golden roasted vegetables and the warm lamp light moves softly over the plate.
+2027-01-07-largo-12-cd81 | The warm lamp light breathes softly over the pillow and a page of the open book lifts and settles in the air.
+2027-01-07-largo-13-e244 | Heavy rain falls on the open red umbrella and splashes on the shining cobblestones, the window lights ripple in the puddles.
+2027-01-07-largo-14-d4f5 | The morning sun rises slowly behind the railway track, long rays move over the snow and powdery snow drifts across the rails.
+2027-01-07-largo-15-6917 | Rain runs down the window and its soft moving shadows pass over the wooden floor and the rolled blue mat.
+2027-01-07-largo-16-da45 | The cold river flows steadily under the stone arch and its glints dance under the bridge.
+2027-01-07-largo-17-c566 | Steam curls up from the coffee and the morning light slides slowly over the pencil and the small blank card.
+2027-01-07-largo-18-5ddf | Shadows of bare branches move slowly over the blank paper and the three pencils.
+2027-01-07-largo-19-63a9 | The low golden sun shimmers between the bare trees, whose thin branches sway, and a few dry leaves slide along the path.
+2027-01-07-largo-20-c356 | Soft light glides across the row of nesting dolls, their polished wood shining one after another.
+2027-01-07-largo-21-f049 | Sunlight and leaf shadows move over the front door and the leaning umbrella, one last drop shining on its tip.
+2027-01-07-largo-22-e4b3 | Steam rises slowly from the two mugs and mixes in the cold sunny air, the bushes behind tremble.
+2027-01-07-largo-23-1504 | Sparkling powdery snow floats around the tiny snowman and the bushes behind sway gently in the sun.
+2027-01-07-largo-24-1f87 | The fringes of the long red scarf sway softly in the draught and the morning light moves over the wool.
+2027-01-07-largo-25-36f0 | A thin band of grey light slides slowly over the forgotten watch and the socks in the drawer.
+2027-01-07-largo-26-63c1 | The sunlight moves slowly across the staircase and the red handrail, dust floats in the bright air above the slippers.
+2027-01-07-largo-27-afa7 | The leaves sway in the summer breeze, their shadows dance on the path and the ribbons of the sun hats flutter.
+2027-01-07-largo-28-85da | Dust floats slowly in the attic sunbeam above the closed book and a bright glint slides along the edge of the mirror.
+2027-01-07-largo-29-0ffb | All the candle flames sway softly, some taller and some smaller, and their light dances on the stone table.
+2027-01-07-largo-30-6935 | The young tree sways gently on its stake and a little snow falls from its thin branches.
+2027-01-07-largo-31-cb99 | Steam rises from the white coffee cup and the leaves of the plant tremble in the growing sunrise light.
+2027-01-07-largo-32-26db | Dust shines in the sunbeams of the workshop and a few thin wood shavings curl and tremble on the bench.
+2027-01-07-largo-33-e1e6 | The warm light of the dining room moves softly behind and the phone screen in the bowl slowly dims to dark.
+2027-01-07-largo-34-7f43 | Soap bubbles rise slowly from the sink, shining with colours in the sunlight, next to the small radio.
+2027-01-07-largo-35-08aa | Sunlight slides over the golden coins, making them glint, and the leaves of the small plant sway gently.
+2027-01-07-largo-36-26e7 | Thin steam rises from the coffee cups and the sunlight moves slowly over the empty chairs.
+2027-01-07-largo-37-066a | Steam rises slowly from the bowl of soup and the evening light moves over the chair and the table.
+2027-01-07-largo-39-7b19 | Soft daylight slides over the shiny blue bodywork of the little car, bright glints running along its curves.
+2027-01-07-largo-32-ffe4 | Fine snow falls slowly around the unlit lantern in the blue evening air.
+2027-01-07-largo-33-4331 | The tall grass sways beside the road and clouds drift slowly over the small red car, which stays still.
+2027-01-07-largo-34-7a2a | Snow sparkles in the sunny garden, a little snow slides from a branch and the shadows move over the stepping stones.
+2027-01-07-largo-35-7dda | The glowing paper lantern floats very slowly higher in the evening sky, its warm light pulsing softly above the snowy village.
+2027-01-07-largo-36-8b02 | Clear water flows around the five smooth stones, making small ripples and glints.
+2027-01-07-largo-37-36e5 | Light snow falls over the two rows of footprints, smoke rises from the chimney and the windows glow warmly.
+2027-01-07-largo-38-8f01 | The first sun moves slowly across the doormat and the blue shoes, and a few snowflakes float outside the door.
+2027-01-10-largo-00-1be5 | The lighthouse lamp glows brighter and dimmer, the calm sea moves softly and the grass on the coast sways.
+2027-01-10-largo-01-34e8 | The tall grass leans and sways in the sea breeze along the path, the waves moving slowly behind.
+2027-01-10-largo-02-e71e | The old bus drives slowly away along the coastal road, its small lights getting smaller, the sea moving beside it.
+2027-01-10-largo-03-3711 | The last blue light fades slowly, the lamp of the lighthouse glows and small waves touch the sand.
+2027-01-10-largo-04-4adc | Smoke rises slowly from the chimney, the warm window glows and the grass moves around the tiny cabin.
+2027-01-10-largo-05-659f | The fire dances inside the small iron stove and its warm light moves over the wooden walls and the table with the bread.
+2027-01-10-largo-06-4284 | Warm firelight sways softly over the wool slippers, the rug and the old wooden door.
+2027-01-10-largo-07-6f77 | Steam rises slowly from the bowl of golden soup and the lamp light moves softly over the folded blue blanket.
+2027-01-10-largo-08-9aac | Gentle steam curls up from the golden soup and the candle flame sways beside it.
+2027-01-10-largo-09-07e2 | Small calm waves arrive on the dark beach, spread their thin foam on the sand and slide back, the stars twinkling above.
+2027-01-10-largo-10-c8c3 | The old lighthouse keeper breathes calmly and blinks slowly, looking at the sea, the soft light moving on his white beard.
+2027-01-10-largo-11-03a6 | The huge crystal lamp turns slowly, golden light gliding across its ribs and over the windows of the room.
+2027-01-10-largo-12-867a | The silver scales of moonlight shimmer and move over the slow waves of the night sea.
+2027-01-10-largo-13-5baf | Soft warm light sways over the closed notebook, the end of the ribbon and the shell on top.
+2027-01-10-largo-14-614b | Warm light moves slowly along the old books and glints one by one on the small glass bottles.
+2027-01-10-largo-15-8707 | The warm lantern flame flickers and its light moves over the stone steps, the calm sea shimmering behind.
+2027-01-10-largo-16-daad | The dark blue sea moves slowly behind the little stone window and the stars twinkle.
+2027-01-10-largo-17-5f1b | The golden light turns slowly inside the glass room at the top of the lighthouse, growing brighter and softer.
+2027-01-10-largo-18-15f6 | The warm window lights shimmer and one of them goes out softly, their reflections rippling on the dark water.
+2027-01-10-largo-15-3ae4 | The small lamp glows softly brighter and dimmer and its warm light moves over the thick blue blanket.
+2027-01-10-largo-16-4e0a | The soft beam of the lighthouse turns very slowly over the calm dark sea.
+2027-01-10-largo-17-5415 | The soft beam of light travels very slowly across the dark night sky over the quiet islands, the stars twinkling.
+2027-01-10-largo-18-1614 | The band of golden light slides very slowly along the bare wooden wall and passes over the seashell.
+2027-01-10-largo-19-6e2e | The soft moonlight moves very slowly over the white pillow and the thick blue blanket.
+2027-01-10-largo-20-21e1 | The little wooden boats rock very slowly on the dark water and the soft beam of light passes above them.
+2027-01-10-largo-21-f2c5 | The tiny lantern of the far boat rises and falls gently with the calm dark sea, its reflection trembling.
+2027-01-10-largo-22-0ac8 | The small empty boat rocks very slowly beside the pier and the lamp light trembles on the dark water.
+2027-01-10-largo-23-0808 | The embers glow brighter and dimmer as if breathing, a little orange light moving over the iron.
+2027-01-10-largo-24-19d0 | Thin soft rain falls over the cabin, the warm window glows and the dark sea moves slowly behind.
+2027-01-10-largo-25-eba2 | The sleeping seagull breathes slowly, its feathers rising and falling, a soft breeze moving them.
+2027-01-10-largo-26-1bdd | The tiny white flowers and the grass sway very softly in the moonlight along the path.
+2027-01-10-largo-27-9ba5 | Very soft waves slide over the dark sand, leaving a thin line of foam, and slowly draw back.
+2027-01-10-largo-28-e759 | The stars twinkle softly and the calm dark sea breathes with long slow waves.
+2027-01-10-largo-29-1f5d | The small far light of the lighthouse turns slowly and the stars twinkle over the dark sea.
+2027-01-10-largo-30-646a | The very dim light of the window fades slowly and the stars shimmer above the sea.
