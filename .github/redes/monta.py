@@ -72,11 +72,25 @@ def miniatura(im, texto, sal):
     """Miniatura de YouTube (1280×720): la imagen y de dos a cuatro palabras grandes a la izquierda, con una sombra que sale del borde."""
     a = np.clip((np.linspace(1, 0, W) * 1.25 - .28), 0, .72)[None, :, None]; x = (im.astype(np.float32) * (1 - a) + np.float32([34, 18, 26]) * a).astype(np.uint8); f = fu('fraunces', 176); l = equilibra(texto, f, W * .56)
     pon(x, letras(l, f, H / 2 - (len(l) - 1) * 92, 184, 1., 96)); cv2.imwrite(sal, cv2.resize(x, (1280, 720), interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 93])
+class Lluvia:
+    """Lluvia que cae sobre la imagen: tres cortinas de gotas, de lejos a cerca, que se repiten sin que se note."""
+    def __init__(s):
+        r = np.random.default_rng(8); s.c = []; h = H + H // 2
+        for n, lar, gor, vel, al in ((900, 26, 1, 1300, .20), (420, 52, 2, 2000, .24), (90, 110, 3, 2900, .20)):
+            z = np.zeros((h, W), np.uint8)
+            for x, y, q in zip(r.integers(0, W, n), r.integers(0, h, n), r.uniform(.6, 1.3, n)):
+                for dy in (0, -h): cv2.line(z, (int(x), int(y + dy)), (int(x - lar * q * .09), int(y + dy + lar * q)), int(150 + 105 * r.random()), gor, cv2.LINE_AA)
+            s.c.append((cv2.GaussianBlur(z, (0, 0), .7 + gor * .35), vel, al))
+    def __call__(s, x, t):
+        o = x.astype(np.float32); h = H + H // 2
+        for z, vel, al in s.c:
+            d = int(vel * t) % h; a = np.roll(z, (d, -int(vel * t * .09) % W), (0, 1))[:H].astype(np.float32)[..., None] / 255 * al; o = o * (1 - a) + np.float32([246, 240, 232]) * a
+        return np.clip(o, 0, 255).astype(np.uint8)
 def hace(g, IM, VO, MU, SAL):
     LG = g.get('formato') == 'largo'; lienzo(LG); voz, t0, esc = [np.zeros(int(INI * SR), np.float32)], INI, []
     for e in g['escenas']:
         if e.get('capitulo') and esc: voz.append(np.zeros(int(CAP * SR), np.float32)); t0 += CAP
-        w = audio(f"{VO}/{g['quien']}/{e['voz']}.ogg"); T = trozos(e['texto']); q = tiempos(w, T); esc.append(dict(a=t0 if esc else 0., subs=[(t0 + x, t0 + y, s) for x, y, s in zip(q, q[1:], T)], im=e['imagen'], cap=e.get('capitulo'), clave=e.get('clave'), voz=t0)); calla = PAUSA + e.get('pausa', 0); voz += [w, np.zeros(int(calla * SR), np.float32)]; t0 += len(w) / SR + calla
+        w = audio(f"{VO}/{g['quien']}/{e['voz']}.ogg"); T = trozos(e['texto']); q = tiempos(w, T); esc.append(dict(a=t0 if esc else 0., subs=[(t0 + x, t0 + y, s) for x, y, s in zip(q, q[1:], T)], im=e['imagen'], cap=e.get('capitulo'), clave=e.get('clave'), efecto=e.get('efecto'), voz=t0)); calla = PAUSA + e.get('pausa', 0); voz += [w, np.zeros(int(calla * SR), np.float32)]; t0 += len(w) / SR + calla
     fin = t0 - PAUSA + .35; dur = fin + FIN; voz.append(np.zeros(int((dur - t0 + .2) * SR), np.float32)); voz = np.concatenate(voz)[:int(dur * SR)]
     for a, b in zip(esc, esc[1:]): a['b'] = b['a'] = b['a'] - PAUSA * .5 - (CAP * .6 if b['cap'] else 0)                                          # el corte, en medio del silencio
     esc[-1]['b'] = dur; N = round(dur * FPS); d = f"{SAL}/{g['id']}"
@@ -94,7 +108,7 @@ def hace(g, IM, VO, MU, SAL):
     if not LG: cierre = [letras(['Querencia'], mar, 800, 0), letras(['Bienestar y calma, en español.', 'Gratis en Google Play.'], fu('inter', 50), 935, 70), letras(equilibra(fue, pie, 860), pie, 1660, 54, .85)]
     peso = ['-crf', '18'] if not LG else ['-crf', '19', '-maxrate', f'{int(90e3 * 8 / dur - 200)}k', '-bufsize', f'{int(180e3 * 8 / dur)}k']      # los largos, por debajo de 95 MB
     v = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', *peso, '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-vf', 'scale=out_color_matrix=bt709', f'{d}.v.mp4'], stdin=subprocess.PIPE)
-    k, listo = 0, None
+    k, listo, llueve = 0, None, None
     for i in range(N):
         t = i / FPS
         while k + 1 < len(esc) and t >= esc[k]['b']: k += 1
@@ -104,6 +118,7 @@ def hace(g, IM, VO, MU, SAL):
             im = cv2.addWeighted(im, 1.35, cv2.GaussianBlur(im, (0, 0), 1.6), -.35, 0); pr = fondo(cv2.cvtColor(im, cv2.COLOR_BGR2RGB)); listo = k
             if LG and k == g.get('portada', 0): miniatura(im, g['miniatura'], f'{d}.jpg')
         x = plano(im, pr, k, (t - e['a']) / (e['b'] - e['a']))
+        if e['efecto'] == 'lluvia': llueve = llueve or Lluvia(); x = llueve(x, t)
         if t >= fin - .3: q = min(1, (t - fin + .3) / .5); x = (x.astype(np.float32) * (1 - .5 * q) + np.float32([52, 30, 40]) * .5 * q).astype(np.uint8); [pon(x, c, q) for c in cierre]
         else:
             for a, b, c in capas[k]:
@@ -112,10 +127,11 @@ def hace(g, IM, VO, MU, SAL):
         if not LG and i == int(1.2 * FPS): cv2.imwrite(f'{d}.jpg', x, [cv2.IMWRITE_JPEG_QUALITY, 92])
         v.stdin.write(x.tobytes())
     v.stdin.close(); assert v.wait() == 0
+    amb = next((f'{MU}/{f}' for f in sorted(os.listdir(MU), reverse=True) if g.get('ambiente') and f.startswith(g['ambiente'] + '-v')), None)                     # el sonido del lugar manda y la música queda detrás
     mus = next(f'{MU}/{f}' for f in sorted(os.listdir(MU), reverse=True) if f.startswith(g['musica'])); voz.astype(np.float32).tofile(f'{d}.f32')
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', f'{d}.v.mp4', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', f'{d}.f32', '-stream_loop', '-1', '-i', mus, '-filter_complex',
-        f"[1:a]highpass=f=70,acompressor=threshold=-20dB:ratio=2.2:attack=15:release=220,loudnorm=I=-16:TP=-2:LRA=9,aresample={SR},aformat=channel_layouts=stereo,asplit[v][s];[2:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:{dur:.2f},loudnorm=I=-26:TP=-6,aresample={SR},afade=t=in:d=0.6,afade=t=out:st={dur - 1.6:.2f}:d=1.6[m];"
-        f"[m][s]sidechaincompress=threshold=0.03:ratio=3:attack=40:release=500[n];[v][n]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.9,atrim=0:{dur:.2f}[a]", '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', f'{d}.tmp.mp4'], check=True)
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', f'{d}.v.mp4', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', f'{d}.f32', '-stream_loop', '-1', '-i', mus, *(['-stream_loop', '-1', '-i', amb] if amb else []), '-filter_complex',
+        f"[1:a]highpass=f=70,acompressor=threshold=-20dB:ratio=2.2:attack=15:release=220,loudnorm=I=-16:TP=-2:LRA=9,aresample={SR},aformat=channel_layouts=stereo,asplit[v][s];[2:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:{dur:.2f},loudnorm=I={-33 if amb else -26}:TP=-6,aresample={SR},afade=t=in:d=0.6,afade=t=out:st={dur - 1.6:.2f}:d=1.6[m];"
+        f"[m][s]sidechaincompress=threshold=0.03:ratio=3:attack=40:release=500[n];" + (f"[3:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:{dur:.2f},loudnorm=I=-25:TP=-6,aresample={SR},afade=t=in:d=3,afade=t=out:st={dur - 5:.2f}:d=5[r];[v][n][r]amix=inputs=3" if amb else "[v][n]amix=inputs=2") + f":duration=first:normalize=0,alimiter=limit=0.9,atrim=0:{dur:.2f}[a]", '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', f'{d}.tmp.mp4'], check=True)
     os.replace(f'{d}.tmp.mp4', f'{d}.mp4'); [os.remove(f'{d}{x}') for x in ('.v.mp4', '.f32')]
     json.dump({k: g[k] for k in ('id', 'formato', 'titulo', 'gancho', 'texto', 'etiquetas', 'fuente') if k in g} | dict(dur=round(dur, 1)), open(f'{d}.json', 'w'), ensure_ascii=False, indent=1); print(g['id'], round(dur, 1), 's', flush=True)
 if __name__ == '__main__':

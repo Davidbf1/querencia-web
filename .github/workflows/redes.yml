@@ -12,7 +12,7 @@ jobs:
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: "/.github/\n/sonidos/musica-*-v7.m4a", sparse-checkout-cone-mode: false }
+        with: { sparse-checkout: "/.github/\n/sonidos/musica-*-v7.m4a\n/sonidos/lluvia-v7.m4a", sparse-checkout-cone-mode: false }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: |

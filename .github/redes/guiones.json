@@ -1714,5 +1714,223 @@
 "pausa": 6
 }
 ]
+},
+{
+"id": "2027-01-08-largo",
+"titulo": "Lluvia · Para descansar, leer o dormir",
+"miniatura": "Que llueva",
+"portada": 5,
+"musica": "musica-calma",
+"fuente": "Bear y Thomas, 1964 · Nature · doi.org/10.1038/201993a0",
+"texto": "Lluvia de verdad, pocas palabras y ninguna prisa. Para leer, estudiar, descansar o quedarte dormido.\n\nCon una curiosidad: de dónde sale ese olor de la tierra cuando empieza a llover, y quién le puso nombre: Bear y Thomas, Nature, 1964 (https://doi.org/10.1038/201993a0).\n\nNo lo escuches mientras conduces. Animación y voz creadas con IA; texto original de Querencia.",
+"etiquetas": [
+"lluvia",
+"sonidodelluvia",
+"relajacion",
+"dormir",
+"petricor"
+],
+"formato": "largo",
+"quien": "luna",
+"escenas": [
+{
+"voz": "c2dfcc1f9b08b9e6",
+"texto": "Va a llover. Todavía no, pero va a llover. Lo sabe el aire, que se ha quedado quieto, como quien está a punto de decir algo.",
+"imagen": "2027-01-08-largo-00-df88",
+"capitulo": "Antes de la primera gota",
+"pausa": 5
+},
+{
+"voz": "571bdd4b8cd4950d",
+"texto": "Las golondrinas vuelan más bajo. Las hormigas tienen prisa. Un perro levanta la cabeza, huele, y vuelve a dormirse.",
+"imagen": "2027-01-08-largo-01-a45a",
+"pausa": 5
+},
+{
+"voz": "47b2bc5d7e17ea4b",
+"texto": "Y entonces llega ese olor. Lo conoces. No se parece a ningún otro. Es el olor de la tierra cuando está a punto de beber.",
+"imagen": "2027-01-08-largo-02-2d27",
+"pausa": 6
+},
+{
+"voz": "c9ed33faff12ae63",
+"texto": "Tiene nombre propio desde mil novecientos sesenta y cuatro. Se lo pusieron Isabel Bear y Richard Thomas, dos científicos australianos. Petricor.",
+"imagen": "2027-01-08-largo-03-16f7",
+"clave": "Petricor: el olor de la tierra al llover",
+"pausa": 4
+},
+{
+"voz": "87f52f7ad08bb59c",
+"texto": "Descubrieron que las plantas dejan un aceite muy fino en las piedras y en la tierra durante los días secos. La humedad lo suelta. Lo que hueles es la espera, que se abre.",
+"imagen": "2027-01-08-largo-04-b410",
+"pausa": 7
+},
+{
+"voz": "1f5785a8a27aa880",
+"texto": "Una gota.",
+"imagen": "2027-01-08-largo-05-b6df",
+"capitulo": "La primera",
+"pausa": 6
+},
+{
+"voz": "5900e8f13f7c2b19",
+"texto": "Otra.",
+"imagen": "2027-01-08-largo-06-82cc",
+"pausa": 6
+},
+{
+"voz": "b2463f0f1d579074",
+"texto": "Dos más allá, en la barandilla. Una en la hoja grande de la higuera, que suena como un tambor pequeño.",
+"imagen": "2027-01-08-largo-07-4269",
+"pausa": 6,
+"efecto": "lluvia"
+},
+{
+"voz": "b0ddc483b69d4f27",
+"texto": "Y de pronto ya no se pueden contar.",
+"imagen": "2027-01-08-largo-08-8f92",
+"pausa": 14,
+"efecto": "lluvia"
+},
+{
+"voz": "19838ba380064a41",
+"texto": "Escucha un momento sin hacer nada más. Hay lluvia cerca y hay lluvia lejos. Hay una que cae en el agua y otra que cae en el tejado.",
+"imagen": "2027-01-08-largo-09-761c",
+"pausa": 16,
+"efecto": "lluvia"
+},
+{
+"voz": "4d8d14c9a0889bca",
+"texto": "Ahora estás a cubierto. Es una de las sensaciones más antiguas que hay: fuera llueve, y a ti no te toca.",
+"imagen": "2027-01-08-largo-10-36b1",
+"capitulo": "Dentro",
+"pausa": 7
+},
+{
+"voz": "31bd6f6b33b597b6",
+"texto": "Alguien, hace miles de años, se sentó en la entrada de una cueva y sintió esto mismo. También miró caer el agua. También pensó: qué bien se está aquí.",
+"imagen": "2027-01-08-largo-11-3b58",
+"pausa": 8
+},
+{
+"voz": "d612e87badbd62c7",
+"texto": "Junto a la ventana hay una taza. El vapor sube, se tuerce un poco y desaparece. No tiene ninguna reunión.",
+"imagen": "2027-01-08-largo-12-f94d",
+"pausa": 9
+},
+{
+"voz": "4cdf5fa2391a53d3",
+"texto": "En el cristal, dos gotas bajan a la vez. Una se para. La otra la espera, o eso parece. Se juntan y siguen siendo una.",
+"imagen": "2027-01-08-largo-13-0b02",
+"pausa": 12
+},
+{
+"voz": "792eed775a98fb5d",
+"texto": "Si tienes una manta cerca, este es su momento.",
+"imagen": "2027-01-08-largo-14-2b9e",
+"pausa": 14
+},
+{
+"voz": "b72d70575c6f9931",
+"texto": "La lluvia no elige. Cae en el palacio y en el cubo del patio. En la rosa y en la ortiga. En la calle importante y en la que no tiene nombre.",
+"imagen": "2027-01-08-largo-15-a938",
+"capitulo": "Lo que hace la lluvia",
+"pausa": 7,
+"efecto": "lluvia"
+},
+{
+"voz": "b168eccd1bcc76ec",
+"texto": "No llega tarde a ningún sitio. No quiere gustar. Baja, encuentra un camino, y si no lo encuentra, espera hasta hacer un charco.",
+"imagen": "2027-01-08-largo-16-f721",
+"pausa": 8,
+"efecto": "lluvia"
+},
+{
+"voz": "1dbc1467bcf8880f",
+"texto": "En el huerto, las lechugas se están poniendo de pie. Nadie las mira, y lo hacen igual.",
+"imagen": "2027-01-08-largo-17-4be4",
+"pausa": 9,
+"efecto": "lluvia"
+},
+{
+"voz": "75b07e4c214a4e7d",
+"texto": "Un caracol cruza el sendero. Para él, hoy es fiesta.",
+"imagen": "2027-01-08-largo-18-3067",
+"pausa": 11,
+"efecto": "lluvia"
+},
+{
+"voz": "a10df0ff071adf0c",
+"texto": "Y por debajo de todo, donde no se ve, el agua baja despacio hacia las raíces. Ahí abajo también está pasando el día.",
+"imagen": "2027-01-08-largo-19-2760",
+"pausa": 13
+},
+{
+"voz": "a2095611a2ddff2d",
+"texto": "Voy a callarme un poco. La lluvia sabe hacerlo sola.",
+"imagen": "2027-01-08-largo-20-6c2c",
+"capitulo": "Un rato sin palabras",
+"pausa": 26,
+"efecto": "lluvia"
+},
+{
+"voz": "c8136c1f3b702026",
+"texto": "Si se te ha ido la cabeza a otra parte, no pasa nada. Llueve también allí.",
+"imagen": "2027-01-08-largo-21-f7ce",
+"pausa": 24
+},
+{
+"voz": "158e28e7fbf6eefa",
+"texto": "Deja que los hombros pesen un poco más.",
+"imagen": "2027-01-08-largo-22-42a5",
+"pausa": 24
+},
+{
+"voz": "d52e187bc437d6bc",
+"texto": "Y la frente, un poco menos.",
+"imagen": "2027-01-08-largo-23-8f84",
+"pausa": 26,
+"efecto": "lluvia"
+},
+{
+"voz": "595379e7492a7cd6",
+"texto": "Ahora cae más despacio. No es que se vaya. Es que ya ha dicho casi todo.",
+"imagen": "2027-01-08-largo-24-9e6c",
+"capitulo": "Cuando afloja",
+"pausa": 14,
+"efecto": "lluvia"
+},
+{
+"voz": "414b659453b42184",
+"texto": "Las hojas siguen goteando un rato, por su cuenta, como quien no quiere que se acabe la visita.",
+"imagen": "2027-01-08-largo-25-c678",
+"pausa": 14
+},
+{
+"voz": "2c91a640ae08f07f",
+"texto": "En los charcos ha aparecido el cielo. Estaba arriba todo este tiempo. Solo le hacía falta un sitio donde mirarse.",
+"imagen": "2027-01-08-largo-26-e650",
+"pausa": 14
+},
+{
+"voz": "1619724d01f429b5",
+"texto": "Puedes quedarte aquí lo que quieras. Leer una página. Cerrar los ojos. No hacer nada, que también es hacer algo.",
+"imagen": "2027-01-08-largo-27-2bd1",
+"pausa": 16
+},
+{
+"voz": "a8da5c549ca84183",
+"texto": "Ha llovido, y tú has estado escuchando.",
+"imagen": "2027-01-08-largo-28-0671",
+"pausa": 12
+},
+{
+"voz": "e9c98a24037927b3",
+"texto": "Que descanses.",
+"imagen": "2027-01-08-largo-29-e0c0",
+"pausa": 8
+}
+],
+"ambiente": "lluvia"
 }
 ]
