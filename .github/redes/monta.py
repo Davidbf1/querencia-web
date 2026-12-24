@@ -2,7 +2,7 @@
 Verticales (1080×1920, 30 fps, subtítulos encima), rápidos de TikTok («formato»: «rapido»; cortes cada segundo y medio y palabras grandes) y largos de YouTube («formato»: «largo»; 1920×1080, 24 fps, capítulos, miniatura y subtítulos en .srt).
 python monta.py <guiones.json> <id|todos> <carpeta de imágenes> <carpeta de voces> <carpeta de música> <salida>
 Sale <id>.mp4, <id>.jpg (portada) y <id>.json (texto, etiquetas y fuente para publicar). Nada de fundidos: cortes limpios, siempre nítido."""
-import json, os, re, subprocess, sys, cv2, numpy as np, onnxruntime as ort
+import random, json, os, re, subprocess, sys, cv2, numpy as np, onnxruntime as ort
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 AQUI = os.path.dirname(os.path.abspath(__file__)); SR = 48000
 MINIMO = 612   # segundos de un vídeo largo: en YouTube, siempre más de diez minutos
@@ -40,10 +40,12 @@ class Rollo:
         if t in (0, 1): return s.F[j + int(t)]
         if (j, t) not in s.m: s.m = {(j, t): s.medio(s.F[j], s.F[j + 1], t)}
         return s.m[j, t]
+GRANO = [np.repeat(np.random.default_rng(i).normal(0, 1.6, (1920, 1920, 1)), 3, 2).astype(np.float32) for i in range(4)]
 def llena(im, zoom=1., px=0., py=0.):
     """El plano a pantalla completa (o más de cerca), nítido."""
     r = max(W / im.shape[1], H / im.shape[0]) * zoom; an, al = W / r, H / r; x = (im.shape[1] - an) * (.5 + px); y = (im.shape[0] - al) * (.5 + py)
-    x = cv2.warpAffine(im, np.float32([[r, 0, -x * r], [0, r, -y * r]]), (W, H), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT); return cv2.addWeighted(x, 1.5, cv2.GaussianBlur(x, (0, 0), 1.8), -.5, 0)
+    x = cv2.warpAffine(im, np.float32([[r, 0, -x * r], [0, r, -y * r]]), (W, H), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT); x = cv2.addWeighted(x, 1.5, cv2.GaussianBlur(x, (0, 0), 1.8), -.5, 0)
+    g = GRANO[random.randrange(4)]; return cv2.add(x, np.roll(g[:H, :W], random.randrange(W), 1), dtype=cv2.CV_8U)          # un grano casi invisible: sin él, en las paredes lisas y los cielos se ven escalones de color
 # Movimientos de cámara: (acercarse, a un lado, arriba o abajo); cada escena usa uno distinto de la anterior
 CAMARA = [(1, 0, 0), (0, 1, .25), (-1, 0, 0), (0, -1, -.25), (.8, 0, 1), (.6, -.8, 0), (-.7, .7, 0)]
 def plano(g, d, k, u, f=1., zoom=1.):
