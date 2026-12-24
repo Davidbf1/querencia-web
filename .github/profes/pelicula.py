@@ -33,7 +33,8 @@ def figura(im): return cv2.GaussianBlur(cv2.dilate(np.clip(alfa(im, np.array([[1
 def pelicula(base, guia, sal, seg, tramos, semilla=1, vuelta=None):
     A = lee(base); A = cv2.resize(A, (T, T)) if A.shape[0] != T else A; bA = recorte(A).copy(); B = compone(A, cv2.resize(lee(guia), (L, L), interpolation=cv2.INTER_AREA))
     fr = une(tramos); fr = [tono(cv2.resize(f, (L, L), interpolation=cv2.INTER_CUBIC), bA) for f in fr]; fr[0], fr[-1] = bA, recorte(B).copy()
-    n = int(seg * FPS); u = ritmo(fr, n); S = []
+    # RITMO=fijo: la toma ya viene con el tiempo repartido (movimiento/alisa.py)
+    n = int(seg * FPS); u = np.linspace(0, len(fr) - 1, n) if os.environ.get('RITMO') == 'fijo' else ritmo(fr, n); S = []
     for v in u:
         j = min(int(v), len(fr) - 2); r = v - j; S.append(fr[j] if r < .06 else fr[j + 1] if r > .94 else rife(fr[j], fr[j + 1], r))
     # el detalle fino que se pierde al calcular el movimiento se recupera con un enfoque leve, que entra y sale con el gesto
