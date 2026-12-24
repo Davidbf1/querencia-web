@@ -20,7 +20,7 @@ def fondo(im):
     d = RED.run(None, {RED.get_inputs()[0].name: a})[0].squeeze(); lo, hi = np.percentile(d, (1, 99)); d = np.clip((d - lo) / (hi - lo + 1e-6), 0, 1)
     d = cv2.resize(d, (W, H), interpolation=cv2.INTER_CUBIC); d = cv2.dilate(d, np.ones((13, 13))); return cv2.GaussianBlur(d, (0, 0), 14).astype(np.float32)
 class Rollo:
-    """Un plano animado (<imagen>.mp4): se lee entero y se proyecta sin saltos a lo que dure la escena. Si la escena es más larga, va algo más despacio (hasta 1,6 veces) y los fotogramas de en medio los calcula RIFE; nunca se repite ni se congela."""
+    """Un plano animado (<imagen>.mp4): se lee entero y se proyecta sin saltos a lo que dure la escena. Si la escena es más larga, va algo más despacio (hasta 2,2 veces) y los fotogramas de en medio los calcula RIFE; nunca se repite ni se congela."""
     red = None
     def __init__(s, f):
         w = cv2.VideoCapture(f); s.F, s.fps, s.m = [], w.get(cv2.CAP_PROP_FPS), {}
@@ -36,7 +36,7 @@ class Rollo:
         return np.clip(Rollo.red.run(None, q)[0][0].transpose(1, 2, 0)[:h, :w, ::-1] * 255, 0, 255).round().astype(np.uint8)
     def en(s, seg, total):
         """El fotograma que toca a los «seg» segundos de una escena de «total»."""
-        r = min(1., max(s.dura() / max(total, .1), 1 / 1.6)); x = min(seg * r * s.fps, len(s.F) - 1.001); j = int(x); t = round((x - j) * 4) / 4      # cuartos de fotograma: no se distinguen y se calcula menos
+        r = min(1., max(s.dura() / max(total, .1), 1 / 2.2)); x = min(seg * r * s.fps, len(s.F) - 1.001); j = int(x); t = round((x - j) * 4) / 4      # cuartos de fotograma: no se distinguen y se calcula menos
         if t in (0, 1): return s.F[j + int(t)]
         if (j, t) not in s.m: s.m = {(j, t): s.medio(s.F[j], s.F[j + 1], t)}
         return s.m[j, t]
