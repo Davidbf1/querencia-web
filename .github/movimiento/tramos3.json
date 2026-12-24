@@ -1,0 +1,28 @@
+[
+ {
+  "n": "kofi-s1-17",
+  "ini": "m1_kofi_sentado.webp",
+  "fin": "kofi_n0.webp",
+  "cuadros": 17,
+  "orden": "rezo",
+  "recorte": "254,392,512",
+  "pasos": 20,
+  "guia": 5,
+  "shift": 3,
+  "tam": 480,
+  "semilla": 1
+ },
+ {
+  "n": "kofi-s2-17",
+  "ini": "kofi_n0.webp",
+  "fin": "kofi_n1.webp",
+  "cuadros": 17,
+  "orden": "rezo",
+  "recorte": "254,392,512",
+  "pasos": 20,
+  "guia": 5,
+  "shift": 3,
+  "tam": 480,
+  "semilla": 1
+ }
+]
