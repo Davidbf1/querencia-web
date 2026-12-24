@@ -1950,5 +1950,69 @@
 "h": 640,
 "sem": 654983,
 "cal": 93
+},
+{
+"n": "s-mar~2",
+"texto": "3D animated feature film still, a small wooden sailboat with one white sail on a deep blue sea, clear sky, seen from the side. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 737230,
+"cal": 93
+},
+{
+"n": "m-semaforo-5~2",
+"texto": "3D animated feature film still, a classic traffic light on a pole with three round lamps in a vertical row, the red lamp on top, the amber lamp in the middle and the green lamp at the bottom, only the green lamp is lit. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 829299,
+"cal": 93
+},
+{
+"n": "q-tiempo~2",
+"texto": "3D animated feature film still, a golden pocket watch with a closed engraved lid and a chain, lying on a blue velvet cushion. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 870198,
+"cal": 93
+},
+{
+"n": "q-inteligencias~2",
+"texto": "3D animated feature film still, four light bulbs standing in a row on a wooden table, one glowing red, one yellow, one green and one blue. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 485981,
+"cal": 93
+},
+{
+"n": "s-kalimba~2",
+"texto": "3D animated feature film still, a kalimba thumb piano, one flat wooden board with a round sound hole and a single row of thin flat metal keys, seen from the front, resting on green leaves. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 39966,
+"cal": 93
+},
+{
+"n": "s-kalimba-estrellas~2",
+"texto": "3D animated feature film still, a small wooden kalimba thumb piano with a single row of thin flat metal keys and a round sound hole, leaning on a dark blue cushion under a starry night sky. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 608533,
+"cal": 93
+},
+{
+"n": "s-oriental-guzheng~2",
+"texto": "3D animated feature film still, a long wooden zither with many parallel strings lying flat on a low table, a glowing round paper lantern next to it. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 62583,
+"cal": 93
+},
+{
+"n": "s-selva-lluviosa~2",
+"texto": "3D animated feature film still, one giant wet green jungle leaf with heavy raindrops falling, misty rainforest behind. Square composition with one clear main subject filling most of the frame, simple uncluttered background, strong readable silhouette, soft cinematic lighting, rich harmonious colors, everything in sharp focus, highly detailed, a single coherent scene, no lettering, no numbers.",
+"w": 640,
+"h": 640,
+"sem": 106984,
+"cal": 93
 }
 ]
