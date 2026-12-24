@@ -1,0 +1,20 @@
+# Quita el fondo a los personajes de la rama «avatar» y los deja en «avatar-listo», listos para alojar.
+name: Recortar personajes
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+concurrency: { group: recorta, cancel-in-progress: false }
+jobs:
+  recortar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q onnxruntime opencv-python-headless numpy huggingface_hub
+      - run: |
+          git config user.name querencia-bot; git config user.email bot@users.noreply.github.com; mkdir -p /tmp/e /tmp/s
+          git fetch -q --depth 1 origin avatar && git archive FETCH_HEAD | tar -x -C /tmp/e
+          git fetch -q --depth 1 origin avatar-listo && git archive FETCH_HEAD | tar -x -C /tmp/s || true
+          python .github/klein/recorta.py /tmp/e /tmp/s | tee /tmp/r.txt; echo "cortados: $(grep -c CORTADO /tmp/r.txt)"
+          cd /tmp/s && rm -rf .git && git init -q -b avatar-listo && git config user.name querencia-bot && git config user.email bot@users.noreply.github.com && git add -A && git commit -qm "Personajes sin fondo" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" avatar-listo
