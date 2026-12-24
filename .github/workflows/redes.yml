@@ -24,7 +24,7 @@ jobs:
           import json
           print(*sorted({f"{g['quien']}/{e['voz']}.ogg" for g in json.load(open('.github/redes/guiones.json')) for e in g['escenas']}), sep='\n')
           P
-          git fetch -q --depth 1 --filter=blob:none origin voces-frases; git ls-tree -r --name-only FETCH_HEAD | grep -Fxf quiero.txt > hay.txt || true; wc -l quiero.txt hay.txt; [ -s hay.txt ] && xargs git archive FETCH_HEAD < hay.txt | tar x -C vo
+          for r in voces-frases voces-nuevas; do git fetch -q --depth 1 --filter=blob:none origin $r; git ls-tree -r --name-only FETCH_HEAD | grep -Fxf quiero.txt > hay.txt || true; wc -l quiero.txt hay.txt; if [ -s hay.txt ]; then xargs git archive FETCH_HEAD < hay.txt | tar x -C vo; fi; done
           git fetch -q --depth 1 --filter=blob:none origin redes-listo 2>/dev/null && git ls-tree --name-only FETCH_HEAD | grep mp4 | while read f; do touch "sal/$f"; done || true
           [ "$REHACER" != si ] || rm -f "sal/$CUAL.mp4"
         env: { CUAL: '${{ matrix.cual }}', REHACER: '${{ inputs.rehacer }}' }

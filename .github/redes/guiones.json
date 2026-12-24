@@ -13,7 +13,7 @@
 "mitos",
 "bienestar"
 ],
-"quien": "santi",
+"quien": "2misterio",
 "escenas": [
 {
 "voz": "ba66eb28b9be2a48",
@@ -66,7 +66,7 @@
 "mitos",
 "calma"
 ],
-"quien": "luna",
+"quien": "1luna",
 "escenas": [
 {
 "voz": "fd24fc77026c3543",
@@ -119,7 +119,7 @@
 "suspiro",
 "bienestar"
 ],
-"quien": "luna",
+"quien": "1luna",
 "escenas": [
 {
 "voz": "ac84eb6c7a43a685",
@@ -172,7 +172,7 @@
 "examenes",
 "cerebro"
 ],
-"quien": "santi",
+"quien": "2misterio",
 "escenas": [
 {
 "voz": "750da80edf37c29a",
@@ -225,7 +225,7 @@
 "mitos",
 "movimiento"
 ],
-"quien": "santi",
+"quien": "2misterio",
 "escenas": [
 {
 "voz": "4b5440e01aba2627",
@@ -278,7 +278,7 @@
 "psicologia",
 "bienestar"
 ],
-"quien": "luna",
+"quien": "1luna",
 "escenas": [
 {
 "voz": "3c8d369e2b85213a",
@@ -331,7 +331,7 @@
 "cuidarse",
 "bienestar"
 ],
-"quien": "luna",
+"quien": "1luna",
 "escenas": [
 {
 "voz": "6cb303668bcce2d5",
@@ -384,7 +384,7 @@
 "psicologia",
 "mitos"
 ],
-"quien": "santi",
+"quien": "2misterio",
 "escenas": [
 {
 "voz": "c35f726308aa205d",
@@ -437,7 +437,7 @@
 "mitos",
 "autocuidado"
 ],
-"quien": "luna",
+"quien": "1luna",
 "escenas": [
 {
 "voz": "c9c1a695b1ecff0c",
@@ -490,7 +490,7 @@
 "psicologia",
 "presente"
 ],
-"quien": "santi",
+"quien": "2misterio",
 "escenas": [
 {
 "voz": "b6a4b7650c5bd26c",
@@ -543,7 +543,7 @@
 "autoconocimiento",
 "calma"
 ],
-"quien": "luna",
+"quien": "1luna",
 "escenas": [
 {
 "voz": "b4272d979167e725",
@@ -596,7 +596,7 @@
 "atencion",
 "psicologia"
 ],
-"quien": "santi",
+"quien": "2misterio",
 "escenas": [
 {
 "voz": "4b26911b8dc7d750",
@@ -649,7 +649,7 @@
 "calma",
 "respiracion"
 ],
-"quien": "luna",
+"quien": "1luna",
 "escenas": [
 {
 "voz": "62dcba7022da6d5b",
@@ -702,7 +702,7 @@
 "psicologia",
 "bienestar"
 ],
-"quien": "luna",
+"quien": "1luna",
 "escenas": [
 {
 "voz": "2cc8f662b010e50f",
@@ -757,7 +757,7 @@
 "productividad"
 ],
 "formato": "largo",
-"quien": "santi",
+"quien": "2misterio",
 "escenas": [
 {
 "voz": "16e6a4061bc8324f",
@@ -1005,7 +1005,7 @@
 "bienestar"
 ],
 "formato": "largo",
-"quien": "santi",
+"quien": "2misterio",
 "escenas": [
 {
 "voz": "9d9f441731e00747",
@@ -1239,7 +1239,7 @@
 "habitos"
 ],
 "formato": "largo",
-"quien": "santi",
+"quien": "2misterio",
 "escenas": [
 {
 "voz": "b244e6a0727997d5",
@@ -1448,7 +1448,7 @@
 "bienestar"
 ],
 "formato": "largo",
-"quien": "luna",
+"quien": "1luna",
 "escenas": [
 {
 "voz": "7284da06b7c85b41",
@@ -1685,7 +1685,7 @@
 "bienestar"
 ],
 "formato": "largo",
-"quien": "santi",
+"quien": "2misterio",
 "escenas": [
 {
 "voz": "4bb2531718a708f4",
@@ -1919,7 +1919,7 @@
 "faro"
 ],
 "formato": "largo",
-"quien": "luna",
+"quien": "4cuento",
 "escenas": [
 {
 "voz": "cb48e852bbf70758",
@@ -2130,7 +2130,7 @@
 "petricor"
 ],
 "formato": "largo",
-"quien": "luna",
+"quien": "1luna",
 "escenas": [
 {
 "voz": "c2dfcc1f9b08b9e6",
@@ -2348,7 +2348,7 @@
 "curiosidades"
 ],
 "formato": "largo",
-"quien": "santi",
+"quien": "2misterio",
 "escenas": [
 {
 "voz": "8aac1ccca34442fd",
@@ -2665,7 +2665,7 @@
 "cerebro"
 ],
 "formato": "largo",
-"quien": "santi",
+"quien": "2misterio",
 "escenas": [
 {
 "voz": "9cb8a0376002a068",
@@ -2981,7 +2981,7 @@
 "sonidosparadormir"
 ],
 "formato": "largo",
-"quien": "luna",
+"quien": "1luna",
 "escenas": [
 {
 "voz": "519726904f9cbce0",
@@ -3173,7 +3173,7 @@
 "calma"
 ],
 "formato": "largo",
-"quien": "luna",
+"quien": "1luna",
 "escenas": [
 {
 "voz": "3b9d146540442d7b",
