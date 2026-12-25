@@ -64,7 +64,9 @@ class Viva:
         for c, w in hay: s.M[c] = np.maximum(s.M.get(c, 0), M[w])
         s.yy, s.xx = np.mgrid[0:H, 0:W].astype(np.float32); E = s.E = min(H, W); s.n = [nube(H, W, E * p, sem + i) for i, p in enumerate((.16, .09, .3, .05))]; s.lum = cv2.GaussianBlur(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), (0, 0), E * .03).astype(np.float32) / 255
         bl = lambda m, f: cv2.GaussianBlur(m, (0, 0), E * f)
-        if 'hoja' in s.M: s.M['hoja'] = bl(s.M['hoja'], .012)
+        if 'hoja' in s.M:
+            s.M['hoja'] = bl(s.M['hoja'], .012); f = np.where((s.M['hoja'] > .5).mean(1) > .6)[0]                                 # una pradera: lo lejano apenas se mece
+            if len(f) and re.search(r'grass|field|meadow|lawn', o): s.M['hoja'] = s.M['hoja'] * np.clip((s.yy - f[0]) / (E * .3), .0, 1)
         if 'agua' in s.M: s.M['agua'] = cv2.erode(s.M['agua'], np.ones((9, 9))); s.M['agua'] = bl(s.M['agua'], .006)
         if 'tela' in s.M:
             m = s.M['tela']; f = np.where(m.max(1) > .5)[0]; a, b = (f[0], f[-1]) if len(f) else (0, H); s.cuelga = bl(m, .01) * np.clip((s.yy - a) / max(b - a, 1), 0, 1) ** .8
@@ -72,6 +74,9 @@ class Viva:
         for c in ('hoja', 'agua', 'tela'):
             if 'flota' in s.M and c in s.M: s.M[c] = s.M[c] * (1 - s.M['flota'])
         if 'humo' in s.M: s.M['humo'] = bl(s.M['humo'], .015); s.sube = bool(re.search(r'steam|smoke', o))
+        if 'humo' in s.M:                                                                                                          # el vapor no arrastra el color de lo que tiene debajo
+            z = cv2.resize(im, (W // 3, H // 3), interpolation=cv2.INTER_AREA); hs = cv2.cvtColor(z, cv2.COLOR_BGR2HSV); k = cv2.dilate((cv2.resize(s.M['humo'], (W // 3, H // 3)) > .05).astype(np.uint8), np.ones((int(E * .05), int(E * .03)))); k = k * ((hs[..., 1] > 95) & (hs[..., 2] > 40)).astype(np.uint8); k = cv2.dilate(k, np.ones((5, 5)))
+            f = cv2.resize(cv2.inpaint(z, k, 7, cv2.INPAINT_TELEA), (W, H), interpolation=cv2.INTER_CUBIC).astype(np.float32); k = cv2.GaussianBlur(cv2.resize(k * 1., (W, H)).astype(np.float32), (0, 0), 3)[..., None]; s.vapor = s.im * (1 - k) + f * k
         s.vaho = None
         w = re.search(r'(?:steam|smoke)[^.,]*? (?:from|over|above|of|out of) (?:the |its |a )?((?:\w+ ){0,3}\w+)', o)
         if w and not (s.M.get('humo') is not None and (s.M['humo'] > .5).mean() > .01):
@@ -106,12 +111,12 @@ class Viva:
         if s.dia and (s.crudo.get('sky', np.zeros((1, 1))) > .5).mean() > .06: s.dia = False
         s.som = sombra(H, W, sem) if s.dia and s.lum.mean() > .22 else None; r = np.random.default_rng(sem + 9); nm = 70 if 'dust' in o else 26
         s.motas = [(r.uniform(0, W), r.uniform(0, H), r.uniform(-.012, .012) * E, r.uniform(-.022, .006) * E, r.choice([1.2, 1.8, 2.6, 4.5], p=[.4, .3, .2, .1]) * E / 1080, r.uniform(.15, .5), r.uniform(0, 6.28), r.uniform(.5, 1.4)) for _ in range(nm)]
-    def corre(s, x, m, vx, vy, T, t):
+    def corre(s, x, m, vx, vy, T, t, base=None):
         """Fluye sin fin: dos copias que avanzan desfasadas y se relevan cuando la otra está quieta."""
         o = 0
         for f in (0, .5):
             p = (t / T + f) % 1; w = 1 - abs(2 * p - 1); d = (p - .5) * T; o = o + cv2.remap(x, s.xx - vx * d, s.yy - vy * d, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT) * w
-        return x * (1 - m[..., None]) + o * m[..., None]
+        return (x if base is None else base) * (1 - m[..., None]) + o * m[..., None]
     def __call__(s, t):
         x, E = s.im, s.E; si = lambda a: float(np.sin(a)) if np.ndim(a) == 0 else np.sin(a); dx = np.zeros((s.H, s.W), np.float32); dy = dx.copy(); q = 2 * np.pi * t; rafa = .7 + .3 * si(q / 5.3) + .25 * si(q / 3.1 + 1)
         if 'hoja' in s.M: m = s.M['hoja'] * E * .0115 * rafa; a = si(q / 2.7 + s.n[0] * 2.6) + .45 * si(q / 1.3 + s.n[1] * 4); dx += m * a; dy += m * .35 * si(q / 2.1 + s.n[1] * 3)
@@ -123,7 +128,7 @@ class Viva:
             v = si(q / .83 + f) * .5 + si(q / .47 + f * 2) * .25 + si(q / 2.3 + f) * .6; dx += m ** 1.4 * w * .42 * v; dy += m * h * (.09 * si(q / .59 + f) + .06 * si(q / 1.7 + f))
             L += (.10 * si(q / .83 + f) + .06 * si(q / .29 + f * 3) + .05 * si(q / 2.7)) * np.exp(-((s.xx - cx) ** 2 + (s.yy - cy) ** 2) / (2 * (E * .3) ** 2))
         if 'humo' in s.M:
-            m = s.M['humo']; v = E * (.05 if s.sube else .014); x = s.corre(x, m, v * (.55 * s.n[0] if s.sube else 1.), v * (-1 + .3 * s.n[1] if s.sube else .1 * s.n[0]), 4.4 if s.sube else 9., t)
+            m = s.M['humo']; v = E * (.05 if s.sube else .014); x = s.corre(s.vapor, m, v * (.55 * s.n[0] if s.sube else 1.), v * (-1 + .3 * s.n[1] if s.sube else .1 * s.n[0]), 4.4 if s.sube else 9., t, x)
         if 'cae' in s.M: x = s.corre(x, s.M['cae'], 0 * s.xx, 0 * s.yy + E * .09, 1.4, t)
         if s.vaho:                                                                                                                 # hebras de vapor que suben, se abren y se deshacen
             cx, cy, a, al = s.vaho; h = np.clip((cy - s.yy) / al, 0, 1.2); ab = a * (.5 + 1.1 * h); u = (s.xx - cx - E * .035 * h * si(q / 4.1 + h * 5) - E * .02 * h * si(q / 2.3 + h * 9)) / ab
