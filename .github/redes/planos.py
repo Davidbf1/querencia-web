@@ -19,7 +19,10 @@ for i in sys.argv[1:]:
         if e['imagen'] not in hay or not d: falta.setdefault(i, []).append(e['imagen']); continue
         s = d / (1.06 if P else 1) + pausa + e.get('pausa', 0) + (.9 if L else 0) + (0 if k < n - 1 else 14 if L else 1.8 if P else 2.9) + .15; c = max(49, math.ceil(s / lento * 24)); p = math.ceil(c / 97); c = math.ceil(c / p / 4) * 4 + 1
         sal.append(dict(n=e['imagen'], im=f"redes3d/{e['imagen']}.webp", orden=M.get(e['imagen'], lamina(e)[0].upper() + lamina(e)[1:] + '. The scene is alive with gentle natural motion: light, air, water, leaves and fabric move.') + COLA, w=1248 if L else 704, h=704 if L else 1248, cuadros=[c] * p, semilla=7, lejos=GENTE if re.search(r'\b(hands?|fingers?|person|people|man|woman|girl|boy|child|children|figure|friends?)\b', lamina(e)) else SOLO))
-N = os.environ.get('SOLO'); sal = [x for x in sal if not N or x['n'] in N.split(',')]; E = [int(q) for q in os.environ.get('SEMILLAS', '').split(',') if q]
+N = os.environ.get('SOLO'); sal = [x for x in sal if not N or x['n'] in N.split(',')]
+if os.environ.get('NATURAL'):                                                                                                # solo los que el método ligero (viva.py) no sabe mover, y que aún no tienen plano
+    v = open(f'{A}/viva.py').read(); ns = {'re': re}; exec(v[v.index('CLASES ='):v.index('RED = {}')], ns); ya = {x[:-4] for x in R(['git', 'ls-tree', '-r', '--name-only', 'origin/planos'], capture_output=True, text=True).stdout.split()}; sal = [x for x in sal if ns['natural'](M.get(x['n'], x['orden'])) and x['n'] not in ya]
+E = [int(q) for q in os.environ.get('SEMILLAS', '').split(',') if q]
 for x in sal: x['lejos'] += TERRENO
 sal = [{**x, 'n': f"{x['n']}_s{q}", 'semilla': q} for q in E for x in sal] if E else sal                                      # varias tomas de cada plano, para elegir la buena a ojo (elige.py la deja en la rama planos)
 json.dump(sal, open(f'{A}/{os.environ.get('LISTA', 'planos')}.json', 'w'), ensure_ascii=False, indent=0); print(len(sal), 'planos,', sum(sum(x['cuadros']) for x in sal), 'fotogramas; sin orden propia:', sum(re.sub('_s[0-9]+$', '', x['n']) not in M for x in sal), '; falta lámina o voz:', {k: len(v) for k, v in falta.items()})

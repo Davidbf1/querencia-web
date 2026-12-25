@@ -984,3 +984,19 @@ tk-para-cuando-0-8eab | The colourful balloons bob and sway gently in the air on
 tk-para-cuando-1-0311 | A draught of air moves the closed red velvet curtain: its heavy folds wave slowly from one side to the other. The stage floor stays still.
 tk-para-cuando-4-228d | The candlelight flickers over the bread and the basket while the fir branches tremble slightly. The bread and the basket stay still.
 tk-para-cuando-5-e1ba | The paper boat with its tiny lantern drifts slowly along the river at night, rocking on real small ripples that travel across the dark water and break up the golden reflection. The far shore stays still.
+2027-01-07-largo-10-679a | Snowflakes fall slowly past the wooden cabin, thin smoke rises from the chimney and the warm windows glow and flicker. The cabin, the trees and the snowy ground stay still.
+2027-01-16-largo-33-fcc8 | Inside the window the warm lamp glows, while outside the leaves and flowers of the garden flutter in the evening breeze and fireflies drift. The house stays still.
+2027-01-05-largo-32-7a8f | Thin mist drifts slowly over the calm lake and small real ripples travel across the water. The bench, the shore and the forest stay still.
+2027-01-06-largo-00-6246 | The white curtain by the window swells and falls back in the breeze, soft morning light moves over the armchair. The furniture stays still.
+2027-01-16-largo-52-42a8 | Stars twinkle in the night sky, the grass of the field bends in waves in the wind and the light of the window flickers warmly. The house and the horizon stay still.
+2027-01-14-largo-28-816e | Fireflies float and blink among the plants at night, the leaves tremble in the breeze and the lamp over the wooden door glows. The house, the door and the path stay still.
+2027-01-15-largo-15-d689 | The clouds drift slowly past the full moon and thin mist flows between the mountains. The mountains are solid rock and stay completely motionless.
+2027-01-05-largo-28-65a8 | The leaves and flowers of the garden flutter in the breeze and sunlight flickers through them onto the floor of the porch. The columns and the open door stay still.
+2027-01-16-largo-22-1ffa | Tiny specks of dust float in the light of the green desk lamp, its warm glow flickers slightly. The lamp, the books and the desk stay still.
+2027-01-14-largo-51-1b4b | The breeze lifts the corner of one page of the open notebook and lets it fall, while the flowers and leaves behind sway. The table stays still.
+2027-01-04-largo-38-08e8 | Rain runs down the window glass in drops, the leaves of the plant tremble a little. The two armchairs and the room stay still.
+2027-01-10-largo-04-4adc | White smoke rises from the chimney of the log cabin and drifts away in the wind, the grass bends in the breeze and thin clouds move. The cabin and the hills stay still.
+2027-01-08-largo-10-806a | Raindrops slide down the window glass, and the candle flame stretches up, shrinks and sways. The cushion, the blanket and the window frame stay still.
+2027-01-14-largo-32-4bcf | Autumn leaves fall one by one from the trees and land on the wet path, rain drops make small rings in the puddles. The bench and the red umbrella stay still.
+2027-01-06-largo-31-e96d | The leaves of the tree and the flowers sway in the breeze and spots of sunlight flicker over the wooden bench. The bench stays still.
+2027-01-04-largo-28-9669 | The leaves and flowers sway in the breeze, sunbeams shimmer through the trees and tiny pollen floats in the air. The open wooden gate and the path stay still.
