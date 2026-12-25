@@ -1,0 +1,94 @@
+[
+{
+"n": "2027-01-05-largo-28-65a8_s21",
+"im": "redes3d/2027-01-05-largo-28-65a8.webp",
+"orden": "Only the flowers and the leaves of the garden on the left sway softly in the breeze, each stem on its own, and soft leaf shadows shimmer on the floor. The house, the columns, the roof, the floor, the wall and the open wooden door are solid and stay completely motionless. 3D animated feature film. The camera is locked on a tripod and stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 1248,
+"h": 704,
+"cuadros": [
+65,
+65
+],
+"semilla": 21
+},
+{
+"n": "2027-01-14-largo-51-1b4b_s21",
+"im": "redes3d/2027-01-14-largo-51-1b4b.webp",
+"orden": "The breeze slowly lifts the corner of the right page of the open notebook and lets it fall, while the flowers and leaves in the background sway softly. The wooden table and the green pencil stay completely motionless. 3D animated feature film. The camera is locked on a tripod and stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 1248,
+"h": 704,
+"cuadros": [
+65,
+65
+],
+"semilla": 21
+},
+{
+"n": "2027-01-04-largo-38-08e8_s21",
+"im": "redes3d/2027-01-04-largo-38-08e8.webp",
+"orden": "Heavy rain falls outside behind the closed window and raindrops run down the glass. Inside, everything is calm: the potted plant, the curtains and the two armchairs stay completely motionless. 3D animated feature film. The camera is locked on a tripod and stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 1248,
+"h": 704,
+"cuadros": [
+73
+],
+"semilla": 21
+},
+{
+"n": "2027-01-08-largo-10-806a_s21",
+"im": "redes3d/2027-01-08-largo-10-806a.webp",
+"orden": "Raindrops run down the glass of the closed window and rain falls outside, and the small candle flame flickers gently. The window frame, the pillow, the blanket and the bench stay completely motionless. 3D animated feature film. The camera is locked on a tripod and stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 1248,
+"h": 704,
+"cuadros": [
+73
+],
+"semilla": 21
+},
+{
+"n": "2027-01-05-largo-28-65a8_s33",
+"im": "redes3d/2027-01-05-largo-28-65a8.webp",
+"orden": "Only the flowers and the leaves of the garden on the left sway softly in the breeze, each stem on its own, and soft leaf shadows shimmer on the floor. The house, the columns, the roof, the floor, the wall and the open wooden door are solid and stay completely motionless. 3D animated feature film. The camera is locked on a tripod and stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 1248,
+"h": 704,
+"cuadros": [
+65,
+65
+],
+"semilla": 33
+},
+{
+"n": "2027-01-14-largo-51-1b4b_s33",
+"im": "redes3d/2027-01-14-largo-51-1b4b.webp",
+"orden": "The breeze slowly lifts the corner of the right page of the open notebook and lets it fall, while the flowers and leaves in the background sway softly. The wooden table and the green pencil stay completely motionless. 3D animated feature film. The camera is locked on a tripod and stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 1248,
+"h": 704,
+"cuadros": [
+65,
+65
+],
+"semilla": 33
+},
+{
+"n": "2027-01-04-largo-38-08e8_s33",
+"im": "redes3d/2027-01-04-largo-38-08e8.webp",
+"orden": "Heavy rain falls outside behind the closed window and raindrops run down the glass. Inside, everything is calm: the potted plant, the curtains and the two armchairs stay completely motionless. 3D animated feature film. The camera is locked on a tripod and stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 1248,
+"h": 704,
+"cuadros": [
+73
+],
+"semilla": 33
+},
+{
+"n": "2027-01-08-largo-10-806a_s33",
+"im": "redes3d/2027-01-08-largo-10-806a.webp",
+"orden": "Raindrops run down the glass of the closed window and rain falls outside, and the small candle flame flickers gently. The window frame, the pillow, the blanket and the bench stay completely motionless. 3D animated feature film. The camera is locked on a tripod and stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 1248,
+"h": 704,
+"cuadros": [
+73
+],
+"semilla": 33
+}
+]
