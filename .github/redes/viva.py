@@ -12,6 +12,7 @@ CLASES = dict(                                                                  
  flota=r'balloons?|boat|swing|hammock',
  gas=r'soda|sparkling|bubbles',
  pluma=r'feathers?',
+ bicho=r'parrot|dog|puppy|cat|kitten|bird|robin|seagull|owl|fox|hare|rabbit|mouse|monkey|bear|hedgehog|squirrel|deer|snail|tortoise|turtle|penguin|elephant|sheep|lamb|duckling',
  cielo=r'stars')
 RED = {}
 def busca(im, palabras):
@@ -54,7 +55,7 @@ def pieza(tipo, r):
         y, x = np.mgrid[0:128, 0:128].astype(np.float32); x -= 64; y -= 64; d = np.hypot(x, y); g = np.arctan2(y, x)
         c[..., 3] = np.exp(-(d / 26) ** 2) * .9 if tipo == 'copo' else np.clip(np.exp(-(d / 34) ** 2) * (.25 + .75 * np.abs(np.cos(g * 9)) ** 6) + np.exp(-(d / 5) ** 2), 0, .85); c[..., :3] = 246
     return c
-LLUEVEN = dict(pluma=(r'feathers?', 7, .062, .055), petalo=(r'petals', 16, .022, .06), vilano=(r'seeds', 14, .034, -.03), copo=(r'snow(?:flakes)?', 60, .011, .075))      # palabra, cuántos, tamaño y caída por segundo
+LLUEVEN = dict(pluma=(r'feathers?', 7, .062, .055), petalo=(r'petals', 16, .022, .06), vilano=(r'seeds', 14, .034, -.03), copo=(r'snow(?:flakes)?', 170, .011, .075))      # palabra, cuántos, tamaño y caída por segundo
 def mueve(x, mx, my, m):
     """Desplaza solo el recuadro donde algo se mueve; en enteros, que es mucho más rápido y se ve igual."""
     f, c = np.flatnonzero(m.any(1)), np.flatnonzero(m.any(0))
@@ -86,6 +87,10 @@ class Viva:
         if 'humo' in s.M:                                                                                                          # el vapor no arrastra el color de lo que tiene debajo
             z = cv2.resize(im, (W // 3, H // 3), interpolation=cv2.INTER_AREA); hs = cv2.cvtColor(z, cv2.COLOR_BGR2HSV); k = cv2.dilate((cv2.resize(s.M['humo'], (W // 3, H // 3)) > .05).astype(np.uint8), np.ones((int(E * .05), int(E * .03)))); k = k * ((hs[..., 1] > 95) & (hs[..., 2] > 40)).astype(np.uint8); k = cv2.dilate(k, np.ones((5, 5)))
             f = cv2.resize(cv2.inpaint(z, k, 7, cv2.INPAINT_TELEA), (W, H), interpolation=cv2.INTER_CUBIC).astype(np.float32); k = cv2.GaussianBlur(cv2.resize(k * 1., (W, H)).astype(np.float32), (0, 0), 3)[..., None]; s.vapor = s.im * (1 - k) + f * k
+        s.pecho = None
+        if 'bicho' in s.M and re.search(r'breath|sleep|chest|side rising|snor|rests', o):                                           # el animal respira: sube y baja desde donde se apoya, sin despegarse
+            m = (s.M['bicho'] > .45).astype(np.uint8); n, et, st, ce = cv2.connectedComponentsWithStats(m)
+            if n > 1: j = 1 + int(np.argmax(st[1:, 4])); x0, y0, w, h = st[j][:4]; k = bl(cv2.dilate((et == j).astype(np.float32), cv2.getStructuringElement(2, (int(E * .03) | 1,) * 2)), .02); s.pecho = k * np.clip((y0 + h * .96 - s.yy) / h, 0, 1), k * np.clip((y0 + h * .96 - s.yy) / (h * .3), 0, 1) * (s.xx - x0 - w / 2), h
         s.vaho = None
         w = re.search(r'(?:steam|smoke)[^.,]*? (?:from|over|above|of|out of) (?:the |its |a )?((?:\w+ ){0,3}\w+)', o)
         if w and not (s.M.get('humo') is not None and (s.M['humo'] > .5).mean() > .01):
@@ -111,10 +116,13 @@ class Viva:
             m = busca(im, [w[1]]).popitem()[1] > .5; m &= s.lum > .12; ys, xs = np.where(cv2.erode(m.astype(np.uint8), np.ones((int(E * .035),) * 2)))
             if len(ys): lo, hi = np.percentile(ys, (22, 98)); s.gas = [(float(xs[k]), r.uniform(0, 1), r.uniform(.12, .3), r.choice([.0016, .0026, .004], p=[.5, .35, .15]) * E, r.uniform(0, 6.28)) for k in r.integers(0, len(xs), 80)]; s.gasy = (hi, lo)
         s.luces = []
-        if 'llama' in s.M:                                                                                                        # cada llama: lo más claro y cálido dentro de lo encontrado
+        if 'llama' in s.M and re.search(r'flame|candle|fire|torch', o):                                                                                                        # cada llama: lo más claro y cálido dentro de lo encontrado
             q = im.astype(np.float32); cal = ((q[..., 2] > 235) & (q[..., 1] > 205) & (q[..., 0] > 120) & (cv2.dilate(s.M['llama'], np.ones((15, 15))) > .3)).astype(np.uint8); n, et, st, ce = cv2.connectedComponentsWithStats(cv2.morphologyEx(cal, cv2.MORPH_CLOSE, np.ones((5, 5))))
             for j in sorted(range(1, n), key=lambda j: -st[j][4])[:6]:
                 if E * E * 4e-5 < st[j][4] < E * E * .012 and st[j][3] > st[j][2] * 1.1: x0, y0, w, h = st[j][:4]; s.luces.append((x0 + w / 2, y0 + h * .55, w, h, np.exp(-((s.xx - x0 - w / 2) / (w * 1.5)) ** 4) * np.clip((y0 + h * .96 - s.yy) / h, 0, 1) * np.exp(-(np.clip(y0 - s.yy, 0, None) / (h * .7)) ** 2), len(s.luces) * 1.7))
+        s.halo = None
+        if re.search(r'lamps?|lanterns?|bulbs?|glow|flame|fire|torch|lit window|windows? glows?', o) and s.lum.mean() < .5:         # la luz de una lámpara respira sobre lo que alumbra
+            b = cv2.resize(np.clip((im.max(2).astype(np.float32) / 255 - .72) / .2, 0, 1), (W // 4, H // 4), interpolation=cv2.INTER_AREA); g = sum(cv2.GaussianBlur(b, (0, 0), E * f / 4) * p for f, p in ((.05, 1.), (.16, 2.5), (.4, 6.))); s.halo = np.clip(cv2.resize(g, (W, H), interpolation=cv2.INTER_LINEAR) * .8, 0, 1) if b.mean() > 2e-4 else None
         s.dia = bool(re.search(r'sunlight|daylight|sun\b|morning|shadows?|sunbeams?', o)) and not re.search(r'night|moon|dusk|window|sky|sea\b|field|meadow|hills|lake|horizon|valley|clouds?', o); s.barre = bool(re.search(r'light (?:slides|moves|glides|passes|sweeps)|glint', o)) and not s.dia
         if s.dia and mapas is None: s.crudo['sky'] = busca(im, ['sky'])['sky']                                                      # al aire libre no hay pared donde caiga la sombra
         if s.dia and (s.crudo.get('sky', np.zeros((1, 1))) > .5).mean() > .06: s.dia = False
@@ -131,8 +139,10 @@ class Viva:
         if 'hoja' in s.M: m = s.M['hoja'] * E * .0115 * rafa; a = si(q / 2.7 + s.n[0] * 2.6) + .45 * si(q / 1.3 + s.n[1] * 4); dx += m * a; dy += m * .35 * si(q / 2.1 + s.n[1] * 3)
         if 'tela' in s.M: m = s.cuelga * E * .02 * rafa; dx += m * si(q / 3.4 + s.xx / E * 5 + s.yy / E * 3.2 + s.n[2]); dy += m * .3 * si(q / 2.6 + s.xx / E * 7)
         if 'agua' in s.M: m = s.M['agua'] * E * .006; dy += m * (si(q / 1.9 + s.yy / E * 60 + s.n[0] * 5) + .6 * si(q / 1.2 - s.yy / E * 95 + s.n[1] * 6)); dx += m * 1.6 * si(q / 2.4 + s.yy / E * 44 + s.n[0] * 4)
+        if s.pecho: a = .5 - .5 * si(q / 4.2 + 1.57); dy -= s.pecho[0] * s.pecho[2] * .032 * a; dx += s.pecho[1] * .026 * a
         if 'flota' in s.M: m = s.M['flota']; dy += m * E * .014 * si(q / 3.9); dx += m * E * .008 * si(q / 5.1 + 1)
-        L = np.ones((s.H, s.W), np.float32) if s.luces or s.som is not None or s.barre else None
+        L = np.ones((s.H, s.W), np.float32) if s.luces or s.som is not None or s.barre or s.halo is not None else None
+        if s.halo is not None: L += s.halo * (.17 * si(q / 3.6) + .07 * si(q / 1.7 + 1) + (.05 * si(q / .53) if s.luces else 0))
         for cx, cy, w, h, m, f in s.luces:
             v = si(q / .83 + f) * .5 + si(q / .47 + f * 2) * .25 + si(q / 2.3 + f) * .6; dx += m ** 1.4 * w * .42 * v; dy += m * h * (.09 * si(q / .59 + f) + .06 * si(q / 1.7 + f))
             L += (.10 * si(q / .83 + f) + .06 * si(q / .29 + f * 3) + .05 * si(q / 2.7)) * np.exp(-((s.xx - cx) ** 2 + (s.yy - cy) ** 2) / (2 * (E * .3) ** 2))
