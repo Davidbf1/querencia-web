@@ -3,6 +3,7 @@ La duración sale de la voz ya grabada: en TikTok el plano va casi a velocidad r
 import json, math, os, re, subprocess, sys
 A = os.path.dirname(os.path.abspath(__file__)); R = subprocess.run; COLA = ' 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.'
 SOLO = 'A person appears. A hand, fingers or an arm reaches into the picture. New objects, animals or characters appear from the edge. Powder pours, sparks burst, an explosion. Text, letters.'
+TERRENO = ' The mountains, hills, ground, rocks and buildings bend, ripple, stretch or melt like waves; the landscape warps and changes shape.'   # el paisaje es firme: se mueven el aire, el agua, la hierba, las nubes y el fuego
 GENTE = 'Extra hands, extra fingers, fused fingers, an extra arm, another person appears, a deformed body. New objects appear from the edge. Sparks burst, an explosion. Text, letters.'
 lee = lambda f: json.load(open(f'{A}/{f}')); G = {g['id']: g for g in lee('guiones.json')}; I = {j['n']: j for j in lee('../klein/listas/redes.json')}; M = dict(l.rstrip('\n').split(' | ', 1) for l in open(f'{A}/movimiento.txt') if ' | ' in l and l[0] != '#')
 def dura(f):
@@ -18,4 +19,7 @@ for i in sys.argv[1:]:
         if e['imagen'] not in hay or not d: falta.setdefault(i, []).append(e['imagen']); continue
         s = d / (1.06 if P else 1) + pausa + e.get('pausa', 0) + (.9 if L else 0) + (0 if k < n - 1 else 14 if L else 1.8 if P else 2.9) + .15; c = max(49, math.ceil(s / lento * 24)); p = math.ceil(c / 97); c = math.ceil(c / p / 4) * 4 + 1
         sal.append(dict(n=e['imagen'], im=f"redes3d/{e['imagen']}.webp", orden=M.get(e['imagen'], lamina(e)[0].upper() + lamina(e)[1:] + '. The scene is alive with gentle natural motion: light, air, water, leaves and fabric move.') + COLA, w=1248 if L else 704, h=704 if L else 1248, cuadros=[c] * p, semilla=7, lejos=GENTE if re.search(r'\b(hands?|fingers?|person|people|man|woman|girl|boy|child|children|figure|friends?)\b', lamina(e)) else SOLO))
-json.dump(sal, open(f'{A}/planos.json', 'w'), ensure_ascii=False, indent=0); print(len(sal), 'planos,', sum(sum(x['cuadros']) for x in sal), 'fotogramas; sin orden propia:', sum(x['n'] not in M for x in sal), '; falta lámina o voz:', {k: len(v) for k, v in falta.items()})
+N = os.environ.get('SOLO'); sal = [x for x in sal if not N or x['n'] in N.split(',')]; E = [int(q) for q in os.environ.get('SEMILLAS', '').split(',') if q]
+for x in sal: x['lejos'] += TERRENO
+sal = [{**x, 'n': f"{x['n']}_s{q}", 'semilla': q} for q in E for x in sal] if E else sal                                      # varias tomas de cada plano, para elegir la buena a ojo (elige.py la deja en la rama planos)
+json.dump(sal, open(f'{A}/{os.environ.get('LISTA', 'planos')}.json', 'w'), ensure_ascii=False, indent=0); print(len(sal), 'planos,', sum(sum(x['cuadros']) for x in sal), 'fotogramas; sin orden propia:', sum(re.sub('_s[0-9]+$', '', x['n']) not in M for x in sal), '; falta lámina o voz:', {k: len(v) for k, v in falta.items()})

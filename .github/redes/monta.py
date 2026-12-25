@@ -15,7 +15,7 @@ fu = lambda n, t: ImageFont.truetype(f'{AQUI}/fuentes/{n}.ttf', t)
 def audio(f, sr=SR, ritmo=1.): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, *(['-af', f'atempo={ritmo:.3f}'] if ritmo != 1 else []), '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'], capture_output=True, check=True).stdout, np.float32)
 RED = ort.InferenceSession(os.environ.get('PROF', f'{AQUI}/prof.onnx'))
 from concurrent.futures import ThreadPoolExecutor
-from viva import Viva
+from viva import Viva, natural
 def fondo(im):
     """Profundidad de 0 (lejos) a 1 (cerca), con los bordes de lo cercano un poco ensanchados para que la cámara no los rompa."""
     a = cv2.resize(im, (322, 588) if H > W else (588, 322)).astype(np.float32) / 255; a = ((a - [.485, .456, .406]) / [.229, .224, .225]).transpose(2, 0, 1)[None].astype(np.float32)
@@ -53,6 +53,7 @@ ORDEN = dict(l.rstrip('\n').split(' | ', 1) for l in open(f'{AQUI}/movimiento.tx
 def vive(f, n):
     """¿Se mueve de verdad por dentro esta lámina con lo que pide su orden? Si apenas se nota, cuenta como fija."""
     if n not in ORDEN or not os.path.exists(f): return False
+    if natural(ORDEN[n]): print(n, 'pide vídeo de verdad (paisaje, agua, tela o fuego): cuenta como fija hasta que tenga su plano', flush=True); return False
     im = cv2.imread(f); im = cv2.resize(im, (W // 3, H // 3), interpolation=cv2.INTER_AREA); v = Viva(im, ORDEN[n]); MAPAS[n] = v.crudo; F = [v(t).astype(np.int16) for t in (0, .7, 1.6, 2.9)]
     m = max(float((np.abs(a - b).max(2) > 9).mean()) for a, b in zip(F, F[1:])); print(n, 'viva' if m > .02 else 'casi quieta', round(m, 3), flush=True); return m > .02
 CAMARA = [(1, 0, 0), (0, 1, .25), (-1, 0, 0), (0, -1, -.25), (.8, 0, 1), (.6, -.8, 0), (-.7, .7, 0)]

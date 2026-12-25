@@ -14,6 +14,9 @@ CLASES = dict(                                                                  
  pluma=r'feathers?',
  bicho=r'parrot|dog|puppy|cat|kitten|bird|robin|seagull|owl|fox|hare|rabbit|mouse|monkey|bear|hedgehog|squirrel|deer|snail|tortoise|turtle|penguin|elephant|sheep|lamb|duckling',
  cielo=r'stars')
+def natural(orden):
+    """Hierba, árboles, agua, telas, nubes y fuego: estirar una lámina no los imita (ondula montañas y suelos). Solo valen como vídeo de verdad (movimiento/anima.py)."""
+    o = re.sub(r"\b(?:leaf|leafy|branch|tree|soft|long)? ?shadows?(?: of (?:the )?(?:leaves|branches|trees|plants?|curtains?))?", ' ', orden.lower()); return bool(re.search(r'\b(?:' + '|'.join([CLASES[c] for c in ('hoja', 'tela', 'agua', 'flota', 'cae', 'cielo')] + [r'flames?|candles?|fire|torch|fireplace|mist|fog|clouds?|foam|mountains?|hills?|meadow|field|valley']) + r')\b', o))
 RED = {}
 def busca(im, palabras):
     """Dónde está cada cosa: un mapa de 0 a 1 por palabra, ajustado a los bordes de la lámina."""

@@ -960,3 +960,27 @@ t02-ese-mensaje-2-f5d9 | Light sweeps slowly over the brass scale and the small 
 t02-ese-mensaje-5-e8be | The candle flame flickers on the windowsill at night and its warm glow breathes over the wood while snow falls outside the window, light glides slowly over the frame.
 2027-01-10-corto-3-dafd | The river water flows slowly around the stacked stones and glitters in the morning light, the trees sway softly in the breeze, golden dust floating.
 2027-01-10-corto-5-7d99 | The leaves of the tree and the grass sway in the morning breeze, golden dust floating in the dawn light.
+tk-golpes-1-e424 | A strong jet of white steam shoots up from the valve of the red pressure cooker and curls away into the dark kitchen, while the blue gas flames under the pot leap and flicker up and down. The pot stays in its place.
+tk-golpes-3-6bd9 | The candle flame stretches up, shrinks and sways, alive, its warm light flickering over the grey stones, while the small fern leaves tremble slightly. The candle and the stones stay still.
+tk-golpes-4-757d | Wind blows across the lawn: the blades of grass in front bend and spring back one by one, the yellow balloon rocks lightly on the grass, thin clouds drift across the sky.
+tk-golpes-5-3ad2 | Many small bubbles rise quickly through the orange soda inside the closed glass bottle, while behind it the leaves of the trees flutter in the breeze. The bottle and the table stay still.
+2027-01-05-corto-3-08b9 | The tall orange flame above the copper pot leaps up and down, flickering fast like real fire, smoke rises and curls behind it and the blue gas flames under the pot tremble. The pot and the stove stay still.
+2027-01-05-corto-5-6df6 | The ring of small blue gas flames dances: each flame leaps up and down and flickers like a real gas burner, blue light trembling on the metal of the stove. The stove stays still.
+2027-01-05-corto-6-d8da | A breeze blows: the dandelion stem sways a little, some seeds come loose and fly away through the air, and the grass of the meadow bends and springs back. Thin clouds drift across the sky.
+2027-01-06-corto-0-b45c | The wind blows in through the open window: the thin white curtains swell, wave and fall back, while real waves roll across the blue sea outside. The window and the wall stay still.
+2027-01-06-corto-2-527c | The round paper lantern hangs in the air and rises and sinks very slowly, its light glowing. The calm lake has small real ripples that travel across the water and break up the reflection. The far shore stays still.
+2027-01-06-corto-3-83bd | A thin stream of sand falls without stopping inside the hourglass and the small hill below grows, while behind it real waves roll across the sea and the sunlight sparkles on them. The hourglass and the stone wall stay still.
+2027-01-06-corto-5-9416 | The seagull flies across the sky flapping its wings slowly up and down, while real waves roll across the sea below and the sunrise light sparkles on them. Thin clouds drift.
+2027-01-06-corto-6-72b9 | A wave rolls in, breaks into white foam, runs up the sand, stops and slides back to the sea, and then the next wave arrives. The wet sand shines.
+tk-suspira-1-cd5d | The striped hot air balloon lying on the meadow fills with air and swells bit by bit, its fabric rippling, while the blades of grass bend in the wind.
+tk-suspira-2-8a2f | The striped hot air balloon lifts off and rises slowly into the sunrise sky with its basket, while the blades of grass below bend in the wind. The horizon stays still.
+tk-suspira-3-2c3f | White mist flows slowly like a river through the bottom of the valley, billowing and drifting forward. The green mountains are solid rock and stay completely motionless. A few birds fly far away.
+tk-suspira-4-cfcb | The wind passes over the field: the yellow tulips nod and sway on their stems, each one a little differently, while the low sun shines and its rays shimmer.
+tk-suspira-5-9c82 | The sea breeze blows: the white curtains swell, wave and fall back, while real small waves roll across the blue sea behind. The balcony, the railing and the horizon stay still.
+t01-para-cuando-1-42b9 | The candle flame stretches up, shrinks and sways, alive, and its warm light flickers on the brass lock and the wood of the small chest. The candle and the chest stay still.
+t01-para-cuando-5-4bcc | The candle flames stretch up, shrink and sway, alive, and their warm light flickers on the oval mirror and the wall. The candles and the mirror stay still.
+t01-para-cuando-6-aca4 | The small red parrot sleeps on its perch, its chest rising and falling slowly as it breathes, a few feathers ruffle, while the candle flame behind flickers.
+tk-para-cuando-0-8eab | The colourful balloons bob and sway gently in the air on their ribbons while the many candle flames on the table flicker and leap.
+tk-para-cuando-1-0311 | A draught of air moves the closed red velvet curtain: its heavy folds wave slowly from one side to the other. The stage floor stays still.
+tk-para-cuando-4-228d | The candlelight flickers over the bread and the basket while the fir branches tremble slightly. The bread and the basket stay still.
+tk-para-cuando-5-e1ba | The paper boat with its tiny lantern drifts slowly along the river at night, rocking on real small ripples that travel across the dark water and break up the golden reflection. The far shore stays still.
