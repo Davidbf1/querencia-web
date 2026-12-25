@@ -4,7 +4,7 @@ v = Viva(imagen BGR, orden); v(t) da el fotograma del segundo t."""
 import os, re, cv2, numpy as np
 CLASES = dict(                                                                                                                      # palabra de la orden → efecto
  hoja=r'lea(?:f|ves)|grass|flowers?|tulips?|geraniums?|branches|trees?|plants?|ferns?|petals|wheat|sunflowers?|pine|mint|dandelion|bushes|vines?|ivy|reeds',
- tela=r'curtains?|flags?|sails?|fabric|blankets?|umbrellas?|ribbons?|kite|sheets?|tablecloth',
+ tela=r'(?:t-)?shirts?|curtains?|flags?|sails?|fabric|blankets?|umbrellas?|ribbons?|kite|sheets?|tablecloth',
  agua=r'waves?|sea|lake|river|pond|water|ocean|stream',
  llama=r'flames?|candles?|fire|lamps?|lanterns?|torch|bulbs?|fireplace',
  humo=r'steam|smoke|mist|fog|clouds?|foam',

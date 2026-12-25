@@ -188,39 +188,22 @@ tk-soledad-4-230d | The coat swings softly on its hanger and its big dark shadow
 tk-soledad-5-0af1 | Fireworks open far away over the city behind the window, their colours flashing on the old red telephone.
 tk-propositos-4-1cd8 | Sunlight and leaf shadows move across the walking boots and the door swings further open.
 tk-propositos-5-3690 | A thin stream of golden sand falls inside the hourglass while the first sun rises over the snow.
-tk-sin-internet-0-d184 | The block of ice around the phone melts slowly, drops run down its sides and a puddle grows on the table.
 tk-sin-internet-1-cacc | The tulips open their petals slowly, all along the planter, turning towards the morning sun.
-tk-sin-internet-2-01c1 | A shooting star crosses the starry sky above the brass telescope and the stars twinkle.
 tk-sin-internet-3-d6c5 | One orange rolls out of the bicycle basket and the leaves behind the fence sway in the sun.
-tk-sin-internet-4-ea1a | A small flock of white doves takes off from the white chapel at the top of the steep street and flies across the sky.
 tk-sin-internet-5-2c78 | The lid of the wooden box closes slowly and the leaves of the green plant sway in the late sun.
-tk-ridicula-0-c070 | The cobwebs on the sports bag tremble in a draught and a tiny spider climbs down its thread.
 tk-ridicula-2-c050 | The big desk lamp bends down slowly over the tiny open book and a page turns.
-tk-ridicula-3-8b5b | Steam rises from the coffee cup and the red ribbon tied to the running shoe pulls tight and flutters.
-tk-ridicula-5-6df8 | The snail glides forward and crosses the small finish ribbon, which falls softly.
 tk-tres-am-0-39c6 | The desk lamp flickers over the pile of envelopes and one envelope slides down from the top.
-tk-tres-am-1-b4bf | The small brass bell is struck, its button goes down and up and it trembles, light flashing on its dome.
-tk-tres-am-2-bb82 | The paper note flutters under its red pin on the cork board.
-tk-tres-am-3-8f08 | The colourful spinning top turns more and more slowly on the table, wobbles and falls on its side.
 tk-tres-am-4-65ed | Snow falls slowly over the roof and the quiet chimney while clouds pass in front of the moon.
-tk-tres-am-5-3e58 | The blank sign on the tiny shop door swings and the sunrise light spreads over the wood.
 tk-foco-0-a810 | The untied lace of the red shoe moves in the breeze and the ray of sun slides over the cobbles.
-tk-foco-1-1cd3 | The pink t-shirt swings on its hanger from side to side as if it were dancing.
-tk-foco-2-0e4b | The spotlight narrows slowly around the tiny red button on the stage floor, dust floating in the beam.
 tk-foco-3-f8b9 | The street lamps light up one after another down the dark street, each over its own empty circle, mist drifting.
-tk-foco-4-b47a | The disco ball turns and its coloured lights travel fast over the walls of the empty room.
 tk-foco-5-0a26 | The red curtain sways at both sides of the empty stage and the spotlight reaches the microphone.
-tk-pasos-0-e5bd | The neon tubes of the big billboard flicker and light up in sequence over the quiet street.
 tk-pasos-1-1b8d | The paper lanterns swing softly and light up along the old street while petals float past.
 tk-pasos-2-b725 | Cloud shadows slide over the green hill and the grass waves around the white bench.
 tk-pasos-3-4b37 | The wind makes waves in the grass of the two green hills on both sides of the long path, clouds moving.
-tk-pasos-4-ce37 | The sunrise light spreads from the first stone to the next ones along the garden path, dew sparkling.
 tk-pasos-5-aa98 | Golden dust floats down around the dusty sneakers on the doormat and the sunset light moves over them.
 tk-amigo-3-01df | The light of the tiny lamp flickers and grows warmer, and the shadow of the enormous armchair slides slowly over the wall.
 tk-amigo-4-bfb0 | Steam rises from the hot coffee and the gold cracks of the blue cup shine as the sunlight moves over them.
 tk-mensaje-3-dacf | The red kite sways and dances in the wide blue sky, its long ribbon tail waving, while small waves arrive on the beach.
-tk-ridicula-1-b3a4 | The tiny silver dumbbell rolls softly from side to side on the white saucer and stops, light sliding over the metal.
-tk-ridicula-4-0a1b | The white dominoes fall one after another in a smooth wave along the curved line.
 tk-golpes-0-52fd | The white feathers float slowly down through the air and land on the sofa. The red boxing glove stays resting on the plump blue cushion, which slowly swells and puffs up a little under it.
 tk-golpes-2-3575 | The white pillow sinks softly and puffs up again under the wooden toy car, which rocks very gently and comes to rest, sunlight moving over the wood.
 tk-propositos-1-85ba | Snowflakes fall slowly and a little snow slides off the top of the heavy iron ball, the snow sparkling around the chain.
@@ -929,8 +912,6 @@ tk-amigo-0-4c87 | Steam rises from the mug while leaf shadows move slowly over t
 tk-amigo-5-ddea | Leaf shadows move slowly over the wooden floor and the soft cushion in the warm sunlight, golden dust floating.
 2027-01-05-corto-5-6df6 | The ring of tiny blue flames of the fire glows softly and breathes, calmer and calmer, its blue light moving on the metal at night, tiny dust floating.
 t05-soledad-3-e177 | The leaves and branches of the sunny garden sway behind the clear spot of the frosted window, warm light slides over the ice, golden dust floating.
-t06-dejar-de-3-bc05 | Leaf shadows move slowly over the wall and the table in the warm sunlight, a bright glint on the glass jars, golden dust floating.
-t06-dejar-de-6-8e8a | The two leaves of the small green plant sway in the breeze while a few snowflakes fall slowly in the morning sun.
 t07-dar-cita-0-c5de | The lit windows of the tiny shop glow and breathe warmly in the dark street at night while snow falls slowly.
 t07-dar-cita-2-6f70 | Leaf shadows move slowly over the wall and the wooden box in the warm sunlight, golden dust floating.
 t07-dar-cita-4-91f4 | Leaf shadows move slowly over the wall and the blue wool in the warm sunlight, golden dust floating.
@@ -960,3 +941,22 @@ tk-propositos-0-6eb8 | Leaf shadows move slowly over the wooden desk, the crumpl
 tk-propositos-2-207c | Snow falls slowly over the hill, the red sled and the village while the clouds drift in the sky and light glides slowly over the snow.
 tk-para-cuando-4-228d | The fir branches sway very gently around the basket, light glides slowly over the bread at night, golden dust floating.
 tk-para-cuando-0-8eab | The colourful balloons sway gently in the air above the festive table while the candle flames flicker and the warm glow breathes, golden dust floating.
+t06-dejar-de-6-8e8a | The two leaves of the small green plant sway in the breeze while snow falls slowly and light glides slowly over the white ground, golden dust floating.
+t06-dejar-de-3-bc05 | Leaf shadows move slowly over the wall and the table in the warm sunlight, light glides slowly over the glass jars, golden dust floating.
+tk-foco-1-1cd3 | The pink t-shirt sways gently on its hanger while leaf shadows move over the wall in the warm sunlight, golden dust floating.
+tk-foco-2-0e4b | The warm glow of the spotlight breathes on the dark stage at night, light glides slowly over the floor, silver dust floating in the beam.
+tk-foco-4-b47a | The glow of the coloured lamps breathes in the dark room at night, light sweeps over the walls and the floor, coloured dust floating.
+tk-pasos-0-e5bd | The neon glow of the big billboard breathes over the quiet street at night, light sweeps slowly over the road, thin fog drifting low.
+tk-pasos-4-ce37 | The grass and the trees sway in the breeze beside the stone path while clouds drift in the sky, golden dust floating.
+tk-ridicula-1-b3a4 | Leaf shadows move slowly over the table and the white plate in the warm sunlight, a bright glint on the tiny dumbbell, golden dust floating.
+tk-ridicula-3-8b5b | Steam rises from the cup and leaf shadows move slowly over the wall in the warm sunlight, golden dust floating.
+tk-ridicula-4-0a1b | Light sweeps slowly along the line of white dominoes in the dark room, one after another, golden dust floating.
+tk-ridicula-5-6df8 | The snail breathes slowly on the path while the grass, the leaves and the flowers sway in the breeze, golden dust floating.
+tk-sin-internet-0-d184 | Light sweeps slowly through the block of ice, a bright glint on its edges, while leaf shadows move over the wooden table in the warm sunlight.
+tk-sin-internet-2-01c1 | Clouds drift slowly behind the telescope at night, light glides slowly over the brass, silver dust floating.
+tk-sin-internet-4-ea1a | The trees and the bushes sway in the breeze around the white chapel while the clouds drift and leaf shadows move over the street in the sunlight.
+tk-tres-am-1-b4bf | Light sweeps slowly over the small brass bell in the dark room at night, a bright glint on its dome, golden dust floating.
+tk-tres-am-2-bb82 | Leaf shadows move slowly over the cork board and the paper note in the warm sunlight, golden dust floating.
+tk-tres-am-3-8f08 | Leaf shadows move slowly over the wall and the wooden table in the warm sunlight, light glides over the colourful spinning top, golden dust floating.
+tk-tres-am-5-3e58 | The grass and the bushes sway in the breeze while the clouds drift slowly in the pink sky, golden dust floating.
+tk-ridicula-0-c070 | Light sweeps slowly over the old wooden door and the bag in the dark room at night, a bright glint on the cobwebs, silver dust floating.
