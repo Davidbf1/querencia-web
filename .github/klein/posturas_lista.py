@@ -35,5 +35,6 @@ def lista(que):
     else:
         for k, q in gym.reparte().items():
             _, d, l = gym.EJ[k]; d = re.sub(r',? ?(seen )?(side|front|back|three quarter|3/4) view', '', d).strip(' ,')
-            J.append(dict(n=f'{q}__gym-{k}', ref=([] if k in SUELTA else [f'guias-postura/gym-{OTRA.get(k, k)}.webp']) + [base(f'{q}-{l}')], w=768, h=768, lado=512, sem=1, cal=92, texto=_s(q, SUELTA[k], f'{ropa_g(q)}, sneakers', gym.LUGARES[q][0 if l == 'gym' else 1]) if k in SUELTA else _t(q, d, f'{ropa_g(q)}, sneakers', gym.LUGARES[q][0 if l == 'gym' else 1], BARRA if re.search(r'barbell|curl bar', d) else '')))
+            barra = bool(re.search(r'barbell|curl bar', d))
+            for sem in (1, 2, 3) if barra else (1,): J.append(dict(n=f'{q}__gym-{k}' + (f'_s{sem}' if sem > 1 else ''), ref=([] if k in SUELTA else [f'guias-postura/gym-{OTRA.get(k, k)}.webp']) + [base(f'{q}-{l}')], w=768, h=768, lado=512, sem=sem, cal=92, texto=_s(q, SUELTA[k], f'{ropa_g(q)}, sneakers', gym.LUGARES[q][0 if l == 'gym' else 1]) if k in SUELTA else _t(q, d, f'{ropa_g(q)}, sneakers', gym.LUGARES[q][0 if l == 'gym' else 1], BARRA if barra else '')))
     return J

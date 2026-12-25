@@ -130,6 +130,32 @@
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell back squat, barbell on the upper back. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
 {
+"n": "hugo__gym-sentadilla-con-barra_s2",
+"ref": [
+"guias-postura/gym-sentadilla-con-barra.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell back squat, barbell on the upper back. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "hugo__gym-sentadilla-con-barra_s3",
+"ref": [
+"guias-postura/gym-sentadilla-con-barra.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell back squat, barbell on the upper back. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
 "n": "wei__gym-sentadilla-frontal-con-barra",
 "ref": [
 "guias-postura/gym-sentadilla-frontal-con-barra.webp",
@@ -139,6 +165,32 @@
 "h": 768,
 "lado": 512,
 "sem": 1,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell front squat, barbell on front shoulders. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short black hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: black short-sleeve t-shirt and long teal joggers, sneakers, in the same place as image 2: modern dark gym, neon teal lights, mirrors. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "wei__gym-sentadilla-frontal-con-barra_s2",
+"ref": [
+"guias-postura/gym-sentadilla-frontal-con-barra.webp",
+"posturas-base/wei-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell front squat, barbell on front shoulders. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short black hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: black short-sleeve t-shirt and long teal joggers, sneakers, in the same place as image 2: modern dark gym, neon teal lights, mirrors. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "wei__gym-sentadilla-frontal-con-barra_s3",
+"ref": [
+"guias-postura/gym-sentadilla-frontal-con-barra.webp",
+"posturas-base/wei-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
 "cal": 92,
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell front squat, barbell on front shoulders. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short black hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: black short-sleeve t-shirt and long teal joggers, sneakers, in the same place as image 2: modern dark gym, neon teal lights, mirrors. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
@@ -312,6 +364,32 @@
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a hip thrust, upper back on a bench, barbell over the hips. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with long red hair tied in a ponytail of image 2, same face, same hair, same body, wearing the same clothes as in image 2: mint green short-sleeve t-shirt and long plum leggings, sneakers, in the same place as image 2: glass greenhouse gym among ferns, soft daylight. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
 {
+"n": "freya__gym-hip-thrust-con-barra_s2",
+"ref": [
+"guias-postura/gym-hip-thrust-con-barra.webp",
+"posturas-base/freya-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a hip thrust, upper back on a bench, barbell over the hips. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with long red hair tied in a ponytail of image 2, same face, same hair, same body, wearing the same clothes as in image 2: mint green short-sleeve t-shirt and long plum leggings, sneakers, in the same place as image 2: glass greenhouse gym among ferns, soft daylight. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "freya__gym-hip-thrust-con-barra_s3",
+"ref": [
+"guias-postura/gym-hip-thrust-con-barra.webp",
+"posturas-base/freya-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a hip thrust, upper back on a bench, barbell over the hips. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with long red hair tied in a ponytail of image 2, same face, same hair, same body, wearing the same clothes as in image 2: mint green short-sleeve t-shirt and long plum leggings, sneakers, in the same place as image 2: glass greenhouse gym among ferns, soft daylight. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
 "n": "lia__gym-patada-de-gluteo-a-cuatro-apoyos",
 "ref": [
 "guias-postura/gym-patada-de-gluteo-a-cuatro-apoyos.webp",
@@ -442,6 +520,32 @@
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a romanian deadlift with a barbell. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
 {
+"n": "hugo__gym-peso-muerto-rumano-con-barra_s2",
+"ref": [
+"guias-postura/gym-peso-muerto-rumano-con-barra.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a romanian deadlift with a barbell. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "hugo__gym-peso-muerto-rumano-con-barra_s3",
+"ref": [
+"guias-postura/gym-peso-muerto-rumano-con-barra.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a romanian deadlift with a barbell. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
 "n": "wei__gym-peso-muerto-convencional",
 "ref": [
 "guias-postura/gym-peso-muerto-convencional.webp",
@@ -451,6 +555,32 @@
 "h": 768,
 "lado": 512,
 "sem": 1,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell deadlift. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short black hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: black short-sleeve t-shirt and long teal joggers, sneakers, in the same place as image 2: modern dark gym, neon teal lights, mirrors. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "wei__gym-peso-muerto-convencional_s2",
+"ref": [
+"guias-postura/gym-peso-muerto-convencional.webp",
+"posturas-base/wei-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell deadlift. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short black hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: black short-sleeve t-shirt and long teal joggers, sneakers, in the same place as image 2: modern dark gym, neon teal lights, mirrors. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "wei__gym-peso-muerto-convencional_s3",
+"ref": [
+"guias-postura/gym-peso-muerto-convencional.webp",
+"posturas-base/wei-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
 "cal": 92,
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell deadlift. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short black hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: black short-sleeve t-shirt and long teal joggers, sneakers, in the same place as image 2: modern dark gym, neon teal lights, mirrors. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
@@ -490,6 +620,32 @@
 "h": 768,
 "lado": 512,
 "sem": 1,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell deadlift with colorful plates. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "awa__gym-peso-muerto_s2",
+"ref": [
+"guias-postura/gym-peso-muerto.webp",
+"posturas-base/awa-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell deadlift with colorful plates. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "awa__gym-peso-muerto_s3",
+"ref": [
+"guias-postura/gym-peso-muerto.webp",
+"posturas-base/awa-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
 "cal": 92,
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell deadlift with colorful plates. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
@@ -741,6 +897,32 @@
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a bent over barbell row. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the broad-shouldered man with very short black hair and trimmed beard of image 2, same face, same hair, same body, wearing the same clothes as in image 2: red short-sleeve t-shirt and long black joggers, sneakers, in the same place as image 2: industrial loft gym, brick walls, warm lamps. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
 {
+"n": "kofi__gym-remo-con-barra_s2",
+"ref": [
+"guias-postura/gym-remo-con-barra.webp",
+"posturas-base/kofi-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a bent over barbell row. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the broad-shouldered man with very short black hair and trimmed beard of image 2, same face, same hair, same body, wearing the same clothes as in image 2: red short-sleeve t-shirt and long black joggers, sneakers, in the same place as image 2: industrial loft gym, brick walls, warm lamps. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "kofi__gym-remo-con-barra_s3",
+"ref": [
+"guias-postura/gym-remo-con-barra.webp",
+"posturas-base/kofi-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a bent over barbell row. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the broad-shouldered man with very short black hair and trimmed beard of image 2, same face, same hair, same body, wearing the same clothes as in image 2: red short-sleeve t-shirt and long black joggers, sneakers, in the same place as image 2: industrial loft gym, brick walls, warm lamps. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
 "n": "hugo__gym-remo-pendlay",
 "ref": [
 "guias-postura/gym-remo-pendlay.webp",
@@ -750,6 +932,32 @@
 "h": 768,
 "lado": 512,
 "sem": 1,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell pendlay row, flat back. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "hugo__gym-remo-pendlay_s2",
+"ref": [
+"guias-postura/gym-remo-pendlay.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell pendlay row, flat back. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "hugo__gym-remo-pendlay_s3",
+"ref": [
+"guias-postura/gym-remo-pendlay.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
 "cal": 92,
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: doing a barbell pendlay row, flat back. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
@@ -776,6 +984,32 @@
 "h": 768,
 "lado": 512,
 "sem": 1,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: bent over, landmine barbell row. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with long red hair tied in a ponytail of image 2, same face, same hair, same body, wearing the same clothes as in image 2: mint green short-sleeve t-shirt and long plum leggings, sneakers, in the same place as image 2: glass greenhouse gym among ferns, soft daylight. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "freya__gym-remo-en-punta-con-barra_s2",
+"ref": [
+"guias-postura/gym-remo-en-punta-con-barra.webp",
+"posturas-base/freya-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: bent over, landmine barbell row. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with long red hair tied in a ponytail of image 2, same face, same hair, same body, wearing the same clothes as in image 2: mint green short-sleeve t-shirt and long plum leggings, sneakers, in the same place as image 2: glass greenhouse gym among ferns, soft daylight. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "freya__gym-remo-en-punta-con-barra_s3",
+"ref": [
+"guias-postura/gym-remo-en-punta-con-barra.webp",
+"posturas-base/freya-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
 "cal": 92,
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: bent over, landmine barbell row. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with long red hair tied in a ponytail of image 2, same face, same hair, same body, wearing the same clothes as in image 2: mint green short-sleeve t-shirt and long plum leggings, sneakers, in the same place as image 2: glass greenhouse gym among ferns, soft daylight. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
@@ -1170,6 +1404,32 @@
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing shoulder shrugs holding a barbell. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with long red hair tied in a ponytail of image 2, same face, same hair, same body, wearing the same clothes as in image 2: mint green short-sleeve t-shirt and long plum leggings, sneakers, in the same place as image 2: glass greenhouse gym among ferns, soft daylight. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
 {
+"n": "freya__gym-encogimientos-con-barra_s2",
+"ref": [
+"guias-postura/gym-encogimientos-con-barra.webp",
+"posturas-base/freya-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing shoulder shrugs holding a barbell. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with long red hair tied in a ponytail of image 2, same face, same hair, same body, wearing the same clothes as in image 2: mint green short-sleeve t-shirt and long plum leggings, sneakers, in the same place as image 2: glass greenhouse gym among ferns, soft daylight. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "freya__gym-encogimientos-con-barra_s3",
+"ref": [
+"guias-postura/gym-encogimientos-con-barra.webp",
+"posturas-base/freya-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing shoulder shrugs holding a barbell. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with long red hair tied in a ponytail of image 2, same face, same hair, same body, wearing the same clothes as in image 2: mint green short-sleeve t-shirt and long plum leggings, sneakers, in the same place as image 2: glass greenhouse gym among ferns, soft daylight. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
 "n": "lia__gym-flexiones",
 "ref": [
 "guias-postura/gym-flexiones.webp",
@@ -1521,6 +1781,32 @@
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a low bench press, pressing a barbell up. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the broad-shouldered man with very short black hair and trimmed beard of image 2, same face, same hair, same body, wearing the same clothes as in image 2: red short-sleeve t-shirt and long black joggers, sneakers, in the same place as image 2: industrial loft gym, brick walls, warm lamps. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
 {
+"n": "kofi__gym-press-de-banca-con-barra_s2",
+"ref": [
+"guias-postura/gym-press-de-banca-con-barra.webp",
+"posturas-base/kofi-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a low bench press, pressing a barbell up. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the broad-shouldered man with very short black hair and trimmed beard of image 2, same face, same hair, same body, wearing the same clothes as in image 2: red short-sleeve t-shirt and long black joggers, sneakers, in the same place as image 2: industrial loft gym, brick walls, warm lamps. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "kofi__gym-press-de-banca-con-barra_s3",
+"ref": [
+"guias-postura/gym-press-de-banca-con-barra.webp",
+"posturas-base/kofi-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a low bench press, pressing a barbell up. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the broad-shouldered man with very short black hair and trimmed beard of image 2, same face, same hair, same body, wearing the same clothes as in image 2: red short-sleeve t-shirt and long black joggers, sneakers, in the same place as image 2: industrial loft gym, brick walls, warm lamps. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
 "n": "hugo__gym-press-declinado",
 "ref": [
 "guias-postura/gym-press-declinado.webp",
@@ -1530,6 +1816,32 @@
 "h": 768,
 "lado": 512,
 "sem": 1,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a decline bench, pressing a barbell up. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "hugo__gym-press-declinado_s2",
+"ref": [
+"guias-postura/gym-press-declinado.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a decline bench, pressing a barbell up. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "hugo__gym-press-declinado_s3",
+"ref": [
+"guias-postura/gym-press-declinado.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
 "cal": 92,
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a decline bench, pressing a barbell up. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
@@ -1560,6 +1872,32 @@
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a low bench, close grip barbell press. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with long red hair tied in a ponytail of image 2, same face, same hair, same body, wearing the same clothes as in image 2: mint green short-sleeve t-shirt and long plum leggings, sneakers, in the same place as image 2: glass greenhouse gym among ferns, soft daylight. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
 {
+"n": "freya__gym-press-cerrado_s2",
+"ref": [
+"guias-postura/gym-press-cerrado.webp",
+"posturas-base/freya-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a low bench, close grip barbell press. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with long red hair tied in a ponytail of image 2, same face, same hair, same body, wearing the same clothes as in image 2: mint green short-sleeve t-shirt and long plum leggings, sneakers, in the same place as image 2: glass greenhouse gym among ferns, soft daylight. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "freya__gym-press-cerrado_s3",
+"ref": [
+"guias-postura/gym-press-cerrado.webp",
+"posturas-base/freya-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a low bench, close grip barbell press. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with long red hair tied in a ponytail of image 2, same face, same hair, same body, wearing the same clothes as in image 2: mint green short-sleeve t-shirt and long plum leggings, sneakers, in the same place as image 2: glass greenhouse gym among ferns, soft daylight. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
 "n": "lia__gym-press-cerrado-en-el-suelo-con-mochila",
 "ref": [
 "guias-postura/gym-press-cerrado-en-el-suelo-con-mochila.webp",
@@ -1586,6 +1924,32 @@
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a bench, close grip barbell press. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
 {
+"n": "awa__gym-press-cerrado-con-barra_s2",
+"ref": [
+"guias-postura/gym-press-cerrado-con-barra.webp",
+"posturas-base/awa-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a bench, close grip barbell press. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "awa__gym-press-cerrado-con-barra_s3",
+"ref": [
+"guias-postura/gym-press-cerrado-con-barra.webp",
+"posturas-base/awa-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a bench, close grip barbell press. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
 "n": "kofi__gym-jm-press",
 "ref": [
 "guias-postura/gym-jm-press.webp",
@@ -1595,6 +1959,32 @@
 "h": 768,
 "lado": 512,
 "sem": 1,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a bench, short barbell press toward the chin. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the broad-shouldered man with very short black hair and trimmed beard of image 2, same face, same hair, same body, wearing the same clothes as in image 2: red short-sleeve t-shirt and long black joggers, sneakers, in the same place as image 2: industrial loft gym, brick walls, warm lamps. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "kofi__gym-jm-press_s2",
+"ref": [
+"guias-postura/gym-jm-press.webp",
+"posturas-base/kofi-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a bench, short barbell press toward the chin. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the broad-shouldered man with very short black hair and trimmed beard of image 2, same face, same hair, same body, wearing the same clothes as in image 2: red short-sleeve t-shirt and long black joggers, sneakers, in the same place as image 2: industrial loft gym, brick walls, warm lamps. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "kofi__gym-jm-press_s3",
+"ref": [
+"guias-postura/gym-jm-press.webp",
+"posturas-base/kofi-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
 "cal": 92,
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a bench, short barbell press toward the chin. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the broad-shouldered man with very short black hair and trimmed beard of image 2, same face, same hair, same body, wearing the same clothes as in image 2: red short-sleeve t-shirt and long black joggers, sneakers, in the same place as image 2: industrial loft gym, brick walls, warm lamps. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
@@ -1660,6 +2050,32 @@
 "h": 768,
 "lado": 512,
 "sem": 1,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying back on an incline bench, pressing a barbell. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "awa__gym-press-inclinado-con-barra_s2",
+"ref": [
+"guias-postura/gym-press-inclinado-con-barra.webp",
+"posturas-base/awa-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying back on an incline bench, pressing a barbell. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "awa__gym-press-inclinado-con-barra_s3",
+"ref": [
+"guias-postura/gym-press-inclinado-con-barra.webp",
+"posturas-base/awa-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
 "cal": 92,
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying back on an incline bench, pressing a barbell. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
@@ -2389,6 +2805,32 @@
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing, pressing a barbell overhead. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
 {
+"n": "hugo__gym-press-militar-con-barra_s2",
+"ref": [
+"guias-postura/gym-press-militar-con-barra.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing, pressing a barbell overhead. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "hugo__gym-press-militar-con-barra_s3",
+"ref": [
+"guias-postura/gym-press-militar-con-barra.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing, pressing a barbell overhead. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
 "n": "wei__gym-press-en-smith",
 "ref": [
 "guias-postura/gym-press-en-smith.webp",
@@ -2545,6 +2987,32 @@
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing upright row with a barbell, elbows high. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
 {
+"n": "hugo__gym-remo-al-menton-con-barra_s2",
+"ref": [
+"guias-postura/gym-remo-al-menton-con-barra.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing upright row with a barbell, elbows high. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "hugo__gym-remo-al-menton-con-barra_s3",
+"ref": [
+"guias-postura/gym-remo-al-menton-con-barra.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing upright row with a barbell, elbows high. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
 "n": "wei__gym-rotacion-externa-con-banda",
 "ref": [
 "guias-postura/gym-rotacion-externa-con-banda.webp",
@@ -2671,6 +3139,32 @@
 "h": 768,
 "lado": 512,
 "sem": 1,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a low bench, skull crusher with a curl bar. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "awa__gym-press-frances-con-barra-z_s2",
+"ref": [
+"guias-postura/gym-press-frances-con-barra-z.webp",
+"posturas-base/awa-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a low bench, skull crusher with a curl bar. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "awa__gym-press-frances-con-barra-z_s3",
+"ref": [
+"guias-postura/gym-press-frances-con-barra-z.webp",
+"posturas-base/awa-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
 "cal": 92,
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: lying on a low bench, skull crusher with a curl bar. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
@@ -2935,6 +3429,32 @@
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing barbell biceps curl. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
 {
+"n": "hugo__gym-curl-con-barra-recta_s2",
+"ref": [
+"guias-postura/gym-curl-con-barra-recta.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing barbell biceps curl. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "hugo__gym-curl-con-barra-recta_s3",
+"ref": [
+"guias-postura/gym-curl-con-barra-recta.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing barbell biceps curl. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
 "n": "wei__gym-curl-alterno-con-mancuernas",
 "ref": [
 "guias-postura/gym-curl-alterno-con-mancuernas.webp",
@@ -2987,6 +3507,32 @@
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing curl with a curl bar. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
 {
+"n": "awa__gym-curl-21_s2",
+"ref": [
+"guias-postura/gym-curl-21.webp",
+"posturas-base/awa-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing curl with a curl bar. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "awa__gym-curl-21_s3",
+"ref": [
+"guias-postura/gym-curl-21.webp",
+"posturas-base/awa-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing curl with a curl bar. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the woman with a big curly black afro of image 2, same face, same hair, same body, wearing the same clothes as in image 2: yellow short-sleeve t-shirt and long purple leggings, sneakers, in the same place as image 2: rooftop open air gym, city skyline, golden hour. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
 "n": "kofi__gym-curl-con-agarre-inverso",
 "ref": [
 "guias-postura/gym-curl-con-agarre-inverso.webp",
@@ -2996,6 +3542,32 @@
 "h": 768,
 "lado": 512,
 "sem": 1,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing reverse grip barbell curl. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the broad-shouldered man with very short black hair and trimmed beard of image 2, same face, same hair, same body, wearing the same clothes as in image 2: red short-sleeve t-shirt and long black joggers, sneakers, in the same place as image 2: industrial loft gym, brick walls, warm lamps. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "kofi__gym-curl-con-agarre-inverso_s2",
+"ref": [
+"guias-postura/gym-curl-con-agarre-inverso.webp",
+"posturas-base/kofi-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing reverse grip barbell curl. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the broad-shouldered man with very short black hair and trimmed beard of image 2, same face, same hair, same body, wearing the same clothes as in image 2: red short-sleeve t-shirt and long black joggers, sneakers, in the same place as image 2: industrial loft gym, brick walls, warm lamps. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "kofi__gym-curl-con-agarre-inverso_s3",
+"ref": [
+"guias-postura/gym-curl-con-agarre-inverso.webp",
+"posturas-base/kofi-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
 "cal": 92,
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: standing reverse grip barbell curl. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the broad-shouldered man with very short black hair and trimmed beard of image 2, same face, same hair, same body, wearing the same clothes as in image 2: red short-sleeve t-shirt and long black joggers, sneakers, in the same place as image 2: industrial loft gym, brick walls, warm lamps. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
@@ -3086,6 +3658,32 @@
 "h": 768,
 "lado": 512,
 "sem": 1,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: preacher bench curl with a curl bar. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "hugo__gym-curl-predicador-con-barra-z_s2",
+"ref": [
+"guias-postura/gym-curl-predicador-con-barra-z.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 2,
+"cal": 92,
+"texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: preacher bench curl with a curl bar. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
+},
+{
+"n": "hugo__gym-curl-predicador-con-barra-z_s3",
+"ref": [
+"guias-postura/gym-curl-predicador-con-barra-z.webp",
+"posturas-base/hugo-gym-1.webp"
+],
+"w": 768,
+"h": 768,
+"lado": 512,
+"sem": 3,
 "cal": 92,
 "texto": "Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: preacher bench curl with a curl bar. The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar. The person is the man with short blond hair of image 2, same face, same hair, same body, wearing the same clothes as in image 2: grey short-sleeve t-shirt and long navy joggers, sneakers, in the same place as image 2: alpine gym, wood beams, snowy mountains outside. Exactly two arms and two legs, natural hands with five fingers, natural skin tone. Full body in frame, one person only, no jewelry, cinematic soft light, highly detailed 3D animated feature film still, no text."
 },
