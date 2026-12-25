@@ -65,10 +65,14 @@ MOLDE = {
 def lista(que):
     if que == 'molde': return [dict(n=f'lia__quieta-{f}_m{s}', ref=[f'posturas-base/lia-yoga-{ELIGE.get("lia-yoga", 1)}.webp'], w=768, h=768, lado=640, sem=s, cal=92, texto=_s('lia', t, f'{ROPA_Y["lia"]}, barefoot', SALA['lia'])) for s in (1, 2, 3) for f, t in MOLDE.items()]
     J = []; base = lambda k: f'posturas-base/{k}-{ELIGE.get(k, 1)}.webp'
+    if que == 'mani':   # Lía convertida en maniquí gris: si no, el moño y el cuerpo de Lía pasan a los hombres. Solo es guía, no se publica
+        qv = os.environ.get('QV', '/home/user/qv/posturas')
+        return [dict(n=f'mani-{f}', ref=[f'guias-postura/lia3d-{f}.webp'], w=768, h=768, lado=640, sem=1, cal=92, texto='Replace the woman of the image with a smooth light grey plastic artist mannequin: bald round head without face or hair, slim neutral genderless body, no clothes details, grey all over. Keep exactly the same body pose, the same position of both arms, both hands, both legs, both feet and head, the same size, the same place in the frame and the same lilac mat. Plain empty light background. Exactly two arms and two legs. No text.')
+                for f in {**YOGA, **MOLDE} if os.path.exists(f'{qv}/lia/quieta-{f}.webp')]
     if que == 'copia':   # la postura se copia de la lámina 3D ya aprobada de Lía (querencia-videos/posturas/lia, subida a guias-postura/lia3d-*.webp): salen sin piernas ni pies de más
         qv = os.environ.get('QV', '/home/user/qv/posturas')
-        return [dict(n=f'{q}__quieta-{f}', ref=[f'guias-postura/lia3d-{f}.webp', base(f'{q}-yoga')], w=768, h=768, lado=512, sem=1, cal=92,
-                     texto=f'Show the {QUIEN[q]} of image 2 doing the yoga pose of image 1. Copy from image 1 only the body pose: the same position of arms, legs, back and head, the same side and the same framing: {MOLDE.get(f) or YOGA[f]}. Everything else comes from image 2: same face, same hair, same body, the same clothes ({ROPA_Y[q]}), barefoot, on a {MATE[q]} yoga mat, and the same place ({SALA[q]}). Open relaxed hands. {FIN}')
+        return [dict(n=f'{q}__quieta-{f}', ref=[f'posturas-mani/mani-{f}.webp', base(f'{q}-yoga')], w=768, h=768, lado=512, sem=1, cal=92,
+                     texto=f'Show the {QUIEN[q]} of image 2 doing the yoga pose of the grey mannequin of image 1. Copy from image 1 only the body pose: the same position of arms, legs, back and head, the same side and the same framing: {MOLDE.get(f) or YOGA[f]}. Everything else comes from image 2: same face, same hair, same body, the same clothes ({ROPA_Y[q]}), barefoot, on a {MATE[q]} yoga mat, and the same place ({SALA[q]}). Open relaxed hands. Only one mat. {FIN}')
                 for f in {**YOGA, **MOLDE} if os.path.exists(f'{qv}/lia/quieta-{f}.webp') for q in ('awa', 'wei', 'hugo', 'kofi', 'freya') if not os.path.exists(f'{qv}/{q}/quieta-{f}.webp')]
     if que == 'yoga':
         for q in QUIEN:
