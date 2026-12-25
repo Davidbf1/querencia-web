@@ -20,7 +20,7 @@ YOGA = {
  'tumbado': 'lying flat on the back, legs straight, arms relaxed at the sides', 'vaca': 'cow pose, on hands and knees, belly low, chest and head lifted', 'zancada-arriba': 'low lunge, back knee on the mat, both arms raised overhead', 'zancada-baja': 'low lunge seen from the side, front knee bent with that foot flat on the mat, the back knee and the whole back shin resting down on the mat, touching it, torso upright, both hands resting on the front thigh'}
 BARRA = ' The barbell is one single perfectly straight rigid steel bar with one identical round black weight plate at each end, centered on the hands, both hands wrapped firmly around the bar.'
 def _t(q, que, ropa, sitio, extra=''):
-    return (f'Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose, the same position of arms and legs, the same side and the same framing as image 1: {que}.{extra} '
+    return (f'Turn the flat illustration of image 1 into a 3D animated feature film still. Keep exactly the same body pose as in the image (if the hands are on the floor they stay on the floor, if the head is down it stays down), the same position of arms and legs, the same side and the same framing as image 1: {que}.{extra} '
             f'The person is the {QUIEN[q]} of image 2, same face, same hair, same body, wearing the same clothes as in image 2: {ropa}, in the same place as image 2: {sitio}. {FIN}')
 # ejercicios sin guía plana: la de otro igual, o solo la base y las palabras
 OTRA = {'sentadilla-con-mancuerna': 'goblet'}
@@ -67,7 +67,7 @@ def lista(que):
     J = []; base = lambda k: f'posturas-base/{k}-{ELIGE.get(k, 1)}.webp'
     if que == 'mani':   # Lía convertida en maniquí gris: si no, el moño y el cuerpo de Lía pasan a los hombres. Solo es guía, no se publica
         qv = os.environ.get('QV', '/home/user/qv/posturas')
-        return [dict(n=f'mani-{f}', ref=[f'guias-postura/lia3d-{f}.webp'], w=768, h=768, lado=640, sem=1, cal=92, texto='Replace the woman of the image with a smooth light grey plastic artist mannequin: bald round head without face or hair, slim neutral genderless body, no clothes details, grey all over. Keep exactly the same body pose, the same position of both arms, both hands, both legs, both feet and head, the same size, the same place in the frame and the same lilac mat. Plain empty light background. Exactly two arms and two legs. No text.')
+        return [dict(n=f'mani-{f}', ref=[f'guias-postura/lia3d-{f}.webp'], w=768, h=768, lado=640, sem=1, cal=92, texto='Replace the woman of the image with a smooth light grey plastic artist mannequin: bald round head without face or hair, straight neutral body with a completely flat chest, fully dressed in a plain loose light grey long t-shirt and plain loose light grey long trousers, grey bare feet. Keep exactly the same body pose, the same position of both arms, both hands, both legs, both feet and head, the same size, the same place in the frame and the same lilac mat. Plain empty light background. Exactly two arms and two legs. No text.')
                 for f in {**YOGA, **MOLDE} if os.path.exists(f'{qv}/lia/quieta-{f}.webp')]
     if que == 'copia':   # la postura se copia de la lámina 3D ya aprobada de Lía (querencia-videos/posturas/lia, subida a guias-postura/lia3d-*.webp): salen sin piernas ni pies de más
         qv = os.environ.get('QV', '/home/user/qv/posturas')
