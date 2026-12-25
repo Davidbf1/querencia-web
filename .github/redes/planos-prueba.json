@@ -1,58 +1,94 @@
 [
- {
-  "n": "p-loro-salto",
-  "im": "redes3d/t01-para-cuando-0-522b.webp",
-  "orden": "A small bright red parrot perched on the back of a wooden chair turns its head from side to side, blinks and ruffles its feathers. The candle flames flicker and the pine branches tremble a little. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
-  "w": 704,
-  "h": 1248,
-  "cuadros": 81,
-  "semilla": 7
- },
- {
-  "n": "p-loro-unipc",
-  "im": "redes3d/t01-para-cuando-0-522b.webp",
-  "orden": "A small bright red parrot perched on the back of a wooden chair turns its head from side to side, blinks and ruffles its feathers. The candle flames flicker and the pine branches tremble a little. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
-  "w": 704,
-  "h": 1248,
-  "cuadros": 81,
-  "semilla": 7,
-  "modo": "unipc"
- },
- {
-  "n": "p-faro",
-  "im": "redes3d/t01-para-cuando-3-5855.webp",
-  "orden": "Big waves roll in and break at the foot of the white lighthouse, white foam splashes up the rock and slides back. Clouds drift across the dusk sky and the lighthouse lamp glows. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
-  "w": 704,
-  "h": 1248,
-  "cuadros": 81,
-  "semilla": 7
- },
- {
-  "n": "p-barcos",
-  "im": "redes3d/2027-01-10-corto-4-526c.webp",
-  "orden": "Two small sailing boats glide side by side over a golden sea, rocking gently, their sails filling with the breeze. The water ripples and the sun glitters on it. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
-  "w": 704,
-  "h": 1248,
-  "cuadros": 49,
-  "semilla": 7,
-  "vae": 1
- },
- {
-  "n": "p-cortinas",
-  "im": "redes3d/2027-01-06-corto-0-b45c.webp",
-  "orden": "Thin white curtains billow inward with the breeze and fall back, again and again. Behind the window the sea ripples and glitters in the morning light. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
-  "w": 704,
-  "h": 1248,
-  "cuadros": 121,
-  "semilla": 7
- },
- {
-  "n": "p-cojin",
-  "im": "redes3d/2027-01-05-corto-0-7230.webp",
-  "orden": "White feathers float slowly down through the air around a plump red cushion on an armchair; the deep dent in the cushion slowly fills out again until it is round. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
-  "w": 704,
-  "h": 1248,
-  "cuadros": 49,
-  "semilla": 7
- }
+{
+"n": "tk-suspira-1-cd5d_guia",
+"im": "redes3d/tk-suspira-1-cd5d.webp",
+"orden": "The striped hot air balloon lying on the meadow fills with air and swells bit by bit, its fabric rippling, while the blades of grass bend in the wind. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+57
+],
+"semilla": 21,
+"lejos": "A person appears. A hand, fingers or an arm reaches into the picture. New objects, animals or characters appear from the edge. Powder pours, sparks burst, an explosion. Text, letters."
+},
+{
+"n": "tk-suspira-1-cd5d_libre",
+"im": "redes3d/tk-suspira-1-cd5d.webp",
+"orden": "The striped hot air balloon lying on the meadow fills with air and swells bit by bit, its fabric rippling, while the blades of grass bend in the wind. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+57
+],
+"semilla": 21
+},
+{
+"n": "tk-golpes-1-e424_guia",
+"im": "redes3d/tk-golpes-1-e424.webp",
+"orden": "A strong jet of white steam shoots up from the valve of the red pressure cooker and curls away into the dark kitchen, while the blue gas flames under the pot leap and flicker up and down. The pot stays in its place. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+61
+],
+"semilla": 21,
+"lejos": "A person appears. A hand, fingers or an arm reaches into the picture. New objects, animals or characters appear from the edge. Powder pours, sparks burst, an explosion. Text, letters."
+},
+{
+"n": "tk-golpes-1-e424_libre",
+"im": "redes3d/tk-golpes-1-e424.webp",
+"orden": "A strong jet of white steam shoots up from the valve of the red pressure cooker and curls away into the dark kitchen, while the blue gas flames under the pot leap and flicker up and down. The pot stays in its place. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+61
+],
+"semilla": 21
+},
+{
+"n": "2027-01-05-corto-6-d8da_guia",
+"im": "redes3d/2027-01-05-corto-6-d8da.webp",
+"orden": "A breeze blows: the dandelion stem sways a little, some seeds come loose and fly away through the air, and the grass of the meadow bends and springs back. Thin clouds drift across the sky. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+69
+],
+"semilla": 21,
+"lejos": "A person appears. A hand, fingers or an arm reaches into the picture. New objects, animals or characters appear from the edge. Powder pours, sparks burst, an explosion. Text, letters."
+},
+{
+"n": "2027-01-05-corto-6-d8da_libre",
+"im": "redes3d/2027-01-05-corto-6-d8da.webp",
+"orden": "A breeze blows: the dandelion stem sways a little, some seeds come loose and fly away through the air, and the grass of the meadow bends and springs back. Thin clouds drift across the sky. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+69
+],
+"semilla": 21
+},
+{
+"n": "2027-01-06-corto-2-527c_guia",
+"im": "redes3d/2027-01-06-corto-2-527c.webp",
+"orden": "The round paper lantern hangs in the air and rises and sinks very slowly, its light glowing. The calm lake has small real ripples that travel across the water and break up the reflection. The far shore stays still. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+65
+],
+"semilla": 21,
+"lejos": "A person appears. A hand, fingers or an arm reaches into the picture. New objects, animals or characters appear from the edge. Powder pours, sparks burst, an explosion. Text, letters."
+},
+{
+"n": "2027-01-06-corto-2-527c_libre",
+"im": "redes3d/2027-01-06-corto-2-527c.webp",
+"orden": "The round paper lantern hangs in the air and rises and sinks very slowly, its light glowing. The calm lake has small real ripples that travel across the water and break up the reflection. The far shore stays still. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+65
+],
+"semilla": 21
+}
 ]
