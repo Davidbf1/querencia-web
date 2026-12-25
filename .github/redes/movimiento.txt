@@ -796,3 +796,149 @@ tk-lunes-5-2bdc | The tram passes slowly along the sunny street and the trees mo
 2027-01-16-largo-50-be45 | The candle flames sway softly along the set dinner table and the empty chair.
 2027-01-16-largo-51-ec07 | The small paper boat floats and turns slowly on the calm pond, small ripples around it.
 2027-01-16-largo-52-42a8 | The stars twinkle, the grass sways softly and the one warm window glows in the quiet night.
+2027-01-13-largo-00-90ef | The empty hammock sways slowly between the two trees, the blossom branches tremble in the breeze and a few petals float down through the golden light.
+2027-01-13-largo-01-a1d3 | The grass bends softly in the breeze around the folded blanket, petals drift down from the tree and leaf shadows move in the sunlight.
+2027-01-13-largo-02-e2c3 | The plants beside the garden path nod in the breeze, leaves tremble and golden dust floats in the sunlight around the canvas bag.
+2027-01-13-largo-03-5ec9 | The leaves and the grass move softly around the big trunk, leaf shadows slide over the resting bag in the sunlight.
+2027-01-13-largo-04-4ade | The grass blades sway gently around the white petals, and one more petal drifts down in the sunlight.
+2027-01-13-largo-05-6cf8 | The small ferns and the grass around the old roots tremble in the breeze, golden dust floats in the morning sunlight.
+2027-01-13-largo-06-bae0 | Golden dust floats slowly over the straw and the pumpkin, leaf shadows move in the sunlight.
+2027-01-13-largo-07-6fae | The grass and the plants beside the well sway in the breeze, leaf shadows move over the old wooden buckets in the sunlight.
+2027-01-13-largo-08-17f1 | Leaf shadows glide slowly over the smooth sand of the tray in the morning sunlight, tiny golden dust floating.
+2027-01-13-largo-09-54a9 | The grass sways around the mossy logs, golden dust drifts through the evening sunlight.
+2027-01-13-largo-10-ea21 | The small wild flower inside the shoe sways in the breeze, leaf shadows move over the stone step in the sunlight.
+2027-01-13-largo-11-9566 | The white curtain billows softly inward at the open window and falls back again.
+2027-01-13-largo-12-e5a1 | The long grass bends in slow waves in the breeze and straightens again.
+2027-01-13-largo-13-4cd7 | The plants around the porch sway softly in the breeze and golden dust floats in the sunset light beside the empty rocking chair.
+2027-01-13-largo-14-2ea7 | The kite trembles softly among the branches, the leaves move in the breeze.
+2027-01-13-largo-15-6963 | The golden clouds drift slowly above the quiet valley, the trees below barely moving.
+2027-01-13-largo-16-0d68 | The flowers and leaves around the old stone well sway in the breeze, leaf shadows move in the sunlight.
+2027-01-13-largo-17-9bec | The ivy leaves around the covered well tremble in the breeze, soft leaf shadows moving in the sunlight.
+2027-01-13-largo-18-04b2 | Slow rings spread over the dark still water of the well, light glittering on the water.
+2027-01-13-largo-19-53f5 | The clear water ripples and glitters in the stone basin while the ferns around it sway.
+2027-01-13-largo-20-e38c | The leaves of the trees move softly at dusk and the first stars twinkle above the garden.
+2027-01-13-largo-21-aea5 | A thin thread of steam rises slowly from the clay mug, golden dust floating in the warm sunlight.
+2027-01-13-largo-22-ee1f | The plants beside the path sway in the evening breeze and the warm lamp light of the open door breathes softly.
+2027-01-13-largo-23-d0eb | The fire flickers behind the door of the small stove and its warm light dances over the cushion and the chair.
+2027-01-13-largo-24-3a4b | The candle flame flickers inside the glass jar and its light breathes over the table, the garden leaves moving at dusk.
+2027-01-13-largo-25-0c31 | The small green plants tremble in the breeze over the straw, golden dust floating in the sunlight.
+2027-01-13-largo-26-d1e9 | The leaves and the grass sway around the bag, soft evening shadows moving in the sunlight.
+2027-01-13-largo-27-aaa7 | The three paper boats bob gently on the little stream, the water glittering, the grass on the bank swaying.
+2027-01-13-largo-28-27f5 | Petals drift down slowly around the small bundle, the grass between the roots moving in the breeze.
+2027-01-13-largo-29-ae2e | The leaves of the low branch tremble in the breeze, sunlight and leaf shadows moving over the light bag.
+2027-01-13-largo-30-2f1c | Petals fall slowly from the almond branches in the moonlight, the trees barely moving at night.
+2027-01-13-largo-31-1d1a | The leaves and flowers around the wall sway in the breeze in the warm sunlight, golden dust floating.
+2027-01-13-largo-32-a4b1 | The green leaf sways very slightly in the breeze, small drops glitter in the morning sunlight, golden dust floating.
+2027-01-13-largo-33-f7bb | The water of the stream ripples under the small bridge, the plants on the bank sway and the lamp by the door glows softly.
+2027-01-13-largo-34-315a | The empty hammock swings slowly from side to side under the pink evening light, the leaves moving softly.
+2027-01-17-largo-00-8935 | The warm lamp light inside the greenhouse breathes softly at night and the garden leaves outside sway in the breeze.
+2027-01-17-largo-01-72da | Round water drops tremble and slide slowly down the curved glass, the wet glass glittering in the blue night light, rain falling softly behind.
+2027-01-17-largo-02-455d | The big tropical leaves sway slowly around the bench and the lantern light flickers softly on the cushions.
+2027-01-17-largo-03-fb91 | The small plants tremble in a soft breeze in their pots, golden dust floating in the warm light.
+2027-01-17-largo-04-8e74 | Tiny golden dust floats slowly over the dark soil and the light moves softly along the old roots.
+2027-01-17-largo-05-f7f9 | The tiny green plant trembles softly as it stretches up, golden dust floating in the light.
+2027-01-17-largo-06-7315 | The leaves of the bamboo tremble and the plants sway slowly in the breeze, leaf shadows moving in the sunlight.
+2027-01-17-largo-07-885b | The ferns around the mossy trunk tremble in the breeze and golden dust floats in the sunlight, leaf shadows moving.
+2027-01-17-largo-08-a5a5 | The wide palm leaves sway slowly in the breeze, leaf shadows moving in the sunlight.
+2027-01-17-largo-09-2bdf | The small ferns tremble in the breeze over the moss, golden dust floating in the sunlight.
+2027-01-17-largo-10-71d7 | The leaves of the big fern sway softly in the breeze, golden dust floating in the light.
+2027-01-17-largo-11-947d | The young leaf sways very slightly in the breeze, golden dust floating in the light.
+2027-01-17-largo-12-19bc | The open leaf rocks slowly in the breeze and its drops of water glitter.
+2027-01-17-largo-13-8b0d | The branches with their closed buds sway gently in the breeze, golden dust floating.
+2027-01-17-largo-14-bd60 | The dark water of the pond ripples slowly around the giant leaf, light glittering on the water.
+2027-01-17-largo-15-358c | The long branch of white flowers bends and rises slowly in the breeze, a few petals fall softly.
+2027-01-17-largo-16-32d4 | The leaves of the fern sway softly in the breeze, golden dust floating in the light.
+2027-01-17-largo-17-8638 | The pale leaf sways very slightly in the breeze, golden dust floating.
+2027-01-17-largo-18-d722 | The big white flower and the dark leaves around it sway slowly at night, tiny dust floating in the light.
+2027-01-17-largo-19-78ae | The hanging lamp glows softly and the leaves of the plants sway in the dim greenhouse at night.
+2027-01-17-largo-20-ffe8 | Round water drops tremble on the dark glass, rain sliding down, the warm lamp glow behind breathing softly.
+2027-01-17-largo-21-c392 | The leaves of the plants sway softly around the watering can, golden dust floating in the light.
+2027-01-17-largo-22-2a01 | Clear water drops run slowly down the fogged glass, the blurred green plants swaying behind it.
+2027-01-17-largo-23-bad2 | The big leaves sway slowly around the bench at night and the small lamp glows softly.
+2027-01-17-largo-24-aea0 | The curly green tips of the plant tremble in the breeze, golden dust floating in the dawn light.
+2027-01-17-largo-25-5b27 | The green leaves of the plants sway softly under the glass roof, golden dust floating in the pale morning light.
+2027-01-17-largo-26-f27b | The leaves of the small plant tremble in the breeze by the door, golden dust floating in the light.
+2027-01-17-largo-27-174c | The wet grass sways in the breeze around the greenhouse and the pink clouds drift slowly in the sky.
+2027-01-15-largo-00-4c8d | The big cloud drifts slowly over the dark mountains at night.
+2027-01-15-largo-01-4a2e | The clouds drift slowly over the dark valley at night.
+2027-01-15-largo-02-41be | The big calm clouds drift slowly over the small house at night, the lamp light in its window breathing softly.
+2027-01-15-largo-03-6ee9 | The dim lamp beside the bed breathes softly at night, its light moving over the thick blankets.
+2027-01-15-largo-04-d4f4 | The big soft clouds drift slowly over the black forest at night, one of them glowing softer and brighter.
+2027-01-15-largo-05-1e05 | The clouds drift slowly over the long empty road and the grass of the fields sways at night.
+2027-01-15-largo-06-bf13 | The dark clouds drift slowly behind the line of black hills at night.
+2027-01-15-largo-07-3702 | The water of the calm black lake ripples slowly, the violet glow glittering on the water at night.
+2027-01-15-largo-08-1f87 | The reeds sway slowly by the shore and the dark water of the lake ripples at night.
+2027-01-15-largo-09-b8c0 | The blue mist flows slowly between the hills at night.
+2027-01-15-largo-10-0099 | The amber lamp light breathes softly over the old wooden beams at night, tiny dust floating.
+2027-01-15-largo-11-0555 | The last fire of the stove glows and flickers softly behind the jug at night.
+2027-01-15-largo-12-7aaf | The low lamp light breathes softly over the cushion of the sleeping cat, tiny dust floating.
+2027-01-15-largo-13-2de6 | The low lamp breathes softly at night, its light moving over the cushion and the rug.
+2027-01-15-largo-14-2b53 | Moonlight moves slowly over the soft folds of the quilt at night, thin clouds passing outside, tiny dust floating.
+2027-01-15-largo-15-d689 | The moonlit clouds drift slowly over the far mountains at night.
+2027-01-15-largo-16-a17d | The thin line of moonlight breathes softly on the closed shutter at night, tiny dust floating through it.
+2027-01-15-largo-17-8355 | The blue night light moves softly over the empty bowl, tiny dust floating, clouds drifting behind the glass.
+2027-01-15-largo-18-cf92 | The clouds drift very slowly over the wide dark plain at night.
+2027-01-15-largo-19-4371 | Thin rain falls softly over the mossy tiled roof at night.
+2027-01-15-largo-20-a68b | Thin mist flows slowly over the dark ploughed field at night.
+2027-01-15-largo-21-7084 | The small cloud drifts slowly alone across the starry sky and the stars twinkle.
+2027-01-15-largo-22-9dc8 | The black clouds drift slowly over the sleeping valley at night and a few stars twinkle.
+2027-01-15-largo-23-409d | The first stars twinkle above the dark mountains at night, a thin mist flowing below.
+2027-01-15-largo-24-c097 | The wet leaves and the plants sway softly along the stone path under the moon at night.
+2027-01-15-largo-25-bac0 | The stars twinkle over the dark hills at night and the lamp light in the tiny window breathes softly.
+2027-01-15-largo-26-b8c8 | The stars twinkle slowly in the wide sky and a thin mist flows over the dark valley at night.
+2027-01-12-largo-00-8cc4 | A thin thread of steam rises from the coffee cups, golden dust floating in the warm sunlight, leaf shadows moving on the wall.
+2027-01-12-largo-01-50b9 | The leaves of the garden and the grass sway around the empty chairs, golden dust floating in the sunset light.
+2027-01-12-largo-02-1d02 | The white flowers of the orchid sway very softly, golden dust floating in the morning light of the window.
+2027-01-12-largo-03-b59c | The two paint colours swirl slowly together like smoke in the glass jar of water, blue and yellow becoming green.
+2027-01-12-largo-04-47f7 | The branches with the two apples sway gently in the breeze, the green leaves trembling in the light.
+2027-01-12-largo-05-0da8 | Steam rises slowly from the bowls of soup, golden dust floating in the warm sunlight.
+2027-01-12-largo-06-c638 | Leaf shadows move over the boots and the door in the morning sunlight, golden dust floating.
+2027-01-12-largo-07-91c8 | Golden dust floats slowly through the library, the warm lamps breathing softly.
+2027-01-12-largo-08-c501 | The countless stars twinkle slowly over the quiet mountain at night, a thin mist flowing below.
+2027-01-12-largo-09-79a0 | Leaf shadows move slowly over the wall and the brass scale in the morning sunlight, golden dust floating.
+2027-01-12-largo-10-4c31 | Steam rises softly from the loaf of bread, golden dust floating in the warm sunlight.
+2027-01-12-largo-11-5d6c | The grass and the trees around the small pitch sway in the breeze in the golden light.
+2027-01-12-largo-12-75df | Golden dust floats through the sunny workshop and leaf shadows move over the clay vase and the wall in the sunlight.
+2027-01-12-largo-13-a953 | The big colourful blanket billows softly on the clothes line in the breeze and falls back again.
+2027-01-12-largo-14-ba8e | Leaf shadows glide slowly over the white wall and the empty frame in the morning sunlight, golden dust floating.
+2027-01-12-largo-15-78dc | The leaves of the small plants tremble in the breeze, golden dust floating in the sunlight.
+2027-01-12-largo-16-7176 | The pale plant trembles softly and golden dust floats through the thin band of sunlight.
+2027-01-12-largo-17-3560 | The leaves of the garden sway in the breeze and leaf shadows move over the wall and the two bicycles in the sunlight.
+2027-01-12-largo-18-77c6 | The lamps behind the windows of the house breathe softly at night, the garden trees swaying in the breeze.
+2027-01-12-largo-19-1e55 | Leaf shadows move over the jar of shells in the morning sunlight, golden dust floating.
+2027-01-12-largo-20-4110 | Leaf shadows move over the cloth and the three little spoons in the morning sunlight, golden dust floating.
+2027-01-12-largo-21-53f1 | The leaves of the two trees and the grass of the hill sway in the breeze, clouds drifting slowly behind.
+2027-01-12-largo-22-8a93 | The two socks swing softly on the line like small flags in the breeze, the leaves behind moving.
+2027-01-12-largo-23-9b45 | The yellow dandelion sways in the breeze, a few seeds drift past in the light, golden dust floating.
+2027-01-12-largo-24-d31b | The flowers of the pink orchid sway very softly, thin mist flowing behind the glass.
+2027-01-12-largo-25-1347 | The flowers of the orchid and the dandelion sway very softly, leaf shadows moving on the wall in the sunlight.
+2027-01-12-largo-26-aa6f | The honeybee hovers in the air near the blue flower, its wings beating very fast, the flower swaying gently.
+2027-01-12-largo-27-245d | Leaf shadows move over the cushions and the wall in the morning sunlight, golden dust floating.
+2027-01-12-largo-28-bc53 | Snow falls slowly over the frozen canal, the bare trees and the brick houses, big soft snowflakes floating down.
+2027-01-12-largo-29-9f40 | Snow falls slowly behind the frosted window, tiny dust floating in the cold light.
+2027-01-12-largo-30-2536 | Leaf shadows move slowly over the closed album and the tablecloth in the morning sunlight, golden dust floating.
+2027-01-12-largo-31-c4f1 | A soft light glides slowly along the long pearl necklace, the golden pearl shining for a moment.
+2027-01-12-largo-32-a6e3 | Leaf shadows move slowly over the blank pages in the morning sunlight, golden dust floating.
+2027-01-12-largo-33-d846 | Leaf shadows move slowly over the shelf and the closed books in the morning sunlight, golden dust floating.
+2027-01-12-largo-34-e23f | The last flames of the bonfire flicker, the fire glows softly and smoke rises slowly at dusk.
+2027-01-12-largo-35-2f85 | Leaf shadows glide slowly over the large white sheet and the tiny pencil in the morning sunlight, golden dust floating.
+2027-01-12-largo-36-fbe4 | A soft light glides slowly over the golden watch, a bright glint moving along its rim.
+2027-01-12-largo-37-38c8 | Leaf shadows move over the tree rings in the sunlight, the ferns around the trunk swaying, golden dust floating.
+2027-01-12-largo-38-60ba | The small purple flower and the big green leaves sway softly in the breeze, golden dust floating in the light.
+2027-01-12-largo-39-9de9 | The single lamp breathes softly over the old telephone at night, tiny dust floating in its light.
+2027-01-12-largo-40-42f3 | Leaf shadows move over the tiny cushions and the open book in the morning sunlight, golden dust floating.
+2027-01-12-largo-41-9dde | The leaves of the small fern sway softly in the breeze, golden dust floating in the light.
+2027-01-12-largo-42-9b4f | Leaf shadows move slowly over the wooden desks in the morning sunlight, golden dust floating through the classroom.
+2027-01-12-largo-43-1041 | Leaf shadows move slowly over the wall behind the round cake in the warm sunlight, golden dust floating.
+2027-01-12-largo-44-2005 | Leaf shadows move slowly over the thick braid of wool in the morning sunlight, golden dust floating.
+2027-01-12-largo-45-2a12 | Leaf shadows move over the old storybook in the morning sunlight, golden dust floating.
+2027-01-12-largo-46-81f0 | The small flowers on the doorstep tremble in the breeze, leaf shadows moving in the morning sunlight.
+2027-01-12-largo-38-e08a | The twisted pine sways in the wind on the cliff, the sea waves moving and glittering below.
+2027-01-12-largo-39-610e | Leaf shadows move slowly over the blank notebook and the glasses in the morning sunlight, golden dust floating.
+2027-01-12-largo-40-7fc0 | The leaves of the big tree and the small plants sway in the breeze, sunbeams moving over the grass of the field.
+2027-01-12-largo-41-0b44 | The clouds drift slowly behind the rainbow, the wet grass and the trees around the house swaying in the breeze.
+2027-01-12-largo-42-4f1d | The leaves of the green plant sway softly and leaf shadows move over the wooden floor in the sunlight.
+2027-01-12-largo-43-5faf | Leaf shadows move over the plate and the table in the morning sunlight, golden dust floating.
+2027-01-12-largo-44-513b | The leaves of the plants sway softly and leaf shadows move over the green armchair in the morning sunlight, golden dust floating.
+2027-01-12-largo-45-a813 | Leaf shadows move slowly over the old sewing box in the warm sunlight, golden dust floating.
+2027-01-12-largo-46-430e | The flowers of the orchid and the dandelion sway very softly at dusk, golden dust floating in the light.
