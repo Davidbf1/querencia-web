@@ -100,6 +100,11 @@ class Viva:
         if 'humo' in s.M: s.M['humo'] = bl(s.M['humo'], .015); s.sube = bool(re.search(r'steam|smoke', o))
         if 'humo' in s.M:                                                                                                          # el vapor no arrastra el color de lo que tiene debajo
             z = cv2.resize(im, (W // 3, H // 3), interpolation=cv2.INTER_AREA); hs = cv2.cvtColor(z, cv2.COLOR_BGR2HSV); k = cv2.dilate((cv2.resize(s.M['humo'], (W // 3, H // 3)) > .05).astype(np.uint8), np.ones((int(E * .05), int(E * .03)))); k = k * ((hs[..., 1] > 95) & (hs[..., 2] > 40)).astype(np.uint8); k = cv2.dilate(k, np.ones((5, 5)))
+            s.fuego = None
+            if re.search(r'\b(flames?|fire)\b', o):                                                                                # hay fuego dentro del humo: el humo sube por detrás y la llama se queda delante
+                g = ((hs[..., 2] > 165) & (z[..., 2].astype(int) - z[..., 0] > 70)).astype(np.uint8); g = cv2.morphologyEx(g, cv2.MORPH_CLOSE, cv2.getStructuringElement(2, (15, 15))); g &= (cv2.resize(s.M['humo'], (W // 3, H // 3)) > .02).astype(np.uint8); n, e, st, _ = cv2.connectedComponentsWithStats(g)
+                g = np.isin(e, [j for j in range(1, n) if st[j][4] > W * H / 9 * 3e-4]).astype(np.uint8)
+                if g.any(): k = np.maximum(k, cv2.dilate(g, np.ones((13, 13)))); s.fuego = cv2.GaussianBlur(cv2.resize(cv2.dilate(g, np.ones((3, 3))) * 1., (W, H)).astype(np.float32), (0, 0), 3)[..., None]
             f = cv2.resize(cv2.inpaint(z, k, 7, cv2.INPAINT_TELEA), (W, H), interpolation=cv2.INTER_CUBIC).astype(np.float32); k = cv2.GaussianBlur(cv2.resize(k * 1., (W, H)).astype(np.float32), (0, 0), 3)[..., None]; s.vapor = s.im * (1 - k) + f * k
         s.pecho = None
         if 'bicho' in s.M and re.search(r'breath|sleep|chest|side rising|snor|rests', o):                                           # el animal respira: sube y baja desde donde se apoya, sin despegarse
@@ -165,7 +170,7 @@ class Viva:
             v = si(q / .83 + f) * .5 + si(q / .47 + f * 2) * .25 + si(q / 2.3 + f) * .6; dx += m ** 1.4 * w * .42 * v; dy += m * h * (.09 * si(q / .59 + f) + .06 * si(q / 1.7 + f))
             L += (.10 * si(q / .83 + f) + .06 * si(q / .29 + f * 3) + .05 * si(q / 2.7)) * np.exp(-((s.xx - cx) ** 2 + (s.yy - cy) ** 2) / (2 * (E * .3) ** 2))
         if 'humo' in s.M:
-            m = s.M['humo']; v = E * (.05 if s.sube else .014); x = s.corre(s.vapor, m, v * (.55 * s.n[0] if s.sube else 1.), v * (-1 + .3 * s.n[1] if s.sube else .1 * s.n[0]), 4.4 if s.sube else 9., t, x)
+            m = s.M['humo']; v = E * (.05 if s.sube else .014); x = s.corre(s.vapor, m, v * (.55 * s.n[0] if s.sube else 1.), v * (-1 + .3 * s.n[1] if s.sube else .1 * s.n[0]), 4.4 if s.sube else 9., t, x); x = x * (1 - s.fuego) + s.im * s.fuego if s.fuego is not None else x
         if 'cae' in s.M: x = s.corre(x, s.M['cae'], 0 * s.xx, 0 * s.yy + E * .09, 1.4, t)
         if s.vaho:                                                                                                                 # hebras de vapor que suben, se abren y se deshacen
             cx, cy, a, al = s.vaho; h = np.clip((cy - s.yy) / al, 0, 1.2); ab = a * (.5 + 1.1 * h); u = (s.xx - cx - E * .035 * h * si(q / 4.1 + h * 5) - E * .02 * h * si(q / 2.3 + h * 9)) / ab

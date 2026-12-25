@@ -12,7 +12,6 @@ tk-suspira-5-9c82 | White curtains billow softly inward at the open balcony and 
 2027-01-05-corto-0-7230 | White feathers float slowly down through the air around the plump red cushion, and the deep dent in its middle slowly fills out again.
 2027-01-05-corto-1-ba98 | Soft daylight glides over the glass dome, bright reflections slide along the curved glass and tiny specks of dust float in the sunbeam around the small red cushion.
 2027-01-05-corto-2-61e3 | Specks of golden dust drift slowly up through the tall round library, the warm lamps glow and swing very slightly on their chains.
-2027-01-05-corto-3-08b9 | The copper kettle boils over on the stove, its lid rattles, thick white steam pours out and rolls through the kitchen, and the tall flame dances underneath.
 2027-01-05-corto-4-622e | A thin thread of steam rises slowly from the cup of tea and curls in the evening light, while the copper kettle rests quietly beside it.
 2027-01-05-corto-6-d8da | Seeds come loose from the dandelion head one by one and drift slowly away on the breeze in the warm light, while the grass of the meadow sways.
 2027-01-06-corto-0-b45c | Thin curtains billow inward with the breeze at the open window and fall back again, while the sea ripples and glitters in the morning light.
@@ -960,3 +959,4 @@ tk-tres-am-2-bb82 | Leaf shadows move slowly over the cork board and the paper n
 tk-tres-am-3-8f08 | Leaf shadows move slowly over the wall and the wooden table in the warm sunlight, light glides over the colourful spinning top, golden dust floating.
 tk-tres-am-5-3e58 | The grass and the bushes sway in the breeze while the clouds drift slowly in the pink sky, golden dust floating.
 tk-ridicula-0-c070 | Light sweeps slowly over the old wooden door and the bag in the dark room at night, a bright glint on the cobwebs, silver dust floating.
+2027-01-05-corto-3-08b9 | The tall flame flickers and dances in the dark kitchen at night while smoke rises slowly behind it, its warm glow breathes over the copper pot, golden dust floating.
