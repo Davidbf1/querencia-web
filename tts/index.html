@@ -3,15 +3,10 @@
 <body style="margin:0;background:transparent">
 <script type="module">
 // Página oculta del WebView (app nativa): recibe órdenes de la app y devuelve audio WAV en base64. Nada sale del dispositivo.
-import * as M from './motor.js';
 const enviar = (o) => (window.ReactNativeWebView ? window.ReactNativeWebView.postMessage(JSON.stringify(o)) : console.log(JSON.stringify(o)));
-async function orden(m) {
-  try {
-    if (m.t === 'estado') enviar({ t: 'estado', id: m.id, descargada: await M.descargada(m.voz) });
-    else if (m.t === 'cargar') { await M.cargar(m.voz, (f) => enviar({ t: 'progreso', id: m.id, f })); enviar({ t: 'listo', id: m.id }); }
-    else if (m.t === 'hablar') { const w = await M.hablar(m.voz, m.texto, m.velocidad); enviar({ t: 'audio', id: m.id, b64: M.aBase64(w) }); }
-  } catch (e) { enviar({ t: 'error', id: m.id, msg: String((e && e.message) || e) }); }
-}
+// Retirado (25-12-2026): cargar la voz en el móvil gastaba cerca de 600 MB y dejaba la app bloqueada; además, estas voces no gustan.
+// Se contesta «no» al momento y la app sigue con la voz del dispositivo, sin descargar nada. Las grabaciones buenas van en querencia-videos/voz.
+function orden(m) { enviar(m.t === 'estado' ? { t: 'estado', id: m.id, descargada: false } : { t: 'error', id: m.id, msg: 'voz retirada' }); }
 const recibir = (e) => { try { orden(typeof e.data === 'string' ? JSON.parse(e.data) : e.data); } catch {} };
 window.addEventListener('message', recibir); document.addEventListener('message', recibir);
 window.querenciaOrden = (s) => orden(JSON.parse(s));
