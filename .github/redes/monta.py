@@ -160,7 +160,7 @@ def hace(g, IM, VO, MU, SAL):
     for a, b in zip(esc, esc[1:]): a['b'] = b['a'] = b['a'] - PAUSA * .5 - (CAP * .6 if b['cap'] else 0)                                          # el corte, en medio del silencio
     assert not LG or 600 < dur < 1800, (g['id'], dur)
     esc[-1]['b'] = tapa; N = round(dur * FPS); d = f"{SAL}/{g['id']}"
-    sub, gan, mar, pie = fu('inter', 62), fu('fraunces', 104), fu('fraunces', 132), fu('inter', 40); fue = g['fuente'][1:] if g['fuente'][0] == '=' else 'Fuente: ' + re.sub(r' · doi\S+', '', g['fuente']).replace(' · ', '; ')
+    sub, gan, mar = fu('inter', 62), fu('fraunces', 104), fu('fraunces', 132)
     if LG:                                                                                          # abajo a la izquierda: el título al empezar, el de cada capítulo y las frases clave
         tit, cap, cla = fu('fraunces', 100), fu('fraunces', 72), fu('fraunces', 60); capas, gl = [], equilibra(g['titulo'], tit, 1250); abajo = lambda t, f, i, an=1250: (lambda l: letras(l, f, 940 - (len(l) - 1) * i, i, 1., 110))(equilibra(t, f, an))
         for k, e in enumerate(esc):
@@ -168,7 +168,7 @@ def hace(g, IM, VO, MU, SAL):
             if e['clave']: c.append((max(e['voz'] + 1., c[0][1] + .4 if c else 0), e['b'] - .3, abajo(e['clave'], cla, 72)))
             capas.append(c)
         fm = fu('inter', 46); lm = equilibra(g['marca']['texto'], fm, 1000) if g.get('marca') else ['Bienestar y calma, en español.']
-        cierre = [letras(['Querencia'], fu('fraunces', 150), 330, 0, 1., 110), letras(lm + ['Gratis en Google Play'], fm, 470, 66, 1., 114), letras(equilibra(fue, pie, 760), pie, 700, 54, .85, 114)]
+        cierre = [letras(['Querencia'], fu('fraunces', 150), 330, 0, 1., 110), letras(lm + ['Gratis en Google Play'], fm, 470, 66, 1., 114)]
         open(f'{d}.srt', 'w').write('\n'.join(f"{i + 1}\n{reloj(a, 1)} --> {reloj(b, 1)}\n{x}\n" for i, (a, b, x) in enumerate(x for e in esc for x in e['subs'])))
         g['descripcion'] = g.get('descripcion', g['texto']).replace('{INDICE}', '\n'.join(f"{reloj(e['a'] if k else 0)} {e['cap']}" for k, e in enumerate(esc) if e['cap']))
     else: capas = [[(a, b, letras(equilibra(s.rstrip(',;:'), sub, 860), sub, 1392, 78)) for a, b, s in e['subs']] for e in esc]; gl = equilibra(g['gancho'], gan, 900); hg = letras(gl, gan, 470 - (len(gl) - 1) * 58, 116, velo=1.9)      # con velo: el título se lee también sobre flores o cielo claro
@@ -176,7 +176,7 @@ def hace(g, IM, VO, MU, SAL):
         tinta, crema, coral = (52, 26, 48), (253, 247, 236), (232, 92, 74); fp = fu('inter-negra', 92); fg = fu('fraunces', 108)
         capas = [[(a, b, Placa(equilibra(x.rstrip(',;:'), fp, 830), fp, 1400, tinta, crema)) for a, b, x in e['subs']] for e in esc]; hg = Placa(equilibra(g['gancho'], fg, 820), fg, 520, (255, 255, 255), coral)
         for e in esc: n = max(1, round((e['b'] - e['a']) / 1.6)); e['cortes'] = [e['a'] + (e['b'] - e['a']) * i / n for i in range(1, n)]
-    if not LG: fm = fu('inter', 52); lm = equilibra(g['marca']['texto'], fm, 820) if g.get('marca') else ['Bienestar y calma, en español.']; cierre = [letras(['Querencia'], mar, 720, 0), letras(lm, fm, 860, 72), letras(['Gratis en Google Play'], fu('inter', 44), 860 + 72 * len(lm) + 40, 0, .85), letras(equilibra(fue, pie, 860), pie, 1360 if RP else 1660, 54, .85)]
+    if not LG: fm = fu('inter', 52); lm = equilibra(g['marca']['texto'], fm, 820) if g.get('marca') else ['Bienestar y calma, en español.']; cierre = [letras(['Querencia'], mar, 720, 0), letras(lm, fm, 860, 72), letras(['Gratis en Google Play'], fu('inter', 44), 860 + 72 * len(lm) + 40, 0, .85)]      # la fuente del estudio va solo en la descripción, nunca en pantalla
     peso = ['-crf', '18'] if not LG else ['-crf', '19', '-maxrate', f'{int(90e3 * 8 / dur - 200)}k', '-bufsize', f'{int(180e3 * 8 / dur)}k']      # los largos, por debajo de 95 MB
     v = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', *peso, '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-vf', 'scale=out_color_matrix=bt709', f'{d}.v.mp4'], stdin=subprocess.PIPE)
     k, listo, llueve = 0, None, None
