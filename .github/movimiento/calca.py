@@ -15,7 +15,7 @@ def mano(q):
 def muneca(m):                                                                                                # el talón de la mano: lo que menos cambia de forma
     y, x = np.nonzero(m); k = y > np.percentile(y, 60); return np.array([x[k].mean(), y[k].mean()])
 if __name__ == '__main__':
-    F = lee(sys.argv[1]); H, W = F[0].shape[:2]; x, y, L = map(int, sys.argv[3].split(',')); G = [f.copy() for f in F]; C = next((tuple(map(int, a[7:].split(','))) for a in sys.argv[4:] if a.startswith('centro=')), None); E = 2
+    F = lee(sys.argv[1]); H, W = F[0].shape[:2]; x, y, L = map(int, sys.argv[3].split(',')); G = [f.copy() for f in F]; R = str(round(cv2.VideoCapture(sys.argv[1]).get(cv2.CAP_PROP_FPS)) or 16); C = next((tuple(map(int, a[7:].split(','))) for a in sys.argv[4:] if a.startswith('centro=')), None); E = 2
     corta = lambda i: cv2.resize(F[i][y:y + L, x:x + L], (L * E, L * E), interpolation=cv2.INTER_CUBIC); P = {}
     pos = lambda i: P.setdefault(i, muneca(mano(corta(i))[0]))
     for a in sys.argv[4:]:
@@ -27,6 +27,6 @@ if __name__ == '__main__':
             if (h[e == k] > 0).any(): r[e == k] = 1
         lleno = np.where((a_ > .5) | (r > 0), 1, 0).astype(np.uint8); z = cv2.inpaint(d.astype(np.uint8), lleno, 7, cv2.INPAINT_TELEA).astype(np.float32); rs = cv2.GaussianBlur(r.astype(np.float32), (0, 0), 1.2)[..., None]; d = d * (1 - rs) + z * rs
         d = d * (1 - a_[..., None]) + w(q.astype(np.float32)) * a_[..., None]; G[i][y:y + L, x:x + L] = cv2.resize(np.clip(d, 0, 255).astype(np.uint8), (L, L), interpolation=cv2.INTER_AREA); print(i, 'con la mano de', j, 'movida', (s / E).round(1), 'resto', int(r.sum()))
-    p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', '16', '-i', '-', '-c:v', 'libx264', '-crf', '6', '-preset', 'slow', '-pix_fmt', 'yuv444p', sys.argv[2]], stdin=subprocess.PIPE)
+    p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', R, '-i', '-', '-c:v', 'libx264', '-crf', '6', '-preset', 'slow', '-pix_fmt', 'yuv444p', sys.argv[2]], stdin=subprocess.PIPE)
     for f in G: p.stdin.write(f.tobytes())
     p.stdin.close(); p.wait()
