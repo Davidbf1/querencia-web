@@ -192,4 +192,4 @@ vs.forEach((v,i)=>{const s=i==b.dataset.v;if(s){carga(v);if(!quieto)v.play().cat
 /* las puertas están cerradas y se abren al llegar a ellas; sin movimiento, están abiertas desde el principio */
 const abre=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('abierta')),{threshold:.5});
 if(!quieto){document.documentElement.classList.add('cierra');document.querySelectorAll('.puerta').forEach(p=>abre.observe(p))}
-</script></body></html>
+</script><script>try { if (Object.keys(localStorage).some((k) => k.startsWith('querencia.'))) document.querySelectorAll('a.abre').forEach((a) => { a.textContent = 'Abrir tu Querencia' }) } catch {}</script></body></html>
