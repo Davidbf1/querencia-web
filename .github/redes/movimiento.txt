@@ -953,7 +953,9 @@ t07-dar-cita-0-c5de | The lit windows of the tiny shop glow and breathe warmly i
 t07-dar-cita-2-6f70 | Leaf shadows move slowly over the wall and the wooden box in the warm sunlight, golden dust floating.
 t07-dar-cita-4-91f4 | Leaf shadows move slowly over the wall and the blue wool in the warm sunlight, golden dust floating.
 t07-dar-cita-5-9961 | The owl breathes slowly on its branch, its chest rising and falling, in front of the glowing full moon, a few feathers floating down.
-t07-dar-cita-1-bd79 | The lantern above the small door glows and breathes warmly at night, the leaves of the bush sway, tiny dust floating in its light.
 t08-cinco-senales-6-1f8b | The warm glow from the half open door breathes and spreads along the quiet corridor at night, light glides slowly over the walls, golden dust floating.
 t10-dormir-perfecto-1-8539 | The tired little owl breathes slowly at the window, its chest rising and falling, the full moon glowing behind.
 t13-lunes-triste-6-8c8d | Steam rises from the two cups on the bench while a few snowflakes fall slowly in the morning light and the clouds drift.
+t07-dar-cita-1-bd79 | The lantern above the small door glows and breathes warmly at night, light glides slowly over the wooden door, the leaves of the bush sway, tiny dust floating.
+t08-cinco-senales-1-f83c | Leaf shadows move slowly over the wooden table and the magnifying glass in the warm sunlight, a bright glint on the glass marbles, golden dust floating.
+t09-apego-5-befa | The snail breathes slowly on the path while the flowers and the grass sway in the breeze and leaf shadows move in the sunlight.
