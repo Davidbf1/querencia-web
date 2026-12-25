@@ -38,6 +38,15 @@ def punta(m, w, h):
     while i + 1 < len(k) and k[i + 1] >= k[:i + 1].max() * .9: i += 1
     b = i + int(np.argmin(k[i:]))
     return max(4, min(top, b + 1 if b > i and k[b] < k[:i + 1].max() * .82 else top))
+def rellena(m, tope):
+    """Tapa los agujeros pequeños de una máscara (el corazón blanco de una llama no es «amarillo», pero sigue siendo llama)."""
+    n, e, st, _ = cv2.connectedComponentsWithStats((m == 0).astype(np.uint8), connectivity=4); m = m.copy()
+    for j in range(1, n):
+        x, y, w, h, a = st[j]
+        if a < tope and x > 0 and y > 0 and x + w < m.shape[1] and y + h < m.shape[0]: m[e == j] = 1
+    return m
+
+
 def nube(H, W, paso, sem, k=2):
     """Ruido suave de -1 a 1 con manchas de «paso» píxeles."""
     r = np.random.default_rng(sem); a = cv2.resize(r.normal(0, 1, (int(H / paso) + 3, int(W / paso) + 3)).astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC); return np.tanh(a * .9)
@@ -102,10 +111,11 @@ class Viva:
             z = cv2.resize(im, (W // 3, H // 3), interpolation=cv2.INTER_AREA); hs = cv2.cvtColor(z, cv2.COLOR_BGR2HSV); k = cv2.dilate((cv2.resize(s.M['humo'], (W // 3, H // 3)) > .05).astype(np.uint8), np.ones((int(E * .05), int(E * .03)))); k = k * ((hs[..., 1] > 95) & (hs[..., 2] > 40)).astype(np.uint8); k = cv2.dilate(k, np.ones((5, 5)))
             s.fuego = None
             if re.search(r'\b(flames?|fire)\b', o):                                                                                # hay fuego dentro del humo: el humo sube por detrás y la llama se queda delante
-                g = ((hs[..., 2] > 165) & (z[..., 2].astype(int) - z[..., 0] > 70)).astype(np.uint8); g = cv2.morphologyEx(g, cv2.MORPH_CLOSE, cv2.getStructuringElement(2, (15, 15))); g &= (cv2.resize(s.M['humo'], (W // 3, H // 3)) > .02).astype(np.uint8); n, e, st, _ = cv2.connectedComponentsWithStats(g)
+                zi = z.astype(int); g = ((zi[..., 2] > 195) & (zi[..., 2] - zi[..., 0] > 88) | (zi[..., 2] > 242) & (zi[..., 1] > 225)).astype(np.uint8); g = cv2.morphologyEx(g, cv2.MORPH_CLOSE, cv2.getStructuringElement(2, (15, 15))); g &= (cv2.resize(s.M['humo'], (W // 3, H // 3)) > .02).astype(np.uint8); g = rellena(g, W * H / 9 * .01); n, e, st, _ = cv2.connectedComponentsWithStats(g)
                 g = np.isin(e, [j for j in range(1, n) if st[j][4] > W * H / 9 * 3e-4]).astype(np.uint8)
-                if g.any(): k = np.maximum(k, cv2.dilate(g, np.ones((13, 13)))); s.fuego = cv2.GaussianBlur(cv2.resize(cv2.dilate(g, np.ones((3, 3))) * 1., (W, H)).astype(np.float32), (0, 0), 3)[..., None]
-            f = cv2.resize(cv2.inpaint(z, k, 7, cv2.INPAINT_TELEA), (W, H), interpolation=cv2.INTER_CUBIC).astype(np.float32); k = cv2.GaussianBlur(cv2.resize(k * 1., (W, H)).astype(np.float32), (0, 0), 3)[..., None]; s.vapor = s.im * (1 - k) + f * k
+                if g.any(): k = cv2.dilate(g, np.ones((13, 13))); s.fuego = cv2.GaussianBlur(cv2.resize(cv2.dilate(g, np.ones((3, 3))) * 1., (W, H)).astype(np.float32), (0, 0), 3)[..., None]
+            k = rellena(k, W * H / 9 * .01)
+            f = cv2.resize(cv2.inpaint(z, k, 7, cv2.INPAINT_TELEA), (W, H), interpolation=cv2.INTER_CUBIC).astype(np.float32); k = cv2.GaussianBlur(cv2.resize(k * 1., (W, H)).astype(np.float32), (0, 0), 3 if s.fuego is None else 9)[..., None]; s.vapor = s.im * (1 - k) + f * k
         s.pecho = None
         if 'bicho' in s.M and re.search(r'breath|sleep|chest|side rising|snor|rests', o):                                           # el animal respira: sube y baja desde donde se apoya, sin despegarse
             m = (s.M['bicho'] > .45).astype(np.uint8); n, et, st, ce = cv2.connectedComponentsWithStats(m)
