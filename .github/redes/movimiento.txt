@@ -85,7 +85,6 @@ t02-ese-mensaje-0-840c | Big snowflakes fall slowly outside the window and the b
 t02-ese-mensaje-1-e9a5 | Snowflakes fall slowly over the garden, and a little snow slides off the top of the red mailbox and drops to the ground.
 t02-ese-mensaje-3-d729 | The white paper airplane lifts off the windowsill on a breeze and glides slowly out into the sun, the flowers nodding as it passes.
 t02-ese-mensaje-4-5042 | Snowflakes fall slowly on the small gift box, the ends of its ribbon flutter and the warm light under the door flickers.
-t02-ese-mensaje-5-e8be | The candle flame sways in the window and its warm glow breathes on the glass while snow falls slowly outside in the night.
 t02-ese-mensaje-6-801c | The lanterns between the two houses light up one after another and swing gently, snow falling slowly over the hills.
 t03-silla-vacia-0-0dff | The candle flame sways beside the empty chair and snowflakes fall slowly behind the window.
 t03-silla-vacia-1-4f4c | Snow falls slowly over the two paths and a little powder snow slides down from a branch, morning light growing between the trees.
@@ -935,7 +934,6 @@ tk-soledad-0-6d79 | The candle flame at the far end of the long table sways and 
 2027-01-15-corto-3-357f | Leaf shadows move slowly over the wall and the old brass balance in the warm sunlight, golden dust floating.
 2027-01-16-corto-2-fdde | Smoke rises slowly in a thin line and curls in the dark blue room at night while the warm glow below breathes, light glides slowly through the air.
 2027-01-17-corto-1-8c9c | Hundreds of tiny warm lights glow and breathe in the night valley, thin fog drifts slowly between the hills, light glides slowly over them.
-t02-ese-mensaje-2-f5d9 | Leaf shadows move slowly over the wall and the wooden table in the warm sunlight around the brass scale and the small envelope, golden dust floating.
 tk-propositos-0-6eb8 | Leaf shadows move slowly over the wooden desk, the crumpled paper ball and the confetti in the warm sunlight, golden dust floating.
 tk-propositos-2-207c | Snow falls slowly over the hill, the red sled and the village while the clouds drift in the sky and light glides slowly over the snow.
 tk-para-cuando-4-228d | The fir branches sway very gently around the basket, light glides slowly over the bread at night, golden dust floating.
@@ -960,3 +958,5 @@ tk-tres-am-3-8f08 | Leaf shadows move slowly over the wall and the wooden table 
 tk-tres-am-5-3e58 | The grass and the bushes sway in the breeze while the clouds drift slowly in the pink sky, golden dust floating.
 tk-ridicula-0-c070 | Light sweeps slowly over the old wooden door and the bag in the dark room at night, a bright glint on the cobwebs, silver dust floating.
 2027-01-05-corto-3-08b9 | The tall flame flickers and dances in the dark kitchen at night while smoke rises slowly behind it, its warm glow breathes over the copper pot, golden dust floating.
+t02-ese-mensaje-2-f5d9 | Light sweeps slowly over the brass scale and the small envelope in the dark room at night, a bright glint on the pans, golden dust floating.
+t02-ese-mensaje-5-e8be | The candle flame flickers on the windowsill at night and its warm glow breathes over the wood while snow falls outside the window, light glides slowly over the frame.

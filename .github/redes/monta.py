@@ -61,11 +61,11 @@ def plano(g, d, k, u, f=1., zoom=1.):
     z, x, y = CAMARA[k % 7]; s = u - .5; e = (1.075 + abs(f - 1) * .02 + z * s * .05 * f) * zoom; p = d - .45
     m = 1 / (e + z * s * .07 * p * f); dx, dy = x * s * 46 * (.35 + p) * f, y * s * 40 * (.35 + p) * f
     return cv2.remap(g, CX + (XX - CX) * m + dx, CY + (YY - CY) * m + dy, cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT)
-def letras(lineas, f, y, inter, op=1., x=None):
+def letras(lineas, f, y, inter, op=1., x=None, velo=0.):
     """Texto blanco con una sombra suave, centrado (o desde x): (color, transparencia) listos para poner encima."""
     c = Image.new('L', (W, H), 0); p = ImageDraw.Draw(c)
     for i, l in enumerate(lineas): p.text((W / 2 if x is None else x, y + i * inter), l, font=f, fill=255, anchor='mm' if x is None else 'lm')
-    s = c.filter(ImageFilter.GaussianBlur(16)); s2 = c.filter(ImageFilter.GaussianBlur(4)); a = np.asarray(c, np.float32) / 255 * op; b = np.clip(np.asarray(s, np.float32) / 255 * 1.35 + np.asarray(s2, np.float32) / 255 * .55 + (0 if x is None else np.asarray(c.filter(ImageFilter.GaussianBlur(70)), np.float32) / 255 * 2.6), 0, .82) * op
+    s = c.filter(ImageFilter.GaussianBlur(16)); s2 = c.filter(ImageFilter.GaussianBlur(4)); a = np.asarray(c, np.float32) / 255 * op; b = np.clip(np.asarray(s, np.float32) / 255 * 1.35 + np.asarray(s2, np.float32) / 255 * .55 + (0 if x is None else np.asarray(c.filter(ImageFilter.GaussianBlur(70)), np.float32) / 255 * 2.6) + (np.asarray(c.filter(ImageFilter.GaussianBlur(46)), np.float32) / 255 * velo if velo else 0), 0, .82) * op
     t = np.nonzero(b.max(1) > .004)[0]; r = slice(t[0], t[-1] + 1); return r, a[r][..., None], b[r][..., None]
 def pon(x, capa, op=1.):
     r, a, b = capa; z = x[r].astype(np.float32); z = z * (1 - b * op) + np.float32([30, 18, 34]) * b * op * .55; x[r] = np.clip(z * (1 - a * op) + 255 * a * op, 0, 255).astype(np.uint8)
@@ -171,7 +171,7 @@ def hace(g, IM, VO, MU, SAL):
         cierre = [letras(['Querencia'], fu('fraunces', 150), 330, 0, 1., 110), letras(lm + ['Gratis en Google Play'], fm, 470, 66, 1., 114), letras(equilibra(fue, pie, 760), pie, 700, 54, .85, 114)]
         open(f'{d}.srt', 'w').write('\n'.join(f"{i + 1}\n{reloj(a, 1)} --> {reloj(b, 1)}\n{x}\n" for i, (a, b, x) in enumerate(x for e in esc for x in e['subs'])))
         g['descripcion'] = g.get('descripcion', g['texto']).replace('{INDICE}', '\n'.join(f"{reloj(e['a'] if k else 0)} {e['cap']}" for k, e in enumerate(esc) if e['cap']))
-    else: capas = [[(a, b, letras(equilibra(s.rstrip(',;:'), sub, 860), sub, 1392, 78)) for a, b, s in e['subs']] for e in esc]; gl = equilibra(g['gancho'], gan, 900); hg = letras(gl, gan, 470 - (len(gl) - 1) * 58, 116)
+    else: capas = [[(a, b, letras(equilibra(s.rstrip(',;:'), sub, 860), sub, 1392, 78)) for a, b, s in e['subs']] for e in esc]; gl = equilibra(g['gancho'], gan, 900); hg = letras(gl, gan, 470 - (len(gl) - 1) * 58, 116, velo=1.9)      # con velo: el título se lee también sobre flores o cielo claro
     if RP:                                                                                          # TikTok: el gancho en coral arriba, las palabras en crema, y un corte de encuadre cada segundo y medio
         tinta, crema, coral = (52, 26, 48), (253, 247, 236), (232, 92, 74); fp = fu('inter-negra', 92); fg = fu('fraunces', 108)
         capas = [[(a, b, Placa(equilibra(x.rstrip(',;:'), fp, 830), fp, 1400, tinta, crema)) for a, b, x in e['subs']] for e in esc]; hg = Placa(equilibra(g['gancho'], fg, 820), fg, 520, (255, 255, 255), coral)
