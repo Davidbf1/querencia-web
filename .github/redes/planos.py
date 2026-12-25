@@ -3,7 +3,6 @@ La duración sale de la voz ya grabada: en TikTok el plano va casi a velocidad r
 import json, math, os, re, subprocess, sys
 A = os.path.dirname(os.path.abspath(__file__)); R = subprocess.run; COLA = ' 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.'
 SOLO = 'A person appears. A hand, fingers or an arm reaches into the picture. New objects, animals or characters appear from the edge. Powder pours, sparks burst, an explosion. Text, letters.'
-TERRENO = ' The mountains, hills, ground, rocks and buildings bend, ripple, stretch or melt like waves; the landscape warps and changes shape.'   # el paisaje es firme: se mueven el aire, el agua, la hierba, las nubes y el fuego
 GENTE = 'Extra hands, extra fingers, fused fingers, an extra arm, another person appears, a deformed body. New objects appear from the edge. Sparks burst, an explosion. Text, letters.'
 lee = lambda f: json.load(open(f'{A}/{f}')); G = {g['id']: g for g in lee('guiones.json')}; I = {j['n']: j for j in lee('../klein/listas/redes.json')}; M = dict(l.rstrip('\n').split(' | ', 1) for l in open(f'{A}/movimiento.txt') if ' | ' in l and l[0] != '#')
 def dura(f):
@@ -23,6 +22,5 @@ N = os.environ.get('SOLO'); sal = [x for x in sal if not N or x['n'] in N.split(
 if os.environ.get('NATURAL'):                                                                                                # solo los que el método ligero (viva.py) no sabe mover, y que aún no tienen plano
     v = open(f'{A}/viva.py').read(); ns = {'re': re}; exec(v[v.index('CLASES ='):v.index('RED = {}')], ns); ya = {x[:-4] for x in R(['git', 'ls-tree', '-r', '--name-only', 'origin/planos'], capture_output=True, text=True).stdout.split()}; sal = [x for x in sal if ns['natural'](M.get(x['n'], x['orden'])) and x['n'] not in ya]
 E = [int(q) for q in os.environ.get('SEMILLAS', '').split(',') if q]
-for x in sal: x['lejos'] += TERRENO
 sal = [{**x, 'n': f"{x['n']}_s{q}", 'semilla': q} for q in E for x in sal] if E else sal                                      # varias tomas de cada plano, para elegir la buena a ojo (elige.py la deja en la rama planos)
 json.dump(sal, open(f'{A}/{os.environ.get('LISTA', 'planos')}.json', 'w'), ensure_ascii=False, indent=0); print(len(sal), 'planos,', sum(sum(x['cuadros']) for x in sal), 'fotogramas; sin orden propia:', sum(re.sub('_s[0-9]+$', '', x['n']) not in M for x in sal), '; falta lámina o voz:', {k: len(v) for k, v in falta.items()})
