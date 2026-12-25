@@ -114,6 +114,10 @@ class Viva:
                 zi = z.astype(int); g = ((zi[..., 2] > 195) & (zi[..., 2] - zi[..., 0] > 88) | (zi[..., 2] > 242) & (zi[..., 1] > 225)).astype(np.uint8); g = cv2.morphologyEx(g, cv2.MORPH_CLOSE, cv2.getStructuringElement(2, (15, 15))); g &= (cv2.resize(s.M['humo'], (W // 3, H // 3)) > .02).astype(np.uint8); g = rellena(g, W * H / 9 * .01); n, e, st, _ = cv2.connectedComponentsWithStats(g)
                 g = np.isin(e, [j for j in range(1, n) if st[j][4] > W * H / 9 * 3e-4]).astype(np.uint8)
                 if g.any(): k = cv2.dilate(g, np.ones((13, 13))); s.fuego = cv2.GaussianBlur(cv2.resize(cv2.dilate(g, np.ones((3, 3))) * 1., (W, H)).astype(np.float32), (0, 0), 3)[..., None]
+            if s.fuego is None and re.search(r'\bclouds?\b', o):                                                                    # la luna y el sol se quedan quietos: las nubes no se los llevan
+                q = cv2.resize(busca(im, ['the moon'])['the moon'], (W // 3, H // 3)) > .3; g = (cv2.dilate(q.astype(np.uint8), np.ones((9, 9))) & (hs[..., 2] > 150) & (hs[..., 1] < 110)).astype(np.uint8); g = rellena(cv2.morphologyEx(g, cv2.MORPH_CLOSE, np.ones((7, 7))), W * H / 9 * .01); n, e, st, _ = cv2.connectedComponentsWithStats(g)
+                j = max((j for j in range(1, n) if st[j][4] > W * H / 9 * 2e-4 and st[j][4] > .62 * st[j][2] * st[j][3] and .75 < st[j][2] / st[j][3] < 1.33 and st[j][4] < W * H / 9 * .08), key=lambda j: st[j][4], default=0)
+                if j: g = (e == j).astype(np.uint8); u = max(5, int(st[j][2] * .16)) | 1; k = np.maximum(k, cv2.dilate(g, np.ones((u, u)))); s.fuego = cv2.GaussianBlur(cv2.resize(cv2.dilate(g, np.ones((3, 3))) * 1., (W, H)).astype(np.float32), (0, 0), 2.5)[..., None]
             k = rellena(k, W * H / 9 * .01)
             f = cv2.resize(cv2.inpaint(z, k, 7, cv2.INPAINT_TELEA), (W, H), interpolation=cv2.INTER_CUBIC).astype(np.float32); k = cv2.GaussianBlur(cv2.resize(k * 1., (W, H)).astype(np.float32), (0, 0), 3 if s.fuego is None else 9)[..., None]; s.vapor = s.im * (1 - k) + f * k
         s.pecho = None
