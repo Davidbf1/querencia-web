@@ -105,7 +105,6 @@ t04-sin-internet-6-9ab1 | The wooden door swings slowly wide open, sunlight pour
 t05-soledad-0-5c78 | Smoke rises slowly from the chimney of the small cabin, its window glows and the stars twinkle over the snowy valley.
 t05-soledad-1-fab8 | Morning mist flows slowly through the gap in the old footbridge while the river runs underneath.
 t05-soledad-2-677d | Warm light glides over the old iron keys and stops on the small golden key, which shines.
-t05-soledad-3-e177 | The clear spot in the frosted window slowly grows as the ice melts, drops run down and the sunny garden sways behind.
 t05-soledad-4-4341 | The lamp light flickers and the huge shadow of the tiny toy dog grows and shrinks slowly on the wall; the toy does not move.
 t05-soledad-5-0e69 | Steam rises from the mug on the windowsill and curls next to the old telephone while snow falls outside.
 t05-soledad-6-bdee | The small lanterns light up one after another along the stone path towards the open door with warm light.
@@ -957,3 +956,4 @@ tk-amigo-0-4c87 | Steam rises from the mug while leaf shadows move slowly over t
 tk-amigo-5-ddea | Leaf shadows move slowly over the wooden floor and the soft cushion in the warm sunlight, golden dust floating.
 t02-ese-mensaje-2-f5d9 | Light glides slowly over the brass scale and the small envelope, a bright glint moving along its rim, golden dust floating.
 2027-01-05-corto-5-6df6 | The ring of tiny blue flames of the fire glows softly and breathes, calmer and calmer, its blue light moving on the metal at night, tiny dust floating.
+t05-soledad-3-e177 | The leaves and branches of the sunny garden sway behind the clear spot of the frosted window, warm light slides over the ice, golden dust floating.
