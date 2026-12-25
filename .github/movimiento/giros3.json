@@ -102,5 +102,57 @@
 "shift": 3,
 "semilla": 4,
 "orden": "lleva"
+},
+{
+"n": "lia-hv-s1",
+"ini": "lia_hi_a.webp",
+"fin": "lia_hv_b.webp",
+"recorte": "0,0,1024",
+"tam": 480,
+"cuadros": 17,
+"pasos": 20,
+"guia": 5,
+"shift": 3,
+"semilla": 1,
+"orden": "gira"
+},
+{
+"n": "lia-hv-s2",
+"ini": "lia_hi_a.webp",
+"fin": "lia_hv_b.webp",
+"recorte": "0,0,1024",
+"tam": 480,
+"cuadros": 17,
+"pasos": 20,
+"guia": 5,
+"shift": 3,
+"semilla": 2,
+"orden": "gira"
+},
+{
+"n": "lia-hv-s3",
+"ini": "lia_hi_a.webp",
+"fin": "lia_hv_b.webp",
+"recorte": "0,0,1024",
+"tam": 480,
+"cuadros": 17,
+"pasos": 20,
+"guia": 5,
+"shift": 3,
+"semilla": 3,
+"orden": "gira"
+},
+{
+"n": "lia-hv-s4",
+"ini": "lia_hi_a.webp",
+"fin": "lia_hv_b.webp",
+"recorte": "0,0,1024",
+"tam": 480,
+"cuadros": 17,
+"pasos": 20,
+"guia": 5,
+"shift": 3,
+"semilla": 4,
+"orden": "gira"
 }
 ]

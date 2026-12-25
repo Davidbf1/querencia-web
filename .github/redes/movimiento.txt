@@ -111,16 +111,9 @@ t05-soledad-6-bdee | The small lanterns light up one after another along the sto
 t06-dejar-de-0-2209 | The sun rises slowly behind the wooden signpost, its light spreading over the snow, powder snow blowing across the crossroads.
 t06-dejar-de-1-c104 | The paper lanterns along the snowy road light up one after another into the distance while snow falls slowly.
 t06-dejar-de-2-67c3 | The small sailing boat moves forward over the waves towards the golden horizon, its white sail full of wind.
-t06-dejar-de-3-bc05 | Colourful marbles drop one by one into the fuller glass jar and roll into place, sparkling in the light.
 t06-dejar-de-4-1cb7 | Steam rises from the cup of tea beside the lit lamp and thin clouds pass slowly in front of the moon.
 t06-dejar-de-5-c277 | A breeze turns one blank page of the open notebook slowly and the pencil rolls a little, morning light moving.
-t06-dejar-de-6-8e8a | The snow melts slowly around the small green sprout, which straightens up and opens two leaves in the sun.
-t07-dar-cita-0-c5de | The lights of the tiny shop flicker warmly in the dark street, its sign swings softly and thin fog drifts past.
-t07-dar-cita-1-bd79 | The little brass bell above the small door swings and rings while the lantern sways.
-t07-dar-cita-2-6f70 | The folded papers settle one by one inside the small wooden box and its lid closes slowly.
 t07-dar-cita-3-6e0f | The row of small candles flickers in the dark and the flames go out softly one after another, leaving thin smoke.
-t07-dar-cita-4-91f4 | The tangled blue wool slowly unravels and its thread winds onto the neat round ball, which turns.
-t07-dar-cita-5-9961 | The owl turns its head slowly, blinks its big round eyes and ruffles its feathers in front of the full moon.
 t07-dar-cita-6-964f | Leaves fall slowly from the tree around the small closed box on the bench and the late light flickers.
 t08-cinco-senales-0-ad5a | The colourful threads swirl slowly inside the crystal ball and light slides over the glass.
 t08-cinco-senales-1-7acd | The glass marbles roll slowly under the magnifying glass, looking huge through the lens, light dancing in their colours.
@@ -128,7 +121,6 @@ t08-cinco-senales-2-94ba | Sunlight glides over the shiny apples and one apple r
 t08-cinco-senales-3-92a8 | One orange rolls softly in the bowl and uncovers the old keys, which slide and glint in the light.
 t08-cinco-senales-4-85a0 | The small swing moves back and forth under the big old tree, leaves rustle and light flickers over the thick roots.
 t08-cinco-senales-5-b734 | Sunlight moves slowly across the two armchairs and the leaves of the plant sway softly.
-t08-cinco-senales-6-1f8b | The half open door swings slowly wider and the warm light spreads along the quiet corridor.
 t09-apego-0-6b58 | The small stones inside the glass jars glow brighter and softer in turn, their light moving along the shelf.
 t09-apego-1-2c74 | The small blue bird flies up out of the open box beating its wings and rises into the sky, grass waving below.
 t09-apego-2-b981 | The big round dial of the old radio turns slowly and its warm light glows while the speaker cloth trembles.
@@ -137,7 +129,6 @@ t09-apego-4-b857 | The three table lamps glow in turn, one brighter and then the
 t09-apego-5-46d6 | The snail glides slowly forward along the stone path with the tiny envelope on its shell, its feelers moving.
 t09-apego-6-ad05 | Steam rises from the two cups of tea and the evening light moves slowly over the empty armchairs.
 t10-dormir-perfecto-0-5eea | The very tall pile of pillows and blankets wobbles on the narrow bed and one pillow slides down softly.
-t10-dormir-perfecto-1-8539 | The tired little owl blinks slowly, its head droops and lifts again, the full moon shining behind.
 t10-dormir-perfecto-2-aca2 | The glowing butterfly flies away beating its wings, leaving a soft trail of light over the dark grass.
 t10-dormir-perfecto-3-9b79 | Moonlight slides slowly over the wristwatch glass while the curtain shadow moves over the bedside table.
 t10-dormir-perfecto-4-55a2 | The crooked pencil rolls slowly out of the perfect row and stops, light moving over the colours.
@@ -163,7 +154,6 @@ t13-lunes-triste-2-7977 | Light travels slowly along the jars of water and tiny 
 t13-lunes-triste-3-3341 | Powder snow blows softly over the gentle hill while pale clouds drift slowly across the winter sky.
 t13-lunes-triste-4-da8f | Thin clouds pass slowly in front of the pale winter sun and mist drifts over the frozen lake.
 t13-lunes-triste-5-f92d | The rain drop runs slowly down the window glass, joining others, while the warm light far away glows.
-t13-lunes-triste-6-8c8d | Steam rises from the two cups on the snowy bench as the first rays of sun spread and the snow sparkles.
 2027-01-08-corto-0-8cff | Morning mist rolls slowly over the green hills, covering and uncovering the winding footpath, grass waving.
 2027-01-08-corto-1-b8f1 | Paper lanterns sway and glow behind the round pedometer and light slides over its polished metal.
 2027-01-08-corto-2-44ab | The huge flock of white birds flies together over the golden field, turning like a wave in the sunrise.
@@ -957,3 +947,13 @@ tk-amigo-5-ddea | Leaf shadows move slowly over the wooden floor and the soft cu
 t02-ese-mensaje-2-f5d9 | Light glides slowly over the brass scale and the small envelope, a bright glint moving along its rim, golden dust floating.
 2027-01-05-corto-5-6df6 | The ring of tiny blue flames of the fire glows softly and breathes, calmer and calmer, its blue light moving on the metal at night, tiny dust floating.
 t05-soledad-3-e177 | The leaves and branches of the sunny garden sway behind the clear spot of the frosted window, warm light slides over the ice, golden dust floating.
+t06-dejar-de-3-bc05 | Leaf shadows move slowly over the wall and the table in the warm sunlight, a bright glint on the glass jars, golden dust floating.
+t06-dejar-de-6-8e8a | The two leaves of the small green plant sway in the breeze while a few snowflakes fall slowly in the morning sun.
+t07-dar-cita-0-c5de | The lit windows of the tiny shop glow and breathe warmly in the dark street at night while snow falls slowly.
+t07-dar-cita-2-6f70 | Leaf shadows move slowly over the wall and the wooden box in the warm sunlight, golden dust floating.
+t07-dar-cita-4-91f4 | Leaf shadows move slowly over the wall and the blue wool in the warm sunlight, golden dust floating.
+t07-dar-cita-5-9961 | The owl breathes slowly on its branch, its chest rising and falling, in front of the glowing full moon, a few feathers floating down.
+t07-dar-cita-1-bd79 | The lantern above the small door glows and breathes warmly at night, the leaves of the bush sway, tiny dust floating in its light.
+t08-cinco-senales-6-1f8b | The warm glow from the half open door breathes and spreads along the quiet corridor at night, light glides slowly over the walls, golden dust floating.
+t10-dormir-perfecto-1-8539 | The tired little owl breathes slowly at the window, its chest rising and falling, the full moon glowing behind.
+t13-lunes-triste-6-8c8d | Steam rises from the two cups on the bench while a few snowflakes fall slowly in the morning light and the clouds drift.
