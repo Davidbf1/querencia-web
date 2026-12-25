@@ -27,6 +27,17 @@ def busca(im, palabras):
         a = cv2.resize(a, g.shape[::-1], interpolation=cv2.INTER_CUBIC); a = np.clip((a - .28) / .3, 0, 1); r = W // 90; b = lambda x: cv2.boxFilter(x, -1, (2 * r + 1,) * 2)
         mg, ma = b(g), b(a); k = (b(g * a) - mg * ma) / (b(g * g) - mg * mg + 2e-4); a = b(k) * g + b(ma - k * mg); out.append(np.clip(cv2.resize(a, (W, H), interpolation=cv2.INTER_LINEAR), 0, 1).astype(np.float32))
     return dict(zip(palabras, out))
+def libre(im, x0, y0, w, h):
+    """1 si la llama tiene aire a los lados; 0 si detrás hay otra vela u otra cosa clara, que se torcería con ella."""
+    H, W = im.shape[:2]; f = np.s_[max(0, y0 + h // 4):max(1, y0 + h)]; k = [float(np.median(im[f][:, np.clip(np.arange(int(a), int(a) + max(2, w // 2)), 0, W - 1)].max(2))) / 255 for a in (x0 - w * .9, x0 + w * 1.4)]
+    k.append(float(np.median(im[max(0, y0 - h // 2):max(1, y0 - h // 6), max(0, x0 + w // 4):x0 + w].max(2))) / 255 if y0 > h // 4 else 0)
+    return float(np.clip((.8 - max(k)) / .15, 0, 1) * np.clip((h / w - 1.2) / .25, 0, 1))
+def punta(m, w, h):
+    """Hasta dónde llega la llama: donde se estrecha para volver a la mecha. La cera de debajo, por clara que sea, no se mueve."""
+    a = np.convolve(np.pad(m.sum(1).astype(np.float32), 2, mode='edge'), np.ones(5) / 5, 'valid'); top = min(h, int(2.7 * np.percentile(a, 80)) + 1); k = a[:top]; i = 0
+    while i + 1 < len(k) and k[i + 1] >= k[:i + 1].max() * .9: i += 1
+    b = i + int(np.argmin(k[i:]))
+    return max(4, min(top, b + 1 if b > i and k[b] < k[:i + 1].max() * .82 else top))
 def nube(H, W, paso, sem, k=2):
     """Ruido suave de -1 a 1 con manchas de «paso» píxeles."""
     r = np.random.default_rng(sem); a = cv2.resize(r.normal(0, 1, (int(H / paso) + 3, int(W / paso) + 3)).astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC); return np.tanh(a * .9)
@@ -62,15 +73,18 @@ def mueve(x, mx, my, m):
     if not len(f): return x.copy()
     q = np.s_[f[0]:f[-1] + 1, c[0]:c[-1] + 1]; y = x.copy(); y[q] = cv2.remap(np.clip(x + .5, 0, 255).astype(np.uint8), mx[q], my[q], cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT); return y
 QUIETAS = ['a railing', 'a boat', 'a rock', 'a post', 'a building']      # lo que puede haber delante del agua y no debe ondularse con ella
+FIRMES = ['a chair', 'a tree trunk', 'a window frame', 'a table', 'a house']      # lo que no mecen ni el viento ni la tela
 class Viva:
     def __init__(s, im, orden, sem=3, mapas=None):
         s.im = im.astype(np.float32); H, W = s.H, s.W = im.shape[:2]; o = orden.lower(); hay = []
         for c, r in CLASES.items():
             for w in dict.fromkeys(re.findall(r'\b(?:' + r + r')\b', o)): hay.append((c, w))
-        s.hay = hay; M = mapas if mapas is not None else busca(im, [w for _, w in hay] + (QUIETAS if any(c in ('agua', 'tela') for c, _ in hay) else [])) if hay else {}; s.crudo, s.M = dict(M), {}
+        s.hay = hay; firmes = (['a ' + w for w in dict.fromkeys(re.findall(r'\b(bench|sofa|bed|door|balcony|stool|ladder|box|basket|vase|flowerpot|swing|book|cup|mug|jar)\b', o))] + FIRMES) if any(c in ('hoja', 'tela') for c, _ in hay) and mapas is None else []; M = mapas if mapas is not None else busca(im, [w for _, w in hay] + firmes + (QUIETAS if any(c in ('agua', 'tela') for c, _ in hay) else [])) if hay else {}; s.crudo, s.M = dict(M), {}
         for c, w in hay: s.M[c] = np.maximum(s.M.get(c, 0), M[w])
         s.yy, s.xx = np.mgrid[0:H, 0:W].astype(np.float32); E = s.E = min(H, W); s.n = [nube(H, W, E * p, sem + i) for i, p in enumerate((.16, .09, .3, .05))]; s.lum = cv2.GaussianBlur(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), (0, 0), E * .03).astype(np.float32) / 255
         bl = lambda m, f: cv2.GaussianBlur(m, (0, 0), E * f)
+        for c in ('hoja', 'tela'):
+            if c in s.M and firmes: s.M[c] = s.M[c] * np.clip((s.M[c] - np.max([M[w] for w in firmes if w not in [q for _, q in hay]], 0)) * 5 + .5, 0, 1)
         if 'hoja' in s.M:
             s.M['hoja'] = bl(s.M['hoja'], .012); f = np.where((s.M['hoja'] > .5).mean(1) > .6)[0]                                 # una pradera: lo lejano apenas se mece
             if len(f) and re.search(r'grass|field|meadow|lawn', o): s.M['hoja'] = s.M['hoja'] * np.clip((s.yy - f[0]) / (E * .3), .0, 1)
@@ -110,6 +124,10 @@ class Viva:
         for tipo, (w, n, a, v) in LLUEVEN.items():
             if re.search(r'\b(?:' + w + r')\b[^.]*?\b(?:float|drift|fall|come loose|blow|dance)|\b(?:float|drift|fall)\w* [^.]*?\b(?:' + w + r')\b', o):
                 for j in range(n): z = r.uniform(.55, 1.5); u = suyas[j % len(suyas)] if suyas and tipo == 'pluma' else None; s.caen.append((u[0], u[1] * (1 if j < len(suyas) else z), u[2] if j < len(suyas) else r.uniform(0, W), u[3] if j < len(suyas) else (j + r.uniform(0, 1)) / n * H * 1.3, v * tam * r.uniform(.7, 1.1), r.uniform(.6, 1.), 0 if j < len(suyas) else r.uniform(0, 6.28), .25, 'suya') if u else (pieza(tipo, r), a * tam * z, r.uniform(0, W), (j + r.uniform(0, 1)) / n * H * 1.3, v * tam * z ** .7 * r.uniform(.8, 1.2), r.uniform(.6, 1.2), r.uniform(0, 6.28), .4 if tipo in ('pluma', 'petalo') else 0, tipo))
+        s.fuera = None
+        if any(c[-1] == 'copo' for c in s.caen) and re.search(r'\boutside\b|behind the (?:\w+ )*window|(?:window)?sill\b|in the window', o):   # visto desde dentro: nieva fuera, nunca en la habitación
+            d = ['a ' + w for w in dict.fromkeys(re.findall(r'\b(candle|cup|mug|chair|telephone|bell|teapot|lamp|calendar)s?\b', o))]; K = busca(im, ['the window glass', 'the snowy landscape outside'] + d)
+            m = np.maximum(K['the window glass'], K['the snowy landscape outside']); m = m * (1 - np.max([K[w] for w in d], 0)) if d else m; s.fuera = bl(np.clip((m - .35) / .3, 0, 1).astype(np.float32), .004)
         s.gas = []
         w = re.search(r'\b(bottle|glass|jar|cup)\b', o)
         if 'gas' in s.M and w:
@@ -119,7 +137,7 @@ class Viva:
         if 'llama' in s.M and re.search(r'flame|candle|fire|torch', o):                                                                                                        # cada llama: lo más claro y cálido dentro de lo encontrado
             q = im.astype(np.float32); cal = ((q[..., 2] > 235) & (q[..., 1] > 205) & (q[..., 0] > 120) & (cv2.dilate(s.M['llama'], np.ones((15, 15))) > .3)).astype(np.uint8); n, et, st, ce = cv2.connectedComponentsWithStats(cv2.morphologyEx(cal, cv2.MORPH_CLOSE, np.ones((5, 5))))
             for j in sorted(range(1, n), key=lambda j: -st[j][4])[:6]:
-                if E * E * 4e-5 < st[j][4] < E * E * .012 and st[j][3] > st[j][2] * 1.1: x0, y0, w, h = st[j][:4]; s.luces.append((x0 + w / 2, y0 + h * .55, w, h, np.exp(-((s.xx - x0 - w / 2) / (w * 1.5)) ** 4) * np.clip((y0 + h * .96 - s.yy) / h, 0, 1) * np.exp(-(np.clip(y0 - s.yy, 0, None) / (h * .7)) ** 2), len(s.luces) * 1.7))
+                if E * E * 4e-5 < st[j][4] < E * E * .012 and st[j][3] > st[j][2] * 1.1: x0, y0, w, h = st[j][:4]; h = punta(et[y0:y0 + h, x0:x0 + w] == j, w, h); s.luces.append((x0 + w / 2, y0 + h * .55, w, h, np.exp(-((s.xx - x0 - w / 2) / (w * 1.2)) ** 4) * libre(im, x0, y0, w, h) * np.clip((y0 + h * .96 - s.yy) / h, 0, 1) * np.exp(-(np.clip(y0 - s.yy, 0, None) / (h * .7)) ** 2), len(s.luces) * 1.7))
         s.halo = None
         if re.search(r'lamps?|lanterns?|bulbs?|glow|flame|fire|torch|lit window|windows? glows?', o) and s.lum.mean() < .5:         # la luz de una lámpara respira sobre lo que alumbra
             b = cv2.resize(np.clip((im.max(2).astype(np.float32) / 255 - .72) / .2, 0, 1), (W // 4, H // 4), interpolation=cv2.INTER_AREA); g = sum(cv2.GaussianBlur(b, (0, 0), E * f / 4) * p for f, p in ((.05, 1.), (.16, 2.5), (.4, 6.))); s.halo = np.clip(cv2.resize(g, (W, H), interpolation=cv2.INTER_LINEAR) * .8, 0, 1) if b.mean() > 2e-4 else None
@@ -169,7 +187,7 @@ class Viva:
             k = a / 128; M = cv2.getRotationMatrix2D((64, 64), g, k); M = np.diag([1, 1 - pl * (.5 + .5 * si(t * w * 1.9 + f * 2))]) @ M if pl else M; R = int(a * .75) + 2; c0 = M @ [64, 64, 1]; M[:, 2] += R - c0; x0, y0 = int(np.floor(X)) - R, int(np.floor(Y)) - R; M[:, 2] += [X - np.floor(X), Y - np.floor(Y)]
             q0 = cv2.warpAffine(z, M, (2 * R, 2 * R), flags=cv2.INTER_AREA if k > .5 else cv2.INTER_LINEAR); q0 = q0 if k > .25 else cv2.GaussianBlur(q0, (0, 0), .5); a0, b0, a1, b1 = max(0, -x0), max(0, -y0), min(2 * R, s.W - x0), min(2 * R, s.H - y0)
             if a1 <= a0 or b1 <= b0: continue
-            d = x[y0 + b0:y0 + b1, x0 + a0:x0 + a1]; q0 = q0[b0:b1, a0:a1]; luz = .45 + .62 * min(1, float(s.lum[min(s.H - 1, max(0, int(Y))), min(s.W - 1, max(0, int(X)))]) * 1.7); d += (q0[..., :3] * luz - d) * q0[..., 3:]
+            d = x[y0 + b0:y0 + b1, x0 + a0:x0 + a1]; q0 = q0[b0:b1, a0:a1]; q0 = np.dstack([q0[..., :3], q0[..., 3] * s.fuera[y0 + b0:y0 + b1, x0 + a0:x0 + a1]]) if s.fuera is not None else q0; luz = .45 + .62 * min(1, float(s.lum[min(s.H - 1, max(0, int(Y))), min(s.W - 1, max(0, int(X)))]) * 1.7); d += (q0[..., :3] * luz - d) * q0[..., 3:]
         for px, py, vx, vy, r, a, f, w in s.motas:
             X, Y = (px + vx * t + E * .012 * si(t * w + f)) % s.W, (py + vy * t + E * .008 * si(t * w * .7 + f)) % s.H; R = int(r * 4) + 2; x0, y0 = int(X) - R, int(Y) - R
             if x0 < 0 or y0 < 0 or x0 + 2 * R >= s.W or y0 + 2 * R >= s.H: continue
