@@ -14,6 +14,8 @@ def lienzo(largo, rap=False):
 fu = lambda n, t: ImageFont.truetype(f'{AQUI}/fuentes/{n}.ttf', t)
 def audio(f, sr=SR, ritmo=1.): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, *(['-af', f'atempo={ritmo:.3f}'] if ritmo != 1 else []), '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'], capture_output=True, check=True).stdout, np.float32)
 RED = ort.InferenceSession(os.environ.get('PROF', f'{AQUI}/prof.onnx'))
+from concurrent.futures import ThreadPoolExecutor
+from viva import Viva
 def fondo(im):
     """Profundidad de 0 (lejos) a 1 (cerca), con los bordes de lo cercano un poco ensanchados para que la cámara no los rompa."""
     a = cv2.resize(im, (322, 588) if H > W else (588, 322)).astype(np.float32) / 255; a = ((a - [.485, .456, .406]) / [.229, .224, .225]).transpose(2, 0, 1)[None].astype(np.float32)
@@ -47,6 +49,12 @@ def llena(im, zoom=1., px=0., py=0.):
     x = cv2.warpAffine(im, np.float32([[r, 0, -x * r], [0, r, -y * r]]), (W, H), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT); x = cv2.addWeighted(x, 1.5, cv2.GaussianBlur(x, (0, 0), 1.8), -.5, 0)
     g = GRANO[random.randrange(4)]; return cv2.add(x, np.roll(g[:H, :W], random.randrange(W), 1), dtype=cv2.CV_8U)          # un grano casi invisible: sin él, en las paredes lisas y los cielos se ven escalones de color
 # Movimientos de cámara: (acercarse, a un lado, arriba o abajo); cada escena usa uno distinto de la anterior
+ORDEN = dict(l.rstrip('\n').split(' | ', 1) for l in open(f'{AQUI}/movimiento.txt') if ' | ' in l and l[0] != '#'); MAPAS, HILOS = {}, ThreadPoolExecutor(int(os.environ.get('HILOS') or os.cpu_count()))
+def vive(f, n):
+    """¿Se mueve de verdad por dentro esta lámina con lo que pide su orden? Si apenas se nota, cuenta como fija."""
+    if n not in ORDEN or not os.path.exists(f): return False
+    im = cv2.imread(f); im = cv2.resize(im, (W // 3, H // 3), interpolation=cv2.INTER_AREA); v = Viva(im, ORDEN[n]); MAPAS[n] = v.crudo; F = [v(t).astype(np.int16) for t in (0, .7, 1.6, 2.9)]
+    m = max(float((np.abs(a - b).max(2) > 9).mean()) for a, b in zip(F, F[1:])); print(n, 'viva' if m > .02 else 'casi quieta', round(m, 3), flush=True); return m > .02
 CAMARA = [(1, 0, 0), (0, 1, .25), (-1, 0, 0), (0, -1, -.25), (.8, 0, 1), (.6, -.8, 0), (-.7, .7, 0)]
 def plano(g, d, k, u, f=1., zoom=1.):
     """El fotograma en el instante u (0…1): lo cercano se mueve más que lo lejano."""
@@ -181,13 +189,18 @@ def hace(g, IM, VO, MU, SAL):
             if LG and k == g.get('portada', 0): miniatura(llena(ro.F[0]), g['miniatura'], f'{d}.jpg')
         elif listo != k:
             ro = None; im = cv2.imread(f"{IM}/{e['im']}.webp"); r = max(W / im.shape[1], H / im.shape[0]); im = cv2.resize(im, None, fx=r, fy=r, interpolation=cv2.INTER_LANCZOS4); y, x = (im.shape[0] - H) // 2, (im.shape[1] - W) // 2; im = im[y:y + H, x:x + W]
-            im = cv2.addWeighted(im, 1.35, cv2.GaussianBlur(im, (0, 0), 1.6), -.35, 0); pr = fondo(cv2.cvtColor(im, cv2.COLOR_BGR2RGB)); listo = k
+            im = cv2.addWeighted(im, 1.35, cv2.GaussianBlur(im, (0, 0), 1.6), -.35, 0); pr = fondo(cv2.cvtColor(im, cv2.COLOR_BGR2RGB)); listo = k; vv = Viva(im, ORDEN[e['im']], k + 3, {n: cv2.resize(m, (W, H), interpolation=cv2.INTER_CUBIC).clip(0, 1) for n, m in MAPAS[e['im']].items()}) if e['im'] in MAPAS else None; pedidos = {}
             if LG and k == g.get('portada', 0): miniatura(im, g['miniatura'], f'{d}.jpg')
         if ro:                                                                                      # en TikTok, además, un corte de encuadre cada segundo y medio
             z = (1., 1.28, 1.1, 1.4)[sum(t >= c for c in e['cortes']) % 4] if RP else 1.; x = llena(ro.en(s - e['a'], e['b'] - e['a']), z, 0, .1 if z > 1 else 0)
-        elif RP:
-            j = sum(t >= c for c in e['cortes']); c = [e['a'], *e['cortes'], e['b']]; x = plano(im, pr, k + j, min(1, (t - c[j]) / max(c[j + 1] - c[j], .1)), 1.7, (1., 1.3, 1.12, 1.42)[j % 4])
-        else: x = plano(im, pr, k, (s - e['a']) / (e['b'] - e['a']))
+        else:
+            def saca(i, e=e, k=k, im=im, pr=pr, vv=vv):
+                t = i / FPS; s = t if t <= tapa else max(e['a'], 2 * tapa - t); g = vv(t - esc[0]['a']) if vv else im                       # la lámina vive por dentro mientras la cámara se mueve por fuera
+                if RP: j = sum(t >= c for c in e['cortes']); c = [e['a'], *e['cortes'], e['b']]; return plano(g, pr, k + j, min(1, (t - c[j]) / max(c[j + 1] - c[j], .1)), 1.7, (1., 1.3, 1.12, 1.42)[j % 4])
+                return plano(g, pr, k, (s - e['a']) / (e['b'] - e['a']))
+            for j in range(i, min(N, i + HILOS._max_workers * 2)):
+                if j not in pedidos and (k == len(esc) - 1 or j / FPS < e['b']): pedidos[j] = HILOS.submit(saca, j)
+            x = pedidos.pop(i).result()
         if e['efecto'] == 'lluvia': llueve = llueve or Lluvia(); x = llueve(x, t)
         if t >= fin - .3: q = min(1, (t - fin + .3) / .5); x = cv2.addWeighted(x, 1 - q, cv2.resize(cv2.GaussianBlur(cv2.resize(x, (W // 8, H // 8), interpolation=cv2.INTER_AREA), (0, 0), 3), (W, H), interpolation=cv2.INTER_CUBIC), q, 0); x = (x.astype(np.float32) * (1 - .5 * q) + np.float32([52, 30, 40]) * .5 * q).astype(np.uint8); [pon(x, c, q) for c in cierre]
         elif RP:
@@ -212,10 +225,11 @@ if __name__ == '__main__':
     G, cual, IM, VO, MU, SAL = sys.argv[1:7]; os.makedirs(SAL, exist_ok=True)
     pide = False
     for g in json.load(open(G)):
-        fijas = [not os.path.exists(f"{IM}/{e['imagen']}.mp4") for e in g['escenas']]                    # casi todo es vídeo: como mucho una lámina fija de cada cuatro planos, nunca dos seguidas ni la primera
+        if cual not in ('todos', g['id']) or os.path.exists(f"{SAL}/{g['id']}.mp4"): continue
+        lienzo(g.get('formato') == 'largo', g.get('formato') == 'rapido')
+        fijas = [not os.path.exists(f"{IM}/{e['imagen']}.mp4") and not vive(f"{IM}/{e['imagen']}.webp", e['imagen']) for e in g['escenas']]                    # casi todo es vídeo: como mucho una lámina fija de cada cuatro planos, nunca dos seguidas ni la primera
         if cual in ('todos', g['id']) and not os.environ.get('FIJAS') and (sum(fijas) > len(fijas) / 4 or fijas[0] or any(a and b for a, b in zip(fijas, fijas[1:]))): print(g['id'], 'faltan planos animados:', sum(fijas), 'de', len(fijas)); pide = pide or cual == g['id']; continue
         f = [f"{IM}/{e['imagen']}.webp" for e in g['escenas']] + [f"{VO}/{g['quien']}/{e['voz']}.ogg" for e in g['escenas'] + [y for y in [g.get('marca')] if y]]; no = [x for x in f if not os.path.exists(x)]
-        if cual not in ('todos', g['id']) or os.path.exists(f"{SAL}/{g['id']}.mp4"): continue
         if no: print(g['id'], 'faltan', len(no), no[:2]); pide = pide or cual == g['id']; continue
         hace(g, IM, VO, MU, SAL)
     if pide: sys.exit(f'{cual}: no se monta, faltan piezas')

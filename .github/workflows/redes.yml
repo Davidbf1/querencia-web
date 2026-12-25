@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: |
-          pip install -q opencv-python-headless onnxruntime pillow numpy huggingface_hub; which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg) > /dev/null
+          pip install -q opencv-python-headless onnxruntime pillow numpy huggingface_hub transformers; pip install -q torch --index-url https://download.pytorch.org/whl/cpu; which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg) > /dev/null
           curl -sfL --retry 5 -o .github/redes/prof.onnx https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/main/onnx/model.onnx
           mkdir -p im vo sal; git fetch -q --depth 1 --filter=blob:none origin redes3d && git archive FETCH_HEAD | tar x -C im
           git fetch -q --depth 1 --filter=blob:none origin planos && python - <<'P' > planos.txt
@@ -29,7 +29,7 @@ jobs:
           python -c "from huggingface_hub import hf_hub_download as h;import shutil;shutil.copy(h('yuvraj108c/rife-onnx','rife49_ensemble_True_scale_1_sim.onnx'),'.github/redes/rife.onnx')"
           python - <<'P' > quiero.txt
           import json
-          print(*sorted({f"{g['quien']}/{e['voz']}.ogg" for g in json.load(open('.github/redes/guiones.json')) for e in g['escenas']}), sep='\n')
+          print(*sorted({f"{g['quien']}/{e['voz']}.ogg" for g in json.load(open('.github/redes/guiones.json')) for e in g['escenas'] + [g.get('marca') or {}] if e.get('voz')}), sep='\n')
           P
           for r in voces-frases voces-nuevas; do git fetch -q --depth 1 --filter=blob:none origin $r; git ls-tree -r --name-only FETCH_HEAD | grep -Fxf quiero.txt > hay.txt || true; wc -l quiero.txt hay.txt; if [ -s hay.txt ]; then xargs git archive FETCH_HEAD < hay.txt | tar x -C vo; fi; done
           git fetch -q --depth 1 --filter=blob:none origin redes-listo 2>/dev/null && git ls-tree --name-only FETCH_HEAD | grep mp4 | while read f; do touch "sal/$f"; done || true

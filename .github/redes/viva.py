@@ -9,7 +9,9 @@ CLASES = dict(                                                                  
  llama=r'flames?|candles?|fire|lamps?|lanterns?|torch|bulbs?|fireplace',
  humo=r'steam|smoke|mist|fog|clouds?|foam',
  cae=r'golden sand|snowflakes|rain',
- flota=r'balloons?|boat|swing|bubbles|feathers?|hammock',
+ flota=r'balloons?|boat|swing|hammock',
+ gas=r'soda|sparkling|bubbles',
+ pluma=r'feathers?',
  cielo=r'stars')
 RED = {}
 def busca(im, palabras):
@@ -35,13 +37,30 @@ def sombra(H, W, sem):
         for j in range(26):
             an += r.normal(0, .09); x += np.cos(an) * E * .024; y += np.sin(an) * E * .024
             for l in (-1, 1): b = an + l * r.uniform(.5, 1.1); L = E * r.uniform(.016, .034); cv2.ellipse(m, (int(x + np.cos(b) * L), int(y + np.sin(b) * L)), (int(L), int(L * .36)), np.degrees(b), 0, 360, 255, -1, cv2.LINE_AA)
-    return cv2.GaussianBlur(m, (0, 0), E * .0062).astype(np.float32) / 255
+    return cv2.GaussianBlur(m, (0, 0), E * .0095).astype(np.float32) / 255
+def pieza(tipo, r):
+    """Una pluma, un pétalo, un vilano o un copo, de 128 píxeles, con su sombra y su transparencia (color BGR y alfa)."""
+    c = np.zeros((128, 128, 4), np.float32); u = np.linspace(0, 1, 60)
+    if tipo == 'pluma':
+        cur = r.uniform(10, 24) * r.choice([-1, 1]); eje = np.stack([14 + 100 * u, 64 + cur * np.sin(np.pi * u * .9)], 1); an = 15 * np.sin(np.pi * u ** .72) ** .8 * (u > .14)
+        m = np.zeros((512, 512), np.uint8); P = lambda q: np.round(q * 4 * 16).astype(np.int32)
+        cv2.fillPoly(m, [P(np.concatenate([eje + np.stack([0 * u, an], 1), (eje - np.stack([0 * u, an * .8], 1))[::-1]]))], 255, cv2.LINE_AA, 4)
+        for _ in range(5): k = r.integers(18, 52); l = r.choice([-1, 1]); a = eje[k] + [0, l * an[k] * 1.15]; cv2.line(m, P(a).tolist(), P(eje[k] + [-9, l * an[k] * .35]).tolist(), 0, 3, cv2.LINE_AA, 4)      # las barbas, con alguna abertura
+        a = cv2.resize(cv2.GaussianBlur(m, (0, 0), 2.2), (128, 128), interpolation=cv2.INTER_AREA).astype(np.float32) / 255; y, x = np.mgrid[0:128, 0:128].astype(np.float32); ej = 64 + cur * np.sin(np.pi * np.clip((x - 14) / 100, 0, 1) * .9)
+        l = 236 - 26 * np.clip((y - ej) / 14, -.4, 1) + 5 * np.sin(x * 1.1 + np.abs(y - ej) * .9) - 34 * np.exp(-((y - ej) / 1.1) ** 2); c[..., :3] = np.clip(l, 0, 255)[..., None] * np.float32([.985, .99, 1.]); c[..., 3] = a * .96
+    elif tipo == 'petalo':
+        y, x = np.mgrid[0:128, 0:128].astype(np.float32); x, y = (x - 64) / 50, (y - 64) / 38; d = x * x + (y * (1 + .35 * x)) ** 2; c[..., 3] = np.clip((1 - d) * 7, 0, 1); q = np.clip(.62 + .3 * x - .2 * y, 0, 1)[..., None]; c[..., :3] = np.float32([176, 150, 232]) * (1 - q) + np.float32([222, 214, 250]) * q
+    else:
+        y, x = np.mgrid[0:128, 0:128].astype(np.float32); x -= 64; y -= 64; d = np.hypot(x, y); g = np.arctan2(y, x)
+        c[..., 3] = np.exp(-(d / 26) ** 2) * .9 if tipo == 'copo' else np.clip(np.exp(-(d / 34) ** 2) * (.25 + .75 * np.abs(np.cos(g * 9)) ** 6) + np.exp(-(d / 5) ** 2), 0, .85); c[..., :3] = 246
+    return c
+LLUEVEN = dict(pluma=(r'feathers?', 7, .062, .055), petalo=(r'petals', 16, .022, .06), vilano=(r'seeds', 14, .034, -.03), copo=(r'snow(?:flakes)?', 60, .011, .075))      # palabra, cuántos, tamaño y caída por segundo
 class Viva:
     def __init__(s, im, orden, sem=3, mapas=None):
         s.im = im.astype(np.float32); H, W = s.H, s.W = im.shape[:2]; o = orden.lower(); hay = []
         for c, r in CLASES.items():
             for w in dict.fromkeys(re.findall(r'\b(?:' + r + r')\b', o)): hay.append((c, w))
-        s.hay = hay; M = mapas if mapas is not None else busca(im, [w for _, w in hay]) if hay else {}; s.M = {}
+        s.hay = hay; M = mapas if mapas is not None else busca(im, [w for _, w in hay]) if hay else {}; s.crudo, s.M = dict(M), {}
         for c, w in hay: s.M[c] = np.maximum(s.M.get(c, 0), M[w])
         s.yy, s.xx = np.mgrid[0:H, 0:W].astype(np.float32); E = s.E = min(H, W); s.n = [nube(H, W, E * p, sem + i) for i, p in enumerate((.16, .09, .3, .05))]; s.lum = cv2.GaussianBlur(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), (0, 0), E * .03).astype(np.float32) / 255
         bl = lambda m, f: cv2.GaussianBlur(m, (0, 0), E * f)
@@ -49,7 +68,9 @@ class Viva:
         if 'agua' in s.M: s.M['agua'] = cv2.erode(s.M['agua'], np.ones((9, 9))); s.M['agua'] = bl(s.M['agua'], .006)
         if 'tela' in s.M:
             m = s.M['tela']; f = np.where(m.max(1) > .5)[0]; a, b = (f[0], f[-1]) if len(f) else (0, H); s.cuelga = bl(m, .01) * np.clip((s.yy - a) / max(b - a, 1), 0, 1) ** .8
-        if 'flota' in s.M: s.M['flota'] = bl(cv2.dilate(s.M['flota'], np.ones((int(E * .02),) * 2)), .02)
+        if 'flota' in s.M: s.M['flota'] = np.clip(bl(cv2.dilate((s.M['flota'] > .4).astype(np.float32), cv2.getStructuringElement(2, (int(E * .075) | 1,) * 2)), .022) * 1.04, 0, 1)
+        for c in ('hoja', 'agua', 'tela'):
+            if 'flota' in s.M and c in s.M: s.M[c] = s.M[c] * (1 - s.M['flota'])
         if 'humo' in s.M: s.M['humo'] = bl(s.M['humo'], .015); s.sube = bool(re.search(r'steam|smoke', o))
         s.vaho = None
         w = re.search(r'(?:steam|smoke)[^.,]*? (?:from|over|above|of|out of) (?:the |its |a )?((?:\w+ ){0,3}\w+)', o)
@@ -58,12 +79,31 @@ class Viva:
             if n > 1:
                 j = 1 + int(np.argmax(st[1:, 4])); x0, y0, a, h = st[j][:4]; top = np.where((et[:, int(ce[j][0]) - a // 8:int(ce[j][0]) + a // 8] == j).any(1))[0]; y0 = int(top[0]) if len(top) else y0; s.vaho = (float(ce[j][0]), y0 + h * .12, a * .30, E * .62); s.M.pop('humo', None)
                 r = np.random.default_rng(sem + 4); T = np.concatenate([cv2.resize(r.normal(0, 1, (g * 2, g)).astype(np.float32), (256, 512), interpolation=cv2.INTER_CUBIC)[..., None] * a for g, a in ((5, .6), (10, .45), (21, .3))], 2).sum(2); s.hilo = np.concatenate([T, T[::-1]], 0)
+        s.caen = []; r = np.random.default_rng(sem + 21); tam = max(H, W); suyas = []
+        if 'pluma' in s.M:
+            m = (s.M['pluma'] > .3).astype(np.uint8); n, et, st, ce = cv2.connectedComponentsWithStats(m); q = im.astype(np.float32); cl = q.min(2)
+            for j in range(1, n):
+                x0, y0, w, h, ar = st[j]; g = int(max(w, h) * .25) + 6; L = max(w, h) + 2 * g; a0, b0 = int(ce[j][0] - L / 2), int(ce[j][1] - L / 2)
+                if ar < E * E * 2e-4 or a0 < 0 or b0 < 0 or a0 + L > W or b0 + L > H or max(w, h) > E * .3: continue
+                z = im[b0:b0 + L, a0:a0 + L]; k = cv2.dilate((et[b0:b0 + L, a0:a0 + L] == j).astype(np.uint8), np.ones((g // 2 | 1,) * 2)); f = cv2.inpaint(z, k, 5, cv2.INPAINT_TELEA).astype(np.float32); al = np.clip((np.abs(z - f).max(2) - 10) / 22, 0, 1) * cv2.GaussianBlur(k.astype(np.float32), (0, 0), 2)
+                if al.mean() < .04: continue
+                c = np.dstack([z.astype(np.float32), al]); s.im[b0:b0 + L, a0:a0 + L] = cv2.GaussianBlur(f, (0, 0), 1.5) * k[..., None] + z * (1. - k[..., None]); suyas.append((cv2.resize(c, (128, 128), interpolation=cv2.INTER_AREA) if L > 128 else cv2.resize(c, (128, 128), interpolation=cv2.INTER_CUBIC), L, a0 + L / 2, b0 + L / 2))
+        for tipo, (w, n, a, v) in LLUEVEN.items():
+            if re.search(r'\b(?:' + w + r')\b[^.]*?\b(?:float|drift|fall|come loose|blow|dance)|\b(?:float|drift|fall)\w* [^.]*?\b(?:' + w + r')\b', o):
+                for j in range(n): z = r.uniform(.55, 1.5); u = suyas[j % len(suyas)] if suyas and tipo == 'pluma' else None; s.caen.append((u[0], u[1] * (1 if j < len(suyas) else z), u[2] if j < len(suyas) else r.uniform(0, W), u[3] if j < len(suyas) else (j + r.uniform(0, 1)) / n * H * 1.3, v * tam * r.uniform(.7, 1.1), r.uniform(.6, 1.), 0 if j < len(suyas) else r.uniform(0, 6.28), .25, 'suya') if u else (pieza(tipo, r), a * tam * z, r.uniform(0, W), (j + r.uniform(0, 1)) / n * H * 1.3, v * tam * z ** .7 * r.uniform(.8, 1.2), r.uniform(.6, 1.2), r.uniform(0, 6.28), .4 if tipo in ('pluma', 'petalo') else 0, tipo))
+        s.gas = []
+        w = re.search(r'\b(bottle|glass|jar|cup)\b', o)
+        if 'gas' in s.M and w:
+            m = busca(im, [w[1]]).popitem()[1] > .5; m &= s.lum > .12; ys, xs = np.where(cv2.erode(m.astype(np.uint8), np.ones((int(E * .035),) * 2)))
+            if len(ys): lo, hi = np.percentile(ys, (22, 98)); s.gas = [(float(xs[k]), r.uniform(0, 1), r.uniform(.12, .3), r.choice([.0016, .0026, .004], p=[.5, .35, .15]) * E, r.uniform(0, 6.28)) for k in r.integers(0, len(xs), 80)]; s.gasy = (hi, lo)
         s.luces = []
         if 'llama' in s.M:                                                                                                        # cada llama: lo más claro y cálido dentro de lo encontrado
             q = im.astype(np.float32); cal = ((q[..., 2] > 235) & (q[..., 1] > 205) & (q[..., 0] > 120) & (cv2.dilate(s.M['llama'], np.ones((15, 15))) > .3)).astype(np.uint8); n, et, st, ce = cv2.connectedComponentsWithStats(cv2.morphologyEx(cal, cv2.MORPH_CLOSE, np.ones((5, 5))))
             for j in sorted(range(1, n), key=lambda j: -st[j][4])[:6]:
                 if E * E * 4e-5 < st[j][4] < E * E * .012 and st[j][3] > st[j][2] * 1.1: x0, y0, w, h = st[j][:4]; s.luces.append((x0 + w / 2, y0 + h * .55, w, h, np.exp(-((s.xx - x0 - w / 2) / (w * 1.5)) ** 4) * np.clip((y0 + h * .96 - s.yy) / h, 0, 1) * np.exp(-(np.clip(y0 - s.yy, 0, None) / (h * .7)) ** 2), len(s.luces) * 1.7))
         s.dia = bool(re.search(r'sunlight|daylight|sun\b|morning|shadows?|sunbeams?', o)) and not re.search(r'night|moon|dusk|window|sky|sea\b|field|meadow|hills|lake|horizon|valley|clouds?', o); s.barre = bool(re.search(r'light (?:slides|moves|glides|passes|sweeps)|glint', o)) and not s.dia
+        if s.dia and mapas is None: s.crudo['sky'] = busca(im, ['sky'])['sky']                                                      # al aire libre no hay pared donde caiga la sombra
+        if s.dia and (s.crudo.get('sky', np.zeros((1, 1))) > .5).mean() > .06: s.dia = False
         s.som = sombra(H, W, sem) if s.dia and s.lum.mean() > .22 else None; r = np.random.default_rng(sem + 9); nm = 70 if 'dust' in o else 26
         s.motas = [(r.uniform(0, W), r.uniform(0, H), r.uniform(-.012, .012) * E, r.uniform(-.022, .006) * E, r.choice([1.2, 1.8, 2.6, 4.5], p=[.4, .3, .2, .1]) * E / 1080, r.uniform(.15, .5), r.uniform(0, 6.28), r.uniform(.5, 1.4)) for _ in range(nm)]
     def corre(s, x, m, vx, vy, T, t):
@@ -77,7 +117,7 @@ class Viva:
         if 'hoja' in s.M: m = s.M['hoja'] * E * .0115 * rafa; a = si(q / 2.7 + s.n[0] * 2.6) + .45 * si(q / 1.3 + s.n[1] * 4); dx += m * a; dy += m * .35 * si(q / 2.1 + s.n[1] * 3)
         if 'tela' in s.M: m = s.cuelga * E * .02 * rafa; dx += m * si(q / 3.4 + s.xx / E * 5 + s.yy / E * 3.2 + s.n[2]); dy += m * .3 * si(q / 2.6 + s.xx / E * 7)
         if 'agua' in s.M: m = s.M['agua'] * E * .006; dy += m * (si(q / 1.9 + s.yy / E * 60 + s.n[0] * 5) + .6 * si(q / 1.2 - s.yy / E * 95 + s.n[1] * 6)); dx += m * 1.6 * si(q / 2.4 + s.yy / E * 44 + s.n[0] * 4)
-        if 'flota' in s.M: m = s.M['flota']; dy += m * E * .014 * si(q / 3.9 + s.n[2] * .6); dx += m * E * .008 * si(q / 5.1 + 1)
+        if 'flota' in s.M: m = s.M['flota']; dy += m * E * .014 * si(q / 3.9); dx += m * E * .008 * si(q / 5.1 + 1)
         L = np.ones((s.H, s.W), np.float32) if s.luces or s.som is not None or s.barre else None
         for cx, cy, w, h, m, f in s.luces:
             v = si(q / .83 + f) * .5 + si(q / .47 + f * 2) * .25 + si(q / 2.3 + f) * .6; dx += m ** 1.4 * w * .42 * v; dy += m * h * (.09 * si(q / .59 + f) + .06 * si(q / 1.7 + f))
@@ -91,11 +131,21 @@ class Viva:
             k = np.clip(.5 + .75 * z + .55 * z2, 0, 1) ** 1.6 * np.exp(-(u * 1.15) ** 2) * np.clip(h / .12, 0, 1) * np.clip(1 - h, 0, 1) ** 1.1 * (.34 + .25 * (1 - float(s.lum.mean()))); vapor = k[..., None]
         x = cv2.remap(x, s.xx - dx, s.yy - dy, cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT)
         if s.som is not None:                                                                                                      # sombra de hojas que mece el aire, más clara donde ya es oscuro
-            k = s.som; ox, oy = s.W * .25 + E * .02 * si(q / 4.7), s.H * .2 + E * .012 * si(q / 3.3); z = cv2.remap(k, s.xx + ox + E * .012 * si(q / 2.3 + s.n[2] * 2.2), s.yy + oy + E * .009 * si(q / 1.9 + s.n[0] * 2), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); L *= 1.07 - .34 * z * np.clip(s.lum * 2.2, .25, 1)
+            k = s.som; ox, oy = s.W * .25 + E * .02 * si(q / 4.7), s.H * .2 + E * .012 * si(q / 3.3); z = cv2.remap(k, s.xx + ox + E * .012 * si(q / 2.3 + s.n[2] * 2.2), s.yy + oy + E * .009 * si(q / 1.9 + s.n[0] * 2), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); L *= 1.06 - .29 * z * np.clip(s.lum * 2.2, .25, 1)
         if s.barre: c = (t / 7. % 1) * 2.2 - .6; u = (s.xx + s.yy * .45) / (s.W + s.H * .45); L *= .93 + .24 * np.exp(-((u - c) / .17) ** 2)
         if 'agua' in s.M or 'cielo' in s.M: m = s.M.get('agua', 0) + s.M.get('cielo', 0); d = x - cv2.GaussianBlur(x, (0, 0), E * .012); g = .5 + .5 * si(q / 1.1 + s.n[3] * 9); x = x + np.clip(d, 0, 255) * (m * g * .8)[..., None]
         if L is not None: x = x * L[..., None]
         if s.vaho: x = x + (np.float32([222, 232, 240]) - x) * vapor * (.5 + .5 * np.clip(s.lum[..., None] * 3, 0, 1))
+        for X, f, v, r, a in s.gas:
+            p = (f + v * t) % 1; Y = s.gasy[0] + (s.gasy[1] - s.gasy[0]) * p; X = X + r * 1.5 * si(t * 5 + a); r = r * (.6 + .6 * p); R = int(r * 3) + 2; x0, y0 = int(X) - R, int(Y) - R; d = x[y0:y0 + 2 * R, x0:x0 + 2 * R]
+            if d.shape[:2] != (2 * R, 2 * R): continue
+            yy, xx = np.ogrid[0:2 * R, 0:2 * R]; g = np.hypot(xx + x0 - X, yy + y0 - Y); d += (np.exp(-((g - r) / (r * .35 + .4)) ** 2) * .55 + np.exp(-((xx + x0 - X + r * .4) ** 2 + (yy + y0 - Y + r * .4) ** 2) / (r * r * .15 + .3)) * .6)[..., None] * min(1, p * 8, (1 - p) * 12) * np.float32([150, 190, 215])
+        for z, a, px, py, v, w, f, pl, tipo in s.caen:                                                                              # caen meciéndose y girando, y vuelven a entrar por arriba
+            X = (px + E * .05 * si(t * w * 1.3 + f) + (E * .03 * t if tipo == 'vilano' else E * .006 * t) + a) % (s.W + 2 * a) - a; Y = (py + v * t + a * .5 * abs(si(t * w * 1.3 + f)) + a) % (s.H + 2 * a) - a; g = np.degrees(.9 * si(t * w * 1.3 + f + .9) + f) if tipo != 'copo' else 0
+            k = a / 128; M = cv2.getRotationMatrix2D((64, 64), g, k); M = np.diag([1, 1 - pl * (.5 + .5 * si(t * w * 1.9 + f * 2))]) @ M if pl else M; R = int(a * .75) + 2; c0 = M @ [64, 64, 1]; M[:, 2] += R - c0; x0, y0 = int(np.floor(X)) - R, int(np.floor(Y)) - R; M[:, 2] += [X - np.floor(X), Y - np.floor(Y)]
+            q0 = cv2.warpAffine(z, M, (2 * R, 2 * R), flags=cv2.INTER_AREA if k > .5 else cv2.INTER_LINEAR); q0 = q0 if k > .25 else cv2.GaussianBlur(q0, (0, 0), .5); a0, b0, a1, b1 = max(0, -x0), max(0, -y0), min(2 * R, s.W - x0), min(2 * R, s.H - y0)
+            if a1 <= a0 or b1 <= b0: continue
+            d = x[y0 + b0:y0 + b1, x0 + a0:x0 + a1]; q0 = q0[b0:b1, a0:a1]; luz = .45 + .62 * min(1, float(s.lum[min(s.H - 1, max(0, int(Y))), min(s.W - 1, max(0, int(X)))]) * 1.7); d += (q0[..., :3] * luz - d) * q0[..., 3:]
         for px, py, vx, vy, r, a, f, w in s.motas:
             X, Y = (px + vx * t + E * .012 * si(t * w + f)) % s.W, (py + vy * t + E * .008 * si(t * w * .7 + f)) % s.H; R = int(r * 4) + 2; x0, y0 = int(X) - R, int(Y) - R
             if x0 < 0 or y0 < 0 or x0 + 2 * R >= s.W or y0 + 2 * R >= s.H: continue
