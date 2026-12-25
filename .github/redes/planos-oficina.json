@@ -1,0 +1,102 @@
+[
+ {
+  "n": "direccion",
+  "im": "sala-direccion.webp",
+  "fin": "sala-direccion.webp",
+  "orden": "Animated 3D film shot, locked camera, the room, the furniture and the walls stay perfectly still. The small robot gently moves its arm to straighten one paper note on the board, its ears tilt a little, its glowing eyes blink once, then it returns to the same pose.",
+  "w": 800,
+  "h": 640,
+  "cuadros": 97,
+  "semilla": 21
+ },
+ {
+  "n": "revision",
+  "im": "sala-revision.webp",
+  "fin": "sala-revision.webp",
+  "orden": "Animated 3D film shot, locked camera, the room, the furniture and the walls stay perfectly still. The small robot slowly moves its head closer to the magnifying glass and back, its glowing eyes blink once, the magnifying glass sways slightly in its hand.",
+  "w": 800,
+  "h": 640,
+  "cuadros": 97,
+  "semilla": 21
+ },
+ {
+  "n": "redaccion",
+  "im": "sala-redaccion.webp",
+  "fin": "sala-redaccion.webp",
+  "orden": "Animated 3D film shot, locked camera, the room, the furniture and the walls stay perfectly still. The small robot writes on the paper, its hand with the pencil makes small strokes, its head follows the line, its glowing eyes blink once.",
+  "w": 800,
+  "h": 640,
+  "cuadros": 97,
+  "semilla": 21
+ },
+ {
+  "n": "ilustracion",
+  "im": "sala-ilustracion.webp",
+  "fin": "sala-ilustracion.webp",
+  "orden": "Animated 3D film shot, locked camera, the room, the furniture and the walls stay perfectly still. The small robot paints on the canvas, its arm makes one short soft brush stroke, its head tilts a little, its glowing eyes blink once.",
+  "w": 800,
+  "h": 640,
+  "cuadros": 97,
+  "semilla": 21
+ },
+ {
+  "n": "cine",
+  "im": "sala-cine.webp",
+  "fin": "sala-cine.webp",
+  "orden": "Animated 3D film shot, locked camera, the room, the furniture and the walls stay perfectly still. The small robot looks through the film camera, its tail sways softly, its ears move a little, its body leans slightly and comes back.",
+  "w": 800,
+  "h": 640,
+  "cuadros": 97,
+  "semilla": 21
+ },
+ {
+  "n": "movimiento",
+  "im": "sala-movimiento.webp",
+  "fin": "sala-movimiento.webp",
+  "orden": "Animated 3D film shot, locked camera, the room, the furniture and the walls stay perfectly still. The small robot stretches, both raised arms sway softly to one side and back to the centre, its body breathes, its glowing eyes blink once.",
+  "w": 800,
+  "h": 640,
+  "cuadros": 97,
+  "semilla": 21
+ },
+ {
+  "n": "voces",
+  "im": "sala-voces.webp",
+  "fin": "sala-voces.webp",
+  "orden": "Animated 3D film shot, locked camera, the room, the furniture and the walls stay perfectly still. The small robot speaks softly into the microphone, its head nods gently, its glowing eyes blink once, its hands move a little.",
+  "w": 800,
+  "h": 640,
+  "cuadros": 97,
+  "semilla": 21
+ },
+ {
+  "n": "redes",
+  "im": "sala-redes.webp",
+  "fin": "sala-redes.webp",
+  "orden": "Animated 3D film shot, locked camera, the room, the furniture and the walls stay perfectly still. The small robot holds the letter, moves it a little towards the red mailbox and back, its head tilts, its glowing eyes blink once.",
+  "w": 800,
+  "h": 640,
+  "cuadros": 97,
+  "semilla": 21
+ },
+ {
+  "n": "web",
+  "im": "sala-web.webp",
+  "fin": "sala-web.webp",
+  "orden": "Animated 3D film shot, locked camera, the room, the furniture and the walls stay perfectly still. The small robot adjusts the roof of the little wooden house with its hands, its head tilts a little, the warm light inside the house flickers softly.",
+  "w": 800,
+  "h": 640,
+  "cuadros": 97,
+  "semilla": 21
+ },
+ {
+  "n": "app",
+  "im": "sala-app.webp",
+  "fin": "sala-app.webp",
+  "orden": "Animated 3D film shot, locked camera, the room, the furniture and the walls stay perfectly still. The small robot taps the glowing purple screen gently with its small tool, its head tilts a little, its glowing eyes blink once.",
+  "w": 800,
+  "h": 640,
+  "cuadros": 97,
+  "semilla": 21
+ }
+]
