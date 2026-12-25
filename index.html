@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es"><head><script>if (navigator.standalone || matchMedia('(display-mode: standalone)').matches) location.replace('/app/')</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Querencia: app de bienestar, psicología y calma en español</title>
 <meta name="description" content="Querencia es una app gratuita y sin anuncios para respirar, dormir mejor y entender lo que te pasa. Quiénes somos, qué hacemos y a quién acompañamos.">
 <link rel="canonical" href="https://querenciapp.com/">
@@ -12,7 +12,7 @@
 <style>
 @font-face{font-family:Fraunces;src:url(portada/fraunces.ttf);font-weight:100 900;font-display:swap}
 @font-face{font-family:Inter;src:url(portada/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{--noche:#17122b;--ciruela:#33255c;--morado:#6b4fa1;--melocoton:#f6b890;--alba:#f7dfe0;--claro:#f1ecfb;--tinta:#261c3f;--gris:#5d5177;--margen:clamp(20px,5vw,72px)}
+:root{--noche:#17122b;--ciruela:#33255c;--morado:#6b4fa1;--melocoton:#f6b890;--rosa:#f7b9c8;--alba:#fbe3e8;--claro:#f1ecfb;--tinta:#261c3f;--gris:#5d5177;--margen:clamp(20px,5vw,72px)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--noche);color:#fff;font:400 1.09rem/1.62 Inter,system-ui,sans-serif;overflow-x:hidden}
 h1,h2,h3,.def{font-family:Fraunces,Georgia,serif;font-weight:500;letter-spacing:-.012em;line-height:1.08;margin:0;text-wrap:balance}
@@ -35,14 +35,14 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img,video{display:block;max-width:10
 h1{font-size:clamp(2.7rem,6.6vw,5.1rem);line-height:1}
 .casa p{font-size:clamp(1.1rem,1.6vw,1.3rem);margin-top:24px;max-width:31em;color:#ece6fa}
 .bajar{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:34px}
-.boton{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:12px 26px;border-radius:30px;background:var(--melocoton);color:#2b1a2f;font-weight:600;text-decoration:none;transition:background .2s}
-.boton:hover{background:#ffcaa6}.boton svg{width:20px;height:20px;flex:none}
+.boton{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:12px 26px;border-radius:30px;background:linear-gradient(100deg,var(--rosa),var(--melocoton));color:#2b1a2f;font-weight:600;text-decoration:none;transition:filter .2s}
+.boton:hover{filter:brightness(1.07)}.boton svg{width:20px;height:20px;flex:none}
 .pronto{display:inline-flex;align-items:center;gap:10px;color:#ddd3f2;font-size:1rem}.pronto svg{width:20px;height:20px;flex:none}
 @media(max-width:700px){.casa{align-items:flex-end;min-height:100svh;padding-bottom:56px}.casa>video{height:58%;object-position:86% 50%}.casa:before{background:linear-gradient(0deg,var(--noche) 43%,rgba(23,18,43,0) 60%)}}
 
 /* de noche a mañana: el fondo amanece según se baja */
-#nombre{background:linear-gradient(var(--noche),#211840)}.cine{background:linear-gradient(#211840,#2d2154)}#llegas{background:linear-gradient(#2d2154,#46337a)}#quien{background:linear-gradient(#46337a,#5a4390)}
-#redes{background:linear-gradient(#5a4390 0,#8f74bd 120px,#cfaed3 260px,#f3dcdf 420px,var(--claro) 640px);padding-top:clamp(330px,34vw,440px)}#leer{background:linear-gradient(var(--claro),#fbfaff)}
+#nombre{background:linear-gradient(var(--noche),#211840)}.cine{background:linear-gradient(#211840,#2d2154)}#llegas{background:linear-gradient(#2d2154,#46337a)}#quien{background:linear-gradient(#46337a,#7a4a8c)}
+#redes{background:linear-gradient(#7a4a8c 0,#b676a8 120px,#eab1c6 260px,#fbdfe5 420px,#fdf1f3 640px);padding-top:clamp(330px,34vw,440px)}#leer{background:linear-gradient(#fdf1f3,#fbfaff)}
 section{padding:clamp(72px,10vw,140px) var(--margen)}
 h2{font-size:clamp(2rem,4.2vw,3.35rem)}
 .nombre{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start;max-width:1240px;margin:auto}
@@ -86,6 +86,7 @@ h2{font-size:clamp(2rem,4.2vw,3.35rem)}
 .puerta .arco{aspect-ratio:3/4;transition:transform .5s cubic-bezier(.2,.7,.2,1);transform-origin:50% 100%}
 .puerta .hoja{position:absolute;inset:0;width:50%;background:linear-gradient(90deg,#5a4190,#7156a8);transition:transform .9s cubic-bezier(.6,0,.2,1);transform:scaleX(0);transform-origin:0 50%}
 .puerta .hoja+.hoja{left:50%;background:linear-gradient(270deg,#5a4190,#7156a8);transform-origin:100% 50%}
+li:nth-child(2)>.puerta .hoja{background:linear-gradient(90deg,#c76d92,#e39ab2)}li:nth-child(2)>.puerta .hoja+.hoja{background:linear-gradient(270deg,#c76d92,#e39ab2)}
 .cierra .puerta:not(.abierta) .hoja{transform:scaleX(1)}
 .puerta h3{font-size:clamp(1.4rem,2.3vw,1.9rem);margin-top:22px;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:7px;transition:text-decoration-color .2s}
 .puerta:hover h3{text-decoration-color:var(--morado)}.puerta p{margin-top:8px;color:var(--gris)}
@@ -191,4 +192,4 @@ vs.forEach((v,i)=>{const s=i==b.dataset.v;if(s){carga(v);if(!quieto)v.play().cat
 /* las puertas están cerradas y se abren al llegar a ellas; sin movimiento, están abiertas desde el principio */
 const abre=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('abierta')),{threshold:.5});
 if(!quieto){document.documentElement.classList.add('cierra');document.querySelectorAll('.puerta').forEach(p=>abre.observe(p))}
-</script><script>try { if (Object.keys(localStorage).some((k) => k.startsWith('querencia.'))) document.querySelectorAll('a.abre').forEach((a) => { a.textContent = 'Abrir tu Querencia' }) } catch {}</script></body></html>
+</script></body></html>
