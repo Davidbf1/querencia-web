@@ -9,13 +9,13 @@ def dura(f):
         b = R(['git', 'show', f'origin/{r}:{f}'], capture_output=True).stdout
         if b: i = b.rfind(b'OggS'); return int.from_bytes(b[i + 6:i + 14], 'little') / 48000
 def lamina(e): t = I[e['imagen']]['texto'].split(', ', 1)[1]; return t.split('. Vertical composition')[0].split('. Wide horizontal')[0]
-hay = {x.rsplit('/', 1)[-1][:-5] for x in R(['git', 'ls-tree', '-r', '--name-only', 'origin/redes3d'], capture_output=True, text=True).stdout.split()}; sal = []; falta = {}
+hay = {x.rsplit('/', 1)[-1][:-5] for x in R(['git', 'ls-tree', '-r', '--name-only', 'origin/redes3d'], capture_output=True, text=True).stdout.split()}; sal = []; falta = {}; TOPE = 73                                       # con 97 fotogramas seguidos la máquina se queda sin memoria (25-dic: 4 de 6 planos perdidos; con 81 o menos, ninguno)
 for i in sys.argv[1:]:
     g = G[i]; F = g.get('formato'); L, P = F == 'largo', F == 'rapido'; lento = 1.9 if L else 1.35 if P else 1.65; pausa = .14 if P else .42; n = len(g['escenas']); D = [dura(f"{g['quien']}/{e['voz']}.ogg") for e in g['escenas']]
     if L and all(D): hab = sum(D); fijo = 14.5 + n * .5 + .9 * sum('capitulo' in e for e in g['escenas'][1:]) + sum(e.get('pausa', 0) for e in g['escenas']); r = max(.94, min(1, hab / (612 - fijo))); D = [d / r for d in D]; pausa = .5 + max(0, 612 - fijo - hab / r) / n
     for k, (e, d) in enumerate(zip(g['escenas'], D)):
         if e['imagen'] not in hay or not d: falta.setdefault(i, []).append(e['imagen']); continue
-        s = d / (1.06 if P else 1) + pausa + e.get('pausa', 0) + (.9 if L else 0) + (0 if k < n - 1 else 14 if L else 1.8 if P else 2.9) + .15; c = max(49, math.ceil(s / lento * 24)); p = math.ceil(c / 97); c = math.ceil(c / p / 4) * 4 + 1
+        s = d / (1.06 if P else 1) + pausa + e.get('pausa', 0) + (.9 if L else 0) + (0 if k < n - 1 else 14 if L else 1.8 if P else 2.9) + .15; c = max(49, math.ceil(s / lento * 24)); p = math.ceil(c / TOPE); c = math.ceil(c / p / 4) * 4 + 1
         sal.append(dict(n=e['imagen'], im=f"redes3d/{e['imagen']}.webp", orden=M.get(e['imagen'], lamina(e)[0].upper() + lamina(e)[1:] + '. The scene is alive with gentle natural motion: light, air, water, leaves and fabric move.') + COLA, w=1248 if L else 704, h=704 if L else 1248, cuadros=[c] * p, semilla=7))
 N = os.environ.get('SOLO'); sal = [x for x in sal if not N or x['n'] in N.split(',')]
 if os.environ.get('NATURAL'):                                                                                                # solo los que el método ligero (viva.py) no sabe mover, y que aún no tienen plano
