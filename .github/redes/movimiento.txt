@@ -1000,3 +1000,14 @@ tk-para-cuando-5-e1ba | The paper boat with its tiny lantern drifts slowly along
 2027-01-14-largo-32-4bcf | Autumn leaves fall one by one from the trees and land on the wet path, rain drops make small rings in the puddles. The bench and the red umbrella stay still.
 2027-01-06-largo-31-e96d | The leaves of the tree and the flowers sway in the breeze and spots of sunlight flicker over the wooden bench. The bench stays still.
 2027-01-04-largo-28-9669 | The leaves and flowers sway in the breeze, sunbeams shimmer through the trees and tiny pollen floats in the air. The open wooden gate and the path stay still.
+# 26-dic: solo se mueve lo que movería el aire, el agua o el fuego; lo demás, quieto
+t02-ese-mensaje-0-840c | Big snowflakes fall slowly outside the window, at different depths, while the soft daylight on the desk brightens and dims a little. The paper, the desk and the window stay still.
+t02-ese-mensaje-3-d729 | A light breeze moves the flowers and their leaves, thin clouds drift slowly across the sunny sky. The white paper airplane and the windowsill stay still.
+t02-ese-mensaje-2-f5d9 | Fine golden dust floats slowly through the beam of light in the dark room. The brass scale, the envelope and the table stay still.
+tk-mensaje-2-1075 | The fresh flowers in the wooden mailbox sway softly in the breeze under the sun and a few petals fall. The mailbox stays still.
+tk-mensaje-4-0011 | Shadows of leaves tremble softly over the table in the breeze and one corner of the blank postcard flutters. The pebble and the table stay still.
+tk-mensaje-5-3361 | The light curtains wave slowly in the breeze and thin clouds drift across the sunrise sky. The window and the wall stay still.
+tk-para-cuando-3-776f | Fine dust floats in the warm lamp light, which flickers very softly. The wooden stamp, the card and the table stay still.
+tk-golpes-0-52fd | White feathers float slowly down through the air, turning as they fall. The boxing glove, the cushion and the sofa stay still.
+tk-golpes-2-3575 | Shadows of leaves move softly over the pillow and the wood in the sunlight, tiny dust floats in the air. The wooden toy car stays still.
+2027-01-05-corto-1-ba98 | Tiny specks of dust float slowly in the sunbeam inside and around the glass dome. The dome, the cushion and the table stay still.
