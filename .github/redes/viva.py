@@ -55,6 +55,11 @@ def pieza(tipo, r):
         c[..., 3] = np.exp(-(d / 26) ** 2) * .9 if tipo == 'copo' else np.clip(np.exp(-(d / 34) ** 2) * (.25 + .75 * np.abs(np.cos(g * 9)) ** 6) + np.exp(-(d / 5) ** 2), 0, .85); c[..., :3] = 246
     return c
 LLUEVEN = dict(pluma=(r'feathers?', 7, .062, .055), petalo=(r'petals', 16, .022, .06), vilano=(r'seeds', 14, .034, -.03), copo=(r'snow(?:flakes)?', 60, .011, .075))      # palabra, cuántos, tamaño y caída por segundo
+def mueve(x, mx, my, m):
+    """Desplaza solo el recuadro donde algo se mueve; en enteros, que es mucho más rápido y se ve igual."""
+    f, c = np.flatnonzero(m.any(1)), np.flatnonzero(m.any(0))
+    if not len(f): return x.copy()
+    q = np.s_[f[0]:f[-1] + 1, c[0]:c[-1] + 1]; y = x.copy(); y[q] = cv2.remap(np.clip(x + .5, 0, 255).astype(np.uint8), mx[q], my[q], cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT); return y
 class Viva:
     def __init__(s, im, orden, sem=3, mapas=None):
         s.im = im.astype(np.float32); H, W = s.H, s.W = im.shape[:2]; o = orden.lower(); hay = []
@@ -134,11 +139,11 @@ class Viva:
             cx, cy, a, al = s.vaho; h = np.clip((cy - s.yy) / al, 0, 1.2); ab = a * (.5 + 1.1 * h); u = (s.xx - cx - E * .035 * h * si(q / 4.1 + h * 5) - E * .02 * h * si(q / 2.3 + h * 9)) / ab
             z = cv2.remap(s.hilo, ((u * .32 + .5) * 255).astype(np.float32), np.mod(s.yy / al * 190 + t * 62, 1022).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); z2 = cv2.remap(s.hilo, ((u * .24 + .45 + .05 * z) * 255).astype(np.float32), np.mod(s.yy / al * 120 + 300 + t * 41, 1022).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
             k = np.clip(.5 + .75 * z + .55 * z2, 0, 1) ** 1.6 * np.exp(-(u * 1.15) ** 2) * np.clip(h / .12, 0, 1) * np.clip(1 - h, 0, 1) ** 1.1 * (.34 + .25 * (1 - float(s.lum.mean()))); vapor = k[..., None]
-        x = cv2.remap(x, s.xx - dx, s.yy - dy, cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT)
+        x = mueve(x, s.xx - dx, s.yy - dy, np.maximum(abs(dx), abs(dy)) > .02)
         if s.som is not None:                                                                                                      # sombra de hojas que mece el aire, más clara donde ya es oscuro
             k = s.som; ox, oy = s.W * .25 + E * .02 * si(q / 4.7), s.H * .2 + E * .012 * si(q / 3.3); z = cv2.remap(k, s.xx + ox + E * .012 * si(q / 2.3 + s.n[2] * 2.2), s.yy + oy + E * .009 * si(q / 1.9 + s.n[0] * 2), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); L *= 1.06 - .29 * z * np.clip(s.lum * 2.2, .25, 1)
         if s.barre: c = (t / 7. % 1) * 2.2 - .6; u = (s.xx + s.yy * .45) / (s.W + s.H * .45); L *= .93 + .24 * np.exp(-((u - c) / .17) ** 2)
-        if 'agua' in s.M or 'cielo' in s.M: m = s.M.get('agua', 0) + s.M.get('cielo', 0); d = x - cv2.GaussianBlur(x, (0, 0), E * .012); g = .5 + .5 * si(q / 1.1 + s.n[3] * 9); x = x + np.clip(d, 0, 255) * (m * g * .8)[..., None]
+        if 'agua' in s.M or 'cielo' in s.M: m = s.M.get('agua', 0) + s.M.get('cielo', 0); d = x - cv2.resize(cv2.GaussianBlur(cv2.resize(x, (s.W // 4, s.H // 4), interpolation=cv2.INTER_AREA), (0, 0), E * .003), (s.W, s.H), interpolation=cv2.INTER_LINEAR); g = .5 + .5 * si(q / 1.1 + s.n[3] * 9); x = x + np.clip(d, 0, 255) * (m * g * .8)[..., None]
         if L is not None: x = x * L[..., None]
         if s.vaho: x = x + (np.float32([222, 232, 240]) - x) * vapor * (.5 + .5 * np.clip(s.lum[..., None] * 3, 0, 1))
         for X, f, v, r, a in s.gas:
