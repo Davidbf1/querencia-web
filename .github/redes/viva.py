@@ -60,21 +60,25 @@ def mueve(x, mx, my, m):
     f, c = np.flatnonzero(m.any(1)), np.flatnonzero(m.any(0))
     if not len(f): return x.copy()
     q = np.s_[f[0]:f[-1] + 1, c[0]:c[-1] + 1]; y = x.copy(); y[q] = cv2.remap(np.clip(x + .5, 0, 255).astype(np.uint8), mx[q], my[q], cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT); return y
+QUIETAS = ['a railing', 'a boat', 'a rock', 'a post', 'a building']      # lo que puede haber delante del agua y no debe ondularse con ella
 class Viva:
     def __init__(s, im, orden, sem=3, mapas=None):
         s.im = im.astype(np.float32); H, W = s.H, s.W = im.shape[:2]; o = orden.lower(); hay = []
         for c, r in CLASES.items():
             for w in dict.fromkeys(re.findall(r'\b(?:' + r + r')\b', o)): hay.append((c, w))
-        s.hay = hay; M = mapas if mapas is not None else busca(im, [w for _, w in hay]) if hay else {}; s.crudo, s.M = dict(M), {}
+        s.hay = hay; M = mapas if mapas is not None else busca(im, [w for _, w in hay] + (QUIETAS if any(c in ('agua', 'tela') for c, _ in hay) else [])) if hay else {}; s.crudo, s.M = dict(M), {}
         for c, w in hay: s.M[c] = np.maximum(s.M.get(c, 0), M[w])
         s.yy, s.xx = np.mgrid[0:H, 0:W].astype(np.float32); E = s.E = min(H, W); s.n = [nube(H, W, E * p, sem + i) for i, p in enumerate((.16, .09, .3, .05))]; s.lum = cv2.GaussianBlur(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), (0, 0), E * .03).astype(np.float32) / 255
         bl = lambda m, f: cv2.GaussianBlur(m, (0, 0), E * f)
         if 'hoja' in s.M:
             s.M['hoja'] = bl(s.M['hoja'], .012); f = np.where((s.M['hoja'] > .5).mean(1) > .6)[0]                                 # una pradera: lo lejano apenas se mece
             if len(f) and re.search(r'grass|field|meadow|lawn', o): s.M['hoja'] = s.M['hoja'] * np.clip((s.yy - f[0]) / (E * .3), .0, 1)
-        if 'agua' in s.M: s.M['agua'] = cv2.erode(s.M['agua'], np.ones((9, 9))); s.M['agua'] = bl(s.M['agua'], .006)
+        if 'agua' in s.M:
+            q = [M[w] for w in QUIETAS if w in M]; k = cv2.dilate((np.max(q, 0) > .35).astype(np.uint8), cv2.getStructuringElement(2, (int(E * .02) | 1,) * 2)) if q else 0
+            s.M['agua'] = bl(cv2.erode(s.M['agua'] * (1. - k).astype(np.float32) if q else s.M['agua'], np.ones((9, 9))), .006)
         if 'tela' in s.M:
             m = s.M['tela']; f = np.where(m.max(1) > .5)[0]; a, b = (f[0], f[-1]) if len(f) else (0, H); s.cuelga = bl(m, .01) * np.clip((s.yy - a) / max(b - a, 1), 0, 1) ** .8
+            if 'a railing' in M: s.cuelga = s.cuelga * (1 - .9 * bl(cv2.dilate(((M['a railing'] > .35) | (M['a post'] > .5)).astype(np.float32), cv2.getStructuringElement(2, (int(E * .03) | 1,) * 2)), .03))
         if 'flota' in s.M: s.M['flota'] = np.clip(bl(cv2.dilate((s.M['flota'] > .4).astype(np.float32), cv2.getStructuringElement(2, (int(E * .075) | 1,) * 2)), .022) * 1.04, 0, 1)
         for c in ('hoja', 'agua', 'tela'):
             if 'flota' in s.M and c in s.M: s.M[c] = s.M[c] * (1 - s.M['flota'])
