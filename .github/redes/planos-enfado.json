@@ -1,0 +1,63 @@
+[
+{
+"n": "tk-golpes-0-208b",
+"im": "redes3d/tk-golpes-0-208b.webp",
+"orden": "Soft steam rises slowly and curls above the milk, the small flame under the saucepan sways up and down. The saucepan and the kitchen stay still. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+45,
+45
+],
+"semilla": 7
+},
+{
+"n": "tk-golpes-1-b7ae",
+"im": "redes3d/tk-golpes-1-b7ae.webp",
+"orden": "Small waves roll in one after another, spread their foam on the sand and slide back. The rocks and the shore stay still. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+45,
+45
+],
+"semilla": 7
+},
+{
+"n": "tk-golpes-2-9755",
+"im": "redes3d/tk-golpes-2-9755.webp",
+"orden": "The candle flame slowly stretches up and sinks, its warm light breathing on the glass and the wood. The lantern stays still. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+73,
+73
+],
+"semilla": 7
+},
+{
+"n": "tk-golpes-3-5289",
+"im": "redes3d/tk-golpes-3-5289.webp",
+"orden": "The thin curtains fill with the evening breeze and fall back slowly, again and again. The balcony stays still. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+53,
+53
+],
+"semilla": 7
+},
+{
+"n": "tk-golpes-4-385f",
+"im": "redes3d/tk-golpes-4-385f.webp",
+"orden": "The water ripples softly with moving reflections, the reeds sway in the breeze, the mist drifts slowly over the lake. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+61,
+61,
+61
+],
+"semilla": 7
+}
+]
