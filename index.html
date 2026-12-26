@@ -60,6 +60,7 @@ h2{font-size:clamp(2rem,4.2vw,3.35rem)}
 .cine button{position:absolute;inset:0;width:100%;border:0;background:rgba(18,12,36,.34);color:#fff;font:500 clamp(1.1rem,2.2vw,1.5rem)/1.2 Fraunces,serif;cursor:pointer;display:grid;place-content:center;justify-items:center;gap:18px}
 .cine button:hover{background:rgba(18,12,36,.2)}
 .cine button svg{width:clamp(64px,9vw,104px);height:auto}.cine button[hidden]{display:none}
+.iconos{display:flex;justify-content:center;gap:14px;margin-top:30px}.iconos a{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.1);color:#fff}.iconos a:hover{background:rgba(255,255,255,.2)}.iconos a:focus-visible{outline:3px solid #f6b890;outline-offset:3px}.iconos .signo{width:28px;height:28px;margin:0;opacity:1}
 
 /* ¿cómo llegas hoy? */
 .llegas{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,100px);align-items:center;max-width:1240px;margin:auto}
@@ -129,8 +130,9 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 26px}footer a{text-underline-offs
 <div class="txt"><p>Quisimos que una app pudiera ser también uno de esos sitios. Un lugar en español al que entrar un martes cualquiera, cinco minutos, sin que nadie te mida ni te meta prisa.</p>
 <p>Somos una app española pensada por un psicólogo. Junta psicología con estudios detrás, respiración, meditación, yoga, sueño y un diario que es solo tuyo. Y la cuidamos detalle a detalle, hasta que se parezca a un sitio donde apetece estar.</p></div></div></section>
 
-<section class="cine" id="video" aria-label="Vídeo de presentación"><div class="pantalla"><video id="peli" playsinline preload="none" poster="portada/presentacion.jpg" src="portada/presentacion.mp4?v=2"><track kind="captions" srclang="es" label="Español" src="portada/presentacion.vtt"></video>
-<button type="button" id="ver"><svg viewBox="0 0 104 124" aria-hidden="true"><path d="M4 120V52a48 48 0 0 1 96 0v68z" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M42 54v38l30-19z" fill="#f6b890" stroke="#f6b890" stroke-width="5" stroke-linejoin="round"/></svg>Ver quiénes somos, en un minuto</button></div></section>
+<section class="cine" id="video" aria-label="Vídeo de presentación"><div class="pantalla"><video id="peli" playsinline preload="none" poster="portada/presentacion.jpg" src="portada/presentacion.mp4?v=3"><track kind="captions" srclang="es" label="Español" src="portada/presentacion.vtt"></video>
+<button type="button" id="ver"><svg viewBox="0 0 104 124" aria-hidden="true"><path d="M4 120V52a48 48 0 0 1 96 0v68z" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M42 54v38l30-19z" fill="#f6b890" stroke="#f6b890" stroke-width="5" stroke-linejoin="round"/></svg>Ver quiénes somos, en un minuto</button></div>
+<div class="iconos"><a href="https://www.instagram.com/querenciapsy/" rel="me" aria-label="Querencia en Instagram"><svg class="signo" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><path d="M17.1 6.9v.01"/></svg></a><a href="https://www.tiktok.com/@querenciapsy" rel="me" aria-label="Querencia en TikTok"><svg class="signo" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.4 3v12.1a3.9 3.9 0 1 1-3.9-3.9M13.4 3c.3 2.9 2.4 5 5.3 5.2"/></svg></a><a href="https://www.youtube.com/channel/UC-edERbBhq-jItGcOi87Thg" rel="me" aria-label="Querencia en YouTube"><svg class="signo" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.4" y="5.4" width="19.2" height="13.2" rx="4"/><path d="M10.2 9.2v5.6l4.8-2.8z" fill="currentColor" stroke-width="1"/></svg></a></div></section>
 
 <section id="llegas"><div class="llegas"><div><h2>¿Cómo llegas hoy?</h2>
 <div class="opciones" id="opciones">

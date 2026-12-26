@@ -28,6 +28,7 @@ while 1:
     if n in need:G[n]=i.astype(np.float32)
     n+=1
 v=cv2.VideoCapture(SRC)
+R=cv2.imread(os.path.join(os.path.dirname(os.path.abspath(__file__)),'redes.png'),-1).astype(np.float32);RA=R[...,3:]/255;REF=None   # iconos de las redes sobre el cierre: entran tras el texto y se apagan con el fundido final
 o=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s','1280x720','-r','25','-i','-','-i',SRC,'-map','0:v','-map','1:a','-c:a','copy','-c:v','libx264','-preset','slow','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',SAL],stdin=subprocess.PIPE)
 for t in range(n):
     r=v.read()[1]; act=[s for s in S if s[0]<=t<=s[1]]
@@ -38,5 +39,8 @@ for t in range(n):
         elif s[1]-t<q and not any(z[0]<=s[1]<=z[1] and z is not s and z[0]>s[0] for z in S):
             u=e((s[1]-t+1)/(q+1)); w=G[s[1]+1]*(1-u)+w*u
         r=w.clip(0,255).astype(np.uint8)
+    if t>=1655:
+        u=min(1,(t-1655)/15); m=float(r[:200].mean()); REF=m if t<=1700 else REF; k=min(1,m/REF) if t>1700 else 1
+        r=(r*(1-RA*u)+R[...,:3]*RA*u*k).clip(0,255).astype(np.uint8)
     o.stdin.write(r.tobytes())
 o.stdin.close();o.wait();print(n,N)
