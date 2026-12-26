@@ -1011,3 +1011,8 @@ tk-para-cuando-3-776f | Fine dust floats in the warm lamp light, which flickers 
 tk-golpes-0-52fd | White feathers float slowly down through the air, turning as they fall. The boxing glove, the cushion and the sofa stay still.
 tk-golpes-2-3575 | Shadows of leaves move softly over the pillow and the wood in the sunlight, tiny dust floats in the air. The wooden toy car stays still.
 2027-01-05-corto-1-ba98 | Tiny specks of dust float slowly in the sunbeam inside and around the glass dome. The dome, the cushion and the table stay still.
+tk-golpes-0-208b | Soft steam rises slowly and curls above the milk, the small flame under the saucepan sways up and down. The saucepan and the kitchen stay still.
+tk-golpes-1-b7ae | Small waves roll in one after another, spread their foam on the sand and slide back. The rocks and the shore stay still.
+tk-golpes-2-9755 | The candle flame slowly stretches up and sinks, its warm light breathing on the glass and the wood. The lantern stays still.
+tk-golpes-3-5289 | The thin curtains fill with the evening breeze and fall back slowly, again and again. The balcony stays still.
+tk-golpes-4-385f | The water ripples softly with moving reflections, the reeds sway in the breeze, the mist drifts slowly over the lake.
