@@ -68,6 +68,18 @@ def letras(lineas, f, y, inter, op=1., x=None, velo=0.):
     for i, l in enumerate(lineas): p.text((W / 2 if x is None else x, y + i * inter), l, font=f, fill=255, anchor='mm' if x is None else 'lm')
     s = c.filter(ImageFilter.GaussianBlur(16)); s2 = c.filter(ImageFilter.GaussianBlur(4)); a = np.asarray(c, np.float32) / 255 * op; b = np.clip(np.asarray(s, np.float32) / 255 * 1.35 + np.asarray(s2, np.float32) / 255 * .55 + (0 if x is None else np.asarray(c.filter(ImageFilter.GaussianBlur(70)), np.float32) / 255 * 2.6) + (np.asarray(c.filter(ImageFilter.GaussianBlur(46)), np.float32) / 255 * velo if velo else 0), 0, .82) * op
     t = np.nonzero(b.max(1) > .004)[0]; r = slice(t[0], t[-1] + 1); return r, a[r][..., None], b[r][..., None]
+def borroso(x): return (cv2.resize(cv2.GaussianBlur(cv2.resize(x, (W // 8, H // 8), interpolation=cv2.INTER_AREA), (0, 0), 3), (W, H), interpolation=cv2.INTER_CUBIC).astype(np.float32) * .5 + np.float32([52, 30, 40]) * .5).astype(np.uint8)
+TARJ = {}
+def tarjeta(i, t):
+    """La tarjeta final de los verticales: noche morada y amanecer rosa, con el arco. Va y vuelve despacio si el cierre es largo."""
+    if not TARJ:
+        c = cv2.VideoCapture(f'{AQUI}/tarjeta-{sum(map(ord, i)) % 2 + 1}.mp4'); q = []
+        while True:
+            k, f = c.read()
+            if not k: break
+            q.append(cv2.resize(f, (W, H), interpolation=cv2.INTER_LANCZOS4))
+        TARJ['f'] = q; TARJ['r'] = c.get(5)
+    F = TARJ['f']; n = len(F) - 1; k = int(t * TARJ['r']) % max(1, 2 * n); return F[k if k <= n else 2 * n - k]
 def pon(x, capa, op=1.):
     r, a, b = capa; z = x[r].astype(np.float32); z = z * (1 - b * op) + np.float32([30, 18, 34]) * b * op * .55; x[r] = np.clip(z * (1 - a * op) + 255 * a * op, 0, 255).astype(np.uint8)
 def parte(t, f, ancho):
@@ -174,7 +186,7 @@ def hace(g, IM, VO, MU, SAL):
         g['descripcion'] = g.get('descripcion', g['texto']).replace('{INDICE}', '\n'.join(f"{reloj(e['a'] if k else 0)} {e['cap']}" for k, e in enumerate(esc) if e['cap']))
     else: capas = [[(a, b, letras(equilibra(s.rstrip(',;:'), sub, 860), sub, 1392, 78)) for a, b, s in e['subs']] for e in esc]; gl = equilibra(g['gancho'], gan, 900); hg = letras(gl, gan, 470 - (len(gl) - 1) * 58, 116, velo=1.9)      # con velo: el título se lee también sobre flores o cielo claro
     if RP:                                                                                          # TikTok: el gancho en coral arriba, las palabras en crema, y un corte de encuadre cada segundo y medio
-        tinta, crema, coral = (52, 26, 48), (253, 247, 236), (232, 92, 74); fp = fu('inter-negra', 92); fg = fu('fraunces', 108)
+        tinta, crema, coral = (52, 26, 48), (253, 247, 236), [(107, 79, 160), (190, 72, 112)][sum(map(ord, g['id'])) % 2]; fp = fu('inter-negra', 92); fg = fu('fraunces', 108)
         capas = [[(a, b, Placa(equilibra(x.rstrip(',;:'), fp, 830), fp, 1400, tinta, crema)) for a, b, x in e['subs']] for e in esc]; hg = Placa(equilibra(g['gancho'], fg, 820), fg, 520, (255, 255, 255), coral)
         for e in esc: n = max(1, round((e['b'] - e['a']) / 1.6)); e['cortes'] = [e['a'] + (e['b'] - e['a']) * i / n for i in range(1, n)]
     if not LG: fm = fu('inter', 52); lm = equilibra(g['marca']['texto'], fm, 820) if g.get('marca') else ['Bienestar y calma, en español.']; cierre = [letras(['Querencia'], mar, 720, 0), letras(lm, fm, 860, 72), letras(['Gratis en Google Play'], fu('inter', 44), 860 + 72 * len(lm) + 40, 0, .85)]      # la fuente del estudio va solo en la descripción, nunca en pantalla
@@ -203,7 +215,7 @@ def hace(g, IM, VO, MU, SAL):
                 if j not in pedidos and (k == len(esc) - 1 or j / FPS < e['b']): pedidos[j] = HILOS.submit(saca, j)
             x = pedidos.pop(i).result()
         if e['efecto'] == 'lluvia': llueve = llueve or Lluvia(); x = llueve(x, t)
-        if t >= fin - .3: q = min(1, (t - fin + .3) / .5); x = cv2.addWeighted(x, 1 - q, cv2.resize(cv2.GaussianBlur(cv2.resize(x, (W // 8, H // 8), interpolation=cv2.INTER_AREA), (0, 0), 3), (W, H), interpolation=cv2.INTER_CUBIC), q, 0); x = (x.astype(np.float32) * (1 - .5 * q) + np.float32([52, 30, 40]) * .5 * q).astype(np.uint8); [pon(x, c, q) for c in cierre]
+        if t >= fin - .3: q = min(1, (t - fin + .3) / .5); x = cv2.addWeighted(x, 1 - q, borroso(x) if LG or not os.path.exists(f"{AQUI}/tarjeta-{sum(map(ord, g['id'])) % 2 + 1}.mp4") else tarjeta(g['id'], t - fin + .3), q, 0); [pon(x, c, q) for c in cierre]
         elif RP:
             for a, b, c in capas[k]:
                 if a <= t < b: c.pon(x, t - a)
