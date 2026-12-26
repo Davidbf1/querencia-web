@@ -1,26 +1,350 @@
 [
 {
-"voz": "7bruma",
-"texto": "El enfado sube deprisa, como la leche en el cazo."
+"voz": "4cuento",
+"texto": "Respira. No le debes explicaciones a nadie."
+},
+{
+"voz": "4cuento",
+"texto": "Puedes decir solo esto: cuando haya algo que contar, os lo cuento."
+},
+{
+"voz": "4cuento",
+"texto": "Si insisten, la misma frase, con la misma sonrisa."
+},
+{
+"voz": "1luna",
+"texto": "Piensa un momento en alguien a quien echas de menos."
+},
+{
+"voz": "1luna",
+"texto": "A veces no escribimos por si queda raro."
+},
+{
+"voz": "1luna",
+"texto": "Lo han estudiado: ese mensaje se agradece más de lo que imaginamos."
+},
+{
+"voz": "1luna",
+"texto": "Puede ser así de corto: me he acordado de ti."
+},
+{
+"voz": "1luna",
+"texto": "Cuando te apetezca. No hay prisa."
 },
 {
 "voz": "7bruma",
-"texto": "No hace falta que lo empujes. Ni que lo sueltes a gritos."
+"texto": "Falta alguien en la mesa. Y aun así, te has reído."
 },
 {
 "voz": "7bruma",
-"texto": "Baja un poco el fuego. Suelta el aire, muy despacio."
+"texto": "Si has sentido culpa, no has hecho nada malo."
+},
+{
+"voz": "2misterio",
+"texto": "«Qué desastre soy». A veces nos lo decimos sin darnos cuenta."
+},
+{
+"voz": "2misterio",
+"texto": "A un buen amigo no se lo dirías."
+},
+{
+"voz": "2misterio",
+"texto": "No es creerse mejor que nadie. Es tratarte con cariño."
+},
+{
+"voz": "2misterio",
+"texto": "La frase que más te repites, hoy puedes dejarla aquí."
+},
+{
+"voz": "2misterio",
+"texto": "En Querencia hay meditaciones para tratarte mejor."
+},
+{
+"voz": "1luna",
+"texto": "Hay veinte personas en la cena. Y tú sientes una soledad enorme."
+},
+{
+"voz": "1luna",
+"texto": "Le pasa a mucha gente. No es nada raro."
+},
+{
+"voz": "1luna",
+"texto": "Quizá hoy quepa una llamada de cinco minutos."
+},
+{
+"voz": "0noche",
+"texto": "Hay una forma más amable de escribir un propósito."
+},
+{
+"voz": "0noche",
+"texto": "En vez de «dejar el móvil», «leer diez minutos en la cama»."
+},
+{
+"voz": "0noche",
+"texto": "En vez de «dejar el sofá», «pasear después de comer»."
+},
+{
+"voz": "0noche",
+"texto": "Si quieres, dale la vuelta al tuyo. Con calma."
+},
+{
+"voz": "1luna",
+"texto": "Unas cuantas personas pasaron dos semanas sin internet en el móvil."
+},
+{
+"voz": "1luna",
+"texto": "No es fácil: solo una de cada cuatro llegó a casi todos los días."
+},
+{
+"voz": "1luna",
+"texto": "Puedes empezar por una tarde. O por un ratito."
+},
+{
+"voz": "1luna",
+"texto": "Y si vuelves al móvil, Querencia es un sitio tranquilo, sin anuncios."
 },
 {
 "voz": "7bruma",
-"texto": "Afloja las manos. Deja caer los hombros."
+"texto": "Hay días en los que una hora de gimnasio es demasiado."
 },
 {
 "voz": "7bruma",
-"texto": "Lo que te ha dolido sigue siendo importante. Podrás decirlo, y te saldrá con otra voz."
+"texto": "Prueba con algo muy, muy pequeño."
 },
 {
 "voz": "7bruma",
-"texto": "Y si quieres soltar el aire en compañía, Querencia respira contigo."
+"texto": "Y únelo a algo que ya haces: si dejo la taza, entonces salgo cinco minutos."
+},
+{
+"voz": "7bruma",
+"texto": "Poco a poco también es avanzar."
+},
+{
+"voz": "7bruma",
+"texto": "En Querencia hay clases de cinco minutos, para los días así."
+},
+{
+"voz": "6hondo",
+"texto": "Son las tres de la mañana. Y la cabeza repasa el correo del lunes."
+},
+{
+"voz": "6hondo",
+"texto": "No hace falta callarla. Puedes darle una hora."
+},
+{
+"voz": "6hondo",
+"texto": "Apunta lo que te preocupa y ponle cita: mañana, a las seis."
+},
+{
+"voz": "6hondo",
+"texto": "No hizo dormir mejor, y también conviene saberlo."
+},
+{
+"voz": "6hondo",
+"texto": "Ahora ya está apuntado. Puede esperar a mañana."
+},
+{
+"voz": "2misterio",
+"texto": "Has tropezado en la calle. Y casi nadie lo ha visto."
+},
+{
+"voz": "2misterio",
+"texto": "Así que puedes cantar, bailar o levantar la mano."
+},
+{
+"voz": "2misterio",
+"texto": "Hay más sitio para ti del que parece."
+},
+{
+"voz": "0noche",
+"texto": "Los diez mil pasos salieron de un anuncio."
+},
+{
+"voz": "0noche",
+"texto": "A partir de los sesenta años, la ventaja se frena entre seis y ocho mil."
+},
+{
+"voz": "0noche",
+"texto": "Antes, entre ocho y diez mil. Lo muestran quince estudios."
+},
+{
+"voz": "0noche",
+"texto": "Hoy, los que puedas. Ya cuentan."
+},
+{
+"voz": "2misterio",
+"texto": "Hay relojes que cada mañana te ponen nota por dormir."
+},
+{
+"voz": "2misterio",
+"texto": "Y hay quien persigue tanto el sueño perfecto que lo pierde."
+},
+{
+"voz": "2misterio",
+"texto": "Puedes probar una semana sin mirar la nota."
+},
+{
+"voz": "2misterio",
+"texto": "Y dejar que la noche sea solo la noche."
+},
+{
+"voz": "0noche",
+"texto": "Muchos vídeos cuentan cinco señales del déficit de atención. Y es fácil verse en todas."
+},
+{
+"voz": "0noche",
+"texto": "Perder las llaves le pasa a todo el mundo."
+},
+{
+"voz": "0noche",
+"texto": "Si te reconoces y te preocupa, puedes contarlo en una consulta."
+},
+{
+"voz": "0noche",
+"texto": "Allí te escucharán a ti, no a una lista."
+},
+{
+"voz": "7bruma",
+"texto": "Mañana hay examen. Es muy tarde, y sigues estudiando."
+},
+{
+"voz": "7bruma",
+"texto": "Sin dormir, lo nuevo entra peor."
+},
+{
+"voz": "7bruma",
+"texto": "Un repaso corto, y a descansar. Has hecho mucho."
+},
+{
+"voz": "2misterio",
+"texto": "Evitativo, ansioso. Parecen cajas en las que hay que caber."
+},
+{
+"voz": "2misterio",
+"texto": "Los estudios no encuentran cajas. Encuentran una escala."
+},
+{
+"voz": "2misterio",
+"texto": "Un poco más de miedo a perder a alguien. Un poco más de ganas de tomar distancia."
+},
+{
+"voz": "2misterio",
+"texto": "Quizá ayude más preguntarse: ¿qué necesito?"
+},
+{
+"voz": "2misterio",
+"texto": "Y contárselo, despacio, a quien quieres."
+},
+{
+"voz": "4cuento",
+"texto": "A veces lo hacemos todo a la vez, y acabamos con cansancio."
+},
+{
+"voz": "4cuento",
+"texto": "El cerebro no hace dos cosas difíciles a la vez. Salta de una a otra."
+},
+{
+"voz": "4cuento",
+"texto": "Cuanto más difícil es la tarea, más se nota."
+},
+{
+"voz": "4cuento",
+"texto": "Hoy puedes regalarte una sola cosa, diez minutos."
+},
+{
+"voz": "4cuento",
+"texto": "Ahora mismo ya lo estás haciendo."
+},
+{
+"voz": "7bruma",
+"texto": "«No estoy tan mal como para ir al psicólogo». Lo pensamos muchas veces."
+},
+{
+"voz": "7bruma",
+"texto": "Una gotera también se arregla cuando es pequeña."
+},
+{
+"voz": "7bruma",
+"texto": "Puedes ir cuando quieras. No hace falta estar peor."
+},
+{
+"voz": "1luna",
+"texto": "La mente se va sola, sin pedir permiso."
+},
+{
+"voz": "1luna",
+"texto": "Al correo, a la cena, a lo que dijiste ayer."
+},
+{
+"voz": "2misterio",
+"texto": "Para ordenar ideas, puede servir. Para lo que duele, mejor una persona."
+},
+{
+"voz": "2misterio",
+"texto": "Alguien puede escucharte de verdad."
+},
+{
+"voz": "4cuento",
+"texto": "A veces decimos «estoy mal», y dentro hay muchas cosas."
+},
+{
+"voz": "4cuento",
+"texto": "Puede ser tristeza. Puede ser miedo. Puede ser rabia."
+},
+{
+"voz": "4cuento",
+"texto": "Es un estudio pequeño. Aun así, ponerle nombre suele aliviar."
+},
+{
+"voz": "4cuento",
+"texto": "Busca una palabra para hoy. Sin prisa."
+},
+{
+"voz": "6hondo",
+"texto": "Dicen que el móvil distrae hasta apagado."
+},
+{
+"voz": "6hondo",
+"texto": "La respuesta es: depende."
+},
+{
+"voz": "6hondo",
+"texto": "Puedes probarlo tú: una hora con el móvil en otra habitación."
+},
+{
+"voz": "6hondo",
+"texto": "Y mirar qué aparece en ese hueco."
+},
+{
+"voz": "6hondo",
+"texto": "Quédate aquí un momento. No hay nada que hacer."
+},
+{
+"voz": "6hondo",
+"texto": "Si la mente se va, no pasa nada. Vuelve."
+},
+{
+"voz": "6hondo",
+"texto": "Puedes volver a la llama cuando quieras."
+},
+{
+"voz": "1luna",
+"texto": "Piensa en la persona a la que llamarías en un mal día."
+},
+{
+"voz": "1luna",
+"texto": "Si has pensado en alguien, eso vale mucho."
+},
+{
+"voz": "1luna",
+"texto": "Quizá le guste saberlo."
+},
+{
+"voz": "0noche",
+"texto": "Hoy dicen que es el día más triste del año. No lo es."
+},
+{
+"voz": "0noche",
+"texto": "Y hoy, un día como otro, puede ser un buen día."
 }
 ]

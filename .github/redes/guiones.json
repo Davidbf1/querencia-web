@@ -1973,26 +1973,26 @@
 "limites",
 "psicologia"
 ],
-"quien": "gimnasio-m",
+"quien": "4cuento",
 "escenas": [
 {
-"voz": "9892d9be5f42bf9a",
-"texto": "A ver si te suena: ¿y el novio, para cuándo? ¿Y los hijos? ¿Y el piso?",
+"voz": "cfd66bdcd814adf5",
+"texto": "¿Y el novio, para cuándo? ¿Y los hijos? ¿Y el piso?",
 "imagen": "tk-para-cuando-0-8eab"
 },
 {
-"voz": "50148cbf9c89bbc9",
-"texto": "Respira. No tienes que dar explicaciones.",
+"voz": "8f590c99d59ff12e",
+"texto": "Respira. No le debes explicaciones a nadie.",
 "imagen": "tk-para-cuando-1-0311"
 },
 {
-"voz": "ea9dc5f076484f19",
-"texto": "Di solo esto: cuando haya algo que contar, os lo cuento.",
+"voz": "1f76099a03e8d1e5",
+"texto": "Puedes decir solo esto: cuando haya algo que contar, os lo cuento.",
 "imagen": "tk-para-cuando-2-3782"
 },
 {
-"voz": "0640b8c879d7fde9",
-"texto": "¿Insisten? La misma frase, con la misma sonrisa.",
+"voz": "b75888a1dc71041a",
+"texto": "Si insisten, la misma frase, con la misma sonrisa.",
 "imagen": "tk-para-cuando-3-776f"
 },
 {
@@ -2015,8 +2015,8 @@
 },
 {
 "id": "tk-mensaje",
-"gancho": "Escríbele. En serio.",
-"titulo": "Escríbele. En serio.",
+"gancho": "Alguien se alegraría de leerte",
+"titulo": "Alguien se alegraría de leerte",
 "musica": "musica-calma",
 "fuente": "Liu y colaboradores, 2023 · doi.org/10.1037/pspi0000402",
 "texto": "«Me he acordado de ti». Copiar, pegar, enviar.\n\n¿A quién se lo has mandado?",
@@ -2026,21 +2026,21 @@
 "mensajes",
 "navidad"
 ],
-"quien": "cerebro-m",
+"quien": "1luna",
 "escenas": [
 {
-"voz": "ab9fce94d0db1fe7",
-"texto": "Si te ha salido este vídeo, piensa en alguien. Esa persona. Esa.",
+"voz": "0f31f11d7a1f738e",
+"texto": "Piensa un momento en alguien a quien echas de menos.",
 "imagen": "tk-mensaje-0-6951"
 },
 {
-"voz": "0c1538858e572d00",
-"texto": "Crees que escribirle ahora quedaría raro.",
+"voz": "a64f70ec89603c1c",
+"texto": "A veces no escribimos por si queda raro.",
 "imagen": "tk-mensaje-1-ed87"
 },
 {
-"voz": "4c5b3f1846aeaee5",
-"texto": "Lo han estudiado: ese mensaje se agradece más de lo que tú imaginas.",
+"voz": "a9e09812a7de1481",
+"texto": "Lo han estudiado: ese mensaje se agradece más de lo que imaginamos.",
 "imagen": "tk-mensaje-2-1075"
 },
 {
@@ -2049,13 +2049,13 @@
 "imagen": "tk-mensaje-3-dacf"
 },
 {
-"voz": "92d585d2f68a89b6",
-"texto": "Copia esto: me he acordado de ti.",
+"voz": "847111623b53d6fc",
+"texto": "Puede ser así de corto: me he acordado de ti.",
 "imagen": "tk-mensaje-4-0011"
 },
 {
-"voz": "a80d2e24311462b3",
-"texto": "Ya. Mándalo. Te espero aquí.",
+"voz": "96813dea6521c3c6",
+"texto": "Cuando te apetezca. No hay prisa.",
 "imagen": "tk-mensaje-5-3361"
 }
 ],
@@ -2079,16 +2079,16 @@
 "psicologia",
 "emociones"
 ],
-"quien": "cuento-h",
+"quien": "7bruma",
 "escenas": [
 {
-"voz": "b7ad7dea1afba08e",
-"texto": "Quédate un momento conmigo. Falta alguien en la mesa. Y aun así te has reído.",
+"voz": "ecaacc9524971912",
+"texto": "Falta alguien en la mesa. Y aun así, te has reído.",
 "imagen": "tk-silla-0-9a22"
 },
 {
-"voz": "f128ffe32c0a8fa9",
-"texto": "¿Has sentido culpa? No has hecho nada malo.",
+"voz": "10c232abc187775b",
+"texto": "Si has sentido culpa, no has hecho nada malo.",
 "imagen": "tk-silla-1-c92c"
 },
 {
@@ -2122,10 +2122,10 @@
 {
 "id": "tk-amigo",
 "gancho": "¿Se lo dirías a tu mejor amigo?",
-"titulo": "No seas tu peor jefe",
+"titulo": "Háblate como a un amigo",
 "musica": "musica-calma",
 "fuente": "Neff y Vonk, 2009 · doi.org/10.1111/j.1467-6494.2008.00537.x",
-"texto": "No es creerte mejor que nadie. Es dejar de ser tu peor jefe.\n\n¿Qué frase te repites tú?",
+"texto": "No es creerte mejor que nadie. Es tratarte con cariño.\n\n¿Qué frase te repites tú?",
 "etiquetas": [
 "autocompasion",
 "autoestima",
@@ -2135,13 +2135,13 @@
 "quien": "2misterio",
 "escenas": [
 {
-"voz": "8c6059eedcf99247",
-"texto": "Te hago una pregunta. «Qué desastre»: ¿a quién le has dicho eso hoy?",
+"voz": "5b7108ef144a2b8f",
+"texto": "«Qué desastre soy». A veces nos lo decimos sin darnos cuenta.",
 "imagen": "tk-amigo-0-4c87"
 },
 {
-"voz": "26a07c271b86956c",
-"texto": "A tu mejor amigo, seguro que no.",
+"voz": "da28229c47b2d82a",
+"texto": "A un buen amigo no se lo dirías.",
 "imagen": "tk-amigo-1-12ca"
 },
 {
@@ -2150,8 +2150,8 @@
 "imagen": "tk-amigo-2-90eb"
 },
 {
-"voz": "02396cb41f10149c",
-"texto": "No es creerse mejor que nadie. Es no ser tu peor jefe.",
+"voz": "3e6c0870d063c473",
+"texto": "No es creerse mejor que nadie. Es tratarte con cariño.",
 "imagen": "tk-amigo-3-01df"
 },
 {
@@ -2160,21 +2160,21 @@
 "imagen": "tk-amigo-4-bfb0"
 },
 {
-"voz": "2633937b30e359f1",
-"texto": "¿Qué frase te repites tú? Déjala aquí y vete sin ella.",
+"voz": "3f2f555d910d3d46",
+"texto": "La frase que más te repites, hoy puedes dejarla aquí.",
 "imagen": "tk-amigo-5-ddea"
 }
 ],
 "formato": "rapido",
-"descripcion": "No es creerte mejor que nadie. Es dejar de ser tu peor jefe.\n\n¿Qué frase te repites tú?\n\n📲 En Querencia hay meditaciones para tratarte mejor. Sin jefes. En español, sin anuncios y gratis en Google Play.\n\nFuente: Neff y Vonk, 2009 · doi.org/10.1111/j.1467-6494.2008.00537.x\n\n#autocompasion #autoestima #psicologia #aprendeentiktok",
+"descripcion": "No es creerte mejor que nadie. Es tratarte con cariño.\n\n¿Qué frase te repites tú?\n\n📲 En Querencia hay meditaciones para tratarte mejor. En español, sin anuncios y gratis en Google Play.\n\nFuente: Neff y Vonk, 2009 · doi.org/10.1111/j.1467-6494.2008.00537.x\n\n#autocompasion #autoestima #psicologia #aprendeentiktok",
 "marca": {
-"voz": "968d3e0eae40fb90",
-"texto": "En Querencia hay meditaciones para tratarte mejor. Sin jefes."
+"voz": "03c12f02f01f1e02",
+"texto": "En Querencia hay meditaciones para tratarte mejor."
 }
 },
 {
 "id": "tk-soledad",
-"gancho": "20 personas en la cena. Y soledad.",
+"gancho": "Con gente alrededor, y soledad",
 "titulo": "Mucha gente y soledad",
 "musica": "musica-noche",
 "fuente": "Masi y colaboradores, 2011 · doi.org/10.1177/1088868310377394",
@@ -2185,16 +2185,16 @@
 "psicologia",
 "emociones"
 ],
-"quien": "psico-m",
+"quien": "1luna",
 "escenas": [
 {
-"voz": "51c407b0f566758e",
-"texto": "Quédate, que esto le pasa a mucha gente. Veinte personas en la cena. Y tú, con una soledad enorme.",
+"voz": "26eee7968ce25d81",
+"texto": "Hay veinte personas en la cena. Y tú sientes una soledad enorme.",
 "imagen": "tk-soledad-0-6d79"
 },
 {
-"voz": "f2ed5ed863f643eb",
-"texto": "No te pasa nada raro.",
+"voz": "dae49054f230a2a3",
+"texto": "Le pasa a mucha gente. No es nada raro.",
 "imagen": "tk-soledad-1-0bf2"
 },
 {
@@ -2213,8 +2213,8 @@
 "imagen": "tk-soledad-4-230d"
 },
 {
-"voz": "a7b43fec87afa598",
-"texto": "Hoy, una llamada de cinco minutos. ¿A quién?",
+"voz": "8f523618bf592833",
+"texto": "Quizá hoy quepa una llamada de cinco minutos.",
 "imagen": "tk-soledad-5-0af1"
 }
 ],
@@ -2227,22 +2227,22 @@
 },
 {
 "id": "tk-propositos",
-"gancho": "Tu propósito está mal escrito",
-"titulo": "Tu propósito está mal escrito",
+"gancho": "Un propósito más amable",
+"titulo": "Un propósito más amable",
 "musica": "musica-claridad",
 "fuente": "Oscarsson y colaboradores, 2020 · doi.org/10.1371/journal.pone.0234097",
-"texto": "Quita el «dejar de» y pon un «voy a».\n\nEscribe el tuyo ya dado la vuelta.",
+"texto": "Prueba a cambiar el «dejar de» por un «voy a».\n\n¿Cómo quedaría el tuyo?",
 "etiquetas": [
 "propositos",
 "añonuevo",
 "habitos",
 "psicologia"
 ],
-"quien": "gimnasio-h",
+"quien": "0noche",
 "escenas": [
 {
-"voz": "740194d28c1456c0",
-"texto": "Ojo con esto: tu propósito de año nuevo está mal escrito. Vamos a arreglarlo.",
+"voz": "5e178a9e3efbc435",
+"texto": "Hay una forma más amable de escribir un propósito.",
 "imagen": "tk-propositos-0-6eb8"
 },
 {
@@ -2256,23 +2256,23 @@
 "imagen": "tk-propositos-2-207c"
 },
 {
-"voz": "3d6b5b0f71b5bf31",
-"texto": "No digas «dejar el móvil». Di «leer diez minutos en la cama».",
+"voz": "85926f525b32bfcd",
+"texto": "En vez de «dejar el móvil», «leer diez minutos en la cama».",
 "imagen": "tk-propositos-3-b6a1"
 },
 {
-"voz": "20ed74039459f1ae",
-"texto": "No digas «dejar el sofá». Di «pasear después de comer».",
+"voz": "a945f951e4ed1295",
+"texto": "En vez de «dejar el sofá», «pasear después de comer».",
 "imagen": "tk-propositos-4-1cd8"
 },
 {
-"voz": "c89187118495f028",
-"texto": "Escribe aquí el tuyo, y le damos la vuelta.",
+"voz": "da56f221e4f9ea0d",
+"texto": "Si quieres, dale la vuelta al tuyo. Con calma.",
 "imagen": "tk-propositos-5-3690"
 }
 ],
 "formato": "rapido",
-"descripcion": "Quita el «dejar de» y pon un «voy a».\n\nEscribe el tuyo ya dado la vuelta.\n\n📲 Apúntalo en Querencia y hazlo crecer paso a paso. En español, sin anuncios y gratis en Google Play.\n\nFuente: Oscarsson y colaboradores, 2020 · doi.org/10.1371/journal.pone.0234097\n\n#propositos #añonuevo #habitos #psicologia",
+"descripcion": "Prueba a cambiar el «dejar de» por un «voy a».\n\n¿Cómo quedaría el tuyo?\n\n📲 Apúntalo en Querencia y hazlo crecer paso a paso. En español, sin anuncios y gratis en Google Play.\n\nFuente: Oscarsson y colaboradores, 2020 · doi.org/10.1371/journal.pone.0234097\n\n#propositos #añonuevo #habitos #psicologia",
 "marca": {
 "voz": "fbdf77efa59fcd41",
 "texto": "Apúntalo en Querencia y hazlo crecer paso a paso."
@@ -2284,18 +2284,18 @@
 "titulo": "14 días sin internet en el móvil",
 "musica": "musica-claridad",
 "fuente": "Castelo y colaboradores, 2025 · doi.org/10.1093/pnasnexus/pgaf017",
-"texto": "Dos semanas sin internet en el móvil. Nueve de cada diez mejoraron en algo.\n\n¿Aguantas tú una tarde?",
+"texto": "Dos semanas sin internet en el móvil. Nueve de cada diez mejoraron en algo.\n\n¿A qué dedicarías una tarde así?",
 "etiquetas": [
 "movil",
 "desconexion",
 "atencion",
 "psicologia"
 ],
-"quien": "cerebro-m",
+"quien": "1luna",
 "escenas": [
 {
-"voz": "0b84cab5a0e97489",
-"texto": "Quédate hasta el final. Le quitaron internet al móvil durante dos semanas.",
+"voz": "dc36392304486f6d",
+"texto": "Unas cuantas personas pasaron dos semanas sin internet en el móvil.",
 "imagen": "tk-sin-internet-0-d184"
 },
 {
@@ -2314,46 +2314,46 @@
 "imagen": "tk-sin-internet-3-d6c5"
 },
 {
-"voz": "ce2e0100ba882870",
-"texto": "Lo difícil: solo una de cada cuatro aguantó casi todos los días.",
+"voz": "dd3424f3fc1f65ec",
+"texto": "No es fácil: solo una de cada cuatro llegó a casi todos los días.",
 "imagen": "tk-sin-internet-4-ea1a"
 },
 {
-"voz": "fba46072ee548ce4",
-"texto": "¿Aguantas tú una tarde? Di la verdad.",
+"voz": "91da2dc2205ca88b",
+"texto": "Puedes empezar por una tarde. O por un ratito.",
 "imagen": "tk-sin-internet-5-2c78"
 }
 ],
 "formato": "rapido",
-"descripcion": "Dos semanas sin internet en el móvil. Nueve de cada diez mejoraron en algo.\n\n¿Aguantas tú una tarde?\n\n📲 Sí, te lo digo desde un móvil. Por eso Querencia no tiene anuncios que te enganchen. En español, sin anuncios y gratis en Google Play.\n\nFuente: Castelo y colaboradores, 2025 · doi.org/10.1093/pnasnexus/pgaf017\n\n#movil #desconexion #atencion #psicologia",
+"descripcion": "Dos semanas sin internet en el móvil. Nueve de cada diez mejoraron en algo.\n\n¿A qué dedicarías una tarde así?\n\n📲 Y si vuelves al móvil, Querencia es un sitio tranquilo, sin anuncios. En español, sin anuncios y gratis en Google Play.\n\nFuente: Castelo y colaboradores, 2025 · doi.org/10.1093/pnasnexus/pgaf017\n\n#movil #desconexion #atencion #psicologia",
 "marca": {
-"voz": "c4ec7001e46b23ff",
-"texto": "Sí, te lo digo desde un móvil. Por eso Querencia no tiene anuncios que te enganchen."
+"voz": "c90342a71ea657a4",
+"texto": "Y si vuelves al móvil, Querencia es un sitio tranquilo, sin anuncios."
 }
 },
 {
 "id": "tk-ridicula",
-"gancho": "Haz la versión ridícula",
-"titulo": "Haz la versión ridícula",
+"gancho": "Empieza por lo más pequeño",
+"titulo": "Empieza por lo más pequeño",
 "musica": "musica-claridad",
 "fuente": "Toli y colaboradores, 2016 · doi.org/10.1111/bjc.12086",
-"texto": "Una sentadilla también cuenta.\n\n¿Cuál es tu versión ridícula?",
+"texto": "Una sentadilla también cuenta.\n\n¿Por dónde empezarías tú?",
 "etiquetas": [
 "habitos",
 "propositos",
 "motivacion",
 "psicologia"
 ],
-"quien": "cerebro-m2",
+"quien": "7bruma",
 "escenas": [
 {
-"voz": "ec783bb580760b9c",
-"texto": "Te lo digo con cariño: no vas a ir una hora al gimnasio. Y lo sabes.",
+"voz": "922d97b519b34b87",
+"texto": "Hay días en los que una hora de gimnasio es demasiado.",
 "imagen": "tk-ridicula-0-c070"
 },
 {
-"voz": "94acabe559ec1ec6",
-"texto": "Haz la versión ridícula.",
+"voz": "630eb5af5d13446b",
+"texto": "Prueba con algo muy, muy pequeño.",
 "imagen": "tk-ridicula-1-b3a4"
 },
 {
@@ -2362,8 +2362,8 @@
 "imagen": "tk-ridicula-2-c050"
 },
 {
-"voz": "78f6e348b924015d",
-"texto": "Y pégala a algo que ya haces: si dejo la taza, entonces salgo cinco minutos.",
+"voz": "d70cb06dec5c74de",
+"texto": "Y únelo a algo que ya haces: si dejo la taza, entonces salgo cinco minutos.",
 "imagen": "tk-ridicula-3-8b5b"
 },
 {
@@ -2372,22 +2372,22 @@
 "imagen": "tk-ridicula-4-0a1b"
 },
 {
-"voz": "06ccb947ac2508c7",
-"texto": "¿Cuál es la tuya? Cuanto más ridícula, mejor.",
+"voz": "0c026c82ffa53cb4",
+"texto": "Poco a poco también es avanzar.",
 "imagen": "tk-ridicula-5-6df8"
 }
 ],
 "formato": "rapido",
-"descripcion": "Una sentadilla también cuenta.\n\n¿Cuál es tu versión ridícula?\n\n📲 En Querencia hay clases de cinco minutos. Se te acaban las excusas. En español, sin anuncios y gratis en Google Play.\n\nFuente: Toli y colaboradores, 2016 · doi.org/10.1111/bjc.12086\n\n#habitos #propositos #motivacion #psicologia",
+"descripcion": "Una sentadilla también cuenta.\n\n¿Por dónde empezarías tú?\n\n📲 En Querencia hay clases de cinco minutos, para los días así. En español, sin anuncios y gratis en Google Play.\n\nFuente: Toli y colaboradores, 2016 · doi.org/10.1111/bjc.12086\n\n#habitos #propositos #motivacion #psicologia",
 "marca": {
-"voz": "89b460b1ad54dae9",
-"texto": "En Querencia hay clases de cinco minutos. Se te acaban las excusas."
+"voz": "22324b5fb27bfb4f",
+"texto": "En Querencia hay clases de cinco minutos, para los días así."
 }
 },
 {
 "id": "tk-tres-am",
-"gancho": "Tu cabeza a las 3 de la mañana",
-"titulo": "Tu cabeza a las 3 de la mañana",
+"gancho": "A las tres de la mañana",
+"titulo": "A las tres de la mañana",
 "musica": "musica-noche",
 "fuente": "McCarrick y colaboradores, 2025 · doi.org/10.1080/08870446.2025.2590072",
 "texto": "Apuntar, poner hora, soltar. No arregla el sueño, pero sí quita vueltas.\n\n¿Qué hora le pones tú?",
@@ -2397,21 +2397,21 @@
 "noche",
 "psicologia"
 ],
-"quien": "psico-m",
+"quien": "6hondo",
 "escenas": [
 {
-"voz": "8885259a704f975c",
-"texto": "¿Te ha pasado? Tres de la mañana. Y tu cabeza, repasando el correo del lunes.",
+"voz": "5b1fca9ac34b4c45",
+"texto": "Son las tres de la mañana. Y la cabeza repasa el correo del lunes.",
 "imagen": "tk-tres-am-0-39c6"
 },
 {
-"voz": "61fa531cb5e77fed",
-"texto": "No la calles. Dale hora.",
+"voz": "35f0c018640616fb",
+"texto": "No hace falta callarla. Puedes darle una hora.",
 "imagen": "tk-tres-am-1-b4bf"
 },
 {
-"voz": "b0c501bd59710518",
-"texto": "Apunta la preocupación y ponle cita: mañana, a las seis.",
+"voz": "47e1c3bd186b9c37",
+"texto": "Apunta lo que te preocupa y ponle cita: mañana, a las seis.",
 "imagen": "tk-tres-am-2-bb82"
 },
 {
@@ -2420,13 +2420,13 @@
 "imagen": "tk-tres-am-3-8f08"
 },
 {
-"voz": "8874efcfcd3f05a1",
-"texto": "Dormir mejor, no lo consiguió. Aquí no vendemos humo.",
+"voz": "43495cec4825d6ee",
+"texto": "No hizo dormir mejor, y también conviene saberlo.",
 "imagen": "tk-tres-am-4-65ed"
 },
 {
-"voz": "7c7c760194b71b18",
-"texto": "¿Y tú, qué hora le pones?",
+"voz": "9026929e830f74fa",
+"texto": "Ahora ya está apuntado. Puede esperar a mañana.",
 "imagen": "tk-tres-am-5-3e58"
 }
 ],
@@ -2450,11 +2450,11 @@
 "psicologia",
 "aprendeentiktok"
 ],
-"quien": "gimnasio-h",
+"quien": "2misterio",
 "escenas": [
 {
-"voz": "7172dd3c96403486",
-"texto": "Te cuento una cosa. Te has tropezado. ¿Quién lo ha visto? Casi nadie.",
+"voz": "e73e10194785ed77",
+"texto": "Has tropezado en la calle. Y casi nadie lo ha visto.",
 "imagen": "tk-foco-0-a810"
 },
 {
@@ -2473,13 +2473,13 @@
 "imagen": "tk-foco-3-f8b9"
 },
 {
-"voz": "7aefb88104e3af09",
-"texto": "Así que levanta la mano, canta, baila.",
+"voz": "f6ad9374704ee7ba",
+"texto": "Así que puedes cantar, bailar o levantar la mano.",
 "imagen": "tk-foco-4-b47a"
 },
 {
-"voz": "9e2a70a82bad2e8c",
-"texto": "¿Qué harías si nadie mirara? Pues eso.",
+"voz": "43259775eb14f6cb",
+"texto": "Hay más sitio para ti del que parece.",
 "imagen": "tk-foco-5-0a26"
 }
 ],
@@ -2492,22 +2492,22 @@
 },
 {
 "id": "tk-pasos",
-"gancho": "Los 10.000 pasos son un anuncio",
-"titulo": "Los 10.000 pasos son un anuncio",
+"gancho": "Los 10.000 pasos no son una meta",
+"titulo": "Los 10.000 pasos no son una meta",
 "musica": "musica-claridad",
 "fuente": "Paluch y colaboradores, 2022 · doi.org/10.1016/S2468-2667(21)00302-9",
-"texto": "Un anuncio decidió tu meta diaria. Pasar de casi nada a un poco es donde más se nota.\n\n¿Cuántos llevas hoy?",
+"texto": "Los diez mil salieron de un anuncio. Pasar de casi nada a un poco es donde más se nota.\n\n¿Dónde te gusta caminar?",
 "etiquetas": [
 "pasos",
 "caminar",
 "mitos",
 "salud"
 ],
-"quien": "cerebro-m",
+"quien": "0noche",
 "escenas": [
 {
-"voz": "d07462519f2eee97",
-"texto": "¿Sabías esto? Los diez mil pasos no los puso un médico. Salieron de un anuncio.",
+"voz": "94008d33719c0bb8",
+"texto": "Los diez mil pasos salieron de un anuncio.",
 "imagen": "tk-pasos-0-e5bd"
 },
 {
@@ -2516,13 +2516,13 @@
 "imagen": "tk-pasos-1-1b8d"
 },
 {
-"voz": "9b2327d210103e9f",
-"texto": "¿Y lo que se ve en quince estudios? A partir de los sesenta años, la ventaja se frena entre seis y ocho mil.",
+"voz": "6a48e3b027df08f1",
+"texto": "A partir de los sesenta años, la ventaja se frena entre seis y ocho mil.",
 "imagen": "tk-pasos-2-b725"
 },
 {
-"voz": "780c780f36ec408d",
-"texto": "Por debajo de esa edad, entre ocho y diez mil.",
+"voz": "bc48d0905f03ca29",
+"texto": "Antes, entre ocho y diez mil. Lo muestran quince estudios.",
 "imagen": "tk-pasos-3-4b37"
 },
 {
@@ -2531,13 +2531,13 @@
 "imagen": "tk-pasos-4-ce37"
 },
 {
-"voz": "077e9a5f3c6f0de0",
-"texto": "¿Cuántos llevas hoy? Sin mentir.",
+"voz": "86c4f3980daf7702",
+"texto": "Hoy, los que puedas. Ya cuentan.",
 "imagen": "tk-pasos-5-aa98"
 }
 ],
 "formato": "rapido",
-"descripcion": "Un anuncio decidió tu meta diaria. Pasar de casi nada a un poco es donde más se nota.\n\n¿Cuántos llevas hoy?\n\n📲 En Querencia hay ejercicio para hacer en casa. Y ahí nadie te cuenta los pasos. En español, sin anuncios y gratis en Google Play.\n\nFuente: Paluch y colaboradores, 2022 · doi.org/10.1016/S2468-2667(21)00302-9\n\n#pasos #caminar #mitos #salud",
+"descripcion": "Los diez mil salieron de un anuncio. Pasar de casi nada a un poco es donde más se nota.\n\n¿Dónde te gusta caminar?\n\n📲 En Querencia hay ejercicio para hacer en casa. Y ahí nadie te cuenta los pasos. En español, sin anuncios y gratis en Google Play.\n\nFuente: Paluch y colaboradores, 2022 · doi.org/10.1016/S2468-2667(21)00302-9\n\n#pasos #caminar #mitos #salud",
 "marca": {
 "voz": "300e8aa95bbbb0ab",
 "texto": "En Querencia hay ejercicio para hacer en casa. Y ahí nadie te cuenta los pasos."
@@ -2549,7 +2549,7 @@
 "titulo": "Dormir perfecto te quita el sueño",
 "musica": "musica-noche",
 "fuente": "Green y colaboradores, 2026 · doi.org/10.1016/j.sleh.2026.11.007",
-"texto": "Tu cuerpo ya sabía dormir antes de que le pusieran nota.\n\n¿Te atreves con una semana sin mirarla?",
+"texto": "Tu cuerpo ya sabía dormir antes de que le pusieran nota.\n\n¿Probarías una semana sin mirarla?",
 "etiquetas": [
 "sueño",
 "dormir",
@@ -2559,13 +2559,13 @@
 "quien": "2misterio",
 "escenas": [
 {
-"voz": "703008d9b58707ee",
-"texto": "Dime la verdad: ¿qué nota te ha puesto hoy el reloj por dormir?",
+"voz": "a03fc3fd13f2fde1",
+"texto": "Hay relojes que cada mañana te ponen nota por dormir.",
 "imagen": "tk-perfecto-0-ea1f"
 },
 {
-"voz": "d94dc8ccf98eb1c4",
-"texto": "Hay gente que persigue tanto el sueño perfecto que lo pierde.",
+"voz": "d998b73c5e37078a",
+"texto": "Y hay quien persigue tanto el sueño perfecto que lo pierde.",
 "imagen": "tk-perfecto-1-4457"
 },
 {
@@ -2579,18 +2579,18 @@
 "imagen": "tk-perfecto-3-e4df"
 },
 {
-"voz": "3852bb96967cff15",
-"texto": "Prueba esto: una semana sin mirar la nota.",
+"voz": "4f81e531c0b98fce",
+"texto": "Puedes probar una semana sin mirar la nota.",
 "imagen": "tk-perfecto-4-9f6d"
 },
 {
-"voz": "04c2b0078eaf36e4",
-"texto": "¿Te atreves? Vuelve y me lo cuentas.",
+"voz": "2a0b3b9c83755a3b",
+"texto": "Y dejar que la noche sea solo la noche.",
 "imagen": "tk-perfecto-5-743c"
 }
 ],
 "formato": "rapido",
-"descripcion": "Tu cuerpo ya sabía dormir antes de que le pusieran nota.\n\n¿Te atreves con una semana sin mirarla?\n\n📲 En Querencia, dormir no se examina. Se escucha llover. En español, sin anuncios y gratis en Google Play.\n\nFuente: Green y colaboradores, 2026 · doi.org/10.1016/j.sleh.2026.11.007\n\n#sueño #dormir #ansiedad #psicologia",
+"descripcion": "Tu cuerpo ya sabía dormir antes de que le pusieran nota.\n\n¿Probarías una semana sin mirarla?\n\n📲 En Querencia, dormir no se examina. Se escucha llover. En español, sin anuncios y gratis en Google Play.\n\nFuente: Green y colaboradores, 2026 · doi.org/10.1016/j.sleh.2026.11.007\n\n#sueño #dormir #ansiedad #psicologia",
 "marca": {
 "voz": "7573bd1d032c4d5b",
 "texto": "En Querencia, dormir no se examina. Se escucha llover."
@@ -2599,26 +2599,26 @@
 {
 "id": "tk-senales",
 "gancho": "«5 señales de que tienes…»",
-"titulo": "Cinco señales de que… para",
+"titulo": "Cinco señales de que tienes…",
 "musica": "musica-claridad",
 "fuente": "Yeung y colaboradores, 2022 · doi.org/10.1177/07067437221082854",
-"texto": "Un vídeo puede abrir la puerta. No puede ponerte nombre.\n\n¿Cuántas «señales» has cumplido tú?",
+"texto": "Un vídeo puede abrir la puerta. No puede ponerte nombre.\n\nSi te preocupa, cuéntalo en una consulta.",
 "etiquetas": [
 "tdah",
 "psicologia",
 "mitos",
 "aprendeentiktok"
 ],
-"quien": "gimnasio-h",
+"quien": "0noche",
 "escenas": [
 {
-"voz": "3d54bf3540372dab",
-"texto": "Cinco señales de que tienes déficit de atención. ¿Las cumples todas? Cuidado.",
+"voz": "2dd229ea0879154e",
+"texto": "Muchos vídeos cuentan cinco señales del déficit de atención. Y es fácil verse en todas.",
 "imagen": "tk-senales-0-9d65"
 },
 {
-"voz": "6153a243899de253",
-"texto": "Normal. Perder las llaves le pasa a todo el mundo.",
+"voz": "04ed2e5ae8aa4563",
+"texto": "Perder las llaves le pasa a todo el mundo.",
 "imagen": "tk-senales-1-165e"
 },
 {
@@ -2632,18 +2632,18 @@
 "imagen": "tk-senales-3-ae34"
 },
 {
-"voz": "f23da2a98776ebfe",
-"texto": "¿Te reconoces? Entonces no te quedes en el vídeo. Llévalo a una consulta.",
+"voz": "cd73f7de86792d53",
+"texto": "Si te reconoces y te preocupa, puedes contarlo en una consulta.",
 "imagen": "tk-senales-4-75d3"
 },
 {
-"voz": "06c58eaadea5643f",
-"texto": "Mándaselo a quien le venga bien oírlo.",
+"voz": "22e3e430912743b9",
+"texto": "Allí te escucharán a ti, no a una lista.",
 "imagen": "tk-senales-5-3047"
 }
 ],
 "formato": "rapido",
-"descripcion": "Un vídeo puede abrir la puerta. No puede ponerte nombre.\n\n¿Cuántas «señales» has cumplido tú?\n\n📲 En Querencia hay cuestionarios que orientan. El diagnóstico lo pone un profesional. En español, sin anuncios y gratis en Google Play.\n\nFuente: Yeung y colaboradores, 2022 · doi.org/10.1177/07067437221082854\n\n#tdah #psicologia #mitos #aprendeentiktok",
+"descripcion": "Un vídeo puede abrir la puerta. No puede ponerte nombre.\n\nSi te preocupa, cuéntalo en una consulta.\n\n📲 En Querencia hay cuestionarios que orientan. El diagnóstico lo pone un profesional. En español, sin anuncios y gratis en Google Play.\n\nFuente: Yeung y colaboradores, 2022 · doi.org/10.1177/07067437221082854\n\n#tdah #psicologia #mitos #aprendeentiktok",
 "marca": {
 "voz": "5c8ed9571ac16684",
 "texto": "En Querencia hay cuestionarios que orientan. El diagnóstico lo pone un profesional."
@@ -2655,23 +2655,23 @@
 "titulo": "¿Repasar toda la noche o dormir?",
 "musica": "musica-claridad",
 "fuente": "Newbury y colaboradores, 2021 · doi.org/10.1037/bul0000348",
-"texto": "Dormir también es estudiar.\n\n¿Tú eres de repasar hasta las tres?",
+"texto": "Dormir también es estudiar.\n\nÁnimo con ese examen.",
 "etiquetas": [
 "estudiar",
 "examenes",
 "memoria",
 "psicologia"
 ],
-"quien": "gimnasio-m",
+"quien": "7bruma",
 "escenas": [
 {
-"voz": "ff17b95049318de3",
-"texto": "Examen mañana. Son las tres de la madrugada. Y ahí sigues.",
+"voz": "b4a07d2ea11a270c",
+"texto": "Mañana hay examen. Es muy tarde, y sigues estudiando.",
 "imagen": "tk-examen-0-81d9"
 },
 {
-"voz": "51c9a8a8fbb7f34b",
-"texto": "Mal negocio. Sin dormir, lo nuevo entra peor.",
+"voz": "4b50f39a696c2c95",
+"texto": "Sin dormir, lo nuevo entra peor.",
 "imagen": "tk-examen-1-c6f4"
 },
 {
@@ -2690,13 +2690,13 @@
 "imagen": "tk-examen-4-3ee9"
 },
 {
-"voz": "069544720f20b156",
-"texto": "Repaso corto y a la cama. Guárdalo para tu próximo examen.",
+"voz": "0d7e1f50542abb67",
+"texto": "Un repaso corto, y a descansar. Has hecho mucho.",
 "imagen": "tk-examen-5-9762"
 }
 ],
 "formato": "rapido",
-"descripcion": "Dormir también es estudiar.\n\n¿Tú eres de repasar hasta las tres?\n\n📲 Y si el sueño no llega, Querencia te pone el mar de fondo. En español, sin anuncios y gratis en Google Play.\n\nFuente: Newbury y colaboradores, 2021 · doi.org/10.1037/bul0000348\n\n#estudiar #examenes #memoria #psicologia",
+"descripcion": "Dormir también es estudiar.\n\nÁnimo con ese examen.\n\n📲 Y si el sueño no llega, Querencia te pone el mar de fondo. En español, sin anuncios y gratis en Google Play.\n\nFuente: Newbury y colaboradores, 2021 · doi.org/10.1037/bul0000348\n\n#estudiar #examenes #memoria #psicologia",
 "marca": {
 "voz": "8edda08add3db629",
 "texto": "Y si el sueño no llega, Querencia te pone el mar de fondo."
@@ -2715,21 +2715,21 @@
 "relaciones",
 "psicologia"
 ],
-"quien": "cerebro-h",
+"quien": "2misterio",
 "escenas": [
 {
-"voz": "edece685c33b8a3b",
-"texto": "¿Eres evitativo o ansioso? Era una trampa.",
+"voz": "74dbf9c600333061",
+"texto": "Evitativo, ansioso. Parecen cajas en las que hay que caber.",
 "imagen": "tk-apego-0-a1a7"
 },
 {
-"voz": "470be46f708fb227",
-"texto": "Los datos no encuentran cajas. Encuentran una escala.",
+"voz": "42ec8da2b266e6f1",
+"texto": "Los estudios no encuentran cajas. Encuentran una escala.",
 "imagen": "tk-apego-1-1049"
 },
 {
-"voz": "899d2098c5ab8db0",
-"texto": "Un poco más de miedo a perder a alguien. Un poco más de ganas de salir corriendo.",
+"voz": "be7dc9bd4561d97d",
+"texto": "Un poco más de miedo a perder a alguien. Un poco más de ganas de tomar distancia.",
 "imagen": "tk-apego-2-d5b7"
 },
 {
@@ -2738,13 +2738,13 @@
 "imagen": "tk-apego-3-7444"
 },
 {
-"voz": "8c617229fef352df",
-"texto": "Así que menos «qué eres» y más «qué necesitas».",
+"voz": "fdba8859858594c0",
+"texto": "Quizá ayude más preguntarse: ¿qué necesito?",
 "imagen": "tk-apego-4-2161"
 },
 {
-"voz": "80fd2455c468b9a8",
-"texto": "Empiezo yo: necesito que contestes. ¿Y tú?",
+"voz": "ac8fdd7147b4d961",
+"texto": "Y contárselo, despacio, a quien quieres.",
 "imagen": "tk-apego-5-5d27"
 }
 ],
@@ -2761,23 +2761,23 @@
 "titulo": "No haces dos cosas a la vez",
 "musica": "musica-claridad",
 "fuente": "Rubinstein y colaboradores, 2001 · doi.org/10.1037/0096-1523.27.4.763",
-"texto": "Una cosa. Diez minutos. Luego, la otra.\n\n¿Has llegado al final sin mirar nada más?",
+"texto": "Una cosa. Diez minutos. Luego, la otra.\n\n¿Cuál sería la tuya hoy?",
 "etiquetas": [
 "multitarea",
 "concentracion",
 "productividad",
 "psicologia"
 ],
-"quien": "gimnasio-m",
+"quien": "4cuento",
 "escenas": [
 {
-"voz": "1794b99a0df11070",
-"texto": "Te pillé. ¿Qué más estás haciendo ahora mismo?",
+"voz": "bfc7bfedcf3e47f4",
+"texto": "A veces lo hacemos todo a la vez, y acabamos con cansancio.",
 "imagen": "tk-multitarea-0-0e57"
 },
 {
-"voz": "e7b78f4c2fe5914f",
-"texto": "Tu cerebro no hace dos cosas a la vez. Salta.",
+"voz": "1e493a0665511098",
+"texto": "El cerebro no hace dos cosas difíciles a la vez. Salta de una a otra.",
 "imagen": "tk-multitarea-1-3abc"
 },
 {
@@ -2786,23 +2786,23 @@
 "imagen": "tk-multitarea-2-a2be"
 },
 {
-"voz": "34709225848ed018",
-"texto": "Cuanto más difícil es la tarea, más caro sale.",
+"voz": "50acb29dd4c3c4b0",
+"texto": "Cuanto más difícil es la tarea, más se nota.",
 "imagen": "tk-multitarea-3-d0ac"
 },
 {
-"voz": "d2154efaf631f69a",
-"texto": "Hoy prueba: una sola cosa, diez minutos.",
+"voz": "31ae125f89f9754d",
+"texto": "Hoy puedes regalarte una sola cosa, diez minutos.",
 "imagen": "tk-multitarea-4-741c"
 },
 {
-"voz": "a0d1144817310dcc",
-"texto": "¿Has llegado hasta aquí sin mirar otra cosa? Medalla.",
+"voz": "aa814b49b64b3c33",
+"texto": "Ahora mismo ya lo estás haciendo.",
 "imagen": "tk-multitarea-5-422a"
 }
 ],
 "formato": "rapido",
-"descripcion": "Una cosa. Diez minutos. Luego, la otra.\n\n¿Has llegado al final sin mirar nada más?\n\n📲 En Querencia hay juegos tranquilos para eso: una cosa cada vez. En español, sin anuncios y gratis en Google Play.\n\nFuente: Rubinstein y colaboradores, 2001 · doi.org/10.1037/0096-1523.27.4.763\n\n#multitarea #concentracion #productividad #psicologia",
+"descripcion": "Una cosa. Diez minutos. Luego, la otra.\n\n¿Cuál sería la tuya hoy?\n\n📲 En Querencia hay juegos tranquilos para eso: una cosa cada vez. En español, sin anuncios y gratis en Google Play.\n\nFuente: Rubinstein y colaboradores, 2001 · doi.org/10.1037/0096-1523.27.4.763\n\n#multitarea #concentracion #productividad #psicologia",
 "marca": {
 "voz": "aff2efe72b63c27e",
 "texto": "En Querencia hay juegos tranquilos para eso: una cosa cada vez."
@@ -2814,23 +2814,23 @@
 "titulo": "No estoy tan mal como para ir",
 "musica": "musica-calma",
 "fuente": "Reins y colaboradores, 2021 · doi.org/10.1159/000507819",
-"texto": "Nadie espera a no poder masticar para ir al dentista.\n\n¿Quién de tu entorno dice «ya se me pasará»?",
+"texto": "Nadie espera a no poder masticar para ir al dentista.\n\nPuedes ir cuando quieras.",
 "etiquetas": [
 "psicologo",
 "terapia",
 "saludmental",
 "psicologia"
 ],
-"quien": "cerebro-m2",
+"quien": "7bruma",
 "escenas": [
 {
-"voz": "b9805e9d82f235c1",
-"texto": "Seguro que lo has dicho: «no estoy tan mal como para ir al psicólogo».",
+"voz": "d7e0b354929db3ca",
+"texto": "«No estoy tan mal como para ir al psicólogo». Lo pensamos muchas veces.",
 "imagen": "tk-psicologo-0-7650"
 },
 {
-"voz": "ccfdb85b1067cc2e",
-"texto": "¿Y esperas a que se te caiga la casa para arreglar la gotera?",
+"voz": "54895736d56138bf",
+"texto": "Una gotera también se arregla cuando es pequeña.",
 "imagen": "tk-psicologo-1-c5f1"
 },
 {
@@ -2849,13 +2849,13 @@
 "imagen": "tk-psicologo-4-2bf0"
 },
 {
-"voz": "400dfcced764c145",
-"texto": "Mándaselo a quien siempre dice «ya se me pasará».",
+"voz": "f53a424db1c56a57",
+"texto": "Puedes ir cuando quieras. No hace falta estar peor.",
 "imagen": "tk-psicologo-5-a684"
 }
 ],
 "formato": "rapido",
-"descripcion": "Nadie espera a no poder masticar para ir al dentista.\n\n¿Quién de tu entorno dice «ya se me pasará»?\n\n📲 Querencia te acompaña entre consulta y consulta. No la sustituye. En español, sin anuncios y gratis en Google Play.\n\nFuente: Reins y colaboradores, 2021 · doi.org/10.1159/000507819\n\n#psicologo #terapia #saludmental #psicologia",
+"descripcion": "Nadie espera a no poder masticar para ir al dentista.\n\nPuedes ir cuando quieras.\n\n📲 Querencia te acompaña entre consulta y consulta. No la sustituye. En español, sin anuncios y gratis en Google Play.\n\nFuente: Reins y colaboradores, 2021 · doi.org/10.1159/000507819\n\n#psicologo #terapia #saludmental #psicologia",
 "marca": {
 "voz": "626200e4ae69ce75",
 "texto": "Querencia te acompaña entre consulta y consulta. No la sustituye."
@@ -2877,13 +2877,13 @@
 "quien": "1luna",
 "escenas": [
 {
-"voz": "e86626551a6ea691",
-"texto": "¿En qué estabas pensando justo ahora? En esto, seguro que no.",
+"voz": "3a058f94b340f8f1",
+"texto": "La mente se va sola, sin pedir permiso.",
 "imagen": "tk-mente-0-7bf9"
 },
 {
-"voz": "ff3a74925e7fc879",
-"texto": "En esto, seguramente no.",
+"voz": "78ade8f404ba17ee",
+"texto": "Al correo, a la cena, a lo que dijiste ayer.",
 "imagen": "tk-mente-1-323d"
 },
 {
@@ -2927,7 +2927,7 @@
 "terapia",
 "psicologia"
 ],
-"quien": "cerebro-m",
+"quien": "2misterio",
 "escenas": [
 {
 "voz": "0ac416b1a5c8f2eb",
@@ -2945,8 +2945,8 @@
 "imagen": "tk-maquina-2-81b4"
 },
 {
-"voz": "2d025f57c03917bd",
-"texto": "Para ordenar ideas, vale. Para lo que duele, una persona.",
+"voz": "192b70b7b7c4efe2",
+"texto": "Para ordenar ideas, puede servir. Para lo que duele, mejor una persona.",
 "imagen": "tk-maquina-3-1880"
 },
 {
@@ -2955,8 +2955,8 @@
 "imagen": "tk-maquina-4-1221"
 },
 {
-"voz": "375e02c3de99a8bc",
-"texto": "¿A quién se lo contarías tú?",
+"voz": "274dbf68a547a923",
+"texto": "Alguien puede escucharte de verdad.",
 "imagen": "tk-maquina-5-5813"
 }
 ],
@@ -2969,27 +2969,27 @@
 },
 {
 "id": "tk-emocion",
-"gancho": "«Estoy mal» no basta",
-"titulo": "«Estoy mal» no basta",
+"gancho": "Ponle nombre a lo que sientes",
+"titulo": "Ponle nombre a lo que sientes",
 "musica": "musica-calma",
 "fuente": "Kircanski y colaboradores, 2012 · doi.org/10.1177/0956797612443830",
-"texto": "¿Triste, cansada, decepcionada, sola? Busca la palabra justa.\n\nEscribe la tuya de hoy.",
+"texto": "¿Tristeza, cansancio, decepción? Busca la palabra justa.\n\n¿Cuál es la tuya hoy?",
 "etiquetas": [
 "emociones",
 "miedo",
 "inteligenciaemocional",
 "psicologia"
 ],
-"quien": "yoga-h",
+"quien": "4cuento",
 "escenas": [
 {
-"voz": "83fd72000b760c9c",
-"texto": "¿Qué tal estás? Si has dicho «mal», no me basta.",
+"voz": "ddc60b996a461b84",
+"texto": "A veces decimos «estoy mal», y dentro hay muchas cosas.",
 "imagen": "tk-emocion-0-f741"
 },
 {
-"voz": "cee3901ec06d8401",
-"texto": "Mal, ¿cómo? ¿Triste? ¿Con miedo? ¿Con rabia?",
+"voz": "92479e0d8143f739",
+"texto": "Puede ser tristeza. Puede ser miedo. Puede ser rabia.",
 "imagen": "tk-emocion-1-9629"
 },
 {
@@ -3003,18 +3003,18 @@
 "imagen": "tk-emocion-3-83ef"
 },
 {
-"voz": "1e4a4e4f01ddecde",
-"texto": "Es un estudio pequeño. Pero la prueba es gratis: ponle nombre.",
+"voz": "62d760d13677fb10",
+"texto": "Es un estudio pequeño. Aun así, ponerle nombre suele aliviar.",
 "imagen": "tk-emocion-4-f94b"
 },
 {
-"voz": "71c921e9bdfa10c4",
-"texto": "Una palabra. ¿Cuál es la tuya hoy?",
+"voz": "7bbde4151d37a67e",
+"texto": "Busca una palabra para hoy. Sin prisa.",
 "imagen": "tk-emocion-5-740d"
 }
 ],
 "formato": "rapido",
-"descripcion": "¿Triste, cansada, decepcionada, sola? Busca la palabra justa.\n\nEscribe la tuya de hoy.\n\n📲 En Querencia anotas cómo estás cada día y ves cómo cambia. En español, sin anuncios y gratis en Google Play.\n\nFuente: Kircanski y colaboradores, 2012 · doi.org/10.1177/0956797612443830\n\n#emociones #miedo #inteligenciaemocional #psicologia",
+"descripcion": "¿Tristeza, cansancio, decepción? Busca la palabra justa.\n\n¿Cuál es la tuya hoy?\n\n📲 En Querencia anotas cómo estás cada día y ves cómo cambia. En español, sin anuncios y gratis en Google Play.\n\nFuente: Kircanski y colaboradores, 2012 · doi.org/10.1177/0956797612443830\n\n#emociones #miedo #inteligenciaemocional #psicologia",
 "marca": {
 "voz": "f1e0a03687262a36",
 "texto": "En Querencia anotas cómo estás cada día y ves cómo cambia."
@@ -3033,16 +3033,16 @@
 "mitos",
 "psicologia"
 ],
-"quien": "gimnasio-h",
+"quien": "6hondo",
 "escenas": [
 {
-"voz": "a8e708478a111790",
-"texto": "Dicen que tu móvil te distrae hasta apagado. ¿Verdad o cuento?",
+"voz": "391a3929a5f365f3",
+"texto": "Dicen que el móvil distrae hasta apagado.",
 "imagen": "tk-mesa-0-7ee6"
 },
 {
-"voz": "7d88eb03ced234eb",
-"texto": "¿Verdad? Pues depende.",
+"voz": "68f40885651ba0b1",
+"texto": "La respuesta es: depende.",
 "imagen": "tk-mesa-1-6d87"
 },
 {
@@ -3056,13 +3056,13 @@
 "imagen": "tk-mesa-3-328c"
 },
 {
-"voz": "6694727f96077854",
-"texto": "Así que haz tu propio experimento: una hora con el móvil en otra habitación.",
+"voz": "d356578fa1849a2b",
+"texto": "Puedes probarlo tú: una hora con el móvil en otra habitación.",
 "imagen": "tk-mesa-4-8ef6"
 },
 {
-"voz": "732b9119f933c675",
-"texto": "Haz la prueba y vuelve a contármelo.",
+"voz": "c6141dc68c858e2d",
+"texto": "Y mirar qué aparece en ese hueco.",
 "imagen": "tk-mesa-5-a0c6"
 }
 ],
@@ -3075,11 +3075,11 @@
 },
 {
 "id": "tk-llama",
-"gancho": "15 segundos sin deslizar",
-"titulo": "Quince segundos sin deslizar",
+"gancho": "Quince segundos de calma",
+"titulo": "Quince segundos de calma",
 "musica": "musica-meditacion",
 "fuente": "Lutz y colaboradores, 2008 · doi.org/10.1016/j.tics.2008.01.005",
-"texto": "Irse y volver: eso es meditar.\n\n¿Has aguantado los quince segundos?",
+"texto": "Irse y volver: eso es meditar.\n\nVuelve siempre que quieras.",
 "etiquetas": [
 "meditacion",
 "reto",
@@ -3089,8 +3089,8 @@
 "quien": "6hondo",
 "escenas": [
 {
-"voz": "f27307383dd67456",
-"texto": "Un reto: no deslices en quince segundos.",
+"voz": "7615551b28bf018d",
+"texto": "Quédate aquí un momento. No hay nada que hacer.",
 "imagen": "tk-llama-0-a028"
 },
 {
@@ -3100,8 +3100,8 @@
 "pausa": 2.2
 },
 {
-"voz": "5f0290e580cc35f7",
-"texto": "¿Se te ha ido la cabeza? Bien. Vuelve.",
+"voz": "1c3781931693f065",
+"texto": "Si la mente se va, no pasa nada. Vuelve.",
 "imagen": "tk-llama-2-6dd1",
 "pausa": 1.6
 },
@@ -3117,13 +3117,13 @@
 "imagen": "tk-llama-4-8ed0"
 },
 {
-"voz": "ae3637b4d786a35f",
-"texto": "¿Lo has conseguido? Contesta sí, no o casi.",
+"voz": "9e7308b9f78c41fe",
+"texto": "Puedes volver a la llama cuando quieras.",
 "imagen": "tk-llama-5-099c"
 }
 ],
 "formato": "rapido",
-"descripcion": "Irse y volver: eso es meditar.\n\n¿Has aguantado los quince segundos?\n\n📲 Lo siguiente son cinco minutos. En Querencia te guiamos. En español, sin anuncios y gratis en Google Play.\n\nFuente: Lutz y colaboradores, 2008 · doi.org/10.1016/j.tics.2008.01.005\n\n#meditacion #reto #calma #mindfulness",
+"descripcion": "Irse y volver: eso es meditar.\n\nVuelve siempre que quieras.\n\n📲 Lo siguiente son cinco minutos. En Querencia te guiamos. En español, sin anuncios y gratis en Google Play.\n\nFuente: Lutz y colaboradores, 2008 · doi.org/10.1016/j.tics.2008.01.005\n\n#meditacion #reto #calma #mindfulness",
 "marca": {
 "voz": "019bb4ec640be0a3",
 "texto": "Lo siguiente son cinco minutos. En Querencia te guiamos."
@@ -3131,27 +3131,27 @@
 },
 {
 "id": "tk-escribele",
-"gancho": "¿A quién llamarías?",
-"titulo": "¿A quién llamarías?",
+"gancho": "La persona a la que llamarías",
+"titulo": "La persona a la que llamarías",
 "musica": "musica-calma",
 "fuente": "Holt-Lunstad y colaboradores, 2010 · doi.org/10.1371/journal.pmed.1000316",
-"texto": "No va de tener muchos. Va de saber a quién llamarías.\n\nEtiqueta a tu persona.\n\nSi hoy no tienes a quién llamar: 024 en España o 112. En otro país, su teléfono de ayuda.",
+"texto": "No va de tener muchos. Va de saber a quién llamarías.\n\nSi hoy no tienes a quién llamar: 024 en España o 112. En otro país, su teléfono de ayuda.",
 "etiquetas": [
 "amistad",
 "soledad",
 "vinculos",
 "psicologia"
 ],
-"quien": "psico-m",
+"quien": "1luna",
 "escenas": [
 {
-"voz": "c38c614214ac8f26",
-"texto": "Si mañana todo sale mal, ¿a quién llamas?",
+"voz": "3c5f39e0e825ff91",
+"texto": "Piensa en la persona a la que llamarías en un mal día.",
 "imagen": "tk-escribele-0-694d"
 },
 {
-"voz": "c0ce79676d6af145",
-"texto": "¿Has pensado en alguien? Eso vale mucho.",
+"voz": "9b58ed0238ed0a63",
+"texto": "Si has pensado en alguien, eso vale mucho.",
 "imagen": "tk-escribele-1-aa74"
 },
 {
@@ -3170,13 +3170,13 @@
 "imagen": "tk-escribele-4-7d22"
 },
 {
-"voz": "6a6ca863ccd40b8b",
-"texto": "Etiqueta a tu persona.",
+"voz": "aa70b7d4a2e0311e",
+"texto": "Quizá le guste saberlo.",
 "imagen": "tk-escribele-5-064e"
 }
 ],
 "formato": "rapido",
-"descripcion": "No va de tener muchos. Va de saber a quién llamarías.\n\nEtiqueta a tu persona.\n\nSi hoy no tienes a quién llamar: 024 en España o 112. En otro país, su teléfono de ayuda.\n\n📲 Y si hoy no te sale ningún nombre, en Querencia están los teléfonos de ayuda. En español, sin anuncios y gratis en Google Play.\n\nFuente: Holt-Lunstad y colaboradores, 2010 · doi.org/10.1371/journal.pmed.1000316\n\n#amistad #soledad #vinculos #psicologia",
+"descripcion": "No va de tener muchos. Va de saber a quién llamarías.\n\nSi hoy no tienes a quién llamar: 024 en España o 112. En otro país, su teléfono de ayuda.\n\n📲 Y si hoy no te sale ningún nombre, en Querencia están los teléfonos de ayuda. En español, sin anuncios y gratis en Google Play.\n\nFuente: Holt-Lunstad y colaboradores, 2010 · doi.org/10.1371/journal.pmed.1000316\n\n#amistad #soledad #vinculos #psicologia",
 "marca": {
 "voz": "62cfb728d7a3a71e",
 "texto": "Y si hoy no te sale ningún nombre, en Querencia están los teléfonos de ayuda."
@@ -3195,11 +3195,11 @@
 "tristeza",
 "psicologia"
 ],
-"quien": "gimnasio-h",
+"quien": "0noche",
 "escenas": [
 {
-"voz": "f7ba537e5bf0c261",
-"texto": "Para, que te la están colando: hoy no es el día más triste del año.",
+"voz": "8c08aba2129d91b4",
+"texto": "Hoy dicen que es el día más triste del año. No lo es.",
 "imagen": "tk-lunes-0-d97e"
 },
 {
@@ -3223,8 +3223,8 @@
 "imagen": "tk-lunes-4-3ee6"
 },
 {
-"voz": "8c3f1ce4d48c934e",
-"texto": "Mándaselo a quien hoy lo vaya a compartir.",
+"voz": "5dbac09662583c38",
+"texto": "Y hoy, un día como otro, puede ser un buen día.",
 "imagen": "tk-lunes-5-2bdc"
 }
 ],
