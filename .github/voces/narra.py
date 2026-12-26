@@ -13,7 +13,7 @@ if que.startswith('redes:'):
 else: L = json.load(open(que if os.path.exists(que) else f'{D}/listas/{que}.json'))
 hechos = set(open('hechos.txt').read().split()) if os.path.exists('hechos.txt') else set()
 L = L[k * len(L) // n:(k + 1) * len(L) // n]      # trozos seguidos: el 0 lleva lo más urgente. Se parte ANTES de quitar lo hecho, para que ningún trozo se deje frases
-L = [x for x in L if f"{x['voz']}/{sha(x['texto'])}" not in hechos]; print(len(L), 'frases', flush=True)
+L = [x for x in L if f"{x['voz']}/{sha(x['texto'])}" not in hechos or x.get('desde')]; print(len(L), 'frases', flush=True)
 if not L: sys.exit()
 from faster_whisper import WhisperModel
 from qwen_tts import Qwen3TTSModel
@@ -37,7 +37,7 @@ def nota(w16, t, dur):
 for x in L:
     if time.time() - T0 > MIN * 60: print('sin tiempo'); break
     t, v = dicho(x['texto']), x['voz']; best = None; t0 = time.time()
-    for i in range(TOMAS):
+    for i in range(x.get('desde', 0), x.get('desde', 0) + TOMAS):      # «desde»: se repite aunque ya esté grabada, con tomas nuevas
         torch.manual_seed(1234 + i * 7919); w, sr = m.generate_voice_clone(text=t, language='Spanish', voice_clone_prompt=timbre(v)); w = arregla(np.asarray(w[0], np.float32), sr); dur = len(w) / sr
         mal = nota(librosa.resample(w, orig_sr=sr, target_sr=16000), t, dur); peso = sum(q[2] for q in mal)
         if best is None or peso < best[0]: best = (peso, w, mal, i)
