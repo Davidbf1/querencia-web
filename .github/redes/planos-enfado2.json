@@ -1,0 +1,42 @@
+[
+{
+"n": "tk-golpes-0-208b",
+"im": "redes3d/tk-golpes-0-208b.webp",
+"orden": "Empty kitchen. Only two things move: soft steam rises slowly and curls above the milk, and the small flame under the saucepan sways up and down. Nothing enters the frame. The saucepan and the kitchen stay still. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+45,
+45
+],
+"semilla": 33,
+"lejos": "hand, hands, arm, person, people, jug, pouring, new objects entering the frame, flying object, bird, camera movement, zoom"
+},
+{
+"n": "tk-golpes-3-5289",
+"im": "redes3d/tk-golpes-3-5289.webp",
+"orden": "Empty room. Only the thin curtains move: they fill with the evening breeze and fall back slowly, again and again. The sky stays clear and empty. The balcony stays still. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+53,
+53
+],
+"semilla": 33,
+"lejos": "hand, hands, arm, person, people, jug, pouring, new objects entering the frame, flying object, bird, camera movement, zoom"
+},
+{
+"n": "tk-golpes-4-385f",
+"im": "redes3d/tk-golpes-4-385f.webp",
+"orden": "The water ripples softly with moving reflections, the reeds sway gently in the breeze. The sky stays clear, with the same colours. Nothing crosses the frame. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+61,
+61,
+61
+],
+"semilla": 33,
+"lejos": "hand, hands, arm, person, people, jug, pouring, new objects entering the frame, flying object, bird, camera movement, zoom"
+}
+]
