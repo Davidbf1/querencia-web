@@ -1853,55 +1853,55 @@
 },
 {
 "id": "tk-golpes",
-"gancho": "Pegarle al cojín no funciona",
-"titulo": "Pegarle al cojín no te calma",
-"musica": "musica-claridad",
+"gancho": "Cuando el enfado aprieta",
+"titulo": "Cuando el enfado aprieta",
+"musica": "musica-noche",
 "fuente": "Kjærvik y Bushman, 2024 · doi.org/10.1016/j.cpr.2024.102414",
-"texto": "Desahogarse a golpes suena bien. Funciona mejor frenar.\n\n¿Tú explotas o te lo callas?",
+"texto": "Cuando el enfado aprieta, bajar el ritmo ayuda más que descargarlo.\n\nGuárdalo para el próximo día difícil.",
 "etiquetas": [
 "enfado",
-"psicologia",
-"mitos",
-"aprendeentiktok"
+"calma",
+"respiracion",
+"psicologia"
 ],
-"quien": "cerebro-m2",
+"quien": "7bruma",
 "escenas": [
 {
-"voz": "841b702f52fc8bda",
-"texto": "Para un segundo. ¿Pegarle a un cojín te quita el enfado? No.",
-"imagen": "tk-golpes-0-52fd"
+"voz": "6751b5469ee2c8e7",
+"texto": "El enfado sube deprisa, como la leche en el cazo.",
+"imagen": "tk-golpes-0-208b",
+"pausa": 0.5
 },
 {
-"voz": "fa4f33eeeb64bb8a",
-"texto": "Lo dicen ciento cincuenta y cuatro estudios juntos: acelerarte no baja la rabia, de media.",
-"imagen": "tk-golpes-1-e424"
+"voz": "4a82dee75c81b037",
+"texto": "No hace falta que lo empujes. Ni que lo sueltes a gritos.",
+"imagen": "tk-golpes-1-b7ae",
+"pausa": 0.5
 },
 {
-"voz": "5799564d335b6850",
-"texto": "¿Y qué la baja? Frenar.",
-"imagen": "tk-golpes-2-3575"
+"voz": "d38611864066c2f7",
+"texto": "Baja un poco el fuego. Suelta el aire, muy despacio.",
+"imagen": "tk-golpes-2-9755",
+"pausa": 3.0
 },
 {
-"voz": "f4dcd408da3083bf",
-"texto": "Respirar lento. Aflojar el cuerpo. Meditar.",
-"imagen": "tk-golpes-3-6bd9"
+"voz": "4b68d2c75c694abe",
+"texto": "Afloja las manos. Deja caer los hombros.",
+"imagen": "tk-golpes-3-5289",
+"pausa": 2.2
 },
 {
-"voz": "2d3e37a709cd19df",
-"texto": "Así que la próxima vez no pegues: suelta el aire hasta el final.",
-"imagen": "tk-golpes-4-757d"
-},
-{
-"voz": "d580066991249681",
-"texto": "¿Tú explotas o te lo callas? Cuéntamelo abajo.",
-"imagen": "tk-golpes-5-3ad2"
+"voz": "8edd4137f7063ea6",
+"texto": "Lo que te ha dolido sigue siendo importante. Podrás decirlo, y te saldrá con otra voz.",
+"imagen": "tk-golpes-4-385f",
+"pausa": 0.8
 }
 ],
 "formato": "rapido",
-"descripcion": "Desahogarse a golpes suena bien. Funciona mejor frenar.\n\n¿Tú explotas o te lo callas?\n\n📲 Y para soltar el aire con alguien, Querencia: respira contigo y no te riñe. En español, sin anuncios y gratis en Google Play.\n\nFuente: Kjærvik y Bushman, 2024 · doi.org/10.1016/j.cpr.2024.102414\n\n#enfado #psicologia #mitos #aprendeentiktok",
+"descripcion": "Cuando el enfado aprieta, bajar el ritmo ayuda más que descargarlo.\n\nGuárdalo para el próximo día difícil.\n\n📲 Y si quieres soltar el aire en compañía, Querencia respira contigo. En español, sin anuncios y gratis en Google Play.\n\nFuente: Kjærvik y Bushman, 2024 · doi.org/10.1016/j.cpr.2024.102414\n\n#enfado #calma #respiracion #psicologia",
 "marca": {
-"voz": "4007255b79394357",
-"texto": "Y para soltar el aire con alguien, Querencia: respira contigo y no te riñe."
+"voz": "55f193187ce4b013",
+"texto": "Y si quieres soltar el aire en compañía, Querencia respira contigo."
 }
 },
 {
