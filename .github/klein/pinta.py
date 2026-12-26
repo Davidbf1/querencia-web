@@ -30,7 +30,7 @@ def abre(r, cache={}):
     if r not in cache:
         if os.path.exists(r): b = open(r, 'rb').read()
         else:
-            try: b = urllib.request.urlopen(f'https://raw.githubusercontent.com/{os.environ.get("GITHUB_REPOSITORY", "Davidbf1/querencia-web")}/{r}', timeout=60).read()
+            try: b = urllib.request.urlopen(r if r.startswith('http') else f'https://raw.githubusercontent.com/{os.environ.get("GITHUB_REPOSITORY", "Davidbf1/querencia-web")}/{r}', timeout=60).read()
             except Exception as e: print('sin referencia', r, e, flush=True); return None
         cache[r] = Image.open(io.BytesIO(b)).convert('RGB')
     return cache[r]
