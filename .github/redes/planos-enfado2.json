@@ -1,6 +1,6 @@
 [
 {
-"n": "tk-golpes-0-208b",
+"n": "tk-golpes-0-208b_s33",
 "im": "redes3d/tk-golpes-0-208b.webp",
 "orden": "Empty kitchen. Only two things move: soft steam rises slowly and curls above the milk, and the small flame under the saucepan sways up and down. Nothing enters the frame. The saucepan and the kitchen stay still. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
 "w": 704,
@@ -9,11 +9,22 @@
 45,
 45
 ],
-"semilla": 33,
-"lejos": "hand, hands, arm, person, people, jug, pouring, new objects entering the frame, flying object, bird, camera movement, zoom"
+"semilla": 33
 },
 {
-"n": "tk-golpes-3-5289",
+"n": "tk-golpes-0-208b_s5",
+"im": "redes3d/tk-golpes-0-208b.webp",
+"orden": "Empty kitchen. Only two things move: soft steam rises slowly and curls above the milk, and the small flame under the saucepan sways up and down. Nothing enters the frame. The saucepan and the kitchen stay still. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+45,
+45
+],
+"semilla": 5
+},
+{
+"n": "tk-golpes-3-5289_s33",
 "im": "redes3d/tk-golpes-3-5289.webp",
 "orden": "Empty room. Only the thin curtains move: they fill with the evening breeze and fall back slowly, again and again. The sky stays clear and empty. The balcony stays still. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
 "w": 704,
@@ -22,11 +33,22 @@
 53,
 53
 ],
-"semilla": 33,
-"lejos": "hand, hands, arm, person, people, jug, pouring, new objects entering the frame, flying object, bird, camera movement, zoom"
+"semilla": 33
 },
 {
-"n": "tk-golpes-4-385f",
+"n": "tk-golpes-3-5289_s5",
+"im": "redes3d/tk-golpes-3-5289.webp",
+"orden": "Empty room. Only the thin curtains move: they fill with the evening breeze and fall back slowly, again and again. The sky stays clear and empty. The balcony stays still. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+53,
+53
+],
+"semilla": 5
+},
+{
+"n": "tk-golpes-4-385f_s33",
 "im": "redes3d/tk-golpes-4-385f.webp",
 "orden": "The water ripples softly with moving reflections, the reeds sway gently in the breeze. The sky stays clear, with the same colours. Nothing crosses the frame. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
 "w": 704,
@@ -36,7 +58,90 @@
 61,
 61
 ],
-"semilla": 33,
-"lejos": "hand, hands, arm, person, people, jug, pouring, new objects entering the frame, flying object, bird, camera movement, zoom"
+"semilla": 33
+},
+{
+"n": "tk-golpes-4-385f_s5",
+"im": "redes3d/tk-golpes-4-385f.webp",
+"orden": "The water ripples softly with moving reflections, the reeds sway gently in the breeze. The sky stays clear, with the same colours. Nothing crosses the frame. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+61,
+61,
+61
+],
+"semilla": 5
+},
+{
+"n": "tk-amigo-0-4c87",
+"im": "redes3d/tk-amigo-0-4c87.webp",
+"orden": "Steam rises from the mug while leaf shadows move slowly over the kitchen floor in the morning sunlight, golden dust floating. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+53,
+53
+],
+"semilla": 7
+},
+{
+"n": "tk-amigo-1-12ca",
+"im": "redes3d/tk-amigo-1-12ca.webp",
+"orden": "Leaves fall slowly on the two garden chairs and light flickers through the branches. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+57
+],
+"semilla": 7
+},
+{
+"n": "tk-amigo-2-90eb",
+"im": "redes3d/tk-amigo-2-90eb.webp",
+"orden": "The little sailboat rides up and down over the waves, leaning and coming upright again every time. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+65,
+65
+],
+"semilla": 7
+},
+{
+"n": "tk-amigo-3-01df",
+"im": "redes3d/tk-amigo-3-01df.webp",
+"orden": "The light of the tiny lamp flickers and grows warmer, and the shadow of the enormous armchair slides slowly over the wall. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+49,
+49
+],
+"semilla": 7
+},
+{
+"n": "tk-amigo-4-bfb0",
+"im": "redes3d/tk-amigo-4-bfb0.webp",
+"orden": "Steam rises from the hot coffee and the gold cracks of the blue cup shine as the sunlight moves over them. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+45,
+45
+],
+"semilla": 7
+},
+{
+"n": "tk-amigo-5-ddea",
+"im": "redes3d/tk-amigo-5-ddea.webp",
+"orden": "Leaf shadows move slowly over the wooden floor and the soft cushion in the warm sunlight, golden dust floating. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+69,
+69
+],
+"semilla": 7
 }
 ]
