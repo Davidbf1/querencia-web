@@ -12,6 +12,8 @@ def dicho(t):
     for a, b in SUENA.items(): t = re.sub(rf'\b{a}\b', b, t)
     t = re.sub(r'\b(guerrero) (I{1,3})\b', lambda m: f'{m[1]} {ROM[m[2]]}', t, flags=re.I)
     t = re.sub(r'\bsiglo XX\b', 'siglo veinte', t); t = re.sub(r'\bsiglo XVI\b', 'siglo dieciséis', t)
+    t = re.sub(r'(?<=\d) ?[–-] ?(?=\d)', ' a ', t)                 # «10–20 min» se dice «diez a veinte minutos»
+    t = re.sub(r'(\d) ?min\b', r'\1 minutos', t); t = re.sub(r'(\d) ?Hz\b', r'\1 hercios', t)
     t = t.replace('EE. UU.', 'Estados Unidos').replace('EE UU', 'Estados Unidos').replace(' – ', ', ').replace('–', ', ').replace('0,5', 'cero coma cinco')
     t = re.sub(r'(?<=\d)[.](?=\d{3}\b)', '', t); t = re.sub(r'(\d+) ?%', r'\1 por ciento', t); t = re.sub(r'\b024\b', 'cero veinticuatro', t); t = re.sub(r'\b0(\d\d)\b', r'cero \1', t)
     t = re.sub(r'(\d+)-(\d+)', r'\1 a \2', t).replace('×', ' por ').replace(' · ', ', ')
