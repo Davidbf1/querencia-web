@@ -167,6 +167,8 @@ def hace(g, IM, VO, MU, SAL):
     if not LG: fm = fu('inter', 52); lm = equilibra(g['marca']['texto'], fm, 820) if g.get('marca') else ['Bienestar y calma, en español.']; cierre = [letras(['Querencia'], mar, 720, 0), letras(lm, fm, 860, 72), letras(['Gratis en Google Play'], fu('inter', 44), 860 + 72 * len(lm) + 40, 0, .85)]      # la fuente del estudio va solo en la descripción, nunca en pantalla
     peso = ['-crf', '18'] if not LG else ['-crf', '19', '-maxrate', f'{int(90e3 * 8 / dur - 200)}k', '-bufsize', f'{int(180e3 * 8 / dur)}k']      # los largos, por debajo de 95 MB
     v = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', *peso, '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-vf', 'scale=out_color_matrix=bt709', f'{d}.v.mp4'], stdin=subprocess.PIPE)
+    for e in esc:                                                                                          # se comprueba antes de montar, no a mitad
+        if os.path.exists(f"{IM}/{e['im']}.mp4"): assert Rollo(f"{IM}/{e['im']}.mp4").dura() * 1.6 >= e['b'] - e['a'] - .2, ('plano corto', e['im'], e['b'] - e['a'])
     k, listo, llueve = 0, None, None
     for i in range(N):
         t = i / FPS
