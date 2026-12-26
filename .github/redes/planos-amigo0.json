@@ -1,0 +1,62 @@
+[
+{
+"n": "tk-amigo-0-4c87_s21",
+"im": "redes3d/tk-amigo-0-4c87.webp",
+"orden": "A thin, soft ribbon of steam rises slowly from the hot coffee in the mug and fades into the air. The mug, the spilled coffee, the floor and the kitchen stay perfectly still. The air is clean and empty. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+53,
+53
+],
+"semilla": 21
+},
+{
+"n": "tk-amigo-0-4c87_s33",
+"im": "redes3d/tk-amigo-0-4c87.webp",
+"orden": "A thin, soft ribbon of steam rises slowly from the hot coffee in the mug and fades into the air. The mug, the spilled coffee, the floor and the kitchen stay perfectly still. The air is clean and empty. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+53,
+53
+],
+"semilla": 33
+},
+{
+"n": "tk-amigo-0-4c87_s5",
+"im": "redes3d/tk-amigo-0-4c87.webp",
+"orden": "A thin, soft ribbon of steam rises slowly from the hot coffee in the mug and fades into the air. The mug, the spilled coffee, the floor and the kitchen stay perfectly still. The air is clean and empty. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+53,
+53
+],
+"semilla": 5
+},
+{
+"n": "tk-golpes-2-9755_s21",
+"im": "redes3d/tk-golpes-2-9755.webp",
+"orden": "A small candle flame flickers gently inside the glass lantern, always short, staying well inside the glass, its warm light softly breathing on the wood. The lantern stays still. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+73,
+73
+],
+"semilla": 21
+},
+{
+"n": "tk-golpes-2-9755_s33",
+"im": "redes3d/tk-golpes-2-9755.webp",
+"orden": "A small candle flame flickers gently inside the glass lantern, always short, staying well inside the glass, its warm light softly breathing on the wood. The lantern stays still. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"w": 704,
+"h": 1248,
+"cuadros": [
+73,
+73
+],
+"semilla": 33
+}
+]
