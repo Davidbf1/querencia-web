@@ -1,0 +1,62 @@
+[
+{
+"n": "gaviota-0",
+"im": "redes3d/2027-01-06-corto-5-9416.webp",
+"w": 704,
+"h": 1248,
+"orden": "The seagull flies in place with calm full wingbeats: both wings sweep down together well below its body, then rise back up together to the raised position. The sea ripples gently. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"cuadros": [
+49
+],
+"semilla": 7,
+"fin": "redes3d/2027-01-06-corto-5-9416.webp"
+},
+{
+"n": "gaviota-1",
+"im": "redes3d/2027-01-06-corto-5-9416.webp",
+"w": 704,
+"h": 1248,
+"orden": "A seagull flapping its wings over the sea, side view. Both wings push down strongly until the tips point to the water, then lift up again until the tips point to the sky. The body rises a little with each downstroke. The sea ripples gently. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"cuadros": [
+49
+],
+"semilla": 33,
+"fin": "redes3d/2027-01-06-corto-5-9416.webp"
+},
+{
+"n": "gaviota-2",
+"im": "redes3d/2027-01-06-corto-5-9416.webp",
+"w": 704,
+"h": 1248,
+"orden": "The seagull flies in place with calm full wingbeats: both wings sweep down together well below its body, then rise back up together to the raised position. The sea ripples gently. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"cuadros": [
+41
+],
+"semilla": 5,
+"fin": "redes3d/2027-01-06-corto-5-9416.webp"
+},
+{
+"n": "gaviota-3",
+"im": "redes3d/2027-01-06-corto-5-9416.webp",
+"w": 704,
+"h": 1248,
+"orden": "A seagull flapping its wings over the sea, side view. Both wings push down strongly until the tips point to the water, then lift up again until the tips point to the sky. The body rises a little with each downstroke. The sea ripples gently. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"cuadros": [
+73,
+73
+],
+"semilla": 11
+},
+{
+"n": "gaviota-4",
+"im": "redes3d/2027-01-06-corto-5-9416.webp",
+"w": 704,
+"h": 1248,
+"orden": "A seagull flapping its wings over the sea, side view. Both wings push down strongly until the tips point to the water, then lift up again until the tips point to the sky. The body rises a little with each downstroke. The sea ripples gently. 3D animated feature film. The camera stays completely still. Smooth, slow, natural continuous motion, everything stays sharp and keeps its shape.",
+"cuadros": [
+61
+],
+"semilla": 21,
+"fin": "redes3d/2027-01-06-corto-5-9416.webp"
+}
+]
