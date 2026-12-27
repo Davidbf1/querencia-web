@@ -1,0 +1,62 @@
+[
+ {
+  "n": "p__kofi__gym-de-pie_v31",
+  "im": "kofi__gym-de-pie.webp",
+  "fin": "kofi__gym-de-pie.webp",
+  "orden": "A calm still portrait: the person only breathes and blinks. Both arms hang motionless along the body the whole time. Static camera, 3D animated film.",
+  "w": 640,
+  "h": 640,
+  "cuadros": 49,
+  "semilla": 31
+ },
+ {
+  "n": "p__kofi__gym-de-pie_v57",
+  "im": "kofi__gym-de-pie.webp",
+  "fin": "kofi__gym-de-pie.webp",
+  "orden": "A calm still portrait: the person only breathes and blinks. Both arms hang motionless along the body the whole time. Static camera, 3D animated film.",
+  "w": 640,
+  "h": 640,
+  "cuadros": 49,
+  "semilla": 57
+ },
+ {
+  "n": "p__kofi__gym-de-pie_v91",
+  "im": "kofi__gym-de-pie.webp",
+  "fin": "kofi__gym-de-pie.webp",
+  "orden": "A calm still portrait: the person only breathes and blinks. Both arms hang motionless along the body the whole time. Static camera, 3D animated film.",
+  "w": 640,
+  "h": 640,
+  "cuadros": 49,
+  "semilla": 91
+ },
+ {
+  "n": "p__wei__gym-de-pie_v31",
+  "im": "wei__gym-de-pie.webp",
+  "fin": "wei__gym-de-pie.webp",
+  "orden": "A calm still portrait: the person only breathes and blinks. Both arms hang motionless along the body the whole time. Static camera, 3D animated film.",
+  "w": 640,
+  "h": 640,
+  "cuadros": 49,
+  "semilla": 31
+ },
+ {
+  "n": "p__wei__gym-de-pie_v57",
+  "im": "wei__gym-de-pie.webp",
+  "fin": "wei__gym-de-pie.webp",
+  "orden": "A calm still portrait: the person only breathes and blinks. Both arms hang motionless along the body the whole time. Static camera, 3D animated film.",
+  "w": 640,
+  "h": 640,
+  "cuadros": 49,
+  "semilla": 57
+ },
+ {
+  "n": "p__wei__gym-de-pie_v91",
+  "im": "wei__gym-de-pie.webp",
+  "fin": "wei__gym-de-pie.webp",
+  "orden": "A calm still portrait: the person only breathes and blinks. Both arms hang motionless along the body the whole time. Static camera, 3D animated film.",
+  "w": 640,
+  "h": 640,
+  "cuadros": 49,
+  "semilla": 91
+ }
+]
