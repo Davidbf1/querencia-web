@@ -1,0 +1,50 @@
+[
+ {
+  "n": "robot-menta_calma_m5b",
+  "texto": "Same character, same face, same feet, same plain background, same camera, the whole body visible from head to feet. Now the robot rests calmly: the glowing eyes closed as two gentle curved lines, both hands on its belly. Exactly two arms and two legs, each robot hand with one thumb and four separate fingers, all clearly visible. Plain seamless pale lavender studio background, soft even light, small soft shadow under the feet, nothing else in the picture. 3D animated feature film character, appealing stylised proportions with a slightly large head and big expressive eyes, highly detailed, everything in sharp focus, no lettering. Each rounded robot hand clearly shows four long separate fingers side by side below the thumb: count four, never three. The hands are open and flat on the tummy with the fingers spread wide apart from each other, pointing towards the middle, so that each of the four fingers is separated by a clear gap.",
+  "ref": [
+   "avatar/robot-menta_base.webp"
+  ],
+  "lado": 768,
+  "sem": 68,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-menta_calma_m6b",
+  "texto": "Same character, same face, same feet, same plain background, same camera, the whole body visible from head to feet. Now the robot rests calmly: the glowing eyes closed as two gentle curved lines, both hands on its belly. Exactly two arms and two legs, each robot hand with one thumb and four separate fingers, all clearly visible. Plain seamless pale lavender studio background, soft even light, small soft shadow under the feet, nothing else in the picture. 3D animated feature film character, appealing stylised proportions with a slightly large head and big expressive eyes, highly detailed, everything in sharp focus, no lettering. Each rounded robot hand clearly shows four long separate fingers side by side below the thumb: count four, never three. The hands are open and flat on the tummy with the fingers spread wide apart from each other, pointing towards the middle, so that each of the four fingers is separated by a clear gap.",
+  "ref": [
+   "avatar/robot-menta_base.webp"
+  ],
+  "lado": 768,
+  "sem": 286,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-menta_calma_m7b",
+  "texto": "Same character, same face, same feet, same plain background, same camera, the whole body visible from head to feet. Now the robot rests calmly: the glowing eyes closed as two gentle curved lines, both hands on its belly. Exactly two arms and two legs, each robot hand with one thumb and four separate fingers, all clearly visible. Plain seamless pale lavender studio background, soft even light, small soft shadow under the feet, nothing else in the picture. 3D animated feature film character, appealing stylised proportions with a slightly large head and big expressive eyes, highly detailed, everything in sharp focus, no lettering. Each rounded robot hand clearly shows four long separate fingers side by side below the thumb: count four, never three. The hands are open and flat on the tummy with the fingers spread wide apart from each other, pointing towards the middle, so that each of the four fingers is separated by a clear gap.",
+  "ref": [
+   "avatar/robot-menta_base.webp"
+  ],
+  "lado": 768,
+  "sem": 3358,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-menta_calma_m8b",
+  "texto": "Same character, same face, same feet, same plain background, same camera, the whole body visible from head to feet. Now the robot rests calmly: the glowing eyes closed as two gentle curved lines, both hands on its belly. Exactly two arms and two legs, each robot hand with one thumb and four separate fingers, all clearly visible. Plain seamless pale lavender studio background, soft even light, small soft shadow under the feet, nothing else in the picture. 3D animated feature film character, appealing stylised proportions with a slightly large head and big expressive eyes, highly detailed, everything in sharp focus, no lettering. Each rounded robot hand clearly shows four long separate fingers side by side below the thumb: count four, never three. The hands are open and flat on the tummy with the fingers spread wide apart from each other, pointing towards the middle, so that each of the four fingers is separated by a clear gap.",
+  "ref": [
+   "avatar/robot-menta_base.webp"
+  ],
+  "lado": 768,
+  "sem": 9230,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ }
+]
