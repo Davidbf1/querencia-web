@@ -1,0 +1,32 @@
+[
+ {
+  "n": "p__lia__quieta-cobra_v1",
+  "im": "posturas-mover/lia__quieta-cobra.webp",
+  "fin": "posturas-mover/lia__quieta-cobra.webp",
+  "orden": "The person breathes calmly, chest rising and falling, a soft slow blink, tiny natural sway. Still pose, static camera, 3D animated film.",
+  "w": 640,
+  "h": 640,
+  "cuadros": 49,
+  "semilla": 23
+ },
+ {
+  "n": "p__lia__quieta-sentado_v1",
+  "im": "posturas-mover/lia__quieta-sentado.webp",
+  "fin": "posturas-mover/lia__quieta-sentado.webp",
+  "orden": "The person breathes calmly, chest rising and falling, a soft slow blink, tiny natural sway. Still pose, static camera, 3D animated film.",
+  "w": 640,
+  "h": 640,
+  "cuadros": 49,
+  "semilla": 23
+ },
+ {
+  "n": "p__wei__quieta-arbol_v1",
+  "im": "posturas-mover/wei__quieta-arbol.webp",
+  "fin": "posturas-mover/wei__quieta-arbol.webp",
+  "orden": "The person breathes calmly, chest rising and falling, a soft slow blink, tiny natural sway. Still pose, static camera, 3D animated film.",
+  "w": 640,
+  "h": 640,
+  "cuadros": 49,
+  "semilla": 23
+ }
+]
