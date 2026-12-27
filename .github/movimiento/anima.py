@@ -8,6 +8,13 @@ from diffusers import AutoencoderKLWan, UniPCMultistepScheduler, WanTransformer3
 from PIL import Image
 from remoto import Remoto
 from taehv import TAEHV
+def abre(u, **k):
+    """Los servidores dan a veces un 503 pasajero: se espera y se vuelve a pedir."""
+    for i in range(6):
+        try: return urllib.request.urlopen(u, **k)
+        except Exception as e:
+            if i == 5 or getattr(e, 'code', 0) == 404: raise
+            time.sleep(8 * 2 ** i)
 AQUI = os.path.dirname(os.path.abspath(__file__)); D = 'yetter-ai/Wan2.2-TI2V-5B-Turbo-Diffusers'
 lista, cuales, frases, sal = sys.argv[1], sys.argv[2].split(','), sys.argv[3], sys.argv[4]; os.makedirs(sal, exist_ok=True)
 T = [t for t in json.load(open(lista)) if t['n'] in cuales and not os.path.exists(f"{sal}/{t['n']}.mp4")]
@@ -16,14 +23,14 @@ torch.set_num_threads(int(os.environ.get('HILOS', os.cpu_count()))); torch.set_g
 di = lambda *q: print(round(time.time() - t0), 's', *q, f"{int(open('/proc/self/status').read().split('VmRSS:')[1].split('kB')[0]) / 1e6:.1f} GB", flush=True)
 def carga(cls, sub, tipo):
     with init_empty_weights(include_buffers=False): m = cls.from_config(cls.load_config(D, subfolder=sub))
-    try: ind = sorted(set(json.load(urllib.request.urlopen(f'https://huggingface.co/{D}/resolve/main/{sub}/diffusion_pytorch_model.safetensors.index.json', timeout=60))['weight_map'].values()))
+    try: ind = sorted(set(json.load(abre(f'https://huggingface.co/{D}/resolve/main/{sub}/diffusion_pytorch_model.safetensors.index.json', timeout=60))['weight_map'].values()))
     except Exception: ind = ['diffusion_pytorch_model.safetensors']
     p = {}
     for f in ind: R = Remoto(D, f'{sub}/{f}'); p |= {c: v.to(tipo) for c, v in R.varios(list(R.h)).items()}
     r = m.load_state_dict(p, strict=False, assign=True); assert not r.missing_keys, r.missing_keys[:3]; di(sub, 'listo'); return m.eval()
 def foto(t):
     """La lámina, recortada a la proporción del plano y a su tamaño."""
-    f = os.path.join(AQUI, 'fotos', t['im']); b = open(f, 'rb').read() if os.path.exists(f) else urllib.request.urlopen(f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', 'Davidbf1/querencia-web')}/{t['im']}", timeout=60).read()
+    f = os.path.join(AQUI, 'fotos', t['im']); b = open(f, 'rb').read() if os.path.exists(f) else abre(f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', 'Davidbf1/querencia-web')}/{t['im']}", timeout=60).read()
     i = Image.open(io.BytesIO(b)).convert('RGB'); w, h = t['w'], t['h']; r = max(w / i.width, h / i.height); i = i.resize((max(w, round(i.width * r)), max(h, round(i.height * r))), 1); x, y = (i.width - w) // 2, (i.height - h) // 2; return i.crop((x, y, x + w, y + h))
 vae = carga(AutoencoderKLWan, 'vae', torch.float32); m, d = (torch.tensor(q).view(1, -1, 1, 1, 1) for q in (vae.config.latents_mean, vae.config.latents_std))
 def lee(i): return (vae.encode(torch.from_numpy(np.asarray(i).copy()).permute(2, 0, 1)[None, :, None].float() / 127.5 - 1).latent_dist.mode() - m) / d

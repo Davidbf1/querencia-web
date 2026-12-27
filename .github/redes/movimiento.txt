@@ -166,15 +166,15 @@ tk-para-cuando-1-0311 | The closed red velvet curtain ripples from side to side 
 tk-para-cuando-2-3782 | Warm light slides over the small golden envelope and its red wax seal, golden dust floating down.
 tk-para-cuando-3-776f | The wooden stamp comes down on a blank card, presses it and lifts again.
 tk-para-cuando-5-e1ba | The paper boat with its tiny lantern floats slowly down the calm river at night, its light rippling on the water.
-tk-mensaje-2-1075 | Fresh flowers spill out of the wooden mailbox one after another and sway in the sun, petals falling.
-tk-mensaje-4-0011 | The corners of the blank postcard lift in the breeze but the heart shaped pebble holds it in place, leaf shadows moving.
-tk-mensaje-5-3361 | The paper airplane flies away out of the open window into the sunrise, curtains blowing.
+tk-mensaje-2-1075 | The colourful flowers on top of the wooden mailbox and the grass sway softly in the breeze, always attached to their stems. The mailbox and its post stay still. The air is clean and empty.
+tk-mensaje-4-0011 | Warm sunlight slides very slowly across the wooden table and the blank postcard, like clouds passing outside. The heart shaped pebble, the postcard and the table stay completely still. The air is clean and empty.
+tk-mensaje-5-3361 | The white paper plane glides slowly away through the open window into the pink sunrise while soft clouds drift. The window frame and the wall stay completely still.
 tk-silla-0-9a22 | The ends of the red scarf move softly on the back of the empty chair and the candle flames sway.
 tk-silla-1-c92c | The small rowing boat rocks very gently on the calm water, rings spreading slowly, clouds drifting.
 tk-silla-2-b515 | A thin sheet of water slides back over the sand between the shells, leaving bubbling foam that fades.
-tk-silla-3-2c9e | The chain of the pocket watch slides softly on the blue cloth and warm light moves over its metal lid.
+tk-silla-3-2c9e | The thin second hand of the old pocket watch turns slowly around the dial and warm light moves gently over its brass rim. The watch and the blue cloth stay completely still.
 tk-silla-4-553a | The flames of the candles sway at different rhythms on the windowsill while snow falls outside.
-tk-silla-5-48fb | The lanterns along the snowy path swing softly and the warm light at the cottage door grows brighter, snow falling.
+tk-silla-5-48fb | Snowflakes fall slowly and evenly in front of the wooden cottage and the small lantern flames flicker softly. The cottage, the door, the trees and the path stay completely still.
 tk-amigo-1-12ca | Leaves fall slowly on the two garden chairs and light flickers through the branches.
 tk-amigo-2-90eb | The little sailboat rides up and down over the waves, leaning and coming upright again every time.
 tk-soledad-1-0bf2 | The single red leaf turns slowly as it drifts over the wide calm lake, small rings spreading around it.
@@ -903,7 +903,7 @@ tk-lunes-5-2bdc | The tram passes slowly along the sunny street and the trees mo
 2027-01-10-largo-20-a002 | The small lamp breathes softly at night, its light moving over the blue blanket, stars twinkling in the window.
 2027-01-10-largo-32-c98f | The soft waves of the sea arrive and slide back over the dark sand at night, thin foam moving on the water.
 tk-mensaje-0-6951 | Big snowflakes, snow falling slowly past the dark building at night, and the only lit window glows warmer.
-tk-mensaje-1-ed87 | The small lamp glows and breathes at night over the bed, light glides slowly over the back of the phone, a bright glint moving along its edge, tiny dust floating.
+tk-mensaje-1-ed87 | The warm light of the small lamp slowly glows a little brighter and softer again over the bed. The phone, the lamp and the blanket stay completely still. The air is clean and empty.
 tk-amigo-0-4c87 | Steam rises from the mug while leaf shadows move slowly over the kitchen floor in the morning sunlight, golden dust floating.
 tk-amigo-5-ddea | Leaf shadows move slowly over the wooden floor and the soft cushion in the warm sunlight, golden dust floating.
 2027-01-05-corto-5-6df6 | The ring of tiny blue flames of the fire glows softly and breathes, calmer and calmer, its blue light moving on the metal at night, tiny dust floating.
@@ -1004,9 +1004,9 @@ tk-para-cuando-5-e1ba | The paper boat with its tiny lantern drifts slowly along
 t02-ese-mensaje-0-840c | Big snowflakes fall slowly outside the window, at different depths, while the soft daylight on the desk brightens and dims a little. The paper, the desk and the window stay still.
 t02-ese-mensaje-3-d729 | A light breeze moves the flowers and their leaves, thin clouds drift slowly across the sunny sky. The white paper airplane and the windowsill stay still.
 t02-ese-mensaje-2-f5d9 | Fine golden dust floats slowly through the beam of light in the dark room. The brass scale, the envelope and the table stay still.
-tk-mensaje-2-1075 | The fresh flowers in the wooden mailbox sway softly in the breeze under the sun and a few petals fall. The mailbox stays still.
-tk-mensaje-4-0011 | Shadows of leaves tremble softly over the table in the breeze and one corner of the blank postcard flutters. The pebble and the table stay still.
-tk-mensaje-5-3361 | The light curtains wave slowly in the breeze and thin clouds drift across the sunrise sky. The window and the wall stay still.
+tk-mensaje-2-1075 | The colourful flowers on top of the wooden mailbox and the grass sway softly in the breeze, always attached to their stems. The mailbox and its post stay still. The air is clean and empty.
+tk-mensaje-4-0011 | Warm sunlight slides very slowly across the wooden table and the blank postcard, like clouds passing outside. The heart shaped pebble, the postcard and the table stay completely still. The air is clean and empty.
+tk-mensaje-5-3361 | The white paper plane glides slowly away through the open window into the pink sunrise while soft clouds drift. The window frame and the wall stay completely still.
 tk-para-cuando-3-776f | Fine dust floats in the warm lamp light, which flickers very softly. The wooden stamp, the card and the table stay still.
 tk-golpes-0-52fd | White feathers float slowly down through the air, turning as they fall. The boxing glove, the cushion and the sofa stay still.
 tk-golpes-2-3575 | Shadows of leaves move softly over the pillow and the wood in the sunlight, tiny dust floats in the air. The wooden toy car stays still.
