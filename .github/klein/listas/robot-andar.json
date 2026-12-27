@@ -1,0 +1,194 @@
+[
+ {
+  "n": "robot-menta_camina_t1",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is walking calmly towards the right, seen slightly from the side, one foot forward, arms swinging gently. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-menta_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 1,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-menta_camina_t2",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is walking calmly towards the right, seen slightly from the side, one foot forward, arms swinging gently. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-menta_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 2,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-menta_calma_t1",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is calm: its eyes are closed in two soft glowing curves and it has a small peaceful smile, arms relaxed at its sides. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-menta_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 101,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-menta_calma_t2",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is calm: its eyes are closed in two soft glowing curves and it has a small peaceful smile, arms relaxed at its sides. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-menta_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 102,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-brisa_camina_t1",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is walking calmly towards the right, seen slightly from the side, one foot forward, arms swinging gently. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-brisa_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 11,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-brisa_camina_t2",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is walking calmly towards the right, seen slightly from the side, one foot forward, arms swinging gently. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-brisa_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 12,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-brisa_calma_t1",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is calm: its eyes are closed in two soft glowing curves and it has a small peaceful smile, arms relaxed at its sides. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-brisa_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 111,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-brisa_calma_t2",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is calm: its eyes are closed in two soft glowing curves and it has a small peaceful smile, arms relaxed at its sides. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-brisa_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 112,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-coral_camina_t1",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is walking calmly towards the right, seen slightly from the side, one foot forward, arms swinging gently. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-coral_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 21,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-coral_camina_t2",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is walking calmly towards the right, seen slightly from the side, one foot forward, arms swinging gently. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-coral_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 22,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-coral_calma_t1",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is calm: its eyes are closed in two soft glowing curves and it has a small peaceful smile, arms relaxed at its sides. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-coral_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 121,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-coral_calma_t2",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is calm: its eyes are closed in two soft glowing curves and it has a small peaceful smile, arms relaxed at its sides. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-coral_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 122,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-nube_camina_t1",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is walking calmly towards the right, seen slightly from the side, one foot forward, arms swinging gently. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-nube_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 31,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-nube_camina_t2",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is walking calmly towards the right, seen slightly from the side, one foot forward, arms swinging gently. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-nube_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 32,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-nube_calma_t1",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is calm: its eyes are closed in two soft glowing curves and it has a small peaceful smile, arms relaxed at its sides. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-nube_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 131,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-nube_calma_t2",
+  "texto": "Same robot as the reference picture: exactly the same round head, the same ring shaped ears, the same face screen with the same rosy cheeks, the same egg shaped body with the small light on the tummy, the same colours, same plain pale lavender studio background, full body visible. Now the robot is calm: its eyes are closed in two soft glowing curves and it has a small peaceful smile, arms relaxed at its sides. Its hands are the same smooth rounded paddle mittens as in the reference picture, completely smooth, with no fingers. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-nube_molde.webp"
+  ],
+  "lado": 768,
+  "sem": 132,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ }
+]
