@@ -1,0 +1,50 @@
+[
+ {
+  "n": "robot-menta_calma_s1",
+  "texto": "Same robot, same head, same ears, same body and colours, same plain pale lavender studio background, same camera, the whole body visible. Now the robot is calm: its green screen eyes are closed in two soft curves and it has a small peaceful smile. Both of its hands rest gently on its tummy. Its hands are exactly the same smooth rounded paddle mittens as in the reference picture: one single soft solid shape each, completely smooth, with no fingers and no thumbs. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-menta_base.webp"
+  ],
+  "lado": 768,
+  "sem": 73,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-menta_calma_s2",
+  "texto": "Same robot, same head, same ears, same body and colours, same plain pale lavender studio background, same camera, the whole body visible. Now the robot is calm: its green screen eyes are closed in two soft curves and it has a small peaceful smile. Both of its hands rest gently on its tummy. Its hands are exactly the same smooth rounded paddle mittens as in the reference picture: one single soft solid shape each, completely smooth, with no fingers and no thumbs. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-menta_base.webp"
+  ],
+  "lado": 768,
+  "sem": 291,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-menta_calma_s3",
+  "texto": "Same robot, same head, same ears, same body and colours, same plain pale lavender studio background, same camera, the whole body visible. Now the robot is calm: its green screen eyes are closed in two soft curves and it has a small peaceful smile. Both of its hands rest gently on its tummy. Its hands are exactly the same smooth rounded paddle mittens as in the reference picture: one single soft solid shape each, completely smooth, with no fingers and no thumbs. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-menta_base.webp"
+  ],
+  "lado": 768,
+  "sem": 3363,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ },
+ {
+  "n": "robot-menta_calma_s4",
+  "texto": "Same robot, same head, same ears, same body and colours, same plain pale lavender studio background, same camera, the whole body visible. Now the robot is calm: its green screen eyes are closed in two soft curves and it has a small peaceful smile. Both of its hands rest gently on its tummy. Its hands are exactly the same smooth rounded paddle mittens as in the reference picture: one single soft solid shape each, completely smooth, with no fingers and no thumbs. Nothing else in the picture.",
+  "ref": [
+   "avatar/robot-menta_base.webp"
+  ],
+  "lado": 768,
+  "sem": 9235,
+  "w": 768,
+  "h": 1024,
+  "cal": 93
+ }
+]
