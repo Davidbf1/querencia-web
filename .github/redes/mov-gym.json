@@ -1,0 +1,132 @@
+[
+{
+"n": "g__gym-de-pie",
+"im": "posturas-mover/lia__gym-de-pie.webp",
+"fin": "posturas-mover/lia__gym-de-pie.webp",
+"orden": "The person slowly performs one repetition of the standing exercise, moving the arms and the knees. Then returns smoothly to exactly the starting position. Both feet and hands keep their natural shape, five fingers. The room, the floor, the equipment and the plants stay completely still. The camera stays completely still. Smooth, slow, natural human movement, 3D animated feature film.",
+"w": 640,
+"h": 640,
+"cuadros": 97,
+"semilla": 3
+},
+{
+"n": "g__gym-sentadilla",
+"im": "posturas-mover/lia__gym-sentadilla.webp",
+"fin": "posturas-mover/lia__gym-sentadilla.webp",
+"orden": "The person slowly rises from the squat until standing with straight legs, then squats down again. Then returns smoothly to exactly the starting position. Both feet and hands keep their natural shape, five fingers. The room, the floor, the equipment and the plants stay completely still. The camera stays completely still. Smooth, slow, natural human movement, 3D animated feature film.",
+"w": 640,
+"h": 640,
+"cuadros": 97,
+"semilla": 3
+},
+{
+"n": "g__gym-abduccion",
+"im": "posturas-mover/awa__gym-abduccion.webp",
+"fin": "posturas-mover/awa__gym-abduccion.webp",
+"orden": "The person seated, slowly opens the knees apart and brings them back. Then returns smoothly to exactly the starting position. Both feet and hands keep their natural shape, five fingers. The room, the floor, the equipment and the plants stay completely still. The camera stays completely still. Smooth, slow, natural human movement, 3D animated feature film.",
+"w": 640,
+"h": 640,
+"cuadros": 97,
+"semilla": 3
+},
+{
+"n": "g__gym-step-up",
+"im": "posturas-mover/awa__gym-step-up.webp",
+"fin": "posturas-mover/awa__gym-step-up.webp",
+"orden": "The person slowly steps up onto the box with one foot and steps back down. Then returns smoothly to exactly the starting position. Both feet and hands keep their natural shape, five fingers. The room, the floor, the equipment and the plants stay completely still. The camera stays completely still. Smooth, slow, natural human movement, 3D animated feature film.",
+"w": 640,
+"h": 640,
+"cuadros": 97,
+"semilla": 3
+},
+{
+"n": "g__gym-salto",
+"im": "posturas-mover/wei__gym-salto.webp",
+"fin": "posturas-mover/wei__gym-salto.webp",
+"orden": "The person bends the knees and does one small soft jump, landing gently. Then returns smoothly to exactly the starting position. Both feet and hands keep their natural shape, five fingers. The room, the floor, the equipment and the plants stay completely still. The camera stays completely still. Smooth, slow, natural human movement, 3D animated feature film.",
+"w": 640,
+"h": 640,
+"cuadros": 97,
+"semilla": 3
+},
+{
+"n": "g__gym-sentadilla-con-barra",
+"im": "posturas-mover/wei__gym-sentadilla-con-barra.webp",
+"fin": "posturas-mover/wei__gym-sentadilla-con-barra.webp",
+"orden": "The person with the barbell on the shoulders, slowly stands up from the squat and squats down again, the bar stays straight and level. Then returns smoothly to exactly the starting position. Both feet and hands keep their natural shape, five fingers. The room, the floor, the equipment and the plants stay completely still. The camera stays completely still. Smooth, slow, natural human movement, 3D animated feature film.",
+"w": 640,
+"h": 640,
+"cuadros": 97,
+"semilla": 3
+},
+{
+"n": "g__gym-sentadilla-frontal-con-barra",
+"im": "posturas-mover/wei__gym-sentadilla-frontal-con-barra.webp",
+"fin": "posturas-mover/wei__gym-sentadilla-frontal-con-barra.webp",
+"orden": "The person with the barbell in front of the shoulders, slowly stands up from the squat and squats down again, the bar stays straight and level. Then returns smoothly to exactly the starting position. Both feet and hands keep their natural shape, five fingers. The room, the floor, the equipment and the plants stay completely still. The camera stays completely still. Smooth, slow, natural human movement, 3D animated feature film.",
+"w": 640,
+"h": 640,
+"cuadros": 97,
+"semilla": 3
+},
+{
+"n": "g__gym-puente",
+"im": "posturas-mover/hugo__gym-puente.webp",
+"fin": "posturas-mover/hugo__gym-puente.webp",
+"orden": "The person lying on the back, slowly lowers the hips to the mat and lifts them again. Then returns smoothly to exactly the starting position. Both feet and hands keep their natural shape, five fingers. The room, the floor, the equipment and the plants stay completely still. The camera stays completely still. Smooth, slow, natural human movement, 3D animated feature film.",
+"w": 640,
+"h": 640,
+"cuadros": 97,
+"semilla": 3
+},
+{
+"n": "g__gym-sumo",
+"im": "posturas-mover/hugo__gym-sumo.webp",
+"fin": "posturas-mover/hugo__gym-sumo.webp",
+"orden": "The person slowly rises from the wide squat until the legs are straight and lowers again. Then returns smoothly to exactly the starting position. Both feet and hands keep their natural shape, five fingers. The room, the floor, the equipment and the plants stay completely still. The camera stays completely still. Smooth, slow, natural human movement, 3D animated feature film.",
+"w": 640,
+"h": 640,
+"cuadros": 97,
+"semilla": 3
+},
+{
+"n": "g__gym-press-de-banca-con-barra",
+"im": "posturas-mover/kofi__gym-press-de-banca-con-barra.webp",
+"fin": "posturas-mover/kofi__gym-press-de-banca-con-barra.webp",
+"orden": "The person lying on the bench, slowly lowers the barbell to the chest and presses it up, the bar stays straight and level. Then returns smoothly to exactly the starting position. Both feet and hands keep their natural shape, five fingers. The room, the floor, the equipment and the plants stay completely still. The camera stays completely still. Smooth, slow, natural human movement, 3D animated feature film.",
+"w": 640,
+"h": 640,
+"cuadros": 97,
+"semilla": 3
+},
+{
+"n": "g__gym-talones",
+"im": "posturas-mover/kofi__gym-talones.webp",
+"fin": "posturas-mover/kofi__gym-talones.webp",
+"orden": "The person slowly rises onto tiptoes and lowers the heels back down. Then returns smoothly to exactly the starting position. Both feet and hands keep their natural shape, five fingers. The room, the floor, the equipment and the plants stay completely still. The camera stays completely still. Smooth, slow, natural human movement, 3D animated feature film.",
+"w": 640,
+"h": 640,
+"cuadros": 97,
+"semilla": 3
+},
+{
+"n": "g__gym-pared",
+"im": "posturas-mover/freya__gym-pared.webp",
+"fin": "posturas-mover/freya__gym-pared.webp",
+"orden": "The person leaning on the wall, holds the position while breathing, the chest rising and falling. Then returns smoothly to exactly the starting position. Both feet and hands keep their natural shape, five fingers. The room, the floor, the equipment and the plants stay completely still. The camera stays completely still. Smooth, slow, natural human movement, 3D animated feature film.",
+"w": 640,
+"h": 640,
+"cuadros": 97,
+"semilla": 3
+},
+{
+"n": "g__gym-zancada",
+"im": "posturas-mover/freya__gym-zancada.webp",
+"fin": "posturas-mover/freya__gym-zancada.webp",
+"orden": "The person slowly lowers into the lunge bending both knees and pushes back up. Then returns smoothly to exactly the starting position. Both feet and hands keep their natural shape, five fingers. The room, the floor, the equipment and the plants stay completely still. The camera stays completely still. Smooth, slow, natural human movement, 3D animated feature film.",
+"w": 640,
+"h": 640,
+"cuadros": 97,
+"semilla": 3
+}
+]
