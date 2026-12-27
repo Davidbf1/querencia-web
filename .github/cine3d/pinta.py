@@ -19,7 +19,7 @@ def ideas(d=f'{D}/ideas'):
 if __name__ == '__main__':
     k, n = int(sys.argv[1]), int(sys.argv[2]); fil = sys.argv[3] if len(sys.argv) > 3 else ''; T0 = time.time(); os.makedirs('sal', exist_ok=True)
     hechas = set(open('hechas.txt').read().split()) if os.path.exists('hechas.txt') else set()
-    L = sorted((x for x in ideas() if x[2][0] != '@' and fil in x[3]), key=lambda x: 9 if x[0].startswith('plato-') else next((i for i, z in enumerate(ORDEN) if x[0].startswith(z)), 5))
+    L = sorted((x for x in ideas() if x[2][0] != '@' and any(f in x[3] for f in fil.split(','))), key=lambda x: 9 if x[0].startswith('plato-') else next((i for i, z in enumerate(ORDEN) if x[0].startswith(z)), 5))
     L = [x for x in L if x[3] not in hechas]                                       # todas las máquinas parten de la misma lista de hechas: así nunca pintan lo mismo
     if k < 0: print(len(L)); sys.exit()                                             # «pinta.py -1 1»: solo cuenta lo que falta
     L = L[k::n]
