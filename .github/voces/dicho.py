@@ -6,7 +6,9 @@ LETRA = dict(zip('ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'a be ce de e efe ge hache i jota
 # Siglas que se leen como palabra; las demás se deletrean.
 PALABRA = {'ELA': 'ela', 'TAC': 'tac', 'TOC': 'toc', 'REM': 'rem', 'MEG': 'meg', 'PET': 'pet', 'GABA': 'gaba', 'AUDIT': 'áudit', 'SCOFF': 'scof', 'WHO': 'who', 'LOUD': 'laud', 'BIG': 'big', 'SNARE': 'esnér', 'PIR': 'pir', 'SPECT': 'espect', 'TEPT': 'tept', 'ANAR': 'anar', 'NASA': 'nasa', 'FLAIR': 'fler', 'OM': 'om', 'LAM': 'lam', 'VAM': 'vam', 'RAM': 'ram', 'YAM': 'yam', 'HAM': 'jam', 'ACT': 'act', 'ISRS': 'i ese erre ese', 'WHO-5': 'who cinco'}
 # Nombres de ejercicios en inglés, escritos como los dice una persona hispanohablante.
-SUENA = {'Curl': 'Cárl', 'Crunch': 'Cranch', 'Pec deck': 'Pec dec', 'Face pull': 'Féis pul', 'JM press': 'Jota eme pres', 'V-up': 'Uve ap', 'Woodchopper': 'Wud chóper', 'Pullover': 'Pulóver', 'Pallof press': 'Pálof pres', 'Pendlay': 'Péndlei', 'Hollow hold': 'Jólou jold', 'Russian twist': 'Rásian tuist', 'Hip thrust': 'Jip trast', 'Y-T-W': 'i griega, te, uve doble', 'Zottman': 'Zótman', 'Dead bug': 'Ded bag', 'Press': 'Pres', 'Remo en T': 'Remo en te'}
+SUENA = {'Curl': 'Cárl', 'Crunch': 'Cranch', 'Pec deck': 'Pec dec', 'Face pull': 'Féis pul', 'JM press': 'Jota eme pres', 'V-up': 'Uve ap', 'Woodchopper': 'Wud chóper', 'Pullover': 'Pulóver', 'Pallof press': 'Pálof pres', 'Pendlay': 'Péndlei', 'Hollow hold': 'Jólou jold', 'Russian twist': 'Rásian tuist', 'Hip thrust': 'Jip trast', 'Y-T-W': 'i griega, te, uve doble', 'Zottman': 'Zótman', 'Dead bug': 'Ded bag', 'Press': 'Pres', 'Remo en T': 'Remo en te',
+         # Platos con nombre de fuera, también como se dicen aquí.
+         '[Oo]vernight oats': 'óvernait outs', '[Cc]heesecake': 'chískeik', '[Ss]moothie': 'esmúdi', '[Ss]hakshuka': 'chacchuca', '[Ff]ish and chips': 'fis an chips', '[Kk]etchup': 'kétchup', 'choux': 'chu', '[Ss]ándwich club': 'sánduich clab', 'cuscús': 'cus cus'}
 def dicho(t):
     # Lo que se le da a la voz: cifras, siglas y números romanos con letras (la clave del archivo sigue siendo el texto original).
     for a, b in SUENA.items(): t = re.sub(rf'\b{a}\b', b, t)
