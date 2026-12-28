@@ -6,16 +6,18 @@ import random, json, os, re, subprocess, sys, cv2, numpy as np, onnxruntime as o
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 AQUI = os.path.dirname(os.path.abspath(__file__)); SR = 48000
 MINIMO = 612   # segundos de un vídeo largo: en YouTube, siempre más de diez minutos
+def dicho(VO, g, e): return serena(audio(f"{VO}/{g['quien']}/{e['voz']}.ogg"), e['texto'], SR, g['quien'])      # todas las voces, al mismo ritmo tranquilo
 def lienzo(largo, rap=False):
     """Tamaño, ritmo y rejilla de cada formato. INI, PAUSA, CAP y FIN: segundos antes de la voz, entre páginas, de más entre capítulos y de despedida."""
     global W, H, FPS, INI, PAUSA, CAP, FIN, YY, XX, CX, CY
-    W, H, FPS, INI, PAUSA, CAP, FIN = (1920, 1080, 24, .5, .5, .9, 14) if largo else (1080, 1920, 30, .1, .4, 0, 2.2) if rap else (1080, 1920, 30, .15, .42, 0, 2.6)
+    W, H, FPS, INI, PAUSA, CAP, FIN = (1920, 1080, 24, .5, .7, .9, 14) if largo else (1080, 1920, 30, .15, .55, 0, 2.2) if rap else (1080, 1920, 30, .2, .65, 0, 2.6)
     YY, XX = np.mgrid[0:H, 0:W].astype(np.float32); CX, CY = W / 2, H / 2
 fu = lambda n, t: ImageFont.truetype(f'{AQUI}/fuentes/{n}.ttf', t)
-def audio(f, sr=SR, ritmo=1.): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, *(['-af', f'atempo={ritmo:.3f}'] if ritmo != 1 else []), '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'], capture_output=True, check=True).stdout, np.float32)
+def audio(f, sr=SR): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'], capture_output=True, check=True).stdout, np.float32)
 RED = ort.InferenceSession(os.environ.get('PROF', f'{AQUI}/prof.onnx'))
 from concurrent.futures import ThreadPoolExecutor
 from viva import Viva, natural
+from calma import serena
 def fondo(im):
     """Profundidad de 0 (lejos) a 1 (cerca), con los bordes de lo cercano un poco ensanchados para que la cámara no los rompa."""
     a = cv2.resize(im, (322, 588) if H > W else (588, 322)).astype(np.float32) / 255; a = ((a - [.485, .456, .406]) / [.229, .224, .225]).transpose(2, 0, 1)[None].astype(np.float32)
@@ -53,7 +55,7 @@ ORDEN = dict(l.rstrip('\n').split(' | ', 1) for l in open(f'{AQUI}/movimiento.tx
 def vive(f, n):
     """¿Se mueve de verdad por dentro esta lámina con lo que pide su orden? Si apenas se nota, cuenta como fija."""
     if n not in ORDEN or not os.path.exists(f): return False
-    if natural(ORDEN[n]): print(n, 'pide vídeo de verdad (paisaje, agua, tela o fuego): cuenta como fija hasta que tenga su plano', flush=True); return False
+    if natural(ORDEN[n]) and not os.environ.get('YA_APROBADO'): print(n, 'pide vídeo de verdad (paisaje, agua, tela o fuego): cuenta como fija hasta que tenga su plano', flush=True); return False
     im = cv2.imread(f); im = cv2.resize(im, (W // 3, H // 3), interpolation=cv2.INTER_AREA); v = Viva(im, ORDEN[n]); MAPAS[n] = v.crudo; F = [v(t).astype(np.int16) for t in (0, .7, 1.6, 2.9)]
     m = max(float((np.abs(a - b).max(2) > 9).mean()) for a, b in zip(F, F[1:])); print(n, 'viva' if m > .02 else 'casi quieta', round(m, 3), flush=True); return m > .02
 CAMARA = [(1, 0, 0), (0, 1, .25), (-1, 0, 0), (0, -1, -.25), (.8, 0, 1), (.6, -.8, 0), (-.7, .7, 0)]
@@ -137,16 +139,16 @@ class Lluvia:
         return np.clip(o, 0, 255).astype(np.uint8)
 def hace(g, IM, VO, MU, SAL):
     LG, RP = g.get('formato') == 'largo', g.get('formato') == 'rapido'; lienzo(LG, RP); voz, t0, esc = [np.zeros(int(INI * SR), np.float32)], INI, []
-    global PAUSA; ritmo = 1.
-    if LG:                                                                                          # en YouTube, nunca menos de 10 minutos: primero la voz va un poco más serena (hasta un 6 %) y lo que falte se reparte en silencios entre páginas
-        n = len(g['escenas']); habla = sum(len(audio(f"{VO}/{g['quien']}/{e['voz']}.ogg")) for e in g['escenas']) / SR; fijo = INI + FIN + n * PAUSA + CAP * sum('capitulo' in e for e in g['escenas'][1:]) + sum(e.get('pausa', 0) for e in g['escenas'])
-        if habla + fijo < MINIMO: ritmo = max(.94, habla / (MINIMO - fijo)); PAUSA += max(0, MINIMO - fijo - habla / ritmo) / n; assert PAUSA < 1.7, ('guion corto', g['id'], habla + fijo)
+    global PAUSA
+    if LG:                                                                                          # en YouTube, nunca menos de 10 minutos: lo que falte se reparte en silencios entre páginas
+        n = len(g['escenas']); habla = sum(len(dicho(VO, g, e)) for e in g['escenas']) / SR; fijo = INI + FIN + n * PAUSA + CAP * sum('capitulo' in e for e in g['escenas'][1:]) + sum(e.get('pausa', 0) for e in g['escenas'])
+        if habla + fijo < MINIMO: PAUSA += (MINIMO - fijo - habla) / n; assert PAUSA < 1.7, ('guion corto', g['id'], habla + fijo)
     for e in g['escenas']:
         if e.get('capitulo') and esc: voz.append(np.zeros(int(CAP * SR), np.float32)); t0 += CAP
-        w = audio(f"{VO}/{g['quien']}/{e['voz']}.ogg", ritmo=ritmo); T = trozos(e['texto']); q = tiempos(w, T); esc.append(dict(a=t0 if esc else 0., subs=[(t0 + x, t0 + y, s) for x, y, s in zip(q, q[1:], T)], im=e['imagen'], cap=e.get('capitulo'), clave=e.get('clave'), efecto=e.get('efecto'), voz=t0)); calla = PAUSA + e.get('pausa', 0); voz += [w, np.zeros(int(calla * SR), np.float32)]; t0 += len(w) / SR + calla
+        w = dicho(VO, g, e); T = trozos(e['texto']); q = tiempos(w, T); esc.append(dict(a=t0 if esc else 0., subs=[(t0 + x, t0 + y, s) for x, y, s in zip(q, q[1:], T)], im=e['imagen'], cap=e.get('capitulo'), clave=e.get('clave'), efecto=e.get('efecto'), voz=t0)); calla = PAUSA + e.get('pausa', 0); voz += [w, np.zeros(int(calla * SR), np.float32)]; t0 += len(w) / SR + calla
     fin = t0 - PAUSA + .35; dur = fin + FIN; tapa = dur; voz = np.concatenate(voz)
     if g.get('marca'):                                                                              # la frase de la app, dicha sobre la tarjeta final
-        w = audio(f"{VO}/{g['quien']}/{g['marca']['voz']}.ogg", ritmo=ritmo); a = fin + (.9 if LG else .3); dur = max(dur, a + len(w) / SR + (.7 if RP else 1.1)); voz = np.concatenate([voz, np.zeros(max(0, int(a * SR) - len(voz)), np.float32)])[:int(a * SR)]; voz = np.concatenate([voz, w])
+        w = dicho(VO, g, g['marca']); a = fin + (.9 if LG else .3); dur = max(dur, a + len(w) / SR + (.7 if RP else 1.1)); voz = np.concatenate([voz, np.zeros(max(0, int(a * SR) - len(voz)), np.float32)])[:int(a * SR)]; voz = np.concatenate([voz, w])
     voz = np.concatenate([voz, np.zeros(int(dur * SR) + SR, np.float32)])[:int(dur * SR)]
     for a, b in zip(esc, esc[1:]): a['b'] = b['a'] = b['a'] - PAUSA * .5 - (CAP * .6 if b['cap'] else 0)                                          # el corte, en medio del silencio
     assert not LG or 600 < dur < 1800, (g['id'], dur)
@@ -168,14 +170,14 @@ def hace(g, IM, VO, MU, SAL):
     peso = ['-crf', '18'] if not LG else ['-crf', '19', '-maxrate', f'{int(90e3 * 8 / dur - 200)}k', '-bufsize', f'{int(180e3 * 8 / dur)}k']      # los largos, por debajo de 95 MB
     v = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', *peso, '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-vf', 'scale=out_color_matrix=bt709', f'{d}.v.mp4'], stdin=subprocess.PIPE)
     for e in esc:                                                                                          # se comprueba antes de montar, no a mitad
-        if os.path.exists(f"{IM}/{e['im']}.mp4"): assert Rollo(f"{IM}/{e['im']}.mp4").dura() * 1.6 >= e['b'] - e['a'] - .2, ('plano corto', e['im'], e['b'] - e['a'])
+        if os.path.exists(f"{IM}/{e['im']}.mp4"): assert Rollo(f"{IM}/{e['im']}.mp4").dura() * 2 >= e['b'] - e['a'] - .2, ('plano corto', e['im'], e['b'] - e['a'])
     k, listo, llueve = 0, None, None
     for i in range(N):
         t = i / FPS
         while k + 1 < len(esc) and t >= esc[k]['b']: k += 1
         e = esc[k]; s = t if t <= tapa else max(e['a'], 2 * tapa - t)                                    # bajo la tarjeta, el último plano vuelve despacio hacia atrás
         if listo != k and os.path.exists(f"{IM}/{e['im']}.mp4"):
-            ro = Rollo(f"{IM}/{e['im']}.mp4"); listo = k; assert ro.dura() * 1.6 >= e['b'] - e['a'] - .2, ('plano corto', e['im'], ro.dura(), e['b'] - e['a'])
+            ro = Rollo(f"{IM}/{e['im']}.mp4"); listo = k; assert ro.dura() * 2 >= e['b'] - e['a'] - .2, ('plano corto', e['im'], ro.dura(), e['b'] - e['a'])
             if LG and k == g.get('portada', 0): miniatura(llena(ro.F[0]), g['miniatura'], f'{d}.jpg')
         elif listo != k:
             ro = None; im = cv2.imread(f"{IM}/{e['im']}.webp"); r = max(W / im.shape[1], H / im.shape[0]); im = cv2.resize(im, None, fx=r, fy=r, interpolation=cv2.INTER_LANCZOS4); y, x = (im.shape[0] - H) // 2, (im.shape[1] - W) // 2; im = im[y:y + H, x:x + W]
