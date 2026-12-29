@@ -1,0 +1,45 @@
+name: Paisajes en 3D
+# Paisajes hechos con Blender (.github/blender/mundo.py): cada máquina calcula unos fotogramas y la última los une en un bucle. Lo deja en la rama paisajes.
+on:
+  workflow_dispatch:
+    inputs:
+      escenas: { description: 'Lista JSON de escenas', required: true, default: '["arcos"]' }
+      ancho: { description: 'Ancho', required: false, default: '720' }
+      alto: { description: 'Alto', required: false, default: '1280' }
+      muestras: { description: 'Muestras por píxel', required: false, default: '24' }
+permissions: { contents: write }
+jobs:
+  fotogramas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy: { fail-fast: false, matrix: { escena: '${{ fromJSON(inputs.escenas) }}', parte: [0, 1, 2, 3, 4, 5] } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: .github/blender }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: |
+          sudo apt-get update -q > /dev/null; sudo apt-get install -yq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 > /dev/null
+          pip install -q bpy==5.3.1 numpy
+          python .github/blender/mundo.py "$E" "$W" "$H" "$M" "$(seq -s, "$P" 6 181)" "f/$E" 2>&1 | grep -E "FOTO|rror"
+        env: { E: '${{ matrix.escena }}', P: '${{ matrix.parte }}', W: '${{ inputs.ancho }}', H: '${{ inputs.alto }}', M: '${{ inputs.muestras }}' }
+      - uses: actions/upload-artifact@v4
+        with: { name: 'f-${{ matrix.escena }}-${{ matrix.parte }}', path: f, retention-days: 3 }
+  montar:
+    needs: fotogramas
+    if: always()
+    runs-on: ubuntu-latest
+    strategy: { fail-fast: false, matrix: { escena: '${{ fromJSON(inputs.escenas) }}' } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: ".github/blender\n.github/cine3d" }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'f-${{ matrix.escena }}-*', path: f, merge-multiple: true }
+      - run: |
+          pip install -q opencv-python-headless onnxruntime numpy huggingface_hub; which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg) > /dev/null
+          python -c "from huggingface_hub import hf_hub_download as h;import shutil;shutil.copy(h('yuvraj108c/rife-onnx','rife49_ensemble_True_scale_1_sim.onnx'),'rife.onnx')"
+          mkdir -p sal; python .github/blender/montar.py "f/$E" "sal/$E.mp4" rife.onnx; ls -la sal
+          bash .github/cine3d/sube.sh sal "$U" paisajes
+        env: { E: '${{ matrix.escena }}', U: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}' }
